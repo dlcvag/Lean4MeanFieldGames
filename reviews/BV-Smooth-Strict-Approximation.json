@@ -1,0 +1,39 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c59dd13e6147e2a3147dda1bd27e97df2ed423eb2babd521d9e1031f844dcddd",
+    "comparison": "reviews/BV-Smooth-Strict-Approximation.comparison.md",
+    "reviewed_commit": "cc9ac968e9dec9ef7636a722a19b9671601de9ae",
+    "date": "2026-11-04T15:22:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0e0deb6b1096cfcc6ba5d428267aeba4bc94b809bbd5f92c4e1275b05bb187b8",
+    "comparison": "reviews/BV-Smooth-Strict-Approximation.comparison.md",
+    "reviewed_commit": "8d8fdd253c4acbf3d812e4c28166203f88b7cb60",
+    "date": "2026-11-10T11:13:25+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "0e0deb6b1096cfcc6ba5d428267aeba4bc94b809bbd5f92c4e1275b05bb187b8",
+    "date": "2026-11-19T15:46:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0e0deb6b1096cfcc6ba5d428267aeba4bc94b809bbd5f92c4e1275b05bb187b8",
+    "comparison": "reviews/BV-Smooth-Strict-Approximation.comparison.md",
+    "comparison_sha256": "1f4774b95d382258dfc759fcc44f77cc3b96b0f616a72d37c7f90280e96a70d7",
+    "reviewed_commit": "a1f85d4ab1790101a8b0f5ecb98c5a39d44a34eb",
+    "date": "2026-12-09T17:20:49+00:00"
+  }
+]

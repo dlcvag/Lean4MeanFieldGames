@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8abab104f5ccd1dbbd29fda90813175ac73c7d4db8f8a39064d950fa2c0ac02d",
+    "comparison": "reviews/Effective-Hamiltonian-Radial-Wells.codex.comparison.md",
+    "comparison_sha256": "c4fa8049b2ccb7e69c2106a92706c6cc002a1ccab69a331497d74e1fab461e6a",
+    "reviewed_commit": "624ecb296f3e20e5cce1d943a02d25da1c026bd4",
+    "date": "2026-12-13T04:48:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8abab104f5ccd1dbbd29fda90813175ac73c7d4db8f8a39064d950fa2c0ac02d",
+    "comparison": "reviews/Effective-Hamiltonian-Radial-Wells.antigravity.comparison.md",
+    "comparison_sha256": "c364ae3ffd18dce0ceba430bf58db8699d35afa3dbc52fd4b88e845243381f6a",
+    "reviewed_commit": "0fe10311114f97ac617fbd62531d329267ab789c",
+    "date": "2026-12-13T05:38:08+00:00"
+  }
+]

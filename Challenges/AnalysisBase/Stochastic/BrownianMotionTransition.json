@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianMotionTransition",
+  "solution_module": "AnalysisBase.Stochastic.BrownianMotionTransition",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.lintegral_transitionDensity",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.map_eval_eq_withDensity",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.measure_forall_mem_eq_lintegral"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

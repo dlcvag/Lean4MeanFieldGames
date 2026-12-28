@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.IteratedLogarithm",
+  "solution_module": "AnalysisBase.Stochastic.IteratedLogarithm",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.ae_limsup_div_sqrt_two_mul_log_log_eq_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

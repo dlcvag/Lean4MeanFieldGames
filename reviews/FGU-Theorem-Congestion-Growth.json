@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "67b2007fa23ccdc5f8a867d92f36c195af886181f85adaa7ffd84f73e282338b",
+    "comparison": "reviews/FGU-Theorem-Congestion-Growth.comparison.md",
+    "comparison_sha256": "0c4a76e6cf32fe828143eb28d4ccbb78f3b3a51cd15ef1e6ff6b60fff8309845",
+    "reviewed_commit": "911fdd7cc95986283b93be0a88c0f150d3e5a174",
+    "date": "2026-11-10T22:48:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a9eeb3e9cc650d5459a31acae0edfd0a9fcd2ee074ac88756c15a20aa23424ca",
+    "comparison": "reviews/FGU-Theorem-Congestion-Growth.comparison.md",
+    "comparison_sha256": "d164ca3a15bedac8f60a0155775f7c6858d9a4c298d15f1cdd1b6e682692a2c3",
+    "reviewed_commit": "32dc7c569f87c13f7d1f46c0255fc2e309db00ec",
+    "date": "2026-11-20T13:15:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2df404157fbb919fdcd217233510909ce3c9a377bfdc9a3e54b64fd47f5b9d40",
+    "comparison": "reviews/FGU-Theorem-Congestion-Growth.comparison.md",
+    "comparison_sha256": "75ecfe5eb655cdfaabaff24be12ec2f7a69ac63a33744535517ea189d572ca1e",
+    "reviewed_commit": "f4df96b0fd889433687fe049ddec5de711af11e4",
+    "date": "2026-12-27T06:38:11+00:00"
+  }
+]

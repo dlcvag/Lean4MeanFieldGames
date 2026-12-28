@@ -1,0 +1,4 @@
+id = "PERIODIC-YOUNG"
+assigned_to = "codex"
+tasks = ["PERIODIC-YOUNG", "PERIODIC-YOUNG-L1"]
+allowed_paths = ["lean/AnalysisBase/Domains/PeriodicConvolution.lean", "delegated/PERIODIC-YOUNG/REPORT.md"]

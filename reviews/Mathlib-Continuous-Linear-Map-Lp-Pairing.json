@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c18aadbd06f3dafe4e77bc1e01674ce96ab1592a939ffa1fea1b79b6789ec0e5",
+    "comparison": "reviews/Mathlib-Continuous-Linear-Map-Lp-Pairing.claude.comparison.md",
+    "comparison_sha256": "bb5ca71fe37593e632d9aeb5fd894a68e9648732a1f08e6408a09546d7e42374",
+    "reviewed_commit": "464a89df6b5ad9212574e910a6a315898978449d",
+    "date": "2026-12-13T03:16:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c18aadbd06f3dafe4e77bc1e01674ce96ab1592a939ffa1fea1b79b6789ec0e5",
+    "comparison": "reviews/Mathlib-Continuous-Linear-Map-Lp-Pairing.codex.comparison.md",
+    "comparison_sha256": "dd5a9ce8a3927399cb76ede97bbcd3ea811ed1ede664c7eaf586bd770bc7d32d",
+    "reviewed_commit": "c8dc11591eca8f8f444b75489749055e688381b9",
+    "date": "2026-12-13T04:21:56+00:00"
+  }
+]

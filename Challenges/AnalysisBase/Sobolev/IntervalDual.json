@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.IntervalDual",
+  "solution_module": "AnalysisBase.Sobolev.IntervalDual",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.intervalSobolevZero_strongDual_representation",
+    "AnalysisBase.Sobolev.existsUnique_intervalSobolevZero_functional",
+    "AnalysisBase.Sobolev.intervalSobolevZero_strongDual_representation_bounded",
+    "AnalysisBase.Sobolev.intervalSobolevGraph_strongDual_representation",
+    "AnalysisBase.Sobolev.existsUnique_intervalSobolevGraph_functional"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

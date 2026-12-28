@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.LipschitzTrace",
+  "solution_module": "AnalysisBase.Sobolev.LipschitzTraceTheorems",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.isFiniteMeasure_boundaryMeasure_of_hasLipschitzBoundary",
+    "AnalysisBase.Sobolev.exists_isBoundaryTrace",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.unique",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.mem_w1p0Submodule_iff",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.comp_ae_eq",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.posPart_sub_ae_eq",
+    "AnalysisBase.Sobolev.exists_value_eq_posPart_sub",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.ae_le_of_ae_le",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.boundaryLEOn_iff",
+    "AnalysisBase.Sobolev.exists_isBoundaryTrace_top",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.unique_top",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.comp_ae_eq_top",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.posPart_sub_ae_eq_top",
+    "AnalysisBase.Sobolev.IsBoundaryTrace.ae_le_of_ae_le_top"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3ac741f16ec2dcc27ba311c84e3d48aa62df433c2cebc1e3d9a5c4a80557c4a2",
+    "comparison": "reviews/Almost-Periodic-Approximate-Corrector.codex.comparison.md",
+    "comparison_sha256": "843e777ca1cfdc1f7068ebdaa242110c912076f4f0d778fe8fc78c34254a7631",
+    "reviewed_commit": "c3765ddc77917bc0bb5b4bee5aeb3b065ee48669",
+    "date": "2026-12-13T04:32:26+00:00"
+  }
+]

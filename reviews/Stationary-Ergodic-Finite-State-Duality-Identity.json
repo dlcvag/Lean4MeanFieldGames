@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7b74a41b6dc3d90b3dac46bdf1773c51553083795ad294b6762530df2d511018",
+    "comparison": "reviews/Stationary-Ergodic-Finite-State-Duality-Identity.comparison.md",
+    "comparison_sha256": "1b919b30bce1b167088e7c60f0f5d0b95a20515cfa0043a5a9b0a384f5bfe717",
+    "reviewed_commit": "6c786bd24ccdc3942483912345deac3a020e8eb9",
+    "date": "2026-11-29T02:31:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7b74a41b6dc3d90b3dac46bdf1773c51553083795ad294b6762530df2d511018",
+    "comparison": "reviews/Stationary-Ergodic-Finite-State-Duality-Identity.codex.comparison.md",
+    "comparison_sha256": "a2442d5206db6c9443cc7ea11ee9efa28d485f425194f824d2f7c4d1c3adcda9",
+    "reviewed_commit": "1b98b7d586724f6bab4c3eb4d9d32fb3569ddf06",
+    "date": "2026-12-05T10:07:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-d",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "7b74a41b6dc3d90b3dac46bdf1773c51553083795ad294b6762530df2d511018",
+    "comparison": "reviews/Stationary-Ergodic-Finite-State-Duality-Identity.claude.comparison.md",
+    "comparison_sha256": "89f29fec9896e218beae0c7db0a1a98cc735ddf2243c958c8e023b1517586c1e",
+    "reviewed_commit": "30a389ce713e6af28f512f5589aaa3d135c14ee7",
+    "date": "2026-12-05T14:18:42+00:00"
+  }
+]

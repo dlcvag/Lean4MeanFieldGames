@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "114a8f473c2922460d0e6892cfef855f33746d96d400c589d8e672914153b4c4",
+    "comparison": "reviews/Potential-Finite-State-Total-Hamiltonian-Conservation.comparison.md",
+    "comparison_sha256": "c1173735d08536fd7f13ebc5c87fba5cf9542880521b2dfb37a53b2a63075c9a",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "114a8f473c2922460d0e6892cfef855f33746d96d400c589d8e672914153b4c4",
+    "comparison": "reviews/Potential-Finite-State-Total-Hamiltonian-Conservation.codex.comparison.md",
+    "comparison_sha256": "a5162ea11169dec78140d1100a90cb48571533d72b94765df07e546ab0c80033",
+    "reviewed_commit": "4db4cafdda7bfafbeaf8d9e9f52ec1acf9635352",
+    "date": "2026-12-05T10:01:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "114a8f473c2922460d0e6892cfef855f33746d96d400c589d8e672914153b4c4",
+    "comparison": "reviews/Potential-Finite-State-Total-Hamiltonian-Conservation.claude.comparison.md",
+    "comparison_sha256": "941980385494a32eb5754b542d3d081b8c950d88576d5579be0cf85318e94bbe",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

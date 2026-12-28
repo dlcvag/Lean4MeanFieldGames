@@ -1,0 +1,10 @@
+id = "ABGU-BV-RECTANGLE-TRACES"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["ABGU-BV-RECTANGLE-TRACES"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/RectangleTrace.lean",
+  "lean/AnalysisBase/BoundedVariation/RectangleTraceSlices.lean",
+  "docs/proposals/ABGU-BV-RECTANGLE-TRACES.md",
+  "delegated/ABGU-BV-RECTANGLE-TRACES/REPORT.md",
+]

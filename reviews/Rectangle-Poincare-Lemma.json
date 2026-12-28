@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "44e75a0586ecb3378ecb923ddf36c8a4f4f95eb83bdf37c1234d97bde3d72406",
+    "comparison": "reviews/Rectangle-Poincare-Lemma.codex.comparison.md",
+    "comparison_sha256": "acaf69455ad682302c614f3d16e0cac5b32af00b35238fee059cf7087b6fab52",
+    "reviewed_commit": "195cf9bb28286575830769cf992ad0b92840e775",
+    "date": "2026-12-11T19:43:43+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d542e7d5a2a7bf85c69f6cb75845a5047a81dfc8da19eec46c735c399ded2b9e",
+    "comparison": "reviews/Coupling-Fenchel-Defect-and-Vacuum-Complementarity.comparison.md",
+    "comparison_sha256": "4f498d9ed7f6bc0cbf669668da1462779488eecc2d5e64ecde929a455ce38e57",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d542e7d5a2a7bf85c69f6cb75845a5047a81dfc8da19eec46c735c399ded2b9e",
+    "comparison": "reviews/Coupling-Fenchel-Defect-and-Vacuum-Complementarity.claude.comparison.md",
+    "comparison_sha256": "dabf4f370effad783718c8234a941c79c2cd35ca7339dde9fed11ef641137c99",
+    "reviewed_commit": "03879c71bdf428a93c3322ecae5cd2f46fc671f0",
+    "date": "2026-11-27T08:31:48+00:00"
+  }
+]

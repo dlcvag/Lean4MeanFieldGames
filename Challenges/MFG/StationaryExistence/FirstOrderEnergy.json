@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.MFG.StationaryExistence.FirstOrderEnergy",
+  "solution_module": "MFG.StationaryExistence.FirstOrderEnergy",
+  "theorem_names": [
+    "MFG.StationaryExistence.ergodicConstant_le_sSup",
+    "MFG.StationaryExistence.stationary_first_order_energy_bound",
+    "MFG.StationaryExistence.abs_ergodicConstant_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

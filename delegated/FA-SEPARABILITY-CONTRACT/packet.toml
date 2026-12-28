@@ -1,0 +1,13 @@
+id = "FA-SEPARABILITY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-SEPARABILITY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Separable-Dual-Implies-Separable.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Reflexive-Separable-Iff-Dual-Separable.md",
+  "vault/AnalysisBase/FunctionalAnalysis/WeakStar-Ball-Metrizable-Iff-Separable.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Weak-Ball-Metrizable-Iff-Dual-Separable.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Separability.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Separability.json",
+  "delegated/FA-SEPARABILITY-CONTRACT/REPORT.md",
+]

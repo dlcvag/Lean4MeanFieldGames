@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1ab0f77896ad052ed7e65ae39ac78b8f8b8f89969dd1beefe020fb51872da4f4",
+    "comparison": "reviews/BD-Kernel-Rigid-Displacements.codex.comparison.md",
+    "comparison_sha256": "12f4a3e497a3694a20d21d42475daa459adf8b67152414ac933805b16f25c7c4",
+    "reviewed_commit": "14f79003611458e9656eb9f1fb4e525f9c8667e4",
+    "date": "2026-12-07T11:39:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1ab0f77896ad052ed7e65ae39ac78b8f8b8f89969dd1beefe020fb51872da4f4",
+    "comparison": "reviews/BD-Kernel-Rigid-Displacements.antigravity.comparison.md",
+    "comparison_sha256": "f4efbcdda979252eeb1b68cac65350c2db186b785c1699802de8b374705c08bc",
+    "reviewed_commit": "581ce3d6e20f0b5337e560276c2e1f170e2dc247",
+    "date": "2026-12-07T11:46:46+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9156bbf20b9fa6c73cc35204efcf5dbf3664d395ede950a745948ea4ae79c167",
+    "comparison": "reviews/BD-Kernel-Rigid-Displacements.codex.comparison.md",
+    "comparison_sha256": "f4203f92ee46ae791c4edf2bfdcb280160f2a3a77405d80a87fb099f4e42368c",
+    "reviewed_commit": "d96f722fd20d325f6e2b6d488a6d04eac90b77c4",
+    "date": "2026-12-09T20:23:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9156bbf20b9fa6c73cc35204efcf5dbf3664d395ede950a745948ea4ae79c167",
+    "comparison": "reviews/BD-Kernel-Rigid-Displacements.codex.comparison.md",
+    "comparison_sha256": "7e7d5c31fe7b3a272a8b19984717c5a52af88bd4a92ee72ad20daced34665f8b",
+    "reviewed_commit": "bea1e8a85318c3e61cf931265ff7f25d532e30a6",
+    "date": "2026-12-10T10:15:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9156bbf20b9fa6c73cc35204efcf5dbf3664d395ede950a745948ea4ae79c167",
+    "comparison": "reviews/BD-Kernel-Rigid-Displacements.antigravity.comparison.md",
+    "comparison_sha256": "8afcd147f86cfd6058179a9177aa4feb4fb471df0be4547d24444597628f862d",
+    "reviewed_commit": "5a83092703a7e5ae3a92ea30ba6f1cf6350ee211",
+    "date": "2026-12-10T14:51:39+00:00"
+  }
+]

@@ -1,0 +1,9 @@
+id = "TRAN-ALMOST-PERIODIC-HAMILTONIAN"
+assigned_to = "antigravity"
+priority = 116
+tasks = ["TRAN-ALMOST-PERIODIC-HAMILTONIAN"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/AlmostPeriodicHamiltonian.lean",
+  "docs/proposals/TRAN-ALMOST-PERIODIC-HAMILTONIAN.md",
+  "delegated/TRAN-ALMOST-PERIODIC-HAMILTONIAN/REPORT.md"
+]

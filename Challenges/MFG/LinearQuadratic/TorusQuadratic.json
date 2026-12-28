@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.MFG.LinearQuadratic.TorusQuadratic",
+  "solution_module": "MFG.LinearQuadratic.TorusQuadratic",
+  "theorem_names": [
+    "MFG.LinearQuadratic.torus_first_order_quadratic_gibbs_exists",
+    "MFG.LinearQuadratic.torus_second_order_quadratic_gibbs_exists",
+    "MFG.LinearQuadratic.torus_quadratic_hopf_cole_fp_reduction",
+    "MFG.LinearQuadratic.torus_quadratic_mfg_uniqueness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

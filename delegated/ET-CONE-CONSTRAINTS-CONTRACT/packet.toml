@@ -1,0 +1,15 @@
+id = "ET-CONE-CONSTRAINTS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-CONE-CONSTRAINTS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Cone-Constraint-Sets-Closed-Convex.md",
+  "vault/AnalysisBase/Convex/Cone-Constraint.md",
+  "vault/AnalysisBase/Convex/Cone-Perturbation-Proper-Closed-Convex.md",
+  "vault/AnalysisBase/Convex/Cone-Slater-Stability.md",
+  "vault/AnalysisBase/Convex/Cone-Strong-Duality-Coercive.md",
+  "vault/AnalysisBase/Convex/Kuhn-Tucker-Convex-Constraints.md",
+  "Challenges/AnalysisBase/Convex/ConeConstraints.lean",
+  "Challenges/AnalysisBase/Convex/ConeConstraints.json",
+  "delegated/ET-CONE-CONSTRAINTS-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,19 @@
+# Sections of the chapter "Uniqueness", in order. Each lists
+# the Lean files whose notes it holds, named from the chapter's folder;
+# `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Lasry–Lions monotonicity"
+files = ["Spec.Basic", "LasryLionsMonotone"]
+
+[[section]]
+title = "Stationary problems"
+files = ["StationaryDensity", "StationaryValue"]
+
+[[section]]
+title = "Time-dependent problems"
+files = ["TimeDependentComparison", "TimeDependent"]
+
+[[section]]
+title = "Finite-state games"
+files = ["FiniteState"]

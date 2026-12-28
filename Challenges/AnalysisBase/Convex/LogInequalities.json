@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.LogInequalities",
+  "solution_module": "AnalysisBase.Convex.LogInequalities",
+  "theorem_names": [
+    "AnalysisBase.Convex.four_mul_sq_sqrt_sub_le",
+    "AnalysisBase.Convex.abs_log_sub_le_div_min"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

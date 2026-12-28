@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ConditionalExpectationProjection",
+  "solution_module": "AnalysisBase.Stochastic.ConditionalExpectationProjection",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.starProjection_lpMeas_ae_eq_condExp",
+    "AnalysisBase.Stochastic.condExp_meanSquareError_le",
+    "AnalysisBase.Stochastic.ae_eq_condExp_of_meanSquareError_le",
+    "AnalysisBase.Stochastic.starProjection_lpMeas_ae_eq_condExp_euclidean"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

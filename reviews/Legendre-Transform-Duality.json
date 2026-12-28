@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "178c23375eb2c5d0740419579325c2012efbff25a475643fc897b3288d7098f4",
+    "comparison": "reviews/Legendre-Transform-Duality.codex.comparison.md",
+    "comparison_sha256": "6d535d6e9524de60327d2fc963b0e886e3ff2b711351f32e9d09aca02c9fe644",
+    "reviewed_commit": "522c01579ee2a18f0ae9e2e5bddb3a8e139dab3e",
+    "date": "2026-12-10T16:22:32+00:00"
+  }
+]

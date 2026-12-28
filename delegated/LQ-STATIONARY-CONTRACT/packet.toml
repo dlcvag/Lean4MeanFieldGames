@@ -1,0 +1,21 @@
+id = "LQ-STATIONARY-CONTRACT"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["LQ-STATIONARY-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/LinearQuadratic/Gibbs-Boltzmann-Stationary-Fokker-Planck.md",
+  "vault/MFG/LinearQuadratic/Stationary-Gaussian-Quadratic-MFG-Exists.md",
+  "vault/MFG/LinearQuadratic/Stationary-Gaussian-Quadratic-MFG-Iff.md",
+  "vault/MFG/LinearQuadratic/Ergodic-LQG-MFG-Isotropic-Exists.md",
+  "vault/MFG/LinearQuadratic/Mean-Quadratic-Coupling-Lasry-Lions-Identity.md",
+  "vault/MFG/LinearQuadratic/Ergodic-LQG-MFG-Equilibrium-Iff.md",
+  "vault/MFG/LinearQuadratic/Torus-First-Order-Quadratic-Gibbs-Exists.md",
+  "vault/MFG/LinearQuadratic/Torus-Second-Order-Quadratic-Gibbs-Exists.md",
+  "vault/MFG/LinearQuadratic/Torus-Quadratic-Hopf-Cole-FP-Reduction.md",
+  "vault/MFG/LinearQuadratic/Torus-Quadratic-MFG-Uniqueness.md",
+  "Challenges/MFG/LinearQuadratic/StationaryIsotropic.lean",
+  "Challenges/MFG/LinearQuadratic/StationaryIsotropic.json",
+  "Challenges/MFG/LinearQuadratic/TorusQuadratic.lean",
+  "Challenges/MFG/LinearQuadratic/TorusQuadratic.json",
+  "delegated/LQ-STATIONARY-CONTRACT/REPORT.md",
+]

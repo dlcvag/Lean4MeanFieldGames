@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.Papers.AlmadehBakaryanGomesUcer2026.MainTheorems",
+  "solution_module": "Papers.AlmadehBakaryanGomesUcer2026.MainTheorems",
+  "theorem_names": [
+    "RankingMFPChallenge.Theorems.uniqueness_associated",
+    "RankingMFPChallenge.Theorems.uniqueness_mfp",
+    "RankingMFPChallenge.Theorems.linking_potential_to_mfp",
+    "RankingMFPChallenge.Theorems.linking_mfp_to_potential",
+    "RankingMFPChallenge.Theorems.example_stationary",
+    "RankingMFPChallenge.Theorems.existence_weak"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

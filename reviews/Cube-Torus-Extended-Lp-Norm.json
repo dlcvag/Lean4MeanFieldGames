@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d5915dc4dac6dc864e7b1ab1f78e5c4ed1cb995388c2767776ebe1445044bf12",
+    "comparison": "reviews/Cube-Torus-Extended-Lp-Norm.comparison.md",
+    "comparison_sha256": "a5e070c3f733a07105924e109d24ccbe06348c3c87ad1e55de274593b0a1d2e5",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7c5e37a3348127ab7c03eac6a73cda94c3e1309310efde3bc504923cf88d377a",
+    "comparison": "reviews/Cube-Torus-Extended-Lp-Norm.comparison.md",
+    "comparison_sha256": "26045b02ba6747677365c99075396a57f6a5e481e8e9f08fb344b3887fd5f14c",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9245abb96fdc00614e11ece403d3353ff6e3c96b40da3b2af10d6d2006f4d6a2",
+    "comparison": "reviews/Cube-Torus-Extended-Lp-Norm.codex.comparison.md",
+    "comparison_sha256": "e61ffb9d62e07f53d582464c09069343299864d41c9df0ff6a5304ef3cc57b64",
+    "reviewed_commit": "2b77b2f213416f026b95b5384c6640c40d923d4b",
+    "date": "2026-12-05T09:50:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9245abb96fdc00614e11ece403d3353ff6e3c96b40da3b2af10d6d2006f4d6a2",
+    "comparison": "reviews/Cube-Torus-Extended-Lp-Norm.claude.comparison.md",
+    "comparison_sha256": "74e33887612b0668ec30776695b55de118df15a5ff1f2663a15d3e624205f1fd",
+    "reviewed_commit": "1b746a676e9d6c9175351c295da98be3bcfb75db",
+    "date": "2026-12-13T02:42:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9245abb96fdc00614e11ece403d3353ff6e3c96b40da3b2af10d6d2006f4d6a2",
+    "comparison": "reviews/Cube-Torus-Extended-Lp-Norm.codex.comparison.md",
+    "comparison_sha256": "aef213e0c0ba9b82d9bccdf57fd4cfdf8dd6c17f1e2ee756e6016ec54f41979b",
+    "reviewed_commit": "a8f3aa3a686b3accfa7d66ee13da072ae944041e",
+    "date": "2026-12-20T16:24:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9245abb96fdc00614e11ece403d3353ff6e3c96b40da3b2af10d6d2006f4d6a2",
+    "comparison": "reviews/Cube-Torus-Extended-Lp-Norm.antigravity.comparison.md",
+    "comparison_sha256": "16fa123a30da87f365917038a764a2007da6aeb7a4f45abc88ce138c2aaa7bf6",
+    "reviewed_commit": "11120bab223bf04fc138593ccbeb34a3f89dfbb1",
+    "date": "2026-12-20T21:35:37+00:00"
+  }
+]

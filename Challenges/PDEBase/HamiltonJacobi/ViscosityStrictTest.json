@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ViscosityStrictTest",
+  "solution_module": "PDEBase.HamiltonJacobi.ViscosityStrictTest",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isViscositySubsolution_iff_strictLocalMax",
+    "PDEBase.HamiltonJacobi.isViscositySupersolution_iff_strictLocalMin",
+    "PDEBase.HamiltonJacobi.isViscositySolution_iff_strictLocal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

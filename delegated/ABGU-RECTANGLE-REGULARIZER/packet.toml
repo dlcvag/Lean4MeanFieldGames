@@ -1,0 +1,9 @@
+id = "ABGU-RECTANGLE-REGULARIZER"
+assigned_to = "antigravity"
+priority = 4
+tasks = ["ABGU-RECTANGLE-REGULARIZER"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/RectangleRegularizer.lean",
+  "docs/proposals/ABGU-RECTANGLE-REGULARIZER.md",
+  "delegated/ABGU-RECTANGLE-REGULARIZER/REPORT.md",
+]

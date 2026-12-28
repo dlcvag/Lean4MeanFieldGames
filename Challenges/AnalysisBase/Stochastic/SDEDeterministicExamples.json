@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.SDEDeterministicExamples",
+  "solution_module": "AnalysisBase.Stochastic.SDEDeterministicExamples",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.not_exists_abs_sq_le_mul_one_add_abs",
+    "AnalysisBase.Stochastic.hasDerivAt_one_div_one_sub",
+    "AnalysisBase.Stochastic.lt_one_and_eq_one_div_one_sub",
+    "AnalysisBase.Stochastic.not_exists_abs_rpow_two_thirds_sub_le",
+    "AnalysisBase.Stochastic.hasDerivAt_ite_sub_pow_three",
+    "AnalysisBase.Stochastic.injOn_ite_sub_pow_three"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

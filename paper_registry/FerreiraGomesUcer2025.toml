@@ -1,0 +1,143 @@
+slug = "FerreiraGomesUcer2025"
+kind = "paper"
+citekey = "ferreiraSolvingMeanFieldGames2025"
+title = "Solving Mean-Field Games with Monotonicity Methods in Banach Spaces"
+arxiv = "2506.21212"
+publication_journal = "SIAM Journal on Mathematical Analysis"
+publication_year = "2026"
+publication_volume = "58"
+publication_number = "4"
+publication_pages = "4311-4343"
+publication_doi = "10.1137/25M1784521"
+publication_status = "published"
+publication_note = "Crossref confirmed; the citekey says 2025, the publication year is 2026"
+source_file = "literature/papers/FerreiraGomesUcer2025/FGU-monotone_revised.tex"
+source_sha256 = "681a30839b410a8c270d2bc9432d93d8818253fc52ab70bdb92657c58b133293"
+reading_note = "FGU-Monotone-Banach-2025"
+inventory_reviewed_at_sha = ""
+status = "statements-reviewed"
+notes = "See analysis/FerreiraGomesUcer2025.md. The vault's note has the wrong citekey. Also formalized elsewhere: see [[external]]. Since 11 November 2026 the three main statements are, verbatim, the challenge submitted to the Palomar Registry: see the second [[external]] entry and docs/SPEC_CHANGES.md. They are on the cube model, for positive dimension, with no proofs here. That submission says its statement blocks match arXiv v3; the arXiv version behind source_file is unidentified. On 15 December 2026 the status was changed from statements-drafted to statements-reviewed: the three main theorems are proved against the challenge and approved, and each row stays restricted, for the Borel reading of measurable, so by section 10 of plan.md none counts as coverage of the paper's theorem yet."
+
+[[external]]
+repo = "https://github.com/dlcvag/StationaryMFG"
+commit = "68fc40de9a820fbe03e710f456326df7fe5911c0"
+note = "Recorded as Comparator-accepted in that project; not verified here."
+
+[[external]]
+repo = "https://github.com/dlcvag/StationaryMFG-Palomar"
+commit = "580ce02763777271b9c7b9b83fbd15f2e8402ce3"
+note = "The submission to the Palomar Registry, with all three theorems proved for positive dimension. This commit was in the owner's local copy of that repository on 11 November 2026, and not yet on GitHub, whose head was d387668. Its Challenge.lean, SHA-256 9e38007d2e1a6e90fc84cb381b4b366ff98d5c9bf15bc73622b6b71435dd05d5, is this paper's challenge here, byte for byte. It builds here on the project's Mathlib pin; its proof hasn't been built or checked here."
+
+[[theorem]]
+label = "thm:main-simple.power.growth"
+required = true
+note = "FGU-Exact-Theorem-Simple-Power-Growth"
+correspondence = "exact"
+derivation = "Proved in Lean against a challenge in the paper's terms: H Lebesgue measurable, Euclidean norms, V any function in the stated L^p space of the torus, the limiting flux determined by D_pH, and the paper's function spaces in the definitions of solution. Every dimension d in N is covered, 0 included."
+informal_note = "The version of the Palomar submission, with H Borel, the maximum norm and V periodic, is FGU-Theorem-Simple-Power-Growth, from which this one is proved."
+
+[[theorem]]
+label = "thm:main-congestion.growth"
+required = true
+note = "FGU-Exact-Theorem-Congestion-Growth"
+correspondence = "exact"
+derivation = "Proved in Lean against a challenge in the paper's terms: H Lebesgue measurable, Euclidean norms, V any function in the stated L^p space of the torus, the limiting flux determined by D_pH, and the paper's function spaces in the definitions of solution. Every dimension d in N is covered, 0 included."
+informal_note = "The version of the Palomar submission, with H Borel, the maximum norm and V periodic, is FGU-Theorem-Congestion-Growth, from which this one is proved."
+
+[[theorem]]
+label = "thm:main-weak.power.growth"
+required = true
+note = "FGU-Exact-Theorem-Weak-Growth"
+correspondence = "exact"
+derivation = "Proved in Lean against a challenge in the paper's terms: H Lebesgue measurable, Euclidean norms, V any function in the stated L^p space of the torus, the limiting flux determined by D_pH, and the paper's function spaces in the definitions of solution. Every dimension d in N is covered, 0 included."
+informal_note = "The version of the Palomar submission, with H Borel, the maximum norm and V periodic, is FGU-Theorem-Weak-Growth, from which this one is proved."
+
+# Errata and deviations (section 10 of plan.md). Each is open until the author judges it.
+
+[[finding]]
+id = "FGU-BOREL"
+kind = "deviation"
+status = "resolved"
+where = "a:regularityH, assumption (H1)"
+summary = "The paper says measurable, and the author confirms that this means Lebesgue measurable. The formal statements read it as Borel, jointly on the positive-mass domain, so a Hamiltonian that is only Lebesgue measurable in $x$ isn't covered yet. The author has decided: Borel first, with the Lebesgue case to follow as task FGU-LEBESGUE-COROLLARY."
+evidence = "The Fidelity sections of the notes FGU-Regularity-H and of the three theorems, and the task record FGU-LEBESGUE-COROLLARY. The three inventory entries are recorded as restricted for this reason. Resolved on 26 December 2026 by the exact statements, in Challenges/Papers/FerreiraGomesUcer2025/Exact.lean: the three theorems FGU-Exact-Theorem-* ask only that H be Lebesgue measurable."
+
+[[finding]]
+id = "FGU-WEAK-INTEGRABILITY"
+kind = "deviation"
+status = "resolved"
+where = "def:strong, the integral in the transport identity"
+summary = "Lean's integral is $0$ where the integrand isn't integrable, so an integral identity alone could hold trivially. The weak solution's definition requires its integrand to be integrable for every test pair, so it isn't affected. The transport condition requires integrability of the flux, and not of the density. In each theorem the density is in $L^{\\bar\\beta}$ through the regularity it concludes, so nothing is lost there."
+evidence = "The definitions IsWeakSolution and IsStrongSolution_Transport in the challenge. The Fidelity sections of the notes FGU-Weak-Solution and FGU-Strong-Transport-Condition. Resolved on 26 December 2026 by the exact statements, in Challenges/Papers/FerreiraGomesUcer2025/Exact.lean: the density and the flux of a strong solution in FGU-Exact-Solutions are integrable by definition."
+
+[[finding]]
+id = "FGU-CUBE-MODEL"
+kind = "deviation"
+status = "open"
+where = "prob.smfg, the torus $\\mathbb{T}^d$"
+summary = "The statements work on the half-open cube $[0,1)^d$ in the coordinate space, standing for the torus, with periodic test functions. The functions they return are cube representatives, and aren't asserted to be periodic: restricting to the cube and periodizing gives functions on the torus. This model is provisional, until the torus trial settles the final one."
+evidence = "The Provisional paragraphs of the notes' Fidelity sections, and the notes FGU-Unit-Cube and FGU-Periodic-Function. The exact statements of 26 December 2026 use the cube too, and make no assumption on values outside it."
+
+[[finding]]
+id = "FGU-SUP-NORM"
+kind = "deviation"
+status = "resolved"
+where = "onH.powergrowth, onH.congestiongrowth and onH.weakgrowth"
+summary = "The growth bounds use the sup norm on momentum, where the paper's norms are Euclidean. The two norms are equivalent up to a factor $\\sqrt d$, so the bounds hold with a different constant, and the class of Hamiltonians is the same. This is argued in the notes, not proved in Lean."
+evidence = "The Fidelity sections of the notes FGU-Power-Growth-Assumption, FGU-Congestion-Growth-Assumption and FGU-Weak-Growth-Assumption. Resolved on 26 December 2026 by the exact statements, in Challenges/Papers/FerreiraGomesUcer2025/Exact.lean: the growth bounds of FGU-Exact-Growth are Euclidean."
+
+[[finding]]
+id = "FGU-PERIODIC-POTENTIAL"
+kind = "deviation"
+status = "resolved"
+where = "thm:main-simple.power.growth, thm:main-congestion.growth and thm:main-weak.power.growth"
+summary = "Each theorem assumes that $V$ is periodic, which the paper's wording doesn't, since its $V$ lives on the torus. The hypothesis is kept from the corrected source of the earlier formalization. Only $V$ on the cube matters, so a corollary without it should follow, but that's argued, not proved in Lean."
+evidence = "The Fidelity sections of the three theorem notes. Resolved on 26 December 2026 by the exact statements, in Challenges/Papers/FerreiraGomesUcer2025/Exact.lean: V is any function in the L^p space of the cube."
+
+[[finding]]
+id = "FGU-DIMENSION"
+kind = "deviation"
+status = "resolved"
+where = "the three main theorems"
+summary = "The statements assume $d \\ge 1$, where the paper allows any $d$ in $\\mathbb{N}$."
+evidence = "The Fidelity sections of the three theorem notes. Resolved on 26 December 2026 by the exact statements, in Challenges/Papers/FerreiraGomesUcer2025/Exact.lean, which cover every natural d, 0 included. Codex's first audit of them objected to d >= 1."
+
+[[finding]]
+id = "FGU-UNIFORM-BOUND"
+kind = "deviation"
+status = "confirmed-by-author"
+where = "onH.weakgrowth, the bound on $D_pH$ by a continuous $f$"
+summary = "The sentence quantifies over $x$, so it could be read as letting $f$ depend on $x$, which would make the bound empty. The formal statement reads $f$ as uniform in $x$, as the earlier formalization did and as a commented-out alternative in the source suggests. The owner, an author of the paper, confirmed this reading on 16 December 2026: $f$ is chosen once, uniformly in $x$."
+evidence = "The Fidelity section of the note FGU-Weak-Growth-Assumption."
+
+[[finding]]
+id = "FGU-FLUX"
+kind = "deviation"
+status = "resolved"
+where = "a:mDpHat0, assumption (H3)"
+summary = "In the paper the limiting flux $J$ is determined by $D_pH$. Here it's a function supplied with the assumption, and the assumption's clauses pin it down at $m \\ge 0$ for almost every $x$, so nothing is lost. Its values at $m < 0$ are unconstrained and don't enter."
+evidence = "The Fidelity sections of the notes FGU-Limiting-Flux and FGU-Theorem-Congestion-Growth. Resolved on 26 December 2026 by the exact statements, in Challenges/Papers/FerreiraGomesUcer2025/Exact.lean: the flux of FGU-Exact-Zero-Density is defined as the limit of m D_pH."
+
+[[finding]]
+id = "FGU-EXTENSION-AT-ZERO"
+kind = "deviation"
+status = "resolved"
+where = "a:Hat0, assumption (H2)"
+summary = "The extension of $H$ to $m = 0$ is defined as a limit, which in Lean takes an arbitrary value where the limit doesn't exist. Under monotonicity the limit exists for almost every $x$, by the paper's remark rmk:cxty, so (H2) isn't a hypothesis, as in the paper's main theorems. That remark isn't proved in Lean here."
+evidence = "The Fidelity section of the note FGU-Extended-Hamiltonian. Resolved on 26 December 2026 by the exact statements, in Challenges/Papers/FerreiraGomesUcer2025/Exact.lean: FGU-Exact-Extended-Hamiltonian-Limit proves that the limit exists."
+
+[[finding]]
+id = "FGU-TEST-PAIR-REPRESENTATIVE"
+kind = "deviation"
+status = "resolved"
+where = "def:weak, the test pairs"
+summary = "The paper's test densities have positive essential infimum. Here a representative is bounded below by a positive constant at every point. Every condition depends only on classes almost everywhere on the cube, so the two agree. The earlier formalization proves this equivalence, and the proof isn't ported."
+evidence = "The Fidelity section of the note FGU-Weak-Test-Pair. Resolved on 26 December 2026 by the exact statements, in Challenges/Papers/FerreiraGomesUcer2025/Exact.lean: the test densities of FGU-Exact-Solutions have a positive lower bound almost everywhere."
+
+[[finding]]
+id = "FGU-WEAK-DERIVATIVE-DOMAIN"
+kind = "deviation"
+status = "resolved"
+where = "the weak derivative used in def:strong and def:weak"
+summary = "The weak derivative predicate asks that the derivative be integrable on the cube, and doesn't ask it of the function. In the theorems the function is in $L^{\\bar\\gamma}$ through the Sobolev predicate, so nothing is lost there. Alone, the predicate admits a function that isn't integrable, for which the right side of the identity is Lean's default $0$."
+evidence = "The definitions HasWeakDerivPer and HasSobolevGradient in the challenge. The Fidelity section of the note FGU-Weak-Partial-Derivative. Resolved on 26 December 2026 by the exact statements, in Challenges/Papers/FerreiraGomesUcer2025/Exact.lean: FGU-Exact-Sobolev-Gradient asks that the function and its gradient be in L^p."

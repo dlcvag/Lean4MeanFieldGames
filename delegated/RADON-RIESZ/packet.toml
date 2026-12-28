@@ -1,0 +1,5 @@
+id = "RADON-RIESZ"
+assigned_to = "antigravity"
+priority = 2
+tasks = ["RADON-RIESZ", "RADON-RIESZ-LP"]
+allowed_paths = ["lean/AnalysisBase/FunctionalAnalysis/RadonRiesz.lean", "delegated/RADON-RIESZ/REPORT.md"]

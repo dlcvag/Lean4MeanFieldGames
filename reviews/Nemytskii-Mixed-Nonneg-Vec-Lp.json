@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "71ce7d640bf653cd6b9fcd81e8fdd5276b35f52d5fc4db66b43072d712f7516f",
+    "comparison": "reviews/Nemytskii-Mixed-Nonneg-Vec-Lp.comparison.md",
+    "comparison_sha256": "cc64a431b195e0c44f653bd48b95be01a14852293c5cae702836d40e4e217ff5",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "71ce7d640bf653cd6b9fcd81e8fdd5276b35f52d5fc4db66b43072d712f7516f",
+    "comparison": "reviews/Nemytskii-Mixed-Nonneg-Vec-Lp.codex.comparison.md",
+    "comparison_sha256": "132cd10e295c7842b90dfca61297b850f638af79e7164b7e9139d78023e71ef7",
+    "reviewed_commit": "7ab0e910f73b7e114bd474c7b63e18df9a40f037",
+    "date": "2026-11-28T23:16:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "afbdcee426c50827151a389b6c79efd426cf1662b0b8ffbf7c17cae890d80c07",
+    "comparison": "reviews/Nemytskii-Mixed-Nonneg-Vec-Lp.comparison.md",
+    "comparison_sha256": "3a16e905d7962d98738a85d469e3f503ab0b7792362ad1312f652336c497fc0c",
+    "reviewed_commit": "3b0e4e19a328769025f3a889ceb6d5135f877b81",
+    "date": "2026-12-06T02:41:47+00:00"
+  }
+]

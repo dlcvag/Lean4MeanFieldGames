@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.CylinderDensity",
+  "solution_module": "AnalysisBase.Sobolev.CylinderDensity",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.cylinder_sobolev_test_density",
+    "AnalysisBase.Sobolev.cylinder_test_multiplier",
+    "AnalysisBase.Sobolev.cylinder_smooth_chain_rule"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

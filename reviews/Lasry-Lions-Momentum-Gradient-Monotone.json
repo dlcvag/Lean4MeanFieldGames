@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e2a64886dcc52b32f9f4d3def7fb135e338e6157aa15986156fc2a3c9b4a2acc",
+    "comparison": "reviews/Lasry-Lions-Momentum-Gradient-Monotone.comparison.md",
+    "comparison_sha256": "3ac73dfa2f7088f00219306c027cb2e72902a340b1281580620bb35de879b794",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e2a64886dcc52b32f9f4d3def7fb135e338e6157aa15986156fc2a3c9b4a2acc",
+    "comparison": "reviews/Lasry-Lions-Momentum-Gradient-Monotone.codex.comparison.md",
+    "comparison_sha256": "1859ea49880e617bf1e4696b4326878ed37e7b06b539522f6fae956fdf46dd45",
+    "reviewed_commit": "b38cc4beffd2e7934571bffea1016c53204a2b3e",
+    "date": "2026-12-04T13:40:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-e",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e2a64886dcc52b32f9f4d3def7fb135e338e6157aa15986156fc2a3c9b4a2acc",
+    "comparison": "reviews/Lasry-Lions-Momentum-Gradient-Monotone.claude.comparison.md",
+    "comparison_sha256": "07f56e346fb5047bef63809ffe966bfcb5a74e74714beafa823b5ccf241f73a1",
+    "reviewed_commit": "6066330c183846ff023985bfb15628657593b02f",
+    "date": "2026-12-05T14:16:56+00:00"
+  }
+]

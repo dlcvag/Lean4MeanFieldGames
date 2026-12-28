@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5a3504f68585d31eb555f21e8fb0ea4e11403765965bc087d387610d8feebdf6",
+    "comparison": "reviews/Initial-Solution-Game-Representation.codex.comparison.md",
+    "comparison_sha256": "00e69c7b9b632c688141524c51721b63ba76923b38a6e3645c9bb0842dd5033c",
+    "reviewed_commit": "d6a9928cd2b3e0d9fa8ac017804dec23da1a3b7d",
+    "date": "2026-12-11T04:14:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5a3504f68585d31eb555f21e8fb0ea4e11403765965bc087d387610d8feebdf6",
+    "comparison": "reviews/Initial-Solution-Game-Representation.antigravity.comparison.md",
+    "comparison_sha256": "81fa3bc72b6c3fbb1744c2c7f0679fbf014eeb026492055814d0e02e8c17e364",
+    "reviewed_commit": "4acd4cc4ba6e83bc6a9e78e4a65460b1bd3d5439",
+    "date": "2026-12-11T05:10:59+00:00"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "82fcd3262c80e2994e7e4103790991a67039c94f2de5b3e67ba25108d87e572e",
+    "comparison": "reviews/Ito-Diffusion-Harmonic-Extension.codex.comparison.md",
+    "comparison_sha256": "a7bc927049b54ca488384b8e37e28444d5c4066bd06b91a12d8b126f244ca63a",
+    "reviewed_commit": "8dec156a9c03b605c9a7c92f7422b1e84b64bb38",
+    "date": "2026-12-19T06:55:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "82fcd3262c80e2994e7e4103790991a67039c94f2de5b3e67ba25108d87e572e",
+    "comparison": "reviews/Ito-Diffusion-Harmonic-Extension.antigravity.comparison.md",
+    "comparison_sha256": "d3e4f67bba5b465e9182ca0c5f09f6e93809851782bdf3abb607c742489614dd",
+    "reviewed_commit": "1035594240daeaa0706ef9f2d467b818db62c037",
+    "date": "2026-12-19T08:56:18+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ab193d2e9dbdebc4d9c331ff1478a698b05cb972fa25e08c7c225a5712f72cc9",
+    "comparison": "reviews/Ito-Diffusion-Harmonic-Extension.codex.comparison.md",
+    "comparison_sha256": "0925995eb1b0b07bf1cf7c2b4f188c625d257322d4391d32286d93b2cca2a15b",
+    "reviewed_commit": "b1fefec218fb3cb5a048adf247d25a69cdef5b9a",
+    "date": "2026-12-20T07:21:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "48bba31e0cf07ac7698e0d8200609a3b2e918845d493395613eedb9f152f02a1",
+    "comparison": "reviews/Ito-Diffusion-Harmonic-Extension.codex.comparison.md",
+    "comparison_sha256": "03c4970cf12ab20ba88353ee65035759b5c3288bdf3aceb599c2f5c2f8e46bd3",
+    "reviewed_commit": "b28d7554a716e7ec1d971444f11dfc54701d0bb2",
+    "date": "2026-12-20T09:10:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "48bba31e0cf07ac7698e0d8200609a3b2e918845d493395613eedb9f152f02a1",
+    "comparison": "reviews/Ito-Diffusion-Harmonic-Extension.antigravity.comparison.md",
+    "comparison_sha256": "91ea2f357d45720341f0cc2fe9543f76ee1a2aa319bdac75f758cfbd8ce54901",
+    "reviewed_commit": "685d4c21d8e5a814a7a8e594cc1fda2da8704034",
+    "date": "2026-12-20T11:18:21+00:00"
+  }
+]

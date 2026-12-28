@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.DiffusionMarkovProperty",
+  "solution_module": "AnalysisBase.Stochastic.DiffusionMarkovProperty",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.measurable_integral_comp_of_isSDESolution",
+    "AnalysisBase.Stochastic.condExp_comp_ae_eq_of_isSDESolution",
+    "AnalysisBase.Stochastic.condExp_natural_comp_ae_eq_of_isSDESolution",
+    "AnalysisBase.Stochastic.condExp_iSup_comap_comp_ae_eq_of_isSDESolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

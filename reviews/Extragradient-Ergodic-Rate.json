@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "20673416d430fb16b6637b2abc41365c159ecc99cb532c8764dfbf5881441e30",
+    "comparison": "reviews/Extragradient-Ergodic-Rate.codex.comparison.md",
+    "comparison_sha256": "6bdd8cc5c505b7faff4b260754e1f13b6c18a9a29f9452b4df4724eceea53ce8",
+    "reviewed_commit": "119590c19ce2bc8657659d2d7567a9db5a77d9e6",
+    "date": "2026-12-18T23:45:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "20673416d430fb16b6637b2abc41365c159ecc99cb532c8764dfbf5881441e30",
+    "comparison": "reviews/Extragradient-Ergodic-Rate.antigravity.comparison.md",
+    "comparison_sha256": "1817f8b5d6e735b5eaf49a6f5d92c6084da022d3ff7971292e8fdb67122bf126",
+    "reviewed_commit": "2a7f2a49936c8d93905a9e17dcff609da9c68053",
+    "date": "2026-12-19T09:35:44+00:00"
+  }
+]

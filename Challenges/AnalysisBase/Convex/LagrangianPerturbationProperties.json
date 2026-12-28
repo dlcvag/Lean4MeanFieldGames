@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.LagrangianPerturbationProperties",
+  "solution_module": "AnalysisBase.Convex.PerturbationLagrangian",
+  "theorem_names": [
+    "AnalysisBase.Convex.lagrangianPerturbation_convex_lsc_right",
+    "AnalysisBase.Convex.lagrangianPerturbation_convex_lsc",
+    "AnalysisBase.Convex.lagrangianPerturbation_duality_eq",
+    "AnalysisBase.Convex.lagrangianPerturbation_continuousAt_zero_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

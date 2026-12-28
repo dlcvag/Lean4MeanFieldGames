@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0eb305129a4e9e7a9234e7749d57eb6fed10f32b753dcb8cc9d4653d650ea4c6",
+    "comparison": "reviews/Heat-Duhamel-Nonhomogeneous-Problem.comparison.md",
+    "comparison_sha256": "9fa3badd72e6fb89d718205512d96405ac03b51b97365795d89c40113df80916",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0eb305129a4e9e7a9234e7749d57eb6fed10f32b753dcb8cc9d4653d650ea4c6",
+    "comparison": "reviews/Heat-Duhamel-Nonhomogeneous-Problem.claude.comparison.md",
+    "comparison_sha256": "39bdd9b24b4fc4cedf315297155f412b9dc49e2cb603b984492a6668993192cf",
+    "reviewed_commit": "03879c71bdf428a93c3322ecae5cd2f46fc671f0",
+    "date": "2026-11-27T08:31:48+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cad49827a58a0ea907ba2de709048efc49ac4fa69933dd296585b9067eae6a43",
+    "comparison": "reviews/Lax-Oleinik-Lipschitz-Uniqueness.codex.comparison.md",
+    "comparison_sha256": "ad274da964b835d4f7ca1616f6815519360003e1df170627babbd45ab69f824a",
+    "reviewed_commit": "2d6cf68a5f8b64a6e3674a3e5e81f5d52d0941a7",
+    "date": "2026-12-15T14:09:00+00:00"
+  }
+]

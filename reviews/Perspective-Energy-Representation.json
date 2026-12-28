@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3589ce856038f0b924604a5fde4e516198581b1bc26e3f0eb9f5423f0eeaaa70",
+    "comparison": "reviews/Perspective-Energy-Representation.codex.comparison.md",
+    "comparison_sha256": "67c56b5537ef1d0faf54cf8bf7a7cecfd2a1013c6ecd236eda247f440f2bb0b9",
+    "reviewed_commit": "35e318820ea3fb4802ade96e3cb4a116170f93b3",
+    "date": "2026-12-16T19:02:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3589ce856038f0b924604a5fde4e516198581b1bc26e3f0eb9f5423f0eeaaa70",
+    "comparison": "reviews/Perspective-Energy-Representation.antigravity.comparison.md",
+    "comparison_sha256": "1f1d71bfd508489f0ea39559e6721d7b4bea9fa3e11c6ff20bcdea789dbb0005",
+    "reviewed_commit": "1f88da201c566e20c2656f116fb3ca1d4ab99f32",
+    "date": "2026-12-17T04:15:59+00:00"
+  }
+]

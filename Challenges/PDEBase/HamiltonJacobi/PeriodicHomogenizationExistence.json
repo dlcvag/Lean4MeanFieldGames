@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.PeriodicHomogenizationExistence",
+  "solution_module": "PDEBase.HamiltonJacobi.PeriodicHomogenizationExistence",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.effective_solution_unique_of_lipschitz",
+    "PDEBase.HamiltonJacobi.exists_uniform_lipschitz_solution_oscillating",
+    "PDEBase.HamiltonJacobi.homogenization_cauchy_of_lipschitz_data"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

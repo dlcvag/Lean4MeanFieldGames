@@ -1,0 +1,12 @@
+id = "LP-CONVOLUTION-SUPPORT-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-CONVOLUTION-SUPPORT-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Convolution-Adjoint-Identity.md",
+  "vault/AnalysisBase/Lp/Essential-Support.md",
+  "vault/AnalysisBase/Lp/Convolution-Essential-Support-Subset.md",
+  "Challenges/AnalysisBase/Lp/ConvolutionSupport.lean",
+  "Challenges/AnalysisBase/Lp/ConvolutionSupport.json",
+  "delegated/LP-CONVOLUTION-SUPPORT-CONTRACT/REPORT.md",
+]

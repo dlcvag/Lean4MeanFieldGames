@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "13709e72bf50bf5c99156b52c1c316c043da790753fbee741d725528af642442",
+    "comparison": "reviews/Torus-Sobolev-Iff-Translation-Lipschitz.comparison.md",
+    "comparison_sha256": "1d5c7ec116711008e18fe65f27b4d091eb7ab9ee27b4ff6fe20af658dce16015",
+    "reviewed_commit": "ea204cd5b46bef684f0a98f277acf177081846a4",
+    "date": "2026-11-28T06:54:50+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "13709e72bf50bf5c99156b52c1c316c043da790753fbee741d725528af642442",
+    "comparison": "reviews/Torus-Sobolev-Iff-Translation-Lipschitz.claude.comparison.md",
+    "comparison_sha256": "94dcf1aa9ae4efe47b46f4945e9c37ad5937702f0f0457344d65c267fc7c2cf1",
+    "reviewed_commit": "81baac7f25bbf8d5cb6ffde41ed74b018accf229",
+    "date": "2026-12-06T07:29:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "bee9f5196e260c7716ddc192f43feca852fb93074bbe75a077d5b57380a39677",
+    "comparison": "reviews/Torus-Sobolev-Iff-Translation-Lipschitz.claude.comparison.md",
+    "comparison_sha256": "7706c98fbdd8ac28edd9a28b9a9c9447df09dab492268b61001d893d9dc5df46",
+    "reviewed_commit": "bef195aae72814051b9ce2cac73420041e02dc9a",
+    "date": "2026-12-06T21:23:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bee9f5196e260c7716ddc192f43feca852fb93074bbe75a077d5b57380a39677",
+    "comparison": "reviews/Torus-Sobolev-Iff-Translation-Lipschitz.comparison.md",
+    "comparison_sha256": "d14f96f9ff5baa3d83e06a5ce53f9d8917dcf8104c389896fe9c42359f9f282d",
+    "reviewed_commit": "66334dcb8eeccf2f9adc3acad6609be25799d43a",
+    "date": "2026-12-07T03:34:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bee9f5196e260c7716ddc192f43feca852fb93074bbe75a077d5b57380a39677",
+    "comparison": "reviews/Torus-Sobolev-Iff-Translation-Lipschitz.comparison.md",
+    "comparison_sha256": "6596be345d2b5bb9fc11676a54e3ab31f7acc4d82341a576bb196bb261444409",
+    "reviewed_commit": "78a3f2f24edb60beb20b9ed382a115bd9e75f8a3",
+    "date": "2026-12-09T17:33:29+00:00"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f8e596c38c0a2157c2b5c583167d8c99bde0580a3f439ed3939b0549c1519411",
+    "comparison": "reviews/Torus-Weak-Gradient-Zero-On-Zero-Set.comparison.md",
+    "reviewed_commit": "bf84e425c49bd8f5134767a7d7a482c40381f235",
+    "date": "2026-11-04T16:05:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6c9b454aac34b5145febc463fcaf327f526e34ca0ef711eace0614abedacbeb2",
+    "comparison": "reviews/Torus-Weak-Gradient-Zero-On-Zero-Set.comparison.md",
+    "comparison_sha256": "a94747c7d0edc23b94d6243a49fd36ae519a060e42735d11d618674ea76356bd",
+    "reviewed_commit": "b7c1dedbc2a12b4d1a966544a25d7433ef8666b0",
+    "date": "2026-11-10T21:46:07+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "6c9b454aac34b5145febc463fcaf327f526e34ca0ef711eace0614abedacbeb2",
+    "date": "2026-11-19T18:15:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b0dcd12e9a99a038e8968daf93334237a0e374bda1ddcd8779684f3a5aa93ff3",
+    "comparison": "reviews/Torus-Weak-Gradient-Zero-On-Zero-Set.antigravity.comparison.md",
+    "comparison_sha256": "75bc938ac790e4bcc81d1b6d941fa63f946318facba0c6d327711238fc1f08cc",
+    "reviewed_commit": "83a3cce86a11af59a0af83289c7c068c3ce20117",
+    "date": "2026-12-02T20:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "86fe84d60d6799c2237c5824da38b36737af270f27325664e62587c28316c859",
+    "comparison": "reviews/Torus-Weak-Gradient-Zero-On-Zero-Set.antigravity.comparison.md",
+    "comparison_sha256": "f4870e40bfe105a40dc213e151873c3c825bc02d6873508c9a10a5d65f25e6ec",
+    "reviewed_commit": "d452ffabc26430050e0e0723ef3bb71047bc334e",
+    "date": "2026-12-03T09:55:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "86fe84d60d6799c2237c5824da38b36737af270f27325664e62587c28316c859",
+    "comparison": "reviews/Torus-Weak-Gradient-Zero-On-Zero-Set.antigravity.comparison.md",
+    "comparison_sha256": "624765f3143bf269f5db64b0b02ffed9bd7e2b625b3742c4680c0b504a7d3b3c",
+    "reviewed_commit": "13314cc5fe39e64c90fbad39ce1c67c8d895c526",
+    "date": "2026-12-08T14:37:55+00:00"
+  }
+]

@@ -1,0 +1,9 @@
+id = "TRAN-MINIMIZER-REGULARITY"
+assigned_to = "antigravity"
+priority = 133
+tasks = ["TRAN-MINIMIZER-REGULARITY"]
+allowed_paths = [
+  "lean/PDEBase/Control/MinimizerRegularity.lean",
+  "docs/proposals/TRAN-MINIMIZER-REGULARITY.md",
+  "delegated/TRAN-MINIMIZER-REGULARITY/REPORT.md"
+]

@@ -1,0 +1,15 @@
+id = "HEAT-ENERGY-UNIQUENESS-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["HEAT-ENERGY-UNIQUENESS-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Parabolic/Heat-Energy-Uniqueness-Interval.md",
+  "vault/PDEBase/Parabolic/Heat-Backwards-Uniqueness-Interval.md",
+  "vault/PDEBase/Parabolic/Heat-Energy-Uniqueness-Torus.md",
+  "vault/PDEBase/Parabolic/Heat-Backwards-Uniqueness-Torus.md",
+  "Challenges/PDEBase/Parabolic/EnergyUniqueness.lean",
+  "Challenges/PDEBase/Parabolic/EnergyUniqueness.json",
+  "Challenges/PDEBase/Parabolic/EnergyUniquenessTorus.lean",
+  "Challenges/PDEBase/Parabolic/EnergyUniquenessTorus.json",
+  "delegated/HEAT-ENERGY-UNIQUENESS-CONTRACT/REPORT.md",
+]

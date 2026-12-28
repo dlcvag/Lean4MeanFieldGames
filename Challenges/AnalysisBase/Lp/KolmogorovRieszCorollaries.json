@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.KolmogorovRieszCorollaries",
+  "solution_module": "AnalysisBase.Lp.KolmogorovRieszCorollaries",
+  "theorem_names": [
+    "AnalysisBase.Lp.kolmogorov_riesz_local",
+    "AnalysisBase.Lp.kolmogorov_riesz_tight",
+    "AnalysisBase.Lp.convolution_compactness"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

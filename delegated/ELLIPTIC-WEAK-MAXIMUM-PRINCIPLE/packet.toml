@@ -1,0 +1,9 @@
+id = "ELLIPTIC-WEAK-MAXIMUM-PRINCIPLE"
+assigned_to = "antigravity"
+priority = 90
+tasks = ["ELLIPTIC-WEAK-MAXIMUM-PRINCIPLE"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/WeakMaximumPrinciple.lean",
+  "docs/proposals/ELLIPTIC-WEAK-MAXIMUM-PRINCIPLE.md",
+  "delegated/ELLIPTIC-WEAK-MAXIMUM-PRINCIPLE/REPORT.md",
+]

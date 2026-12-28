@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0233761244af524efbd4606ea4c4c201300c1035e6a31b132159f8f098469e91",
+    "comparison": "reviews/Finite-Dimensional-Subspace-Complemented.comparison.md",
+    "comparison_sha256": "345754dd52786d48cd32dfe4a2c73b5dd81af990166cf45814f6a8b592831f5e",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0233761244af524efbd4606ea4c4c201300c1035e6a31b132159f8f098469e91",
+    "comparison": "reviews/Finite-Dimensional-Subspace-Complemented.codex.comparison.md",
+    "comparison_sha256": "b7a30fb3b0db54a46f2bc8296cb83a6dcf0cf6cf3a457cc2022442af29d44f29",
+    "reviewed_commit": "75e8a3284b87132dfcf3c7068c789c7bfa08fadd",
+    "date": "2026-11-23T03:48:39+00:00"
+  }
+]

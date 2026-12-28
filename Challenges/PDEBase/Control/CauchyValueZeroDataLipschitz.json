@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.CauchyValueZeroDataLipschitz",
+  "solution_module": "PDEBase.Control.CauchyValueZeroDataLipschitz",
+  "theorem_names": [
+    "PDEBase.Control.cauchyValue_zeroData_lipschitz",
+    "PDEBase.Control.cauchyValue_zeroData_continuousOn_isBounded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

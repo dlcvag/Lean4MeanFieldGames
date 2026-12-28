@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.OpenMappingCorollaries",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.OpenMappingCorollaries",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_continuousLinearMap_of_tendsto_pointwise",
+    "AnalysisBase.FunctionalAnalysis.isBounded_iff_forall_isBounded_image_and_dual",
+    "AnalysisBase.FunctionalAnalysis.comparable_complete_norms_equivalent",
+    "AnalysisBase.FunctionalAnalysis.closedComplemented_iff_and_hasRightInverse_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

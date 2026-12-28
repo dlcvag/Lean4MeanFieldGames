@@ -1,0 +1,12 @@
+id = "HJ-CLASSICAL-COMPARISON-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["HJ-CLASSICAL-COMPARISON-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/HamiltonJacobi/Viscous-HJ-Classical-Comparison.md",
+  "vault/PDEBase/HamiltonJacobi/Viscous-HJ-Classical-Comparison-Time-Dependent.md",
+  "vault/PDEBase/HamiltonJacobi/Viscous-HJ-Classical-Uniqueness.md",
+  "Challenges/PDEBase/HamiltonJacobi/ClassicalComparison.lean",
+  "Challenges/PDEBase/HamiltonJacobi/ClassicalComparison.json",
+  "delegated/HJ-CLASSICAL-COMPARISON-CONTRACT/REPORT.md",
+]

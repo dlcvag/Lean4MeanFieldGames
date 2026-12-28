@@ -1,0 +1,11 @@
+id = "BOX-POINCARE-CONTRACT"
+assigned_to = "codex"
+tasks = ["BOX-POINCARE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Interval-C1-Poincare.md",
+  "vault/AnalysisBase/Sobolev/Box-C1-Poincare-Face.md",
+  "vault/AnalysisBase/Sobolev/Box-C1-Poincare-Wirtinger.md",
+  "Challenges/AnalysisBase/Sobolev/BoxPoincare.lean",
+  "Challenges/AnalysisBase/Sobolev/BoxPoincare.json",
+  "delegated/BOX-POINCARE-CONTRACT/REPORT.md",
+]

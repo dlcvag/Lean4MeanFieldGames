@@ -1,0 +1,8 @@
+id = "INTERVAL-SOBOLEV-CALCULUS"
+assigned_to = "antigravity"
+tasks = ["INTERVAL-SOBOLEV-CALCULUS"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/IntervalCalculus.lean",
+  "docs/proposals/INTERVAL-SOBOLEV-CALCULUS.md",
+  "delegated/INTERVAL-SOBOLEV-CALCULUS/REPORT.md",
+]

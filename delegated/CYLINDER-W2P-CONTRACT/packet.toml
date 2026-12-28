@@ -1,0 +1,16 @@
+id = "CYLINDER-W2P-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["CYLINDER-W2P-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Cylinder-W2p-Weak-Space-Hessian-Uniqueness-And-Symmetry.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-W2p-Weak-And-Strong-Limit-Closure.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-W2p-Space-And-Norm.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-W2p-Constructors-And-Reflexivity.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Parabolic-W2p-Space-Norm-And-Slice-Trace.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Parabolic-W2p-Constructors-Limits-And-Reflexivity.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-W2p-Separated-Smooth-Periodic.md",
+  "Challenges/AnalysisBase/Sobolev/CylinderW2p.lean",
+  "Challenges/AnalysisBase/Sobolev/CylinderW2p.json",
+  "delegated/CYLINDER-W2P-CONTRACT/REPORT.md",
+]

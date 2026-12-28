@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d54726008ad1c0cbe0df75d7384f03ae8ad49dcce996abb3855f2842d17cee3b",
+    "comparison": "reviews/Convex-Second-Derivative-Symmetric-Nonneg.comparison.md",
+    "comparison_sha256": "4bb512aae0ee3f07d335deef55a674fdef9ce8a759affd363c5d89126675965f",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d54726008ad1c0cbe0df75d7384f03ae8ad49dcce996abb3855f2842d17cee3b",
+    "comparison": "reviews/Convex-Second-Derivative-Symmetric-Nonneg.claude.comparison.md",
+    "comparison_sha256": "15811d25e7b4cc8c7ebee7a54afd6f0ffdf24d819a0ce5540322903ec87d87d2",
+    "reviewed_commit": "586e89b00cca6cda997666ad0212104089048cf6",
+    "date": "2026-11-27T08:13:03+00:00"
+  }
+]

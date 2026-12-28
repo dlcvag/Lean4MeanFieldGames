@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.HopfLaxSemiconcavity",
+  "solution_module": "PDEBase.HamiltonJacobi.HopfLaxSemiconcavity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.hopfLax_semiconcave_of_initial",
+    "PDEBase.HamiltonJacobi.hopfLax_semiconcave_of_uniformConvex"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

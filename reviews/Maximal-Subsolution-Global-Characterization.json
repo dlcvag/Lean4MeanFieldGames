@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f367ac14def44845f20c8399f11ffe06d7d4508447fa1a72438256ee2ee047fc",
+    "comparison": "reviews/Maximal-Subsolution-Global-Characterization.codex.comparison.md",
+    "comparison_sha256": "f461c6781ad0faa7d13b348d8dd3fe3e918982e515fb97932aebc78a916499b9",
+    "reviewed_commit": "d484c778e641f96fceab02048db341cdf0fea7ab",
+    "date": "2026-12-10T16:30:02+00:00"
+  }
+]

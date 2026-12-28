@@ -1,0 +1,8 @@
+id = "LIPSCHITZ-DOMAIN-PLAN"
+assigned_to = "antigravity"
+priority = 90
+tasks = ["LIPSCHITZ-DOMAIN-PLAN"]
+allowed_paths = [
+  "docs/LIPSCHITZ_DOMAIN_PLAN.md",
+  "delegated/LIPSCHITZ-DOMAIN-PLAN/REPORT.md",
+]

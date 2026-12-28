@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d8f3e5345cd494fb7a2f57a62b0f17474f24fc5839451de03020e47c53c08c67",
+    "comparison": "reviews/Adjoint-Gradient-Representation.codex.comparison.md",
+    "comparison_sha256": "96012b055cb29485297af7b511407dc920d5a386fb83e844bc8e48f1767e564f",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  }
+]

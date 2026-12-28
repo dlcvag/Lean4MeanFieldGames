@@ -1,0 +1,10 @@
+id = "LP-RIESZ-THORIN-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-RIESZ-THORIN-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Riesz-Thorin-Interpolation.md",
+  "Challenges/AnalysisBase/Lp/RieszThorin.lean",
+  "Challenges/AnalysisBase/Lp/RieszThorin.json",
+  "delegated/LP-RIESZ-THORIN-CONTRACT/REPORT.md",
+]

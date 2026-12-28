@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d532a1fec63c315f53750688802d6f7b5ad0189f243cd459032d673363121f36",
+    "comparison": "reviews/Ito-Representation-Theorem-Multidim.codex.comparison.md",
+    "comparison_sha256": "48687ddf119e0e6ad97ce6803287206325fcccaf994b04daad48e90c412fd360",
+    "reviewed_commit": "1f19c5870f92c74ffb85a859374aeb6963a164ff",
+    "date": "2026-12-19T07:11:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d532a1fec63c315f53750688802d6f7b5ad0189f243cd459032d673363121f36",
+    "comparison": "reviews/Ito-Representation-Theorem-Multidim.antigravity.comparison.md",
+    "comparison_sha256": "8b69ebd03b70b31a7791d59611275c876ca1b03340bf64e2c0a18612a0e089b8",
+    "reviewed_commit": "97c78b52ae2fc21ed3330a419279c38475607d4f",
+    "date": "2026-12-19T09:06:26+00:00"
+  }
+]

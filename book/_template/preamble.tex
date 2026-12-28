@@ -1,0 +1,51 @@
+\documentclass[11pt]{amsbook}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}  % scalable, so that the watermark's huge size exists
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathrsfs}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+% Lets TeX stretch a line a little before it gives up and overruns the margin.
+\setlength{\emergencystretch}{10em}
+\usepackage{hyperref}
+\usepackage{cleveref}
+% The part titles of amsbook put \enspace and \noindent into the bookmarks.
+\pdfstringdefDisableCommands{\let\enspace\space\def\noindent{}}
+
+% Parts are named IA, IB, II and III. Chapters restart in each part, so that a result is numbered
+% as in Theorem IA.1.4.
+\counterwithin*{chapter}{part}
+% MathJax's names for < and >, which some notes use.
+\providecommand{\lt}{<}
+\providecommand{\gt}{>}
+% Mathlib's sign for an infimum over a family, which amssymb lacks: \bigsqcup turned over.
+\newcommand{\mfgbigsqcap}[2]{\vphantom{#1\bigsqcup}\rotatebox[origin=c]{180}{$#1\bigsqcup$}}
+\providecommand{\bigsqcap}{\mathop{\mathpalette\mfgbigsqcap\relax}}
+% Inline maths wider than the line is scaled down to it (see `inline_math` in tools/book.py), and a
+% formula over half a line starts a line of its own: TeX would rather overrun the margin than
+% leave a line short.
+\newsavebox{\mfgfitbox}
+\newcommand{\fitmath}[1]{\savebox{\mfgfitbox}{$#1$}%
+  \ifdim\wd\mfgfitbox>\dimexpr\linewidth-2em\relax
+    \sbox{\mfgfitbox}{\adjustbox{max width=\dimexpr\linewidth-2em\relax}{\usebox{\mfgfitbox}}}\fi
+  \ifdim\wd\mfgfitbox>0.5\linewidth\ifdim\lastskip>0pt\unskip\hfil\break\fi\fi
+  \usebox{\mfgfitbox}}
+% A link to a note that this edition prints. A note it leaves out is named in plain text, so that
+% no link points nowhere.
+\newcommand{\notelink}[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else#2\fi}
+\newcommand{\bookpart}[2]{\renewcommand{\thepart}{#1}\part{#2}}
+\renewcommand{\thechapter}{\thepart.\arabic{chapter}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[chapter]
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+% The links from a theorem to its written proof: its own PDF, in proofs/ beside the book's PDF,
+% and its section of the book of proofs. Each opens in a new window where the viewer allows it.
+\newcommand{\writtenproof}[1]{\par\noindent{\small Proof in prose:
+  \href[pdfnewwindow=true]{proofs/#1.pdf}{its own PDF},
+  or \href[pdfnewwindow=true]{book_of_proofs.pdf\#proof:#1}{in the book of proofs}.}\par\medskip}
+\newcommand{\statuslabel}[1]{\par\medskip\noindent\textsc{Status: #1}\par\nopagebreak}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.TimeSpaces.SemigroupResolvent",
+  "solution_module": "AnalysisBase.TimeSpaces.SemigroupGenerator",
+  "theorem_names": [
+    "AnalysisBase.TimeSpaces.unboundedResolvent_sub_and_comm",
+    "AnalysisBase.TimeSpaces.semigroupGenerator_unboundedResolvent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

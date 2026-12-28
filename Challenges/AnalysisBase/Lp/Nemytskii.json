@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Nemytskii",
+  "solution_module": "AnalysisBase.Lp.Nemytskii",
+  "theorem_names": [
+    "AnalysisBase.Lp.memLp_nemytskii",
+    "AnalysisBase.Lp.tendsto_nemytskii"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

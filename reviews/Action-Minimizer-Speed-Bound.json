@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3f7d4426b92595e0a6c6395c7dce4581e48b1c59daa2107091306c2a08715303",
+    "comparison": "reviews/Action-Minimizer-Speed-Bound.codex.comparison.md",
+    "comparison_sha256": "d4b790263814da1c17684e027c262179ffc0568b921314c39d46fd813b25a9ed",
+    "reviewed_commit": "e05186202d26cd08bd4dcf6fd89af92db150c87f",
+    "date": "2026-12-13T02:28:34+00:00"
+  }
+]

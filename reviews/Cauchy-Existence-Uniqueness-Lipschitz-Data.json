@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4cd4c07795351c790683f713c834455a136d07731676645882fa13030bb1d145",
+    "comparison": "reviews/Cauchy-Existence-Uniqueness-Lipschitz-Data.codex.comparison.md",
+    "comparison_sha256": "061c15a2baf2f37332f6209336c7971022074d401e228b533acd9da9529924d9",
+    "reviewed_commit": "e7b1293a864c9bd71b576d791be47db2764194c0",
+    "date": "2026-12-11T19:10:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4cd4c07795351c790683f713c834455a136d07731676645882fa13030bb1d145",
+    "comparison": "reviews/Cauchy-Existence-Uniqueness-Lipschitz-Data.antigravity.comparison.md",
+    "comparison_sha256": "a839311bd003278d6a42de45d8e3de2129bda2d47d70613c50ac0a2b021ed7a6",
+    "reviewed_commit": "7553be990cbf0146a0ba6db01a474784731588e0",
+    "date": "2026-12-12T12:41:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4cd4c07795351c790683f713c834455a136d07731676645882fa13030bb1d145",
+    "comparison": "reviews/Cauchy-Existence-Uniqueness-Lipschitz-Data.codex.comparison.md",
+    "comparison_sha256": "b157184f233adc3e0a7ef4df9909d905ba93ef3eb0f4c735267a879c2b1c6761",
+    "reviewed_commit": "d4c119f6cc66b6ab477e23516f466658f01705ec",
+    "date": "2026-12-13T02:16:06+00:00"
+  }
+]

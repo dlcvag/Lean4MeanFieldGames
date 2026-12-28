@@ -1,0 +1,119 @@
+from,to,kind,where,note
+Legendre trans,gen_pers_func,and,main.tex:322–330,The perspective function is m L(x j/m) for positive m.
+main problem,associated problem,and,main.tex:311–343,The associated problem is posed in the setting of Problem 1.
+defining phi^0,associated problem,and,main.tex:340–342,Boundary condition phi = phi^0.
+gen_pers_func,associated problem,and,main.tex:336–338,F_j and F_m in the equation.
+rem:Lagrangian,associated problem,and,main.tex:336–338,eq:pers-derivatives gives F_j and F_m.
+assump:H,rem:Lagrangian,and,main.tex:424–447,Regularity and strict convexity of L from those of H.
+Legendre trans,rem:Lagrangian,and,main.tex:425,Definition of L.
+gap:legendre-regularity,rem:Lagrangian,and,main.tex:425,SOURCE_GAP: standard convex analysis is invoked for L and D_vL of class C^1 and strict convexity; no proof.
+gen_pers_func,rem:Lagrangian,and,main.tex:438–446,Derivatives and convexity of F.
+rem:Lagrangian,lem:pers-mu,and,main.tex:455–460,eq:pers-derivatives and convexity of L.
+assump:H,lem:pers-mu,and,main.tex:450,Hypothesis.
+assump:positivity,defining phi^0,and,main.tex:319–321,Data of the reference potential.
+assump:H,Linking Lemma,and,main.tex:495,Hypothesis.
+assump:positivity,Linking Lemma,and,main.tex:495,Hypothesis.
+main problem,Linking Lemma,and,main.tex:494–511,Statement.
+associated problem,Linking Lemma,and,main.tex:494–511,Statement.
+rem:Lagrangian,Linking Lemma,and,main.tex:514–526,Legendre identities and eq:pers-derivatives give u_x = -F_j and H(x u_x) = -F_m and m D_pH = phi_t.
+ext:leibniz-rule,Linking Lemma,and,main.tex:534–537,Differentiation of the x-integral of F_j in t.
+ext:ftc,Linking Lemma,and,main.tex:545–549 and 594–620,Fundamental theorem of calculus in x and in t.
+ext:poincare-lemma-rectangle,Linking Lemma,and,main.tex:574–586,Potential of the divergence-free field (m and -m D_pH); part (ii) only.
+assump:H,uniq. assoc. prob.,and,main.tex:359,Hypothesis.
+assump:positivity,uniq. assoc. prob.,and,main.tex:359,Hypothesis; used only through phi^0.
+associated problem,uniq. assoc. prob.,and,main.tex:358–360,Statement.
+rem:Lagrangian,uniq. assoc. prob.,and,main.tex:639–652,eq:pers-derivatives and strict convexity of L.
+ext:integration-by-parts-rectangle,uniq. assoc. prob.,and,main.tex:635–639,Testing the difference of the equations against the difference of the solutions.
+ext:zero-gradient-constant,uniq. assoc. prob.,and,main.tex:657–658,Equal gradients and equal boundary values give equal functions.
+ext:nonneg-continuous-zero-integral,uniq. assoc. prob.,and,main.tex:645–650,A nonnegative continuous integrand with zero integral vanishes.
+Linking Lemma,uniq. main prob.,and,main.tex:661–663,Both solutions correspond to potentials.
+uniq. assoc. prob.,uniq. main prob.,and,main.tex:661–663,The two potentials agree.
+main problem,uniq. main prob.,and,main.tex:362–364,Statement.
+rem:Lagrangian,ex:smooth_construction,and,main.tex:717–730,Time-dependent analogues of the formulas for L and F.
+associated problem,ex:smooth_construction,and,main.tex:732–770,The constructed phi solves the associated equation with its boundary condition.
+Linking Lemma,ex:smooth_construction,and,main.tex:772–781,Time-dependent analogue is invoked; not proved in the paper.
+BV_functions,thm:Gauss--Green-bv,and,main.tex:910–927,Trace of a BV function.
+ext:evans-gariepy-trace,thm:Gauss--Green-bv,and,main.tex:921–923,Cited from Evans and Gariepy.
+BV_functions,def:weak_solution,and,main.tex:371,phi in BV of the rectangle.
+thm:Gauss--Green-bv,def:weak_solution,and,main.tex:373,Boundary conditions in the sense of traces.
+associated problem,def:weak_solution,and,main.tex:370–381,Weak form of Problem 2.
+defining phi^0,def:weak_solution,and,main.tex:373,Boundary data and test functions.
+rem:Lagrangian,def:weak_solution,and,main.tex:375–377,F_j and F_m of a test function and L(x 0).
+def:operator_properties,coercivity_lemma,and,main.tex:865–883,Definitions.
+def:operator_properties,abstract existence theorem,and,main.tex:886–893,Definitions.
+ext:kinderlehrer-stampacchia,abstract existence theorem,and,main.tex:894–896,Cited; not proved.
+BV_functions,compactness,and,main.tex:928–938,Statement.
+ext:afp-compactness,compactness,and,main.tex:939–941,Cited from Ambrosio Fusco and Pallara.
+thm:Gauss--Green-bv,lem:limit_bv,and,main.tex:1519–1522,Gauss-Green for the limit f.
+ext:c1-dense-in-c,lem:limit_bv,and,main.tex:1510,Density of C^1 in C of the closure.
+ext:w11-zero-trace-ibp,lem:limit_bv,and,main.tex:1510–1513,Integration by parts for W^{1 1}_0 functions against C^1 functions up to the boundary.
+ext:weak-star-bounded,lem:limit_bv,and,main.tex:1524,SOURCE_GAP: the uniform bound M on total variations is used and follows from weak-* convergence; not stated.
+assump:L-growth,upp_bnd_L,and,main.tex:966–971,Integration of the bound on D_vL.
+assump:L-growth,admissible_sets,and,main.tex:981–986,q at least l + 1.
+defining phi^0,admissible_sets,and,main.tex:991–997,The sets are shifted by phi^0.
+ext:sobolev-w1q0-rectangle,admissible_sets,and,main.tex:994,W^{1 q}_0 of the rectangle.
+admissible_sets,lines 1000 to 1019,and,main.tex:1000–1019,M_0^+ is nonempty closed and convex.
+ext:lp-ae-subsequence,lines 1000 to 1019,and,main.tex:1006,A convergent sequence in L^q has an a.e. convergent subsequence.
+admissible_sets,operator,and,main.tex:1031–1045,Domains of A and A_eps.
+rem:Lagrangian,operator,and,main.tex:1022–1030,F-tilde and its derivatives.
+admissible_sets,p and l,and,main.tex:1080–1114,Statement.
+operator,p and l,and,main.tex:1080–1114,Statement.
+upp_bnd_L,p and l,and,main.tex:1103–1108,Bound on F_m.
+assump:L-growth,p and l,and,main.tex:1092–1097,Bound on F_j.
+ext:young-holder,p and l,and,main.tex:1085–1090,Young's inequality.
+operator,Monotonicity theorem,and,main.tex:1119–1154,Statement.
+p and l,Monotonicity theorem,and,main.tex:1120,A_eps is defined.
+rem:Lagrangian,Monotonicity theorem,and,main.tex:1129,Joint convexity of F.
+ext:convex-gateaux-monotone,Monotonicity theorem,and,main.tex:1129–1133 and 1147–1151,The Gateaux derivative of a convex functional is monotone; SOURCE_GAP: differentiability of the functional J on M_0^+ is asserted.
+ext:w1q0-square-zero-trace,Monotonicity theorem,and,main.tex:1137–1140,The x-derivative of the square of a W^{1 q}_0 function integrates to zero.
+Monotonicity theorem,Coercivity theorem,and,main.tex:1165,The perspective and ranking parts are monotone.
+coercivity_lemma,Coercivity theorem,and,main.tex:1170,Sum of a monotone and a coercive monotone operator.
+operator,Coercivity theorem,and,main.tex:1166–1169,The regularizing part gives the q-th power of the norm.
+p and l,hemicontinuity,and,main.tex:1181,The same bounds dominate.
+ext:dominated-convergence,hemicontinuity,and,main.tex:1181,Dominated convergence.
+rem:Lagrangian,hemicontinuity,and,main.tex:1179–1181,Continuity of F_j and F_m for positive density.
+abstract existence theorem,approx_existence,and,main.tex:1192,Applied in W^{1 q}_0.
+lines 1000 to 1019,approx_existence,and,main.tex:1192,K = M_0^+.
+p and l,approx_existence,and,main.tex:1192,Well defined.
+Monotonicity theorem,approx_existence,and,main.tex:1192,Monotone.
+Coercivity theorem,approx_existence,and,main.tex:1192,Coercive.
+hemicontinuity,approx_existence,and,main.tex:1192,Hemicontinuous.
+ext:w1q0-reflexive,approx_existence,and,main.tex:1192,W^{1 q}_0 is reflexive.
+assump:H,finite_energy,and,main.tex:1198–1205,Continuity of F for positive density.
+assump:positivity,finite_energy,and,main.tex:1198–1205,phi^0_x is bounded below.
+rem:Lagrangian,finite_energy,and,main.tex:1200,Continuity of F.
+approx_existence,Estimates,and,main.tex:1213–1220,Test function w = 0 in the regularized inequality.
+lem:pers-mu,Estimates,and,main.tex:1250–1255,Bound of the reference terms by F.
+finite_energy,Estimates,and,main.tex:1255,Uniform bound of the reference energy.
+assump:low_bnd_L,Estimates,and,main.tex:1274–1277,Lower bound on L.
+rem:Lagrangian,Estimates,and,main.tex:1274,F_j j + F_m m = m L(x j/m).
+ext:w1q0-square-zero-trace,Estimates,and,main.tex:1228–1233,The integral of psi psi_x vanishes.
+ext:young-holder,Estimates,and,main.tex:1292–1297,Young's inequality for the time derivative.
+Estimates,cor:compactness,and,main.tex:1309,Uniform bound in W^{1 1}.
+compactness,cor:compactness,and,main.tex:1309,BV compactness.
+ext:poincare-w11-zero,cor:compactness,and,main.tex:1309,SOURCE_GAP: the L^1 bound on psi^eps is not stated; it follows from the gradient bound and zero boundary values.
+ext:weak-star-nonneg,cor:compactness,and,main.tex:1310–1311,A weak-* limit of nonnegative measures is nonnegative.
+cor:compactness,lem:temporal_trace,and,main.tex:1318–1321,The limit psi.
+approx_existence,lem:temporal_trace,and,main.tex:1320,The approximate solutions.
+Estimates,lem:temporal_trace,and,main.tex:1343,Energy bound in the Hoelder estimate near t = 0 and t = T.
+thm:Gauss--Green-bv,lem:temporal_trace,and,main.tex:1351–1358,Gauss-Green on subrectangles with the test function 1.
+ext:tv-lower-semicontinuous,lem:temporal_trace,and,main.tex:1347–1350,Lower semicontinuity of the total variation under weak-* convergence.
+ext:young-holder,lem:temporal_trace,and,main.tex:1334–1342,Hoelder's inequality.
+ext:bv-trace-pointwise,lem:temporal_trace,and,main.tex:1330–1331 and 1381,SOURCE_GAP: an a.e. one-sided bound near a side passes to the trace and the trace on a line t = const is the a.e. slice; used without statement.
+approx_existence,existence of psi,and,main.tex:1395–1399,The regularized inequality tested with a function of S^+.
+Monotonicity theorem,existence of psi,and,main.tex:1400–1404,Minty's step.
+lem:limit_bv,existence of psi,and,main.tex:1454–1460,Limit of the pairing with D psi^eps with the boundary correction.
+cor:compactness,existence of psi,and,main.tex:1454,Convergence of psi^eps.
+lem:temporal_trace,existence of psi,and,main.tex:1461,The traces at t = 0 and t = T vanish.
+Estimates,existence of psi,and,main.tex:1467,The terms with eps tend to zero.
+operator,existence of psi,and,main.tex:1405–1419,The operators A_eps and A.
+ext:uniform-continuity-compact,existence of psi,and,main.tex:1421–1435,Uniform convergence of the coefficients on a compact set away from zero density.
+existence of psi,Existence theorem,and,main.tex:1484–1498,The inequality for psi rewritten for phi = psi + phi^0.
+cor:compactness,Existence theorem,and,main.tex:1475–1482,phi is in BV and D_x phi is nonnegative.
+lem:temporal_trace,Existence theorem,and,main.tex:1478–1482,Trace conditions.
+def:weak_solution,Existence theorem,and,main.tex:1484–1498,Statement.
+rem:Lagrangian,Existence theorem,and,main.tex:1492,F_m(x 0 m) = L(x 0).
+assump:H,Existence theorem,and,main.tex:401,Hypothesis.
+assump:positivity,Existence theorem,and,main.tex:401,Hypothesis.
+assump:L-growth,Existence theorem,and,main.tex:401,Hypothesis.
+assump:low_bnd_L,Existence theorem,and,main.tex:401,Hypothesis.

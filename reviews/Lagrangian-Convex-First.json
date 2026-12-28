@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d295278d59fb58abbaddf8156fbb352a776ab1b8fecea167db98ab13b8f83ad",
+    "comparison": "reviews/Lagrangian-Convex-First.comparison.md",
+    "comparison_sha256": "b39a6fff0ecf9347cf98b48069ade7d03462cda2c9ae50b6c47483eb711ce50c",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d295278d59fb58abbaddf8156fbb352a776ab1b8fecea167db98ab13b8f83ad",
+    "comparison": "reviews/Lagrangian-Convex-First.comparison.md",
+    "comparison_sha256": "f63d672a7c7669efcc591a08a5a2b4a69476dda2c80e8427287bc4cad17bd8bd",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3d295278d59fb58abbaddf8156fbb352a776ab1b8fecea167db98ab13b8f83ad",
+    "comparison": "reviews/Lagrangian-Convex-First.claude.comparison.md",
+    "comparison_sha256": "6205c97110328277d4baf6c5e2a49d333478add8e8fabec2b32ce988036020b8",
+    "reviewed_commit": "95733ff7d8ce49c8dc0aa0a056d99cdae45cf02f",
+    "date": "2026-12-04T13:10:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3d295278d59fb58abbaddf8156fbb352a776ab1b8fecea167db98ab13b8f83ad",
+    "comparison": "reviews/Lagrangian-Convex-First.claude.comparison.md",
+    "comparison_sha256": "7f1308bda487f16e3d521de66f9486e2c3494f4349c4f875aca1cd0239aac940",
+    "reviewed_commit": "b2cc78e18c2358931eb70121d1a1be134db8f6a4",
+    "date": "2026-12-04T15:59:05+00:00"
+  }
+]

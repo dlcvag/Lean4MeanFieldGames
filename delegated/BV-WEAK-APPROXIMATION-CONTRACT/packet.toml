@@ -1,0 +1,10 @@
+id = "BV-WEAK-APPROXIMATION-CONTRACT"
+assigned_to = "codex"
+tasks = ["BV-WEAK-APPROXIMATION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/BoundedVariation/BV-Strict-Convergence-Weak-Derivatives.md",
+  "vault/AnalysisBase/BoundedVariation/BV-Smooth-Weak-Derivative-Approximation.md",
+  "Challenges/AnalysisBase/BoundedVariation/WeakApproximation.lean",
+  "Challenges/AnalysisBase/BoundedVariation/WeakApproximation.json",
+  "delegated/BV-WEAK-APPROXIMATION-CONTRACT/REPORT.md",
+]

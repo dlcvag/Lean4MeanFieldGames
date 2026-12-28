@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "db5f36abf05afc11f50bca636c93f8d2ba643a20a1fb20b34e6ec67f8ad616db",
+    "comparison": "reviews/Finite-State-Difference-Vector.comparison.md",
+    "comparison_sha256": "e30e1d387dce0083e7a1d79c00ae5e906db202246a0382fdc3fcec1bf716f51b",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "db5f36abf05afc11f50bca636c93f8d2ba643a20a1fb20b34e6ec67f8ad616db",
+    "comparison": "reviews/Finite-State-Difference-Vector.claude.comparison.md",
+    "comparison_sha256": "d587479aa5bd4482577713eccc0cfba1601222b5bff0c1e46f4cbd59ff34d4cd",
+    "reviewed_commit": "ad42668f4a2a6515ca391a39a1ded6b603bda2d9",
+    "date": "2026-11-28T22:12:01+00:00"
+  }
+]

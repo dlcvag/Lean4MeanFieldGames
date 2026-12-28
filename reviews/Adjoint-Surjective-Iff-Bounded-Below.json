@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1ca9a6bb23b64c2ed91be24919f8173eb0b99872e6605de67a6775093d15c810",
+    "comparison": "reviews/Adjoint-Surjective-Iff-Bounded-Below.comparison.md",
+    "comparison_sha256": "80b09d35ab7d5817804c1d0d3a79dea32eb55c9cf426f1b0d6198838092a6b51",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1ca9a6bb23b64c2ed91be24919f8173eb0b99872e6605de67a6775093d15c810",
+    "comparison": "reviews/Adjoint-Surjective-Iff-Bounded-Below.codex.comparison.md",
+    "comparison_sha256": "7af15ca627fecec94c803207e9c4aab9281d171818f096f606b6a6045b40aab2",
+    "reviewed_commit": "356489a4a0d17c833aaf88c8abd02a44e9d1d9d4",
+    "date": "2026-11-22T21:23:21+00:00"
+  }
+]

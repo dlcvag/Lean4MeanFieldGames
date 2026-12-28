@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.IntervalCharacterizations",
+  "solution_module": "AnalysisBase.Sobolev.IntervalCharacterizations",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.interval_sobolev_duality_characterization",
+    "AnalysisBase.Sobolev.line_convolution_weak_derivative",
+    "AnalysisBase.Sobolev.line_sobolev_translation_characterization"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

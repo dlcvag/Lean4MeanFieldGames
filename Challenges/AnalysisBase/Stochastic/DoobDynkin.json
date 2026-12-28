@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.DoobDynkin",
+  "solution_module": "AnalysisBase.Stochastic.DoobDynkin",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.measurable_comap_iff_exists_eq_comp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

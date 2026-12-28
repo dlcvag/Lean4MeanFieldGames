@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bebdf672cbfc8d33ddbaf6581c9c1c3f186ca4a994a1c1d083379953f232494c",
+    "comparison": "reviews/Periodic-Homogenization-Existence.codex.comparison.md",
+    "comparison_sha256": "179060f757b4a436eafb8b3993e58e3f890c8c6b101aa301817dd0e3fea1eb04",
+    "reviewed_commit": "5af93c45dd7e34253cffb61aedef70ee5c1984c6",
+    "date": "2026-12-12T03:46:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bebdf672cbfc8d33ddbaf6581c9c1c3f186ca4a994a1c1d083379953f232494c",
+    "comparison": "reviews/Periodic-Homogenization-Existence.antigravity.comparison.md",
+    "comparison_sha256": "a284f9ed6c38243e2f5ae1039a38f160052fb537bd9c535edcc2dd6d1d8e3ab8",
+    "reviewed_commit": "64dc955f1805aa60c8536ac87d7d76122532f9a9",
+    "date": "2026-12-12T13:14:14+00:00"
+  }
+]

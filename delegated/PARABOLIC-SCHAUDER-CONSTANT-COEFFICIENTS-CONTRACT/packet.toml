@@ -1,0 +1,19 @@
+id = "PARABOLIC-SCHAUDER-CONSTANT-COEFFICIENTS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["PARABOLIC-SCHAUDER-CONSTANT-COEFFICIENTS-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Parabolic/HeatCauchy-Second-Deriv-Time-Bound.md",
+  "vault/PDEBase/Parabolic/HeatDuhamel-Hessian-Spatial-Holder.md",
+  "vault/PDEBase/Parabolic/HeatDuhamel-Hessian-Time-Holder.md",
+  "vault/PDEBase/Parabolic/HeatDuhamel-Hessian-Parabolic-Holder.md",
+  "vault/PDEBase/Parabolic/HeatDuhamel-Endpoint-Time-Deriv.md",
+  "vault/PDEBase/Parabolic/HeatSemigroup-Endpoint-Time-Deriv.md",
+  "vault/PDEBase/Parabolic/Const-Parabolic-Op.md",
+  "vault/PDEBase/Parabolic/Const-Parabolic-Op-Eq-ParabolicOp.md",
+  "Challenges/PDEBase/Parabolic/SchauderConstantCoefficients.lean",
+  "Challenges/PDEBase/Parabolic/SchauderConstantCoefficients.json",
+  "Challenges/PDEBase/Parabolic/HeatPotentialsHessianHolder.lean",
+  "Challenges/PDEBase/Parabolic/HeatPotentialsHessianHolder.json",
+  "delegated/PARABOLIC-SCHAUDER-CONSTANT-COEFFICIENTS-CONTRACT/REPORT.md",
+]

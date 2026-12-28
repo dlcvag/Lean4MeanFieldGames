@@ -1,0 +1,10 @@
+id = "ET-MIXED-VI"
+assigned_to = "antigravity"
+priority = 79
+tasks = ["ET-MIXED-VI"]
+allowed_paths = [
+  "lean/AnalysisBase/Monotone/MixedVIFiniteDimension.lean",
+  "lean/AnalysisBase/Monotone/MixedVariationalInequality.lean",
+  "docs/proposals/ET-MIXED-VI.md",
+  "delegated/ET-MIXED-VI/REPORT.md"
+]

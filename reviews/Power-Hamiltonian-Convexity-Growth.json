@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "964d7ba95fd5873433da088a7f0df6562b90800f91981e943214766c5de5bd94",
+    "comparison": "reviews/Power-Hamiltonian-Convexity-Growth.codex.comparison.md",
+    "comparison_sha256": "80b2e4150d25fd50e69c9f541a8eb4786eadb76e5ad3a1b3b5e533cea6964811",
+    "reviewed_commit": "9d8c06f0fd9e0ff7934a9bb9b9ee709830c67078",
+    "date": "2026-12-10T16:33:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "964d7ba95fd5873433da088a7f0df6562b90800f91981e943214766c5de5bd94",
+    "comparison": "reviews/Power-Hamiltonian-Convexity-Growth.codex.comparison.md",
+    "comparison_sha256": "854d9c497323290c3ca34180ce9053a58c0d22900da9d9d85fa7135e0995c5a1",
+    "reviewed_commit": "8e51f7b371dea9cf81ff2a5ca91e54dcc8b532cb",
+    "date": "2026-12-10T17:36:23+00:00"
+  }
+]

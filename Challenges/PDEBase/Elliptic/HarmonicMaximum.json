@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Elliptic.HarmonicMaximum",
+  "solution_module": "PDEBase.Elliptic.HarmonicMaximum",
+  "theorem_names": [
+    "PDEBase.Elliptic.harmonic_weak_maximum_principle",
+    "PDEBase.Elliptic.harmonic_dirichlet_uniqueness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

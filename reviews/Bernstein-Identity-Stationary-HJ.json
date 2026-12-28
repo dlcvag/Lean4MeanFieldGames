@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "72ac596d61b2d7842ecf25230f20f54784b3c6752e46743b59c0b02df73731a8",
+    "comparison": "reviews/Bernstein-Identity-Stationary-HJ.comparison.md",
+    "comparison_sha256": "387248b74b4532946ca31114ea16756988af392d922bd6bde902d62d64edf693",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "72ac596d61b2d7842ecf25230f20f54784b3c6752e46743b59c0b02df73731a8",
+    "comparison": "reviews/Bernstein-Identity-Stationary-HJ.claude.comparison.md",
+    "comparison_sha256": "39960a17d2a16ee5bc281cc76623c237c18f7714f76a8c8b3d237715865c541e",
+    "reviewed_commit": "3d4b26ceeaf0cfe96ef0d2e1bf8049ca2c86c076",
+    "date": "2026-11-27T08:02:02+00:00"
+  }
+]

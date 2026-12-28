@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.GaussianLinearEstimate",
+  "solution_module": "AnalysisBase.Stochastic.GaussianLinearEstimate",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.starProjection_closure_span_ae_eq_condExp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

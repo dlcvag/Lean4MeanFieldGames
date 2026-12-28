@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2a3c449508bd85a6cbdba92f446c920d642f60a8043320406d9a5dd07a671c94",
+    "comparison": "reviews/Brownian-Variation-Mesh.codex.comparison.md",
+    "comparison_sha256": "352e9cc2d11e4d3ee1c1a76e6982e8690ac767a72c2140d0b813fc1f220deece",
+    "reviewed_commit": "b515b618f32f68d09b2d359b67fcb3ffd97f2b55",
+    "date": "2026-12-19T06:32:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2a3c449508bd85a6cbdba92f446c920d642f60a8043320406d9a5dd07a671c94",
+    "comparison": "reviews/Brownian-Variation-Mesh.antigravity.comparison.md",
+    "comparison_sha256": "a726e79e5cdba5c1f1d61aa54f13b56db5f39b454e54a85bd69f96b47e1e7bfb",
+    "reviewed_commit": "3a2f00f4f1335f5619b2fdba0432ea4b5896e9ea",
+    "date": "2026-12-19T08:13:11+00:00"
+  }
+]

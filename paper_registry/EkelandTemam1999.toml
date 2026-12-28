@@ -1,0 +1,93 @@
+slug = "EkelandTemam1999"
+kind = "book"
+title = "Convex Analysis and Variational Problems"
+citekey = "Ekeland"
+arxiv = ""
+source_file = "literature/books/foundations/EkelandTemam1999.pdf"
+source_sha256 = "5a7d174fbd0717a7415bd8a8a3c60ed72bd242080b5091a6dea214e4a074c305"
+inventory_file = "paper_registry/inventory/EkelandTemam1999.csv"
+reading_note = ""
+inventory_reviewed_at_sha = ""
+status = "candidate"
+notes = "SIAM Classics edition, 1999, a corrected republication of the 1976 North-Holland book. A scan with no text layer. Coverage map only. Book page = PDF page minus 13, from Chapter IV starting on PDF page 90."
+
+[[finding]]
+id = "ET-I-5-5-DOMAIN"
+kind = "source-error"
+status = "open"
+where = "Proposition I.5.5, equation (5.20), p. 25"
+summary = "The proposition takes $F$ Gâteaux-differentiable on a convex set $\\mathcal{A} \\subset V$ and says that $F$ is convex if and only if $F'$ is monotone, with (5.20) written for all $u_1, u_2 \\in V$. $F$ and $F'$ are defined only on $\\mathcal{A}$, so the intended range is $u_1, u_2 \\in \\mathcal{A}$, which is also what the proof uses, through Proposition 5.3."
+evidence = "Page image of printed p. 25 read (PDF p. 40). Found by the audit of the note Gateaux-Convex-Iff-Monotone-Derivative."
+convention_check = "Read the statement and the proof on p. 25: $F$ is a function on $\\mathcal{A}$ and its differential is taken at points of $\\mathcal{A}$, so no convention of the source extends $F'$ to all of $V$, and the proof applies the subgradient inequalities of Proposition 5.3 at points of $\\mathcal{A}$ only."
+
+[[finding]]
+id = "ET-I-6-1-EMPTY"
+kind = "source-error"
+status = "open"
+where = "Proposition I.6.1, p. 29"
+summary = "The proposition takes a closed subset $S$ of $V \\times \\mathbb{R}$ with $\\inf\\{a \\mid (u,a) \\in S\\} > -\\infty$ and concludes that $S$ has a maximal element for the order (6.2). For $S = \\emptyset$ the infimum is $+\\infty$, so the hypotheses hold and $S$ has no element. The statement needs $S$ nonempty, as the proof does: Zorn's lemma is applied through an upper bound in $S$ of every totally ordered family, which fails for the empty family when $S$ is empty. The application in Section 6.2 is to the epigraph of a function with finite infimum, which is nonempty."
+evidence = "Page image of printed p. 29 read (PDF p. 44). Found by the audit of the note Bishop-Phelps-Conical-Maximal, whose Statement and Lean assume the set nonempty."
+convention_check = "Read the statement, the definition of the order in (6.1) and (6.2), and the proof on p. 29. Nothing there or at the start of Section 6 says that the sets considered are nonempty, and I found no convention of Chapter I that makes a closed subset nonempty by default."
+
+[[finding]]
+id = "ET-III-5-2-HEADER"
+kind = "deviation"
+status = "open"
+where = "Proposition III.5.2, header, p. 66"
+summary = "The header lists the conditions (5.10), (5.11), (5.13) and (5.24), and does not list (5.12), the lower semicontinuity of $u \\mapsto \\langle p^*, Bu \\rangle$ on $\\mathcal{A}$ for $p^* \\ge 0$. Proposition III.5.1, on the same page, is stated in addition to the hypotheses (5.10) to (5.13), and the proof of Lemma III.5.1 (p. 65), on which the proposition depends through Lemma III.5.2, uses (5.12). The formal statements include (5.12) among the hypotheses. Without it the conclusion fails: with $V = Y = \\mathbb{R}$, $K = [0, \\infty)$, $\\mathcal{A} = [1, \\infty)$, $J(u) = u^2$, $B(1) = 1$ and $B(u) = -1$ for $u > 1$, the other listed conditions hold and the infimum of $J$ over the feasible set $(1, \\infty)$ is not attained."
+evidence = "Page images of printed pp. 64, 65 and 66 read (PDF pp. 79 to 81). Found by the audit of the note Cone-Strong-Duality-Coercive, which checks the example. Recorded as a deviation, not a source error, because the standing hypotheses of the section are (5.10) to (5.13) and the header may be read as listing only those that are new."
+convention_check = "Read Proposition 5.1 (which says 'in addition to hypotheses (5.10) to (5.13)') and Proposition 5.2 on p. 66, and the setting of (5.10) to (5.13) on pp. 63 and 64. The standing reading supplies (5.12); the literal list in the header of Proposition 5.2 does not."
+
+[[finding]]
+id = "ET-III-5-36-SIGN"
+kind = "source-error"
+status = "open"
+where = "Theorem III.5.2, equation (5.36), p. 69"
+summary = "Equation (5.35) defines $L(u,p) = J(u) - \\sum_i p_i B_i u$ for $p \\le 0$ and $u \\in \\mathcal{A}$, and the theorem asserts the existence of $\\bar p \\le 0$ such that the saddle inequalities (5.36) hold, but (5.36) is written for all $p \\ge 0$, where $L$ is not defined by (5.35). The inequalities are presumably meant for all $p \\le 0$, or, in the sign convention of footnote 1 on p. 68, for $p \\ge 0$ with $L$ changed accordingly."
+evidence = "Page images of printed pp. 68 and 69 read (PDF pp. 83 and 84). Found by the audit of the note Kuhn-Tucker-Convex-Constraints."
+convention_check = "Read (5.35), the statement of Theorem 5.2 and (5.37) on p. 69, and footnote 1 on p. 68. The footnote says to replace $p^*$ by $-p^*$ in order to work with multipliers $p^* \\ge 0$, but (5.35), the header of the theorem ($\\bar p \\le 0$) and (5.37) all keep the original sign, so the footnote does not make 'for all $p \\ge 0$' consistent with the printed definition of $L$."
+
+[[finding]]
+id = "ET-VI-1-5-SUBSCRIPT"
+kind = "source-error"
+status = "open"
+where = "Proposition VI.1.5, p. 169"
+summary = "The second sentence says that if $u \\mapsto L(u,p)$ is strictly convex for every $p \\in \\mathcal{B}$ then '$\\mathcal{A}$ contains at most one point', with no subscript. The set $\\mathcal{A}$ is only assumed convex, closed and nonempty, and the proof shows that $\\mathcal{A}_0$, the set of first components of saddle points, is reduced to one point. The statement should read $\\mathcal{A}_0$."
+evidence = "Page image of printed p. 169 read (PDF p. 184); the first sentence of the same proposition carries the subscripts. Found by the audit of the note Saddle-Point-First-Unique-Of-Strict-Convex."
+convention_check = "Read the hypotheses (1.13) to (1.16) on p. 168, Proposition 1.4, which introduces $\\mathcal{A}_0 \\subset \\mathcal{A}$, and the proof on p. 169, which concludes that $\\mathcal{A}_0$ is reduced to one point. Nothing makes $\\mathcal{A}$ itself a single point."
+
+[[finding]]
+id = "ET-VI-1-20-PARTIAL"
+kind = "source-error"
+status = "open"
+where = "Proposition VI.1.6, equation (1.20), p. 170"
+summary = "Equation (1.20) is printed with $\\partial L / \\partial v$, a variable that does not occur in $L$. By (1.17) and the pairing with (1.19) it should read $\\langle \\frac{\\partial L}{\\partial p}(\\bar u, \\bar p), p - \\bar p \\rangle \\le 0$ for all $p \\in \\mathcal{B}$."
+evidence = "Page image of printed p. 170 read (PDF p. 185). Found by the audit of the note Saddle-Point-Iff-Variational-Inequalities."
+convention_check = "Read (1.17) to (1.20) on pp. 169 and 170: the variables of $L$ are $u \\in \\mathcal{A}$ and $p \\in \\mathcal{B}$, the letter $v$ is not used for a variable of $L$, and the inequality is stated for $p \\in \\mathcal{B}$."
+
+[[finding]]
+id = "ET-VI-1-23-24-MISPRINT"
+kind = "source-error"
+status = "open"
+where = "Proposition VI.1.7, equations (1.23) and (1.24), p. 170"
+summary = "Equation (1.23) is printed as $\\langle \\frac{\\partial \\ell}{\\partial u}(\\bar u, \\bar p), u - \\bar u \\rangle + m(u, \\bar p) - m(u, \\bar p) \\ge 0$, whose last two terms cancel, and (1.24) as $-\\langle \\frac{\\partial \\ell}{\\partial p}(\\bar u, \\bar p), p - \\bar p \\rangle + m(u, \\bar p) - m(\\bar u, \\bar p) \\ge 0$ for all $p \\in \\mathcal{B}$, which involves $u$ although the quantifier is on $p$. The forms that the proof gives, from the convexity of $m$ in $u$ and its concavity in $p$, are $\\langle \\frac{\\partial \\ell}{\\partial u}(\\bar u, \\bar p), u - \\bar u \\rangle + m(u, \\bar p) - m(\\bar u, \\bar p) \\ge 0$ for all $u \\in \\mathcal{A}$ and $-\\langle \\frac{\\partial \\ell}{\\partial p}(\\bar u, \\bar p), p - \\bar p \\rangle + m(\\bar u, \\bar p) - m(\\bar u, p) \\ge 0$ for all $p \\in \\mathcal{B}$."
+evidence = "Page image of printed p. 170 read at higher resolution (PDF p. 185), and the first displays of the proof re-derived. Found by the audit of the note Saddle-Point-Add-Iff-Mixed-Variational-Inequalities."
+convention_check = "Read (1.21) to (1.24) and the proof on p. 170. The hypotheses (1.21) and (1.22) fix the convexity of $m$ in $u$ and its concavity in $p$, and the proof's first display, with $m(\\bar u, \\bar p)$, gives the corrected (1.23); no notation of the section lets $m(u, \\bar p)$ stand for $m(\\bar u, \\bar p)$."
+
+[[finding]]
+id = "ET-VII-1-36-FACTOR"
+kind = "source-error"
+status = "open"
+where = "Section VII.1.2, equation (1.36), p. 191"
+summary = "The functional is defined by $J(v) = \\langle Av, v \\rangle - 2 \\langle \\ell, v \\rangle$, whose derivative for $A = A^*$ is $2(Au - \\ell)$, but the relations (1.38) and (1.39) on the same page, $J'(\\bar u) + \\Phi^* \\bar p = 0$ and $A \\bar u - \\ell + \\Phi^* \\bar p = 0$, correspond to $J'(u) = Au - \\ell$, that is, to $J(v) = \\frac{1}{2} \\langle Av, v \\rangle - \\langle \\ell, v \\rangle$. A factor $\\frac{1}{2}$ is missing in (1.36), or the two relations are inconsistent with it."
+evidence = "Page image of printed p. 191 read (PDF p. 206). Found by the audit of the note Arrow-Hurwicz-Algorithm-Convergence, which also checks by hand a one-dimensional example in which the algorithm (1.41) does not converge to the minimizer when (1.36) is read as printed."
+convention_check = "Read (1.33) to (1.39) on p. 191: the data are $A = A^*$ and $\\ell \\in V'$, and $J'$ is the Gâteaux derivative of the section. No different normalization of $J$, of the pairing or of $J'$ is announced, and (1.39) has $A \\bar u$ with coefficient one."
+
+[[finding]]
+id = "ET-VII-2-56-STEP"
+kind = "source-error"
+status = "open"
+where = "Lemma VII.2.4, condition (2.56), p. 204"
+summary = "The lemma assumes only $0 < c_2 \\le \\rho_n \\le c_3 < +\\infty$. The proof deduces from (2.53) and (2.56) that $\\|p^{n+1} - p^n\\|_Y \\to 0$ (p. 205), but (2.53) has the coefficient $c_1/2 - 1/\\rho_n$, which is nonpositive only if $\\rho_n \\le 2/c_1$. So the proof needs a bound such as $c_3 < 2/c_1$, which is not printed. For an abstract convex functional the lemma is false without it: $J(x) = x^2$ on $\\mathbb{R}$, with $c_1 = 2$ and $\\rho_n = 1$, gives $x_{n+1} = -x_n$, which is not a minimizing sequence. Whether the lemma holds for the particular $J$ of that section was not checked."
+evidence = "Page images of printed pp. 202 to 205 read (PDF pp. 217 to 220). Found by the audit of the note Projected-Gradient-Minimizing-Sequence, whose Statement adds $c_1 c_3 < 2$."
+convention_check = "Read the description of the algorithm on p. 202, where the sequence $\\rho_n$ is introduced as one 'for which we shall specify the hypotheses later on', (2.53) and (2.54) on pp. 203 and 204, and (2.56) on p. 204, which is the only specification. No other condition relating $c_3$ to $c_1$ appears in them, and (2.64) is derived from (2.53) and (2.56) alone."

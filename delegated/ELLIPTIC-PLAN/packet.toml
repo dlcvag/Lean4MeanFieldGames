@@ -1,0 +1,8 @@
+id = "ELLIPTIC-PLAN"
+assigned_to = "antigravity"
+priority = 90
+tasks = ["ELLIPTIC-PLAN"]
+allowed_paths = [
+  "docs/ELLIPTIC_PLAN.md",
+  "delegated/ELLIPTIC-PLAN/REPORT.md",
+]

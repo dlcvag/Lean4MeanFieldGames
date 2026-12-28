@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7842c0f87419a19d3f34940bc2880aeddfa95ccc77a38b10bde5ef8c354d37b4",
+    "comparison": "reviews/Optimal-Coupling-Realization-On-Rich-Space.codex.comparison.md",
+    "comparison_sha256": "1667f0c8486c9a58a76e0469d38a9d2cab710562a90fa02a5bec1e8a26c4f8b6",
+    "reviewed_commit": "407108ff528b533401b50bdec88a40d1c55c3441",
+    "date": "2026-12-19T00:15:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7842c0f87419a19d3f34940bc2880aeddfa95ccc77a38b10bde5ef8c354d37b4",
+    "comparison": "reviews/Optimal-Coupling-Realization-On-Rich-Space.antigravity.comparison.md",
+    "comparison_sha256": "931a75da8e4102cfccc86c010f87aa1de7a7f1c0358f4eb894b45bdf438735a2",
+    "reviewed_commit": "dc9d313ff5d663c947f382c598382f5d65a26386",
+    "date": "2026-12-19T20:27:00+00:00"
+  }
+]

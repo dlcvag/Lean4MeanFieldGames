@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "81193953a7edd8bf0946c0024e241490a2a7e56b6f60e2e705f447559603c094",
+    "comparison": "reviews/Vanishing-Discount-Limit-Characterization.codex.comparison.md",
+    "comparison_sha256": "d285b43afec0bc3345036fab228c1d933c352af2968122374ba10db781ddd412",
+    "reviewed_commit": "2461869dff502ace42ad9e4379c8b26047b97b7c",
+    "date": "2026-12-15T17:38:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "81193953a7edd8bf0946c0024e241490a2a7e56b6f60e2e705f447559603c094",
+    "comparison": "reviews/Vanishing-Discount-Limit-Characterization.antigravity.comparison.md",
+    "comparison_sha256": "3461bb825a5f8b3bd12b06e432fd7acfeb4d12a438b3ba6229d2802b5df71fee",
+    "reviewed_commit": "3f3d74a77f19cc5abddfe2f30f146c35bd652939",
+    "date": "2026-12-15T17:42:17+00:00"
+  }
+]

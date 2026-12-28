@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.MFG.Uniqueness.LasryLionsMatrix",
+  "solution_module": "MFG.Uniqueness.LasryLionsMatrix",
+  "theorem_names": [
+    "MFG.Uniqueness.lasryLions_pairing_nonneg_iff_form_nonneg"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

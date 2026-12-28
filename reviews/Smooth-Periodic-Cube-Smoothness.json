@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "23782cabafb8b02667edcb14762465e8e19a6aee3260a1fa8f71eb30f0b53628",
+    "comparison": "reviews/Smooth-Periodic-Cube-Smoothness.codex.comparison.md",
+    "comparison_sha256": "1684aacff7dc6a86206a1126338c164e05aa80e6a9f556d5a416332a15328077",
+    "reviewed_commit": "4e06a5ea527500c22d1396a92658f2c3f2b58018",
+    "date": "2026-12-04T13:35:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "23782cabafb8b02667edcb14762465e8e19a6aee3260a1fa8f71eb30f0b53628",
+    "comparison": "reviews/Smooth-Periodic-Cube-Smoothness.codex.comparison.md",
+    "comparison_sha256": "c50a777d7e0f16a4ea28254dd2f13ebc869aa20257eb555414579c0adaecb8f1",
+    "reviewed_commit": "a8f3aa3a686b3accfa7d66ee13da072ae944041e",
+    "date": "2026-12-20T16:24:54+00:00"
+  }
+]

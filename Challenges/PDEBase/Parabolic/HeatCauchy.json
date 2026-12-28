@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenges.PDEBase.Parabolic.HeatCauchy",
+  "solution_module": "PDEBase.Parabolic.HeatCauchy",
+  "theorem_names": [
+    "PDEBase.Parabolic.heatKernel_pos",
+    "PDEBase.Parabolic.heatKernel_nonneg",
+    "PDEBase.Parabolic.integrable_heatKernel",
+    "PDEBase.Parabolic.heatKernel_contDiffOn",
+    "PDEBase.Parabolic.heatKernel_heat_eq",
+    "PDEBase.Parabolic.heatCauchy_integrable",
+    "PDEBase.Parabolic.heatCauchy_contDiffOn",
+    "PDEBase.Parabolic.heatCauchy_heat_eq",
+    "PDEBase.Parabolic.heatCauchy_tendsto",
+    "PDEBase.Parabolic.heatCauchy_initial_value_problem"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

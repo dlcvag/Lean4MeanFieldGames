@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "44ed7bdf597c04c7bbc3b33452159eb667e625e43f33ad4fc6d08712ad89e5b0",
+    "comparison": "reviews/AG-Lipschitz-Boundary.codex.comparison.md",
+    "comparison_sha256": "b2366ad34fee9ce9b9dc2a98e70a020563dd264699f64bd277b9c4b122bb781f",
+    "reviewed_commit": "480a39cdfc44f051426ae4f9ad3cab319a1f21aa",
+    "date": "2026-12-10T18:26:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "44ed7bdf597c04c7bbc3b33452159eb667e625e43f33ad4fc6d08712ad89e5b0",
+    "comparison": "reviews/AG-Lipschitz-Boundary.antigravity.comparison.md",
+    "comparison_sha256": "f1ce99a5d0daef6ff2679cb09761eaa9289a92da320cd2b14e73fe4c8de14fa2",
+    "reviewed_commit": "2e4386245d5889a70be33e64082f99a6fcc3ddb8",
+    "date": "2026-12-11T03:19:23+00:00"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.LegendreCharacterization",
+  "solution_module": "AnalysisBase.Convex.LegendreCharacterization",
+  "theorem_names": [
+    "AnalysisBase.Convex.orderReversingInvolution_convexEnvelopeInf",
+    "AnalysisBase.Convex.orderReversingInvolution_iSup",
+    "AnalysisBase.Convex.orderReversingInvolution_deltaFn_exists_affineFn",
+    "AnalysisBase.Convex.orderReversingInvolution_affineFn_exists_deltaFn",
+    "AnalysisBase.Convex.exists_affineEquiv_of_injective_image_line",
+    "AnalysisBase.Convex.exists_affineEquiv_euclidean_of_injective_image_line",
+    "AnalysisBase.Convex.exists_isUnit_matrix_of_injective_image_line",
+    "AnalysisBase.Convex.orderReversingInvolution_deltaFn_affine_rep",
+    "AnalysisBase.Convex.orderReversingInvolution_of_deltaFn_rep",
+    "AnalysisBase.Convex.orderReversingInvolution_symm_of_deltaFn_rep",
+    "AnalysisBase.Convex.orderReversingInvolution_eq_legendre_transform"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

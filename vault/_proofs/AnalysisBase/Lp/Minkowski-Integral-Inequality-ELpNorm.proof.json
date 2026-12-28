@@ -1,0 +1,876 @@
+{
+  "note": "Minkowski-Integral-Inequality-ELpNorm",
+  "lean": [
+    {
+      "name": "AnalysisBase.Lp.eLpNorm_lintegral_le",
+      "module": "AnalysisBase.Lp.MinkowskiIntegralTop",
+      "statement": "sha256:91777b1575e7d4c6f3bc89700dcd87f1fdb1e2e26c0fb6969c8e4541cc64b000",
+      "proof_digest": "sha256:e69aecadb381a7f09e43d695ff8a7c311fb4804f9b5689736c718b6a9655e1ed"
+    }
+  ],
+  "lean_digest": "sha256:e69aecadb381a7f09e43d695ff8a7c311fb4804f9b5689736c718b6a9655e1ed",
+  "written_from": "sha256:e69aecadb381a7f09e43d695ff8a7c311fb4804f9b5689736c718b6a9655e1ed",
+  "statement_needs": [
+    "Mathlib-AE-Strongly-Measurable",
+    "Mathlib-E-Lp-Norm",
+    "Mathlib-Lintegral"
+  ],
+  "proof_needs": [
+    "Mathlib-Measure-Prod",
+    "Notation"
+  ],
+  "theorems_used": [
+    "Minkowski-Integral-Inequality"
+  ],
+  "references": [
+    {
+      "key": "FollandRealAnalysis",
+      "locus": "Theorem 6.19, p. 194",
+      "pages": [
+        194,
+        194
+      ],
+      "relation": "generalized",
+      "deviations": "for $1 \\le p < \\infty$ this is part (a), for nonnegative functions on $\\sigma$-finite spaces. For $p = \\infty$, Folland's part (b) assumes $f(\\cdot, y) \\in L^\\infty$ for almost every $y$ and $y \\mapsto \\Vert f(\\cdot, y) \\Vert_\\infty$ integrable, and also concludes membership in $L^\\infty$. Here the inequality holds for every nonnegative jointly measurable $F$, both sides may be infinite, and no membership is asserted.",
+      "anchor": "Minkowski's Inequality for Integrals"
+    }
+  ],
+  "statement_upstream": [
+    "ENNReal",
+    "Measurable",
+    "MeasureTheory.Measure",
+    "MeasureTheory.eLpNorm",
+    "MeasureTheory.lintegral"
+  ],
+  "helpers": [
+    {
+      "name": "AnalysisBase.Lp.essSup_lintegral_le",
+      "covered_by": "Minkowski's inequality at $p = \\infty$"
+    },
+    {
+      "name": "AnalysisBase.Lp.measurable_essSup_prod_right",
+      "covered_by": "The marginal essential supremum is measurable"
+    }
+  ],
+  "lemma_pages": [],
+  "proof_upstream": [
+    {
+      "name": "BorelSpace.opensMeasurable",
+      "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "CompleteLinearOrder.toConditionallyCompleteLinearOrderBot",
+      "module": "Mathlib.Order.ConditionallyCompleteLattice.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ConditionallyCompleteLattice.toConditionallyCompletePartialOrder",
+      "module": "Mathlib.Order.ConditionallyCompleteLattice.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.ae_le_essSup",
+      "module": "Mathlib.MeasureTheory.Function.EssSup",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.borelSpace",
+      "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instAddCommMonoidWithOne",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instCharZero",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instCommSemiring",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instCompleteLinearOrder",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instIsOrderedRing",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instLE",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instLinearOrder",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instMetrizableSpace",
+      "module": "Mathlib.Topology.Metrizable.Real",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instOne",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instOrderBot",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instOrderTopology",
+      "module": "Mathlib.Topology.Order.Real",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instPartialOrder",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instPowReal",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.NNReal",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instSecondCountableTopology",
+      "module": "Mathlib.Topology.MetricSpace.ProperSpace.Real",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instTop",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instTopologicalSpace",
+      "module": "Mathlib.Topology.Order.Real",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instZero",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.measurableSpace",
+      "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.toReal_mono",
+      "module": "Mathlib.Basic.ENNReal.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Eq",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "Eq.mpr",
+      "module": "Init.Core",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Eq.symm",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Eq.trans",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Filter.isCobounded_le_of_bot",
+      "module": "Mathlib.Order.Filter.IsBounded",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Filter.map",
+      "module": "Mathlib.Order.Filter.Defs",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Filter.mp_mem",
+      "module": "Mathlib.Order.Filter.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Filter.univ_mem'",
+      "module": "Mathlib.Order.Filter.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "FunLike",
+      "module": "Mathlib.Basic.FunLike.Basic",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Function.comp",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Function.uncurry",
+      "module": "Init.Data.Function",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Iff",
+      "module": "Init.Core",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "LE.le.trans",
+      "module": "Mathlib.Order.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "LT.lt.ne'",
+      "module": "Mathlib.Order.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "LT.lt.trans_le",
+      "module": "Mathlib.Order.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Lattice.toSemilatticeInf",
+      "module": "Mathlib.Order.Defs.Lattice",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "LinearOrder",
+      "module": "Mathlib.Order.Defs.LinearOrder",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "Measurable.aestronglyMeasurable",
+      "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Measurable.comp",
+      "module": "Mathlib.MeasureTheory.MeasurableSpace.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Measurable.lintegral_prod_right'",
+      "module": "Mathlib.MeasureTheory.Measure.Prod",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.Measure.ae_ae_of_ae_prod",
+      "module": "Mathlib.MeasureTheory.Measure.Prod",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.Measure.instFunLike",
+      "module": "Mathlib.MeasureTheory.Measure.MeasureSpaceDef",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.Measure.instOuterMeasureClass",
+      "module": "Mathlib.MeasureTheory.Measure.MeasureSpaceDef",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.Measure.prod_apply_symm",
+      "module": "Mathlib.MeasureTheory.Measure.Prod",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.OuterMeasureClass",
+      "module": "Mathlib.MeasureTheory.OuterMeasure.Defs",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.SFinite",
+      "module": "Mathlib.MeasureTheory.Measure.Typeclasses.SFinite",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.SigmaFinite",
+      "module": "Mathlib.MeasureTheory.Measure.Typeclasses.SFinite",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.ae_iff",
+      "module": "Mathlib.MeasureTheory.OuterMeasure.AE",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.eLpNormEssSup",
+      "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm_toReal",
+      "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.eLpNorm_exponent_top",
+      "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.instSFiniteOfSigmaFinite",
+      "module": "Mathlib.MeasureTheory.Measure.Typeclasses.SFinite",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.lintegral_const",
+      "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.lintegral_mono_ae",
+      "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Ne",
+      "module": "Init.Core",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "NeZero.charZero_one",
+      "module": "Mathlib.Algebra.CharZero.Defs",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Not",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "One.toOfNat1",
+      "module": "Init.Data.Zero",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Or",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "OrderTopology.to_orderClosedTopology",
+      "module": "Mathlib.Topology.Order.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "PolishSpace.instENNReal",
+      "module": "Mathlib.Topology.MetricSpace.Polish",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Preorder",
+      "module": "Mathlib.Order.Defs.PartialOrder",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "Prod",
+      "module": "Init.Prelude",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "Prod.instMeasurableSpace",
+      "module": "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instDivInvMonoid",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instLE",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instOne",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Set.ext",
+      "module": "Mathlib.Data.Set.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Set.instMembership",
+      "module": "Mathlib.Data.Set.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Set.instSingletonSet",
+      "module": "Mathlib.Data.Set.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Set.mem_Iic",
+      "module": "Mathlib.Order.Interval.Set.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Set.mem_preimage",
+      "module": "Mathlib.Data.Set.Operations",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Set.mem_singleton_iff",
+      "module": "Mathlib.Data.Set.Insert",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Set.preimage",
+      "module": "Mathlib.Data.Set.Operations",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "StandardBorelSpace.instMeasurableEq",
+      "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "True",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "Zero.toOfNat0",
+      "module": "Init.Data.Zero",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "congr",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "congrArg",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "congrFun'",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "eq_or_ne",
+      "module": "Mathlib.Basic.Logic.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "eq_self",
+      "module": "Init.SimpLemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "essSup",
+      "module": "Mathlib.MeasureTheory.Function.EssSup",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "essSup_le_of_ae_le",
+      "module": "Mathlib.MeasureTheory.Function.EssSup",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "funext",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "id",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "instDistribLatticeOfLinearOrder",
+      "module": "Mathlib.Order.Lattice",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instDistribOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instENormENNReal",
+      "module": "Mathlib.Analysis.Normed.Group.Real",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instHDiv",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instHMul",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instHPow",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instMeasurableSingletonClassOfMeasurableEq",
+      "module": "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "instMulZeroClassOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "measurableSet_lt",
+      "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Order",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "measurable_const",
+      "module": "Mathlib.MeasureTheory.MeasurableSpace.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "measurable_measure_prodMk_right",
+      "module": "Mathlib.MeasureTheory.Measure.Prod",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "measurable_of_Iic",
+      "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Order",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "measurable_prodMk_right",
+      "module": "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "measurable_snd",
+      "module": "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "not_le",
+      "module": "Mathlib.Order.Defs.LinearOrder",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "of_eq_true",
+      "module": "Init.SimpLemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "propext",
+      "module": "Init.Core",
+      "kind": "axiom",
+      "instance": false
+    },
+    {
+      "name": "standardBorel_of_polish",
+      "module": "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "zero_lt_one",
+      "module": "Mathlib.Algebra.Order.ZeroLEOne",
+      "kind": "theorem",
+      "instance": false
+    }
+  ],
+  "citations": [
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "ENNReal.ae_le_essSup",
+      "resolves_to": [
+        {
+          "name": "ENNReal.ae_le_essSup",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "essSup_le_of_ae_le",
+      "resolves_to": [
+        {
+          "name": "essSup_le_of_ae_le",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "measurable_measure_prodMk_right",
+      "resolves_to": [
+        {
+          "name": "measurable_measure_prodMk_right",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "Measure.prod_apply_symm",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.Measure.prod_apply_symm",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "Measure.ae_ae_of_ae_prod",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.Measure.ae_ae_of_ae_prod",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "Measurable.lintegral_prod_right'",
+      "resolves_to": [
+        {
+          "name": "Measurable.lintegral_prod_right'",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "measurable_prodMk_right",
+      "resolves_to": [
+        {
+          "name": "measurable_prodMk_right",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "measurable_of_Iic",
+      "resolves_to": [
+        {
+          "name": "measurable_of_Iic",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "eLpNorm_exponent_top",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.eLpNorm_exponent_top",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "MeasureTheory.eLpNormEssSup",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.eLpNormEssSup",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "eLpNorm_eq_lintegral_rpow_enorm_toReal",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.eLpNorm_eq_lintegral_rpow_enorm_toReal",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Proof",
+      "kind": "note",
+      "target": "Minkowski-Integral-Inequality",
+      "verified": true
+    }
+  ],
+  "unmentioned": [
+    "ENNReal.toReal_mono",
+    "Filter.isCobounded_le_of_bot",
+    "Filter.mp_mem",
+    "Filter.univ_mem'",
+    "LE.le.trans",
+    "LT.lt.ne'",
+    "LT.lt.trans_le",
+    "Measurable.aestronglyMeasurable",
+    "Measurable.comp",
+    "MeasureTheory.ae_iff",
+    "MeasureTheory.lintegral_const",
+    "MeasureTheory.lintegral_mono_ae",
+    "Set.ext",
+    "Set.mem_Iic",
+    "Set.mem_preimage",
+    "Set.mem_singleton_iff",
+    "eq_or_ne",
+    "measurableSet_lt",
+    "measurable_const",
+    "measurable_snd",
+    "not_le",
+    "zero_lt_one"
+  ]
+}

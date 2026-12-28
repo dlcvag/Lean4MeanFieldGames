@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1b46e2e129557626d184e5cca2236e3f82ee3054c0c05b5353d18c76d17570f9",
+    "comparison": "reviews/Cylinder-Rellich-Subsequence.comparison.md",
+    "comparison_sha256": "d0affbdbabbd9d7ddb103f8959ce3d87afb9d8cc471b8e45fabe3e7857737087",
+    "reviewed_commit": "dfcbd146367f8841cf572ae77ce5269c5c59b455",
+    "date": "2026-11-28T03:55:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1b46e2e129557626d184e5cca2236e3f82ee3054c0c05b5353d18c76d17570f9",
+    "comparison": "reviews/Cylinder-Rellich-Subsequence.claude.comparison.md",
+    "comparison_sha256": "9e033678fff7b5f92d0f5cb1d4129a6aefb4e5afa67baa07e67997d9f0ee2a60",
+    "reviewed_commit": "e5883f81862320edf163e5012d2c0e7870c273f0",
+    "date": "2026-12-06T07:25:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-auditor-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "064683802a95a84209d8d18ecb4d632b741485bdcab38ee22507d57f3df10c7b",
+    "comparison": "reviews/Cylinder-Rellich-Subsequence.claude.comparison.md",
+    "comparison_sha256": "1567c6d5fa632cae8da64eaf0e75cd7bcdf9b5a2f3dbf131569009c0d9e29ebd",
+    "reviewed_commit": "46dd5efcb3fd472ef5b68014454f2c8492fcd6c2",
+    "date": "2026-12-07T10:19:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "064683802a95a84209d8d18ecb4d632b741485bdcab38ee22507d57f3df10c7b",
+    "comparison": "reviews/Cylinder-Rellich-Subsequence.comparison.md",
+    "comparison_sha256": "db1af5c67ee85173a94f11fc21f847b3c73365f2c8b0250afc52bb5e13952d2a",
+    "reviewed_commit": "39c03f19dca9d2f01183b29b488e959d1d3df400",
+    "date": "2026-12-07T11:52:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "064683802a95a84209d8d18ecb4d632b741485bdcab38ee22507d57f3df10c7b",
+    "comparison": "reviews/Cylinder-Rellich-Subsequence.comparison.md",
+    "comparison_sha256": "93200eccef7d7342acdf8c152768b6cfe0aa69d2fd53714a7bce7065cc19652e",
+    "reviewed_commit": "a8eb648dead2d2c64b5d493e7014a47cc3ad770f",
+    "date": "2026-12-10T15:38:16+00:00"
+  }
+]

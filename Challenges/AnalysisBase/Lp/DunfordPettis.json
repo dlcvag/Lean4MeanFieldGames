@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.DunfordPettis",
+  "solution_module": "AnalysisBase.Lp.DunfordPettis",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_subseq_weakL1_tendsto",
+    "AnalysisBase.Lp.tendsto_integral_abs_sub_of_weakL1_of_ae"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

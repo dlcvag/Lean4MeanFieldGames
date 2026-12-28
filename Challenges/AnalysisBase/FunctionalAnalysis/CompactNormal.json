@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.CompactNormal",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.CompactNormal",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_countable_hilbertBasis_eigenvectors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c8602a27e748072b300bc69944926d9a3d602b164dbb3d254adb36b639e74174",
+    "comparison": "reviews/Weak-VI-Reflexive.comparison.md",
+    "reviewed_commit": "3c39c36c923b746a690540ff88cf067629dccec2",
+    "date": "2026-11-02T11:06:57+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "c8602a27e748072b300bc69944926d9a3d602b164dbb3d254adb36b639e74174",
+    "date": "2026-11-02T15:48:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "932f5388c0089a78a7760728dd6bec4983694150128b593eb1b03c1d4a422d53",
+    "comparison": "reviews/Weak-VI-Reflexive.comparison.md",
+    "comparison_sha256": "430a62bf5928def6dd2e1e1e4cce1c381e80946c4a4eb839dbea956d18f7fdda",
+    "reviewed_commit": "5db585b3aa354e73c2190fe0be9033d47e4bd09e",
+    "date": "2026-11-10T19:40:29+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "932f5388c0089a78a7760728dd6bec4983694150128b593eb1b03c1d4a422d53",
+    "date": "2026-11-19T18:14:21+00:00"
+  }
+]

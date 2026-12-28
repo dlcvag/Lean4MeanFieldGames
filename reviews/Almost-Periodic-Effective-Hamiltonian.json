@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "349f87c368818b8dc3a70a9f85269a7ccdd54ee78cb75b1e974ac420e047840b",
+    "comparison": "reviews/Almost-Periodic-Effective-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "aa32df0af1da742d53f16d5a92b400b1920d4de8f3ec5b05c099a83657470b86",
+    "reviewed_commit": "c3765ddc77917bc0bb5b4bee5aeb3b065ee48669",
+    "date": "2026-12-13T04:32:26+00:00"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "544c0ab00f83beba6d9af5edeb6aa49e0d902a603e5be815cdc4f801a31eca1a",
+    "comparison": "reviews/Calibrated-Curve.codex.comparison.md",
+    "comparison_sha256": "bdf980595a95df73a98eb1567fdf5c1f5a910ebf0656d2b636cdaf119dbdfcf9",
+    "reviewed_commit": "5eb39f1c27ac95052297eeebcc6cd6653dee8de2",
+    "date": "2026-12-13T05:03:05+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "544c0ab00f83beba6d9af5edeb6aa49e0d902a603e5be815cdc4f801a31eca1a",
+    "comparison": "reviews/Calibrated-Curve.antigravity.comparison.md",
+    "comparison_sha256": "a9bb82a314a5090033e793425bd8119c69b82dafee87155b63eb4a4ad8a10f0b",
+    "reviewed_commit": "eb5f3f91259f8f2e800cb018f89f35fe1134c752",
+    "date": "2026-12-13T06:30:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "359fc271f7234aaecefd8afc015bb100be70a28b3f0ca1795f4d6d0b5ae29e14",
+    "comparison": "reviews/Calibrated-Curve.codex.comparison.md",
+    "comparison_sha256": "af881c778d916e359d0b9c57009d3a6370aa38eb26fbdcf6edc5d156b8301437",
+    "reviewed_commit": "4ea4a7f750b4c8505c718a1256fd1e161781a6a1",
+    "date": "2026-12-13T09:13:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "359fc271f7234aaecefd8afc015bb100be70a28b3f0ca1795f4d6d0b5ae29e14",
+    "comparison": "reviews/Calibrated-Curve.antigravity.comparison.md",
+    "comparison_sha256": "08faf10442a3e647a0054d077c74d51dca483c5e78d4f70520e38f83fb1637f6",
+    "reviewed_commit": "864d4db12604c7612b0dcec4a1f7eb4a870dd270",
+    "date": "2026-12-13T12:22:02+00:00"
+  }
+]

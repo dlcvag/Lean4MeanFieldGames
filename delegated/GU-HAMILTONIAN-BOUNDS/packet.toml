@@ -1,0 +1,7 @@
+id = "GU-HAMILTONIAN-BOUNDS"
+assigned_to = "codex"
+tasks = ["ANTITONE-CONVEX-OF-COUPLED-MONOTONE", "UPPER-BOUND-OF-GRADIENT-GROWTH", "LAGRANGIAN-LOWER-BOUND"]
+allowed_paths = [
+  "lean/MFG/Systems/HamiltonianBounds.lean",
+  "delegated/GU-HAMILTONIAN-BOUNDS/REPORT.md",
+]

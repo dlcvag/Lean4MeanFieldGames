@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Holder.ProductRefinedBound",
+  "solution_module": "AnalysisBase.Holder.ParabolicInterpolation",
+  "theorem_names": [
+    "AnalysisBase.Holder.norm_holderSpace_compBilinear_refined_le",
+    "AnalysisBase.Holder.norm_holderSpace_smul_refined_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

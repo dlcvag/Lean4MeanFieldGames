@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fd5f3a0a483488b6e006444253e4c947a914b14ab455781739f283636286aee4",
+    "comparison": "reviews/Smooth-Periodic-Cube-Derivatives.comparison.md",
+    "comparison_sha256": "97c12b3108eb80cf82fdc58335faed4f65d17262dd4ed298357ba9fe11b68161",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fd5f3a0a483488b6e006444253e4c947a914b14ab455781739f283636286aee4",
+    "comparison": "reviews/Smooth-Periodic-Cube-Derivatives.codex.comparison.md",
+    "comparison_sha256": "fc41d7ced9cd5c94536fe8735af31b39fc4048d160222ff70347019235a23793",
+    "reviewed_commit": "5a16634d4221351228732e226a549f5e1eed7963",
+    "date": "2026-12-05T09:49:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "fd5f3a0a483488b6e006444253e4c947a914b14ab455781739f283636286aee4",
+    "comparison": "reviews/Smooth-Periodic-Cube-Derivatives.claude.comparison.md",
+    "comparison_sha256": "36acf556b29dccbe1fef35c7279130b976de41683cd96eea2e92493ffd596c7f",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

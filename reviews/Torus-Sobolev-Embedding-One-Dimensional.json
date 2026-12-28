@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "663c80a0354159ef2bf239a3cda5cdd9203710b97ce18de6ca0ba593258da719",
+    "comparison": "reviews/Torus-Sobolev-Embedding-One-Dimensional.comparison.md",
+    "comparison_sha256": "0587e83d46e2df9b15597579107c0275d8a4c7b67d9f612dc124862406e0d7f1",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "663c80a0354159ef2bf239a3cda5cdd9203710b97ce18de6ca0ba593258da719",
+    "comparison": "reviews/Torus-Sobolev-Embedding-One-Dimensional.codex.comparison.md",
+    "comparison_sha256": "9dc0a5f6c19ac511c1d6311e39e42d4f147e3ada9f7fd5f18e5b8f0353d7dc05",
+    "reviewed_commit": "a539bff7fa4680d33967c494bac3177c40325064",
+    "date": "2026-11-28T14:11:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "663c80a0354159ef2bf239a3cda5cdd9203710b97ce18de6ca0ba593258da719",
+    "comparison": "reviews/Torus-Sobolev-Embedding-One-Dimensional.claude.comparison.md",
+    "comparison_sha256": "7032be1b6a53008e2538ba6c6db69e89afde3ee24f6afe971fe7fb056689fd4a",
+    "reviewed_commit": "b2cc78e18c2358931eb70121d1a1be134db8f6a4",
+    "date": "2026-12-04T15:59:05+00:00"
+  }
+]

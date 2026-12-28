@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "de221f37b760022cdf317ea266cc773d7bedbe27c777b5d104ac821872974c4c",
+    "comparison": "reviews/Lipschitz-Domain-Trace.comparison.md",
+    "comparison_sha256": "2397778193132ca827881b882afc4f027785134a5c2e1d4dd5e030acc3aaf577",
+    "reviewed_commit": "82817f034905917e6e80e6c3021ebf76f9f61379",
+    "date": "2026-12-01T10:44:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a7d6c7d60dcfb69dc6d33481c6ee402d2efafead75524c715e650de7701c31d6",
+    "comparison": "reviews/Lipschitz-Domain-Trace.comparison.md",
+    "comparison_sha256": "44da4129dce6469f672f690e7ec2cd55868102c941e658bc85a24354877be230",
+    "reviewed_commit": "cb99573a1d15615917e3fb339ac7bacb70043295",
+    "date": "2026-12-02T04:24:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4ee6f415b53c58b035fd38c0baab378902353eca920faf78cd9dc69f16a3824f",
+    "comparison": "reviews/Lipschitz-Domain-Trace.antigravity.comparison.md",
+    "comparison_sha256": "2f0ac7af9c0de29277210b245ac3f252e4b478274d65ae91a1b72bd648c3ca94",
+    "reviewed_commit": "7cbc2935850a77d0573d27da6fe32f9957a0e958",
+    "date": "2026-12-03T05:04:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4ee6f415b53c58b035fd38c0baab378902353eca920faf78cd9dc69f16a3824f",
+    "comparison": "reviews/Lipschitz-Domain-Trace.comparison.md",
+    "comparison_sha256": "cfb179a60b5e7318dd91593936ba2677d75bf95981cfb16c36af718c67fccdbd",
+    "reviewed_commit": "6663dec6ff82790925d57e859ec9c3c5793f242d",
+    "date": "2026-12-03T12:48:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5ca5def1b56d44a84596b73fe598b357f2a6d3d55f6e716e4e1f3d754bbb73a5",
+    "comparison": "reviews/Lipschitz-Domain-Trace.antigravity.comparison.md",
+    "comparison_sha256": "64e5b2be6171d259e2869caeadb5cc33a3c35362d7aecdaad4f57573b3346df6",
+    "reviewed_commit": "539ee58604cd9773ace4405dc5335b10978fddc5",
+    "date": "2026-12-03T18:32:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5ca5def1b56d44a84596b73fe598b357f2a6d3d55f6e716e4e1f3d754bbb73a5",
+    "comparison": "reviews/Lipschitz-Domain-Trace.comparison.md",
+    "comparison_sha256": "36248c98f6c150242e5af415af69321acb91320b330e4f6814862d46435d7ff1",
+    "reviewed_commit": "5a4065b7d4c8b3c78b8f8447e35869511a286d52",
+    "date": "2026-12-03T21:13:38+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4f0d5fc16c3a09933002d7421c090b11919d4d773575de6de00893f114a8321c",
+    "comparison": "reviews/Mesh-Cell-Measurable.codex.comparison.md",
+    "comparison_sha256": "2a330026e8e54366c4e82fcaf117e01fe20e484e1c2ed0402a1df09c770bf226",
+    "reviewed_commit": "2435154c6e653a800e6f1dbf64d730b944b48ce0",
+    "date": "2026-12-05T09:28:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2163e64262430eb4c3928c4a5a58f4bfd526a5f8984c4693e4e7a987fb8b5127",
+    "comparison": "reviews/Mesh-Cell-Measurable.codex.comparison.md",
+    "comparison_sha256": "304bcdb77d47548803acf07c0c7b7c924621ef5713040f655b8e328b75bf0ba1",
+    "reviewed_commit": "11256300a2d9be45952afcbe14f86a762dafbf29",
+    "date": "2026-12-20T16:27:40+00:00"
+  }
+]

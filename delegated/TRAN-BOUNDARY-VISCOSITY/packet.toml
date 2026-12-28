@@ -1,0 +1,9 @@
+id = "TRAN-BOUNDARY-VISCOSITY"
+assigned_to = "antigravity"
+priority = 118
+tasks = ["TRAN-BOUNDARY-VISCOSITY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/BoundaryViscosity.lean",
+  "docs/proposals/TRAN-BOUNDARY-VISCOSITY.md",
+  "delegated/TRAN-BOUNDARY-VISCOSITY/REPORT.md"
+]

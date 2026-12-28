@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.LinearFilteringRepresentation",
+  "solution_module": "AnalysisBase.Stochastic.LinearFilteringRepresentation",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.ae_differentiableAt_integral_mul_normalizedInnovation",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.memLp_deriv_integral_mul_normalizedInnovation",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.starProjection_state_ae_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

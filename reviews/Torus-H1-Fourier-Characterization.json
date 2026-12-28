@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "189960a9beac4117e6fe63b2496ef99b72b043c6af8b8f37132f75e7799463a0",
+    "comparison": "reviews/Torus-H1-Fourier-Characterization.comparison.md",
+    "comparison_sha256": "26adcd7df75cee968d31ecb6c83dca9544bbaea873a4b290207d4139e5142432",
+    "reviewed_commit": "a29f5190dd485725f3ac913a1d662dbce1567fa0",
+    "date": "2026-11-28T05:50:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "189960a9beac4117e6fe63b2496ef99b72b043c6af8b8f37132f75e7799463a0",
+    "comparison": "reviews/Torus-H1-Fourier-Characterization.claude.comparison.md",
+    "comparison_sha256": "2ea7f844ca7908633f5e88f560b8edb1ff541278ad3c2ebdfdd8f56bbc899015",
+    "reviewed_commit": "1320a5433869e2cb039811f073c7100779c932ca",
+    "date": "2026-11-29T01:17:56+00:00"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "43835d5d4595a196d3541f5ff354f6a2b707f716f724fd6e939fa3f54bf143f6",
+    "comparison": "reviews/Periodic-Fokker-Planck-Midpoint-Scheme.codex.comparison.md",
+    "comparison_sha256": "0e14b6b957bd4872488483c084130a6c9935d46115ba2df6ca523b0ebcb522aa",
+    "reviewed_commit": "3f1a5cefa82ca993d42b9ab44b33b002835ebbe8",
+    "date": "2026-12-15T17:44:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bb9611f908363d852efabd78d01e3647ef0acd5feae94dc43da04d141556b548",
+    "comparison": "reviews/Periodic-Fokker-Planck-Midpoint-Scheme.codex.comparison.md",
+    "comparison_sha256": "895d47b99783c5466b0d5dfefff51a6d23cb9a2b1e309ff9ce460262e36e9240",
+    "reviewed_commit": "ac0ca68efb62eacb6457fc9fbf2be78a3c75b475",
+    "date": "2026-12-16T03:52:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bb9611f908363d852efabd78d01e3647ef0acd5feae94dc43da04d141556b548",
+    "comparison": "reviews/Periodic-Fokker-Planck-Midpoint-Scheme.antigravity.comparison.md",
+    "comparison_sha256": "f96fbfb354bdb1918bd71b31f15bec4a15b0915b2e7e0eab880cde5d75baeb88",
+    "reviewed_commit": "ff7dad2c282ad1495109d333bfb962d635161297",
+    "date": "2026-12-16T15:26:55+00:00"
+  }
+]

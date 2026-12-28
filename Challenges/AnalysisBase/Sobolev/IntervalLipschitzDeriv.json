@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.IntervalLipschitzDeriv",
+  "solution_module": "AnalysisBase.Sobolev.IntervalLipschitzDeriv",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.lipschitzOnWith_derivWithin_of_weak_second_deriv"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

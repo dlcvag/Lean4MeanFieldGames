@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b8860b943a4570d1c442c6f56de2137860665426544eaa6cdc7310749e85f4ff",
+    "comparison": "reviews/Controlled-ODE-Trajectory-Estimates.codex.comparison.md",
+    "comparison_sha256": "a04be2248ebce9fa60ccbf8ffd0439748c486fe12df33081021fff96f4320e81",
+    "reviewed_commit": "f6471125cae115158940b3cff2b3da7c2370dd9a",
+    "date": "2026-12-10T16:22:12+00:00"
+  }
+]

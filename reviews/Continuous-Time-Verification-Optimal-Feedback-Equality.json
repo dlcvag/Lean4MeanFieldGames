@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a481a135c4b36467b637109040794301fae303f05f5bbed5dd4e783e31663430",
+    "comparison": "reviews/Continuous-Time-Verification-Optimal-Feedback-Equality.comparison.md",
+    "comparison_sha256": "b599e1227b0b9010f8b6bb96c83aa2d355cdacf54961d01839ec4e551dd1b4ee",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a481a135c4b36467b637109040794301fae303f05f5bbed5dd4e783e31663430",
+    "comparison": "reviews/Continuous-Time-Verification-Optimal-Feedback-Equality.codex.comparison.md",
+    "comparison_sha256": "be1cd3aecf404841d42828f2abf2dcef70aa2d8bf7d75197788e760a10471620",
+    "reviewed_commit": "4db4cafdda7bfafbeaf8d9e9f52ec1acf9635352",
+    "date": "2026-12-05T10:01:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a481a135c4b36467b637109040794301fae303f05f5bbed5dd4e783e31663430",
+    "comparison": "reviews/Continuous-Time-Verification-Optimal-Feedback-Equality.claude.comparison.md",
+    "comparison_sha256": "59c28a46ef01fde55f9186b252cc74ecaa54eb1bc1bd6c587d3f5be0cb71a437",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

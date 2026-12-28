@@ -1,0 +1,12 @@
+id = "ET-UZAWA-SADDLE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-UZAWA-SADDLE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Uzawa-Saddle-Point-Existence-Uniqueness.md",
+  "vault/AnalysisBase/Convex/Uzawa-Algorithm-Convergence-Unconditional.md",
+  "vault/AnalysisBase/Convex/Uzawa-Algorithm-Iterates-Existence-Convergence.md",
+  "Challenges/AnalysisBase/Convex/UzawaSaddle.lean",
+  "Challenges/AnalysisBase/Convex/UzawaSaddle.json",
+  "delegated/ET-UZAWA-SADDLE-CONTRACT/REPORT.md",
+]

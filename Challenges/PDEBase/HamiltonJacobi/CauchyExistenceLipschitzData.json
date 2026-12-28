@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CauchyExistenceLipschitzData",
+  "solution_module": "PDEBase.HamiltonJacobi.CauchyExistenceLipschitzData",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.exists_viscositySolution_cauchy_of_constants",
+    "PDEBase.HamiltonJacobi.exists_viscositySolution_cauchy_of_lipschitz_data",
+    "PDEBase.HamiltonJacobi.cauchy_existence_uniqueness_lipschitz_data"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "62037f354c3afb24251614fb92f711772fcde5d3c196645bdb74abb674b48dd8",
+    "comparison": "reviews/Fenchel-Young.comparison.md",
+    "reviewed_commit": "344585480ac157259ad83f21ffd647b6cc9333d1",
+    "date": "2026-11-03T11:02:28+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "62037f354c3afb24251614fb92f711772fcde5d3c196645bdb74abb674b48dd8",
+    "date": "2026-11-03T13:34:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "62037f354c3afb24251614fb92f711772fcde5d3c196645bdb74abb674b48dd8",
+    "comparison": "reviews/Fenchel-Young.comparison.md",
+    "reviewed_commit": "ab266eac5774cd5c883a08f9c5d9c7d1520810a2",
+    "date": "2026-11-03T18:07:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d6ef0851e3ffc5b37b0cd53e7ac87c5a661dbdf7192a12226430193e4049f762",
+    "comparison": "reviews/Fenchel-Young.comparison.md",
+    "reviewed_commit": "0d7fcebd3e837146d1ab61321864e156a899f7ef",
+    "date": "2026-11-10T14:18:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d6ef0851e3ffc5b37b0cd53e7ac87c5a661dbdf7192a12226430193e4049f762",
+    "comparison": "reviews/Fenchel-Young.codex.comparison.md",
+    "comparison_sha256": "ed745860c45ae6901cade7a1031e8dce1cf0501fff69f4c6984e8cfd0ee84cae",
+    "reviewed_commit": "754ca74f5174ef13140874cc7e2a40eb22fc60c9",
+    "date": "2026-11-27T07:44:11+00:00"
+  }
+]

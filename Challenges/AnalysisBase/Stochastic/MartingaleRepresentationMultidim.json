@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.MartingaleRepresentationMultidim",
+  "solution_module": "AnalysisBase.Stochastic.MartingaleRepresentationMultidim",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_itoIntegral_representation_multidim",
+    "AnalysisBase.Stochastic.itoIntegral_representation_unique_multidim",
+    "AnalysisBase.Stochastic.exists_martingale_representation_multidim",
+    "AnalysisBase.Stochastic.martingale_representation_unique_multidim"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

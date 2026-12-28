@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bd765c20dd7e687dc14024e02c4fdfaac2f697ffe08910f43d5b96a38a6a9c1f",
+    "comparison": "reviews/Radon-Riesz.comparison.md",
+    "reviewed_commit": "4fca6d121b3cbf9d31c1d570e51b9110a203803c",
+    "date": "2026-11-04T03:51:09+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "bd765c20dd7e687dc14024e02c4fdfaac2f697ffe08910f43d5b96a38a6a9c1f",
+    "date": "2026-11-04T04:00:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bd765c20dd7e687dc14024e02c4fdfaac2f697ffe08910f43d5b96a38a6a9c1f",
+    "comparison": "reviews/Radon-Riesz.comparison.md",
+    "reviewed_commit": "3cc68efc46535df1d9d5763fce807107d9a282a4",
+    "date": "2026-11-04T04:59:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "725d3f30fdbb3a12d700da51ed446b65ab426d61cac3665dcc15959fcd691b27",
+    "comparison": "reviews/Radon-Riesz.comparison.md",
+    "comparison_sha256": "6f17c75590850a358fa615d03075ae0d7a998e349b642f329c15363cad3e4b0c",
+    "reviewed_commit": "4004df862b385a4b8c452c607b80e51d611a4fea",
+    "date": "2026-11-10T16:36:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "725d3f30fdbb3a12d700da51ed446b65ab426d61cac3665dcc15959fcd691b27",
+    "comparison": "reviews/Radon-Riesz.codex.comparison.md",
+    "comparison_sha256": "fa777b12dace1cdc7133697f01529bf9f4b46c4fa9bbaec47166682aa0c86f93",
+    "reviewed_commit": "62690a79078cadf2eaa3db57ff9d48b0162b263d",
+    "date": "2026-11-27T10:51:30+00:00"
+  }
+]

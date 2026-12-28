@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.ControlledODE",
+  "solution_module": "PDEBase.Control.ControlledODE",
+  "theorem_names": [
+    "PDEBase.Control.controlledODE_lipschitz_time",
+    "PDEBase.Control.controlledODE_gronwall_initial"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

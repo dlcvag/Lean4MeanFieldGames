@@ -1,0 +1,12 @@
+id = "ET-BIDUAL-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-BIDUAL-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/ET-Bidual-Duality-Chain.md",
+  "vault/AnalysisBase/Convex/ET-Bidual-Strong-Duality.md",
+  "vault/AnalysisBase/Convex/ET-Proposition-III-6-1.md",
+  "Challenges/AnalysisBase/Convex/BidualProblem.lean",
+  "Challenges/AnalysisBase/Convex/BidualProblem.json",
+  "delegated/ET-BIDUAL-CONTRACT/REPORT.md",
+]

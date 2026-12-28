@@ -1,0 +1,18 @@
+# A minimal package outside the Lean4MFG repository that requires the release by Git.
+# Built locally on 15 December 2026 with a path requirement (docs/release/CLEAN_BUILD.md).
+#
+# Fill in at tag time: replace <REPO-URL> by the public Git URL of Lean4MFG, and make `rev`
+# the release tag (it is "v0.1" here as a placeholder). The `lean-toolchain` beside this file
+# must stay identical to Lean4MFG's own at that tag. Mathlib and TauCeti come in through
+# Lean4MFG's pins, so they are not required here.
+name = "downstream_example"
+version = "0.1.0"
+defaultTargets = ["DownstreamExample"]
+
+[[require]]
+name = "Lean4MFG"
+git = "<REPO-URL>"
+rev = "v0.1"
+
+[[lean_lib]]
+name = "DownstreamExample"

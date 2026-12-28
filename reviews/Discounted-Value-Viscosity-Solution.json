@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "73f327bf0619755b01686b96efbb5ff7dcab09bd7de32e042e4ad200584dac87",
+    "comparison": "reviews/Discounted-Value-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "a4f6a7d248888bacdd2b4470f147fa5b4c4b0843cebf4cf0efbf466591490e5a",
+    "reviewed_commit": "522c01579ee2a18f0ae9e2e5bddb3a8e139dab3e",
+    "date": "2026-12-10T16:22:32+00:00"
+  }
+]

@@ -1,0 +1,10 @@
+id = "BV-BOX-COMPACTNESS-CONTRACT"
+assigned_to = "codex"
+tasks = ["BV-BOX-COMPACTNESS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/BoundedVariation/BV-Box-Compactness.md",
+  "vault/AnalysisBase/BoundedVariation/BV-Local-Compactness.md",
+  "Challenges/AnalysisBase/BoundedVariation/BoxCompactness.lean",
+  "Challenges/AnalysisBase/BoundedVariation/BoxCompactness.json",
+  "delegated/BV-BOX-COMPACTNESS-CONTRACT/REPORT.md",
+]

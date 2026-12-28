@@ -1,0 +1,90 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b5fca413bbb840f6475a2cfd157afa543c02a859f22880e8eca4122c02eb7aab",
+    "comparison": "reviews/Interval-Sobolev-Space.comparison.md",
+    "comparison_sha256": "ef98527b9ba05283b1b58b62a8ef126493c06b466b3f3c96addd2e5376319e6b",
+    "reviewed_commit": "420fbdbffb0f1eba95cd68368a060fc153a25508",
+    "date": "2026-11-28T19:17:02+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "33ec430913e89675356a6c99f4de7f6631071dfda7886389198c920ca3c5ff5d",
+    "comparison": "reviews/Interval-Sobolev-Space.comparison.md",
+    "comparison_sha256": "cc7bcc87cbe0c59331e478cbbc578f26f7085891c4e81bebee2c24c0f780b2af",
+    "reviewed_commit": "64108a316d259faf0465d590470504110377e991",
+    "date": "2026-12-03T03:39:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a1d27c1fdedeb41a9bffa2c0e8c81c84985633d03720dfb8091d30eda401810a",
+    "comparison": "reviews/Interval-Sobolev-Space.comparison.md",
+    "comparison_sha256": "0610bc19f8961bb73c4ce6f78cb785a9166864d2ff6acfe1ab05aa725f224340",
+    "reviewed_commit": "f229504905f09c486553f9e47ffae8bd9b8d8511",
+    "date": "2026-12-03T09:54:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a1d27c1fdedeb41a9bffa2c0e8c81c84985633d03720dfb8091d30eda401810a",
+    "comparison": "reviews/Interval-Sobolev-Space.comparison.md",
+    "comparison_sha256": "8f6344e073f7f25bee3e07e85b90397730e275077b37adf0968ea1d413c52626",
+    "reviewed_commit": "42c320824a2a2fbf3293f724dbe01f8bef91fdfd",
+    "date": "2026-12-03T16:42:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a1d27c1fdedeb41a9bffa2c0e8c81c84985633d03720dfb8091d30eda401810a",
+    "comparison": "reviews/Interval-Sobolev-Space.claude.comparison.md",
+    "comparison_sha256": "6c2dce656b89f28a10c772ba00ca366c8574dda75b1fd1214692da3aa3e30215",
+    "reviewed_commit": "72f60638bc4cd43571a70ff2eb0211fb3a7887d8",
+    "date": "2026-12-03T16:45:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-sonnet",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9e96d0aed6d1ff97ee4720fbf440085605c601365d8b901c4c067766fc14ef5e",
+    "comparison": "reviews/Interval-Sobolev-Space.claude.comparison.md",
+    "comparison_sha256": "a84e536177314ccf75760a276cc1b598ead612f5f9ab5c84de624dc491a13213",
+    "reviewed_commit": "3ee9b79c96c501c57020d35ea89c5ff0f30e875a",
+    "date": "2026-12-05T11:55:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9e96d0aed6d1ff97ee4720fbf440085605c601365d8b901c4c067766fc14ef5e",
+    "comparison": "reviews/Interval-Sobolev-Space.codex.comparison.md",
+    "comparison_sha256": "04dd544fadc4ee39ebfa4b05f00834f433f8bc42430f85212211df74298fb078",
+    "reviewed_commit": "be1497d9db414bb32333b031d36c788413d39099",
+    "date": "2026-12-05T12:56:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9e96d0aed6d1ff97ee4720fbf440085605c601365d8b901c4c067766fc14ef5e",
+    "comparison": "reviews/Interval-Sobolev-Space.claude.comparison.md",
+    "comparison_sha256": "f90890de8b6d75322c010ff5f83880b915a0b58972cc144958013534a72a69a4",
+    "reviewed_commit": "21e4264ac55504379dd5cf1fd9f5a688d58acc53",
+    "date": "2026-12-07T10:35:22+00:00"
+  }
+]

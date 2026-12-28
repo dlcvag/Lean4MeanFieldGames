@@ -1,0 +1,9 @@
+id = "TRAN-CAUCHY-VALUE-VISCOSITY"
+assigned_to = "antigravity"
+priority = 101
+tasks = ["TRAN-CAUCHY-VALUE-VISCOSITY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/CauchyValueViscosity.lean",
+  "docs/proposals/TRAN-CAUCHY-VALUE-VISCOSITY.md",
+  "delegated/TRAN-CAUCHY-VALUE-VISCOSITY/REPORT.md"
+]

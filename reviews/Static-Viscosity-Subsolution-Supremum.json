@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "78d33f12f730ab3108550a57359d9c784e54be6f029c33075b7c26665419f79f",
+    "comparison": "reviews/Static-Viscosity-Subsolution-Supremum.comparison.md",
+    "comparison_sha256": "b4e3cb9b38b4c58dba159fadbe863e197680d1f418338e84ce78d04622bd1d2e",
+    "reviewed_commit": "ae3d822b20ca5efc4a21f8c6d5138c619c8175e6",
+    "date": "2026-12-01T00:49:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "78d33f12f730ab3108550a57359d9c784e54be6f029c33075b7c26665419f79f",
+    "comparison": "reviews/Static-Viscosity-Subsolution-Supremum.codex.comparison.md",
+    "comparison_sha256": "9ae32b88551c9934a6650a616eacbdace02dd57c311bf90be02829ed0746385a",
+    "reviewed_commit": "a12c95d4f446e79c0f9935a9427c7e26b4b2c53a",
+    "date": "2026-12-04T13:18:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "aac80d3c67a2ce12dda4950a032dee916ec16715e79115995f0b25edc95979d0",
+    "comparison": "reviews/Static-Viscosity-Subsolution-Supremum.comparison.md",
+    "comparison_sha256": "8ef06ee0cba779a5653317b113d354f9cedaf4a5c1bf13805a8a5ec3f36617aa",
+    "reviewed_commit": "5a537040971bdae937b8f84dbd9fe1fe83f1c277",
+    "date": "2026-12-07T11:37:48+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "aac80d3c67a2ce12dda4950a032dee916ec16715e79115995f0b25edc95979d0",
+    "comparison": "reviews/Static-Viscosity-Subsolution-Supremum.codex.comparison.md",
+    "comparison_sha256": "3c35bb61c62653e524c153433ff8e06c3fa0195e244f8dde51894210db73d90d",
+    "reviewed_commit": "1c60346971ef830086f8269cc8f37e8820001266",
+    "date": "2026-12-07T11:40:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6e4b6397d6465f82073cc188230617b24ea0700c8f31c78685ca59fac2183920",
+    "comparison": "reviews/Static-Viscosity-Subsolution-Supremum.comparison.md",
+    "comparison_sha256": "9cb8e13a7ad17759a34513e152215601621e7d625b5d079b5429e58836837a2a",
+    "reviewed_commit": "d4caa33e47411d90d4b2bdb746ba753d244d959d",
+    "date": "2026-12-09T23:40:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6e4b6397d6465f82073cc188230617b24ea0700c8f31c78685ca59fac2183920",
+    "comparison": "reviews/Static-Viscosity-Subsolution-Supremum.codex.comparison.md",
+    "comparison_sha256": "64e56b316e87463da1b98ab8c2381fdb0c410e1084f31975d7e5231c8982fab8",
+    "reviewed_commit": "0042e5ed325e73f2c420a150fabb6765c29fac73",
+    "date": "2026-12-09T23:45:31+00:00"
+  }
+]

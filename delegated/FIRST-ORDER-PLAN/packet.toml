@@ -1,0 +1,7 @@
+id = "FIRST-ORDER-PLAN"
+assigned_to = "antigravity"
+tasks = ["FIRST-ORDER-PLAN"]
+allowed_paths = [
+  "docs/FIRST_ORDER_MFG_PLAN.md",
+  "delegated/FIRST-ORDER-PLAN/REPORT.md",
+]

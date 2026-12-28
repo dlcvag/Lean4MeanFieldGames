@@ -1,0 +1,17 @@
+id = "GPV-BOCHNER-HOPF-COLE-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["GPV-BOCHNER-HOPF-COLE-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/HamiltonJacobi/FDeriv-Norm-Gradient-Squared.md",
+  "vault/PDEBase/HamiltonJacobi/Bochner-Identity-Euclidean.md",
+  "vault/PDEBase/HamiltonJacobi/Bernstein-Identity-Stationary-HJ.md",
+  "vault/PDEBase/HamiltonJacobi/Laplacian-Neg-Log.md",
+  "vault/PDEBase/HamiltonJacobi/Hopf-Cole-Pointwise-Equivalence.md",
+  "vault/PDEBase/HamiltonJacobi/Hopf-Cole-Fokker-Planck-Equivalence.md",
+  "Challenges/PDEBase/HamiltonJacobi/BochnerIdentity.lean",
+  "Challenges/PDEBase/HamiltonJacobi/BochnerIdentity.json",
+  "Challenges/PDEBase/HamiltonJacobi/HopfCole.lean",
+  "Challenges/PDEBase/HamiltonJacobi/HopfCole.json",
+  "delegated/GPV-BOCHNER-HOPF-COLE-CONTRACT/REPORT.md",
+]

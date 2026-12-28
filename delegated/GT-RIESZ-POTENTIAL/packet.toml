@@ -1,0 +1,10 @@
+id = "GT-RIESZ-POTENTIAL"
+assigned_to = "antigravity"
+priority = 78
+tasks = ["GT-RIESZ-POTENTIAL"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/RieszPotentialLp.lean",
+  "lean/AnalysisBase/Sobolev/PotentialRepresentation.lean",
+  "docs/proposals/GT-RIESZ-POTENTIAL.md",
+  "delegated/GT-RIESZ-POTENTIAL/REPORT.md"
+]

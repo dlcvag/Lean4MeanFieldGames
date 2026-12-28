@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoExtensions",
+  "solution_module": "AnalysisBase.Stochastic.ItoExtensions",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.isFilteredPreBrownianReal_coord",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.martingale_coord"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

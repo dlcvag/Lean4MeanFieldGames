@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ViscousAdjointMather",
+  "solution_module": "PDEBase.HamiltonJacobi.ViscousAdjointMather",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isMatherMeasure_of_viscousAdjoint",
+    "PDEBase.HamiltonJacobi.isMatherMeasure_of_backwardAdjoint",
+    "PDEBase.HamiltonJacobi.le_of_integral_le_matherMeasures"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

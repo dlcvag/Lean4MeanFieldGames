@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e6e94b5ac645239375acff08fa742e015026e3155a6c774dd62ecd222832b547",
+    "comparison": "reviews/Stationary-Ergodic-Finite-State-Unique-Distribution-And-Hbar.comparison.md",
+    "comparison_sha256": "7016aa3d7e987fdb35e0a548311d267196145ac2743746746f99ac65a3184752",
+    "reviewed_commit": "6c786bd24ccdc3942483912345deac3a020e8eb9",
+    "date": "2026-11-29T02:31:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e6e94b5ac645239375acff08fa742e015026e3155a6c774dd62ecd222832b547",
+    "comparison": "reviews/Stationary-Ergodic-Finite-State-Unique-Distribution-And-Hbar.codex.comparison.md",
+    "comparison_sha256": "d74677312ad5bed8e875fa473f12cd6edab3555253efc1adf58be22cd8b2c0a7",
+    "reviewed_commit": "1b98b7d586724f6bab4c3eb4d9d32fb3569ddf06",
+    "date": "2026-12-05T10:07:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-d",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e6e94b5ac645239375acff08fa742e015026e3155a6c774dd62ecd222832b547",
+    "comparison": "reviews/Stationary-Ergodic-Finite-State-Unique-Distribution-And-Hbar.claude.comparison.md",
+    "comparison_sha256": "9e8f7467b3b0f639d3caa402909b8d64aef26e9f5bb37e855a7bd51d8a15ee74",
+    "reviewed_commit": "379488666cd56f7e655800eb9b589045bd66f0bb",
+    "date": "2026-12-05T14:20:07+00:00"
+  }
+]

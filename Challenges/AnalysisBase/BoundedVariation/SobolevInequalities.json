@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.SobolevInequalities",
+  "solution_module": "AnalysisBase.BoundedVariation.SobolevInequalities",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.bv_sobolev_inequality",
+    "AnalysisBase.BoundedVariation.bv_poincare_ball",
+    "AnalysisBase.BoundedVariation.bv_poincare_ball_zero_set"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

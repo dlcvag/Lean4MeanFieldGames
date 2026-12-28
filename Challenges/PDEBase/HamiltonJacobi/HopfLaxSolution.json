@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.HopfLaxSolution",
+  "solution_module": "PDEBase.HamiltonJacobi.HopfLaxSolution",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.hopfLax_solves_hamiltonJacobi",
+    "PDEBase.HamiltonJacobi.hopfLax_ae_solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

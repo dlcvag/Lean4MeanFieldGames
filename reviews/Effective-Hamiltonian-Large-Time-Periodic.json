@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "de6135d9f567a5e0ea50cd68454a39a8be1a190098a9dc19cbfebc1ceb2974d8",
+    "comparison": "reviews/Effective-Hamiltonian-Large-Time-Periodic.codex.comparison.md",
+    "comparison_sha256": "912b9fb4fcefeea36cc7b375326d9fd0052eff3b26466de7f4b3b088911a40fa",
+    "reviewed_commit": "5af93c45dd7e34253cffb61aedef70ee5c1984c6",
+    "date": "2026-12-12T03:46:04+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "de6135d9f567a5e0ea50cd68454a39a8be1a190098a9dc19cbfebc1ceb2974d8",
+    "comparison": "reviews/Effective-Hamiltonian-Large-Time-Periodic.antigravity.comparison.md",
+    "comparison_sha256": "417509c62bb7ceca526ca05d379846e7b7e6e356867eea04ef9a5e09c54f4cd4",
+    "reviewed_commit": "eb70a9e88d963fe4660c2a6cc9f9703adc0f3564",
+    "date": "2026-12-12T13:07:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "de6135d9f567a5e0ea50cd68454a39a8be1a190098a9dc19cbfebc1ceb2974d8",
+    "comparison": "reviews/Effective-Hamiltonian-Large-Time-Periodic.antigravity.comparison.md",
+    "comparison_sha256": "953d56280dd5ed5d88b2e367314aa8e0123b116da0c1b33950eaba21d3e7b432",
+    "reviewed_commit": "942c2210df7200a28a8e978c1e77002654713376",
+    "date": "2026-12-13T11:38:39+00:00"
+  }
+]

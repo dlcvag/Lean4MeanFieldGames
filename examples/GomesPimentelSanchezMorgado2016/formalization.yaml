@@ -1,0 +1,47 @@
+# Written by `python3 tools/mfg.py papers --write` from docs/ledger.csv and paper_registry/GomesPimentelSanchezMorgado2016.toml.
+# Don't edit it by hand.
+schema: "lean4mfg-formalization/1"
+paper:
+  slug: "GomesPimentelSanchezMorgado2016"
+  title: "Time-dependent mean-field games in the superquadratic case"
+  citekey: "gomesTimedependentMeanfieldGames2016a"
+  arxiv: "1311.6684"
+  source_file: "literature/papers/GomesPimentelSanchezMorgado2016/super-April2015.tex"
+  source_sha256: "0e38ea1a400aede6b5f95868b1a29fb696491c1d9c001abb29c596dc58b345fa"
+lean:
+  toolchain: "leanprover/lean4:v4.35.0"
+  mathlib: "074063781836922cb02701cd12943c9f51731afa"
+  permitted_axioms: ["propext", "Classical.choice", "Quot.sound"]
+package: "examples/GomesPimentelSanchezMorgado2016"
+challenge_configurations: ["examples/GomesPimentelSanchezMorgado2016/Challenges/Papers/GomesPimentelSanchezMorgado2016/ParameterLemma.json"]
+verify: "python3 tools/mfg.py verify-paper GomesPimentelSanchezMorgado2016"
+results:
+  - note: "GPSM16-Lemma-Parameters"
+    title: "The parameter lemma (Lemma 7.2)"
+    declaration: "SuperquadraticMFGParameters.Theorems.exists_parameters"
+    solution_module: "Papers.GomesPimentelSanchezMorgado2016.ParameterLemma"
+    challenge_module: "Challenges.Papers.GomesPimentelSanchezMorgado2016.ParameterLemma"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["restricted"]
+divergences:
+  - label: "techlemma"
+    note: "GPSM16-Lemma-Parameters"
+    correspondence: "restricted"
+    derivation: "The formal statement adds the hypothesis that alpha is positive, which the paper leaves to its assumption on the coupling and without which the lemma is false. The dimension is real."
+witnesses: []
+witness_modules: []
+definitions:
+  total: 0
+  approved: 0
+findings:
+  - id: "SUPER-DIMENSION"
+    kind: "source-error"
+    status: "open"
+  - id: "SUPER-PRAM1-CITATION"
+    kind: "source-error"
+    status: "open"
+  - id: "SUPER-A7-LOWER-BOUND"
+    kind: "source-error"
+    status: "open"

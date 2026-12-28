@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3b339847b5c93b435cc24427754e452a7dcbf419c162aa1f63e60de461fd2910",
+    "comparison": "reviews/Fredholm-Equal-Nullity.comparison.md",
+    "comparison_sha256": "cb49acb024a16c6f4e884b9ddd9c9d3e0fcb4a629b60c7e36bab80bd23a6a43e",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3b339847b5c93b435cc24427754e452a7dcbf419c162aa1f63e60de461fd2910",
+    "comparison": "reviews/Fredholm-Equal-Nullity.claude.comparison.md",
+    "comparison_sha256": "b7fec4741a8d8794328a89b9c518840ade8c3dc301acbf8369af556cbc3c8e56",
+    "reviewed_commit": "14667366af8e16ffc092b3be5072adf692b4d07c",
+    "date": "2026-11-27T07:24:00+00:00"
+  }
+]

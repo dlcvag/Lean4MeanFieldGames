@@ -1,0 +1,18 @@
+id = "PHO-LOCALLY-UNIFORM-ASCOLI-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["PHO-LOCALLY-UNIFORM-ASCOLI-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Diagonal-Subsequence-Principle.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Ascoli-Subsequence-Compact-Set.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Ascoli-Subsequence-Locally-Compact.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Ascoli-Subsequence-Open-Set.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Uniform-Equicontinuous-On-Iff-Dist.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Ascoli-Subsequence-Uniform-Equicontinuous.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Ascoli-Subsequence-Proper-Ball.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Ascoli-Subsequence-Proper-Normed.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Sublevel-Margin-Lower-Semicontinuous.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/LocallyUniformAscoli.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/LocallyUniformAscoli.json",
+  "delegated/PHO-LOCALLY-UNIFORM-ASCOLI-CONTRACT/REPORT.md",
+]

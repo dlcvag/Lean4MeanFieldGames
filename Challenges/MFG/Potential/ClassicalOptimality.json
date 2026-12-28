@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.MFG.Potential.ClassicalOptimality",
+  "solution_module": "MFG.Potential.ClassicalOptimality",
+  "theorem_names": [
+    "MFG.Potential.cylinder_primal_dual_weak_duality_c1",
+    "MFG.Potential.cylinder_classical_solution_minimizes_primal_and_dual",
+    "MFG.Potential.cylinder_smooth_primal_minimizer_euler_lagrange",
+    "MFG.Potential.torus_stationary_potential_mfg_saddle_point"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,10 @@
+id = "ET-SQRT-ENERGY-DUAL"
+assigned_to = "antigravity"
+priority = 77
+tasks = ["ET-SQRT-ENERGY-DUAL"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/SqrtEnergyConjugate.lean",
+  "lean/AnalysisBase/Convex/SqrtEnergyDifferentiability.lean",
+  "docs/proposals/ET-SQRT-ENERGY-DUAL.md",
+  "delegated/ET-SQRT-ENERGY-DUAL/REPORT.md"
+]

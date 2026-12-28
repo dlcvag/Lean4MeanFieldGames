@@ -1,0 +1,9 @@
+id = "POWER-MAP-MONOTONE"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["POWER-MAP-MONOTONE"]
+allowed_paths = [
+  "lean/AnalysisBase/Monotone/PowerMap.lean",
+  "docs/proposals/POWER-MAP-MONOTONE.md",
+  "delegated/POWER-MAP-MONOTONE/REPORT.md",
+]

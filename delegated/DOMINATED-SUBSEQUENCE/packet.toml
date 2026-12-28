@@ -1,0 +1,4 @@
+id = "DOMINATED-SUBSEQUENCE"
+assigned_to = "codex"
+tasks = ["DOMINATED-SUBSEQUENCE"]
+allowed_paths = ["lean/AnalysisBase/Lp/DominatedSubsequence.lean", "delegated/DOMINATED-SUBSEQUENCE/REPORT.md"]

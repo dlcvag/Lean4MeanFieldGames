@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BoxReflection",
+  "solution_module": "AnalysisBase.Sobolev.BoxReflection",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.box_even_reflection",
+    "AnalysisBase.Sobolev.box_odd_reflection_c1",
+    "AnalysisBase.Sobolev.box_higher_order_reflection_c1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

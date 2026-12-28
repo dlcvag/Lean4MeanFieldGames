@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1aabe27aaefe3edb86ac92e52ad527e619844e00627e95fcc9185c23d758d193",
+    "comparison": "reviews/Hilbert-Schmidt-Kernel-Compact.comparison.md",
+    "comparison_sha256": "6ce4d3f4f23e43a6ca649aa8a063b16f3af17de28e94ed70df5d98b7ce5e1f8c",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1aabe27aaefe3edb86ac92e52ad527e619844e00627e95fcc9185c23d758d193",
+    "comparison": "reviews/Hilbert-Schmidt-Kernel-Compact.claude.comparison.md",
+    "comparison_sha256": "c3ce0dead7b08b6209e2887a2ac1027eb12ce8e26a0547c7b612157946e39e5e",
+    "reviewed_commit": "9ee683ed063457eeccac9db06f79c6b26e8ec462",
+    "date": "2026-11-27T08:16:07+00:00"
+  }
+]

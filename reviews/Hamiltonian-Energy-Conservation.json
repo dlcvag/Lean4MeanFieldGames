@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "02cffcad39b22e9642f5f1f1a6970a6af69931ba0bf91310cd7e184fad81ca30",
+    "comparison": "reviews/Hamiltonian-Energy-Conservation.claude.comparison.md",
+    "comparison_sha256": "e6f48d4807ea0c8e700b9bbed22085a3e38e075d969d779951c59b8541a2a71e",
+    "reviewed_commit": "3197b072771324bf2aadf918158db4709cc20f53",
+    "date": "2026-12-02T16:25:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "02cffcad39b22e9642f5f1f1a6970a6af69931ba0bf91310cd7e184fad81ca30",
+    "comparison": "reviews/Hamiltonian-Energy-Conservation.comparison.md",
+    "comparison_sha256": "6b440e79d2ff44807627341d8f5f300d11efde2e61d56d6b519023798003da75",
+    "reviewed_commit": "c731ea2e0084cb417c6cafbfb56ee55542a09664",
+    "date": "2026-12-02T16:31:48+00:00"
+  }
+]

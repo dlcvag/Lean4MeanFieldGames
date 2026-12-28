@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "18f5519568a6c6ee0e09b724c81b5601dbda11941da49f954695900b3b898547",
+    "comparison": "reviews/Mean-Quadratic-Coupling-Lasry-Lions-Identity.comparison.md",
+    "comparison_sha256": "ba6fd09ec2b059f802a01ef4e2d28f2bba9add2c3012f1f193023300a370c23d",
+    "reviewed_commit": "ca183f58c546c9a952ba25e3f07eed9468d4db6c",
+    "date": "2026-11-28T21:52:22+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "18f5519568a6c6ee0e09b724c81b5601dbda11941da49f954695900b3b898547",
+    "comparison": "reviews/Mean-Quadratic-Coupling-Lasry-Lions-Identity.claude.comparison.md",
+    "comparison_sha256": "56b1114d37c6449d905559024efdd7bed61e37398027f2f550e64ba23fc9c560",
+    "reviewed_commit": "4b325202ef39ba65546377c3280895a8a7217060",
+    "date": "2026-11-29T12:54:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "18f5519568a6c6ee0e09b724c81b5601dbda11941da49f954695900b3b898547",
+    "comparison": "reviews/Mean-Quadratic-Coupling-Lasry-Lions-Identity.claude.comparison.md",
+    "comparison_sha256": "634a2e6823cb6678c0403985892092ff62d5e0e3367c23bec9252033b949f639",
+    "reviewed_commit": "b2b036b94ada67542626e5de1a03f57b9121cebe",
+    "date": "2026-11-30T17:46:24+00:00"
+  }
+]

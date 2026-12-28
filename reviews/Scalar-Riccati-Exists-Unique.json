@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "117366e4e30065de3918bae4cb1a875bcd55751b8f987c597c50ab336f460c17",
+    "comparison": "reviews/Scalar-Riccati-Exists-Unique.antigravity.comparison.md",
+    "comparison_sha256": "b09341d13ef349fd476a533e1c1c27659473d6791ca663c2f02d2c2feded030e",
+    "reviewed_commit": "39520ced63bc7a01713064f57ef6e1972a0235c7",
+    "date": "2026-12-15T17:12:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "117366e4e30065de3918bae4cb1a875bcd55751b8f987c597c50ab336f460c17",
+    "comparison": "reviews/Scalar-Riccati-Exists-Unique.codex.comparison.md",
+    "comparison_sha256": "f5e0c5a745cf5e0aff71ca375b295aa128cbc975f43a514bd7581eff7085f022",
+    "reviewed_commit": "51547c37dc546c23aa2007922cd1af8c81a76669",
+    "date": "2026-12-15T17:19:36+00:00"
+  }
+]

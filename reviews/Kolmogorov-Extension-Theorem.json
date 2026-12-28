@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2880439b4b18af5d3f4526fa30d84d992a973fbaadffd5fbcf88bbaea75a7131",
+    "comparison": "reviews/Kolmogorov-Extension-Theorem.codex.comparison.md",
+    "comparison_sha256": "3cb50f7ae16493385b202aa96ce9fd1e1c335f355e247b377e0926e26127e104",
+    "reviewed_commit": "3537c6af347b93064654ed67396e85e6d71cbda4",
+    "date": "2026-12-19T05:47:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2880439b4b18af5d3f4526fa30d84d992a973fbaadffd5fbcf88bbaea75a7131",
+    "comparison": "reviews/Kolmogorov-Extension-Theorem.antigravity.comparison.md",
+    "comparison_sha256": "5c2b1f255606275e24a877edad6c5c82e638721286f84093c9499fcc241883c5",
+    "reviewed_commit": "a7db878a0d5ed10b69db7d66b0dfe44706ce014b",
+    "date": "2026-12-19T07:26:47+00:00"
+  }
+]

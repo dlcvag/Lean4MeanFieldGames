@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "192b411c852cfdededdf9df38fb0cee8cf92dc5905b5f0ae03b590b5c1254cd5",
+    "comparison": "reviews/Probability-Measures-Compact.comparison.md",
+    "comparison_sha256": "4fd9e49d591660f6ea09ff8ff5cc870bdede5520ff53f515169bb7746b0d401c",
+    "reviewed_commit": "eff04ca26cfdd33b63ea132bb4944c4522c9c1d0",
+    "date": "2026-11-28T12:31:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "192b411c852cfdededdf9df38fb0cee8cf92dc5905b5f0ae03b590b5c1254cd5",
+    "comparison": "reviews/Probability-Measures-Compact.codex.comparison.md",
+    "comparison_sha256": "c3912c5b40d9d04615d57ef6ffd33c9418e1911da20d52a9b5a4cdb91cfc97be",
+    "reviewed_commit": "1b98b7d586724f6bab4c3eb4d9d32fb3569ddf06",
+    "date": "2026-12-05T10:07:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "192b411c852cfdededdf9df38fb0cee8cf92dc5905b5f0ae03b590b5c1254cd5",
+    "comparison": "reviews/Probability-Measures-Compact.claude.comparison.md",
+    "comparison_sha256": "b034f0c2eb74f76b1bc2b720a83bef820c65564800a6d4818b03a9af5489e9e4",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

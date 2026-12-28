@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "441add566f331c8cb8de41afe9aec39ee8f1c4f5b369470b1244df93b15ad5f1",
+    "comparison": "reviews/Kolmogorov-ProbSimplex-Invariance.comparison.md",
+    "comparison_sha256": "283d16702b3d15a1790bd22d2c38cdb6af63f5e275406f9e04db28c44b4fbc55",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "441add566f331c8cb8de41afe9aec39ee8f1c4f5b369470b1244df93b15ad5f1",
+    "comparison": "reviews/Kolmogorov-ProbSimplex-Invariance.codex.comparison.md",
+    "comparison_sha256": "9778cf8dc676e01adb258fe547fc60318db67d95bfdcfeeedbf7bb871db9a1a9",
+    "reviewed_commit": "4db4cafdda7bfafbeaf8d9e9f52ec1acf9635352",
+    "date": "2026-12-05T10:01:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "441add566f331c8cb8de41afe9aec39ee8f1c4f5b369470b1244df93b15ad5f1",
+    "comparison": "reviews/Kolmogorov-ProbSimplex-Invariance.codex.comparison.md",
+    "comparison_sha256": "e8d4e032dcaaecf67fa9596225e948dcb04c97a067e93121ffe4977ae7c7c57d",
+    "reviewed_commit": "35d87d26c9fc700f30cb63b77efca34229ec71a8",
+    "date": "2026-12-05T14:58:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "441add566f331c8cb8de41afe9aec39ee8f1c4f5b369470b1244df93b15ad5f1",
+    "comparison": "reviews/Kolmogorov-ProbSimplex-Invariance.claude.comparison.md",
+    "comparison_sha256": "fbd1fb42b3ef4d1731ed5bbb6bcdc26fbef015ceabfa92db9840032df660a833",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

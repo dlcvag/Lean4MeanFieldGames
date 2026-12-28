@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.EulerLagrangeFlow",
+  "solution_module": "PDEBase.Control.EulerLagrangeFlow",
+  "theorem_names": [
+    "PDEBase.Control.existsUnique_eulerLagrangeCurve",
+    "PDEBase.Control.eulerLagrangeFlow_add",
+    "PDEBase.Control.continuous_eulerLagrangeFlow",
+    "PDEBase.Control.eulerLagrangeFlow_periodic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

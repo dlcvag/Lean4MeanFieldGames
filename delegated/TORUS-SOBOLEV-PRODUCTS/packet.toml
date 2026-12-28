@@ -1,0 +1,9 @@
+id = "TORUS-SOBOLEV-PRODUCTS"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["TORUS-SOBOLEV-PRODUCTS"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusProducts.lean",
+  "docs/proposals/TORUS-SOBOLEV-PRODUCTS.md",
+  "delegated/TORUS-SOBOLEV-PRODUCTS/REPORT.md",
+]

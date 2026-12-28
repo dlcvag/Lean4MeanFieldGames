@@ -1,0 +1,15 @@
+id = "ET-SADDLE-POINTS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-SADDLE-POINTS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Saddle-Point-Set-Eq-Prod.md",
+  "vault/AnalysisBase/Convex/Saddle-Point-Components-Convex.md",
+  "vault/AnalysisBase/Convex/Saddle-Point-First-Unique-Of-Strict-Convex.md",
+  "vault/AnalysisBase/Convex/Saddle-Point-Second-Unique-Of-Strict-Concave.md",
+  "vault/AnalysisBase/Convex/Saddle-Point-Iff-Variational-Inequalities.md",
+  "vault/AnalysisBase/Convex/Saddle-Point-Add-Iff-Mixed-Variational-Inequalities.md",
+  "Challenges/AnalysisBase/Convex/SaddlePoints.lean",
+  "Challenges/AnalysisBase/Convex/SaddlePoints.json",
+  "delegated/ET-SADDLE-POINTS-CONTRACT/REPORT.md",
+]

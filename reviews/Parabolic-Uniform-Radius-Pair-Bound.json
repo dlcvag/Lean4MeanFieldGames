@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a20a29d5238f188ce5b509a40894c31a69586a2d0ced4f6d484bcbbccbba6ae6",
+    "comparison": "reviews/Parabolic-Uniform-Radius-Pair-Bound.codex.comparison.md",
+    "comparison_sha256": "c31bacd723ba4f53015e6aa0f5c160ccdf90200e0ab07479c5a290aeed7741d4",
+    "reviewed_commit": "82891276e93ac12a5397022485acd4394008a3a5",
+    "date": "2026-12-19T01:22:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dfd570470494cc3d59ca7c55f4c809703bd89041c21185554dc2e181c6d0b17b",
+    "comparison": "reviews/Parabolic-Uniform-Radius-Pair-Bound.codex.comparison.md",
+    "comparison_sha256": "00b8c93c8b753921eb8f4a096b7b01226baf68891e55b90782f00175fbcc5b20",
+    "reviewed_commit": "4e7b7052392b3c03f6a449f2fcee77646fe5d6f0",
+    "date": "2026-12-19T05:04:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "dfd570470494cc3d59ca7c55f4c809703bd89041c21185554dc2e181c6d0b17b",
+    "comparison": "reviews/Parabolic-Uniform-Radius-Pair-Bound.antigravity.comparison.md",
+    "comparison_sha256": "d0c327519f52b13add558e6570f5fefa0fe81423a75ef5e5b3c4c34831c250da",
+    "reviewed_commit": "8befcf62de58f952eef1ff09221d426c5eb78181",
+    "date": "2026-12-19T09:52:49+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "72f029f9b8ebecad9b024c461389dd601e16c7e069cedcfb0283d98c61577543",
+    "comparison": "reviews/Parabolic-Mean-Value-Inequality.codex.comparison.md",
+    "comparison_sha256": "147c32ef46eda607ae571a4b3015931e3a9ae15e60691f4b20dcb5d6c5d07982",
+    "reviewed_commit": "82891276e93ac12a5397022485acd4394008a3a5",
+    "date": "2026-12-19T01:22:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "72f029f9b8ebecad9b024c461389dd601e16c7e069cedcfb0283d98c61577543",
+    "comparison": "reviews/Parabolic-Mean-Value-Inequality.antigravity.comparison.md",
+    "comparison_sha256": "89d3e3033c004743d272e60f1605c7191ccef5496d67a1bf522d94727c2f174c",
+    "reviewed_commit": "83bf1e399969b8012fb94f7c8fd0abb93dc12769",
+    "date": "2026-12-19T09:51:25+00:00"
+  }
+]

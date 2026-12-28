@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ad1584c6ac9f0bc466422aea698fa83b5d21acf15d86f7b6f51afe64424a7354",
+    "comparison": "reviews/Scalar-Riccati-Variance-Closed-Form.antigravity.comparison.md",
+    "comparison_sha256": "f6bda78a3b25daef4bcef0d2313b3576f6d9a3ed8a3aad0151b6595ee51a0331",
+    "reviewed_commit": "7e51bd35f3b6f530548cf33384c8a31ac301a56d",
+    "date": "2026-12-15T17:13:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ad1584c6ac9f0bc466422aea698fa83b5d21acf15d86f7b6f51afe64424a7354",
+    "comparison": "reviews/Scalar-Riccati-Variance-Closed-Form.codex.comparison.md",
+    "comparison_sha256": "ca618bb250784fddd534085f233be145cd14136e63a6111fb6ea4b63d70f0c83",
+    "reviewed_commit": "51547c37dc546c23aa2007922cd1af8c81a76669",
+    "date": "2026-12-15T17:19:36+00:00"
+  }
+]

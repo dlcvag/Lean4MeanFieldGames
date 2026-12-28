@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1afc9d4b6b449e61e239284ed86d1565abf6970278f7d261809b69aa404d165f",
+    "comparison": "reviews/FGU-Power-Growth-Assumption.comparison.md",
+    "reviewed_commit": "5ff8a0a3595a3a9796cc15290f20f3ed49a7bf8e",
+    "date": "2026-11-04T03:51:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5f8d4128a1a67f05f069fce040eb4f5858302d013f04fcbe10276a55538765cc",
+    "comparison": "reviews/FGU-Power-Growth-Assumption.comparison.md",
+    "comparison_sha256": "bc3aefe4dfbd2464dda093161e5eabbf8f547c770402286f727e3290d71771fe",
+    "reviewed_commit": "fa8894388a1c8e94aad6791249904322a4a150a7",
+    "date": "2026-11-10T22:16:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "94a9c2cec6e90b31fbdb6b13932c506c21e61d958aa13a34b77860747d6045fa",
+    "comparison": "reviews/FGU-Power-Growth-Assumption.antigravity.comparison.md",
+    "comparison_sha256": "ae991fba9fb93ad2af335516b6d891522aaa727060275a9b74b2ba16d999f47f",
+    "reviewed_commit": "8447cdf698910474865dd5b2859f3b857f7e5824",
+    "date": "2026-11-28T12:08:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "94a9c2cec6e90b31fbdb6b13932c506c21e61d958aa13a34b77860747d6045fa",
+    "comparison": "reviews/FGU-Power-Growth-Assumption.codex.comparison.md",
+    "comparison_sha256": "0f35fa52fb04197d10e34897587d36816406531d095136abfb06fddfe3677404",
+    "reviewed_commit": "87c6dd052a630254591c7a921c14904cc5e58120",
+    "date": "2026-11-28T15:38:44+00:00"
+  }
+]

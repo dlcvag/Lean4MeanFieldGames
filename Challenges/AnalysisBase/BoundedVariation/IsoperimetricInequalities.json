@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.IsoperimetricInequalities",
+  "solution_module": "AnalysisBase.BoundedVariation.IsoperimetricInequalities",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.isoperimetric_inequality",
+    "AnalysisBase.BoundedVariation.relative_isoperimetric_inequality"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

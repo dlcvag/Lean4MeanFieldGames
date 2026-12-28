@@ -1,0 +1,9 @@
+id = "ET-UZAWA"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["ET-UZAWA"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/Uzawa.lean",
+  "docs/proposals/ET-UZAWA.md",
+  "delegated/ET-UZAWA/REPORT.md",
+]

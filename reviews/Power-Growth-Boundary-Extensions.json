@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "61aace652dd8c5eb739952db3e3b5fa50f930005e58ec6d36640418e820eed6f",
+    "comparison": "reviews/Power-Growth-Boundary-Extensions.codex.comparison.md",
+    "comparison_sha256": "f673b6f7a7078697a5c402e92be69513d19b0f36a7f13658115f9112be4067fc",
+    "reviewed_commit": "f230528c030dbf446c9544fc9e2f4bacd8be9c89",
+    "date": "2026-12-13T02:31:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "61aace652dd8c5eb739952db3e3b5fa50f930005e58ec6d36640418e820eed6f",
+    "comparison": "reviews/Power-Growth-Boundary-Extensions.antigravity.comparison.md",
+    "comparison_sha256": "b453766d5d3ca9da37b60e47dd226293f7ab365e59fd2247bd53bd680233ba65",
+    "reviewed_commit": "e797b6e7d92045467922e9bde2802cbd46e1288a",
+    "date": "2026-12-13T02:40:48+00:00"
+  }
+]

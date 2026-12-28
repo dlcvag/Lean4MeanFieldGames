@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.CaratheodoryFunctions",
+  "solution_module": "AnalysisBase.Lp.CaratheodoryFunctions",
+  "theorem_names": [
+    "AnalysisBase.Lp.caratheodory_jointly_measurable",
+    "AnalysisBase.Lp.scorza_dragoni",
+    "AnalysisBase.Lp.caratheodory_infimum_measurable"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

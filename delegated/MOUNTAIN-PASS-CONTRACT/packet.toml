@@ -1,0 +1,14 @@
+id = "MOUNTAIN-PASS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["MOUNTAIN-PASS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FixedPoints/Palais-Smale-Condition.md",
+  "vault/AnalysisBase/FixedPoints/Evans-8-5-Deformation-Theorem.md",
+  "vault/AnalysisBase/FixedPoints/Evans-8-5-Mountain-Pass-Theorem.md",
+  "Challenges/AnalysisBase/FixedPoints/Deformation.lean",
+  "Challenges/AnalysisBase/FixedPoints/Deformation.json",
+  "Challenges/AnalysisBase/FixedPoints/MountainPass.lean",
+  "Challenges/AnalysisBase/FixedPoints/MountainPass.json",
+  "delegated/MOUNTAIN-PASS-CONTRACT/REPORT.md",
+]

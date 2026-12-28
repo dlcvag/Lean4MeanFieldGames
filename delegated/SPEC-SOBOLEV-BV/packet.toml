@@ -1,0 +1,6 @@
+id = "SPEC-SOBOLEV-BV"
+assigned_to = "codex"
+tasks = ["SPEC-SOBOLEV-BV"]
+allowed_paths = [
+  "delegated/SPEC-SOBOLEV-BV/REPORT.md",
+]

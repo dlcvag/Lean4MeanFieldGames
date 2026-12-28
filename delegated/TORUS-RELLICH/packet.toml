@@ -1,0 +1,8 @@
+id = "TORUS-RELLICH"
+assigned_to = "codex"
+tasks = ["TORUS-RELLICH-COMPACTNESS", "TORUS-RELLICH-STRONG-VALUE-WEAK-GRADIENT-SUBSEQUENCE", "TORUS-RELLICH-SUBSEQUENCE", "TORUS-SOBOLEV-STRONG-WEAK-CLOSURE", "TORUS-SOBOLEV-TRANSLATION-ESTIMATE"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusRellich.lean",
+  "docs/proposals/TORUS-RELLICH.md",
+  "delegated/TORUS-RELLICH/REPORT.md",
+]

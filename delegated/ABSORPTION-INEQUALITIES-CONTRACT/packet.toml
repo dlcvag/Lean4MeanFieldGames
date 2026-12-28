@@ -1,0 +1,13 @@
+id = "ABSORPTION-INEQUALITIES-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ABSORPTION-INEQUALITIES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Absorption-Of-Sublinear-Power.md",
+  "vault/AnalysisBase/Lp/Closing-Finite-Sublinear-Powers.md",
+  "vault/AnalysisBase/Lp/Hessian-Bound-Absorption.md",
+  "vault/AnalysisBase/Lp/Gradient-Bound-Absorption.md",
+  "Challenges/AnalysisBase/Lp/Absorption.lean",
+  "Challenges/AnalysisBase/Lp/Absorption.json",
+  "delegated/ABSORPTION-INEQUALITIES-CONTRACT/REPORT.md",
+]

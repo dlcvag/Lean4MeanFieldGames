@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3a8783973bcb64400d49084cf3233e4195764f49ee95cfab84b851176daca52f",
+    "comparison": "reviews/Stationary-Gaussian-Quadratic-MFG-Iff.comparison.md",
+    "comparison_sha256": "f378e4d2231a3981c3610e18c75b71265426b90d7d644f46f520b786cc861060",
+    "reviewed_commit": "6c786bd24ccdc3942483912345deac3a020e8eb9",
+    "date": "2026-11-29T02:31:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3a8783973bcb64400d49084cf3233e4195764f49ee95cfab84b851176daca52f",
+    "comparison": "reviews/Stationary-Gaussian-Quadratic-MFG-Iff.claude.comparison.md",
+    "comparison_sha256": "e223556d588586dfb525b403d1cba3c0ba4e84b7a49599741426831032fbf088",
+    "reviewed_commit": "832ee1890cc637805b021c392efb311d4dc5119e",
+    "date": "2026-11-29T16:17:54+00:00"
+  }
+]

@@ -1,0 +1,10 @@
+id = "PHO-LEWIS-POLYNOMIAL-RIGIDITY"
+assigned_to = "antigravity"
+priority = 165
+tasks = ["PHO-LEWIS-POLYNOMIAL-RIGIDITY"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/PHarmonicPolynomialRigidity.lean",
+  "docs/proposals/PHO-LEWIS-POLYNOMIAL-RIGIDITY.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-LEWIS-POLYNOMIAL-RIGIDITY/REPORT.md"
+]

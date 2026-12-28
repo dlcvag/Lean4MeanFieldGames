@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a666802f46b12325a641befef1968dca0ecdc2976a3821d936eb6d12c5eff716",
+    "comparison": "reviews/Mesh-Translated-Cell-Intersection-Convex-Hull.comparison.md",
+    "comparison_sha256": "1c58a2bbd3d2b43abb94c9a16c26f16e5d1e5e8799125c3ed20ebed74a197edb",
+    "reviewed_commit": "7ab0e910f73b7e114bd474c7b63e18df9a40f037",
+    "date": "2026-11-28T23:16:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a666802f46b12325a641befef1968dca0ecdc2976a3821d936eb6d12c5eff716",
+    "comparison": "reviews/Mesh-Translated-Cell-Intersection-Convex-Hull.claude.comparison.md",
+    "comparison_sha256": "8d063846cad5af11a2bc9bfb268e7def502fb34cbe61d35686753198c53f0362",
+    "reviewed_commit": "6fb12163971dab6964a27f33302857e0352db205",
+    "date": "2026-11-29T14:02:41+00:00"
+  }
+]

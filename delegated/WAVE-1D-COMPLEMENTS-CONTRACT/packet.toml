@@ -1,0 +1,24 @@
+id = "WAVE-1D-COMPLEMENTS-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["WAVE-1D-COMPLEMENTS-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Hyperbolic/Wave-Half-Line-Formula.md",
+  "vault/PDEBase/Hyperbolic/Wave-Half-Line-Integrable.md",
+  "vault/PDEBase/Hyperbolic/Wave-Half-Line-Regularity.md",
+  "vault/PDEBase/Hyperbolic/Wave-Half-Line-Equation.md",
+  "vault/PDEBase/Hyperbolic/Wave-Half-Line-Boundary.md",
+  "vault/PDEBase/Hyperbolic/Wave-Half-Line-Initial-Value.md",
+  "vault/PDEBase/Hyperbolic/Wave-Half-Line-Initial-Velocity.md",
+  "vault/PDEBase/Hyperbolic/Wave-Duhamel-Formula-1D.md",
+  "vault/PDEBase/Hyperbolic/Wave-Duhamel-Integrable-1D.md",
+  "vault/PDEBase/Hyperbolic/Wave-Duhamel-Regularity-1D.md",
+  "vault/PDEBase/Hyperbolic/Wave-Duhamel-Equation-1D.md",
+  "vault/PDEBase/Hyperbolic/Wave-Duhamel-Initial-Value-1D.md",
+  "vault/PDEBase/Hyperbolic/Wave-Duhamel-Initial-Velocity-1D.md",
+  "Challenges/PDEBase/Hyperbolic/WaveHalfLine.lean",
+  "Challenges/PDEBase/Hyperbolic/WaveHalfLine.json",
+  "Challenges/PDEBase/Hyperbolic/WaveDuhamel.lean",
+  "Challenges/PDEBase/Hyperbolic/WaveDuhamel.json",
+  "delegated/WAVE-1D-COMPLEMENTS-CONTRACT/REPORT.md",
+]

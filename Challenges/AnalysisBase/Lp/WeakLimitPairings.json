@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.WeakLimitPairings",
+  "solution_module": "AnalysisBase.Lp.WeakLimitPairings",
+  "theorem_names": [
+    "AnalysisBase.Lp.tendsto_pairing_of_weak",
+    "AnalysisBase.Lp.tendsto_inner_pairing_of_weak",
+    "AnalysisBase.Lp.norm_le_of_integral_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

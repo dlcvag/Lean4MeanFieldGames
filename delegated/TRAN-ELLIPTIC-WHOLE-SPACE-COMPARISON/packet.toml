@@ -1,0 +1,9 @@
+id = "TRAN-ELLIPTIC-WHOLE-SPACE-COMPARISON"
+assigned_to = "claude"
+priority = 141
+tasks = ["TRAN-ELLIPTIC-WHOLE-SPACE-COMPARISON"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/WholeSpaceComparison.lean",
+  "docs/proposals/TRAN-ELLIPTIC-WHOLE-SPACE-COMPARISON.md",
+  "delegated/TRAN-ELLIPTIC-WHOLE-SPACE-COMPARISON/REPORT.md"
+]

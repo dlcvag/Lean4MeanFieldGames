@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "68108659a8cf847d3f18a103db9ae5f62260439db81ab6a00dc7005ca3dd53ec",
+    "comparison": "reviews/Lagrangian-Perturbation-Continuity-Iff-Bounded-Superlevels.comparison.md",
+    "comparison_sha256": "d90dae80c91e763d6e14288140c3cd59f6a7baf50aba93d7b652563cafe43c1e",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "68108659a8cf847d3f18a103db9ae5f62260439db81ab6a00dc7005ca3dd53ec",
+    "comparison": "reviews/Lagrangian-Perturbation-Continuity-Iff-Bounded-Superlevels.comparison.md",
+    "comparison_sha256": "0037b970f27828e030ca5a190c6c4b9446f81db6d558674fd41f9eaf665d0411",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "68108659a8cf847d3f18a103db9ae5f62260439db81ab6a00dc7005ca3dd53ec",
+    "comparison": "reviews/Lagrangian-Perturbation-Continuity-Iff-Bounded-Superlevels.claude.comparison.md",
+    "comparison_sha256": "16b2d2382e8a63bb4a6a77644014826a4b1685bbd3369851f36a0af776e124a3",
+    "reviewed_commit": "3f75979c76d40f627b9783c4b034f8d438ed968e",
+    "date": "2026-12-04T13:11:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "68108659a8cf847d3f18a103db9ae5f62260439db81ab6a00dc7005ca3dd53ec",
+    "comparison": "reviews/Lagrangian-Perturbation-Continuity-Iff-Bounded-Superlevels.claude.comparison.md",
+    "comparison_sha256": "04fd7bfb6ea4ade01250dda64b8d56c6cdbffa73c1dc3fcaa1c936d5007e1b02",
+    "reviewed_commit": "b2cc78e18c2358931eb70121d1a1be134db8f6a4",
+    "date": "2026-12-04T15:59:05+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5a72d24ec24371a55ee8a9d870ddefce267534a3dacc2b2274d1b34cf96e8e0a",
+    "comparison": "reviews/Annihilator-Biorthogonal-Closure.comparison.md",
+    "comparison_sha256": "603194f623e9d1807eba709c63c29d2556eb30c9ea03b821e1ea38c8473d0d96",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5a72d24ec24371a55ee8a9d870ddefce267534a3dacc2b2274d1b34cf96e8e0a",
+    "comparison": "reviews/Annihilator-Biorthogonal-Closure.codex.comparison.md",
+    "comparison_sha256": "135b70f03544f38e6efa5fabb5c57bbf4f7d01e24dec6d3fcbda45d180245803",
+    "reviewed_commit": "356489a4a0d17c833aaf88c8abd02a44e9d1d9d4",
+    "date": "2026-11-22T21:23:21+00:00"
+  }
+]

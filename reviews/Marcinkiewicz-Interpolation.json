@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3f08bbda21f65e75019d32c3451f50cbbb13e750bb50f834bb0ea5ce3c24f0c2",
+    "comparison": "reviews/Marcinkiewicz-Interpolation.comparison.md",
+    "comparison_sha256": "7437fd0d030407d8bf3f7fde3be9d39f41bd531c1f9cd82ee97c44cf009f0a00",
+    "reviewed_commit": "ca183f58c546c9a952ba25e3f07eed9468d4db6c",
+    "date": "2026-11-28T21:52:22+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3f08bbda21f65e75019d32c3451f50cbbb13e750bb50f834bb0ea5ce3c24f0c2",
+    "comparison": "reviews/Marcinkiewicz-Interpolation.comparison.md",
+    "comparison_sha256": "1ffd5b0627f2680a5bee3e26769e4d7df040320bfa149889158138eed38eb209",
+    "reviewed_commit": "73fef51465a78514cbc698b20e2bcfd0537b6fdb",
+    "date": "2026-12-02T05:46:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3f08bbda21f65e75019d32c3451f50cbbb13e750bb50f834bb0ea5ce3c24f0c2",
+    "comparison": "reviews/Marcinkiewicz-Interpolation.codex.comparison.md",
+    "comparison_sha256": "89428dc2284aaaab684faa2239b545b3f0ead7766e948040214ac1a9db5677de",
+    "reviewed_commit": "b38cc4beffd2e7934571bffea1016c53204a2b3e",
+    "date": "2026-12-04T13:40:44+00:00"
+  }
+]

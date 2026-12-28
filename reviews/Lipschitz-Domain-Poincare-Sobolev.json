@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "96d92e7112e6754cb3432c9287b215be50164178706725a6abe786d7e6bea97a",
+    "comparison": "reviews/Lipschitz-Domain-Poincare-Sobolev.comparison.md",
+    "comparison_sha256": "ee8b54d5ca21b02c8f91afde7f3c3c48f71747f24aaf00782042c70784272c3c",
+    "reviewed_commit": "3745e351e57c4f5946b00f9afeef1d24e0db44e0",
+    "date": "2026-11-25T11:19:57+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "96d92e7112e6754cb3432c9287b215be50164178706725a6abe786d7e6bea97a",
+    "comparison": "reviews/Lipschitz-Domain-Poincare-Sobolev.comparison.md",
+    "comparison_sha256": "068c9d768030660ce50793a62ba3caecc0fba42e8b2cfa93e835a138de15694a",
+    "reviewed_commit": "a0a1bf7a9787e2b1ba43bf6d496a4266f9757807",
+    "date": "2026-11-25T18:51:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f48854c3b7df67fec2ee4f3f1b45a93c3323becd6f94f8b172a9fb7fa219e40b",
+    "comparison": "reviews/Lipschitz-Domain-Poincare-Sobolev.comparison.md",
+    "comparison_sha256": "bba4a299f71d6fbabe4f36d2e4295c570dc9ce9ddf94651f78de54a7bed161a8",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:13:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f48854c3b7df67fec2ee4f3f1b45a93c3323becd6f94f8b172a9fb7fa219e40b",
+    "comparison": "reviews/Lipschitz-Domain-Poincare-Sobolev.comparison.md",
+    "comparison_sha256": "bba4a299f71d6fbabe4f36d2e4295c570dc9ce9ddf94651f78de54a7bed161a8",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:24:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "22840bfb1e0604517aeb71523dd402522471fcb3ced55cda5566aad0c9e5b03d",
+    "comparison": "reviews/Lipschitz-Domain-Poincare-Sobolev.antigravity.comparison.md",
+    "comparison_sha256": "36766d0662b244920d957b81b59a71e732102fb9d73b302125be13fe46753cc4",
+    "reviewed_commit": "6da5be8230cbea4a061fd6f99bb95c6da2a9aa69",
+    "date": "2026-12-03T05:04:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "22840bfb1e0604517aeb71523dd402522471fcb3ced55cda5566aad0c9e5b03d",
+    "comparison": "reviews/Lipschitz-Domain-Poincare-Sobolev.comparison.md",
+    "comparison_sha256": "9b7ea32794d7a6cd68db79f833cb380e0b75ebc7c52f7392aa17ff34be76ac2f",
+    "reviewed_commit": "c54a78a8a2ad1719e908b7c20eb42e9f91200227",
+    "date": "2026-12-03T12:19:56+00:00"
+  }
+]

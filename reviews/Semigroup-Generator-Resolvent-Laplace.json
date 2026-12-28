@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "501258d97e09435def0f36cdf04f48b826aff2c82c18d59ac3908e0f1c6d2842",
+    "comparison": "reviews/Semigroup-Generator-Resolvent-Laplace.comparison.md",
+    "comparison_sha256": "685a5bbb837c52ede323bb1dea73039d2931bd9b767e79ea031f871666815071",
+    "reviewed_commit": "9bc1bd7784b73be8905fde2b6d9b78ef9394d12c",
+    "date": "2026-11-29T02:00:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "501258d97e09435def0f36cdf04f48b826aff2c82c18d59ac3908e0f1c6d2842",
+    "comparison": "reviews/Semigroup-Generator-Resolvent-Laplace.claude.comparison.md",
+    "comparison_sha256": "659c6bd77e6805fec95c28d235f5fd85230d7cd99bc0b2ecbb3235469c5eaed9",
+    "reviewed_commit": "f4d25bfcaf70fd140a6a4401d082c7891dafce8b",
+    "date": "2026-11-29T15:07:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-m1m2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "80bed0ce57b0e0af37eb7b95609be3e054060b0c8acc8b91e868ee5dc7c65be7",
+    "comparison": "reviews/Semigroup-Generator-Resolvent-Laplace.claude.comparison.md",
+    "comparison_sha256": "c2a2da9c7008c94e3d3d8f5173eb71ec290e51b8fdfddf9afe43785a0470f90e",
+    "reviewed_commit": "421189f68a13edef7d5fcf21c62e7361130e2a51",
+    "date": "2026-12-05T08:48:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "80bed0ce57b0e0af37eb7b95609be3e054060b0c8acc8b91e868ee5dc7c65be7",
+    "comparison": "reviews/Semigroup-Generator-Resolvent-Laplace.claude.comparison.md",
+    "comparison_sha256": "606bca155b80fc442aea4f0fdbcbd53589d279479a2dd26063c4b1b03138a535",
+    "reviewed_commit": "aa6d565926c21b049ca8e765dea8f4e7fc4c71d0",
+    "date": "2026-12-07T10:36:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "80bed0ce57b0e0af37eb7b95609be3e054060b0c8acc8b91e868ee5dc7c65be7",
+    "comparison": "reviews/Semigroup-Generator-Resolvent-Laplace.codex.comparison.md",
+    "comparison_sha256": "7a6a8a6e70f790d96e30db649baab7e79c81db2ad8caf5e28c756ff9b62b92a5",
+    "reviewed_commit": "840eba2e36236d7f511f2a0224c4a8ca91819ca0",
+    "date": "2026-12-07T12:14:41+00:00"
+  }
+]

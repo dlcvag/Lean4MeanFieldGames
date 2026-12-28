@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2d45a89e824b75df4d1cf726d5ec005e47afaa44ba304674106da8fde4851505",
+    "comparison": "reviews/Lipschitz-Coarea-Slices.codex.comparison.md",
+    "comparison_sha256": "42cfa8a13047bb509af99ea0ef738bef721b46ebbf89afa5f36a44645f5ebec2",
+    "reviewed_commit": "ed3927e81734c5d21820ec5310c64a73e07715ae",
+    "date": "2026-12-17T02:59:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2d45a89e824b75df4d1cf726d5ec005e47afaa44ba304674106da8fde4851505",
+    "comparison": "reviews/Lipschitz-Coarea-Slices.antigravity.comparison.md",
+    "comparison_sha256": "0e4c916ee8486b9d5b04dd1a6cb9fe0aa890823572949efce87a182227da7491",
+    "reviewed_commit": "8b3174441b524d43ab80c883000765af34b13b42",
+    "date": "2026-12-17T03:41:36+00:00"
+  }
+]

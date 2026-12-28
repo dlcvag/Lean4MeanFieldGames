@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Holder",
+  "solution_module": "AnalysisBase.Lp.Holder",
+  "theorem_names": ["AnalysisBase.Lp.eLpNorm_smul_le_mul_eLpNorm_on"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

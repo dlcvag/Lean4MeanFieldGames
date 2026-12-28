@@ -1,0 +1,11 @@
+id = "FA-KREIN-SMULIAN-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-KREIN-SMULIAN-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Weak-Strong-Continuity-Linear.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Banach-Dieudonne-Krein-Smulian.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/KreinSmulian.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/KreinSmulian.json",
+  "delegated/FA-KREIN-SMULIAN-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ee50f9b5770598a0f54e542b64ac641053c48d31042a6f3d91d7bf96745b2c09",
+    "comparison": "reviews/Control-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "cb2d65556edee81e8ef2ea3446aa0e1f845e8547cad7bf3970a1975deeb61fe9",
+    "reviewed_commit": "f6471125cae115158940b3cff2b3da7c2370dd9a",
+    "date": "2026-12-10T16:22:12+00:00"
+  }
+]

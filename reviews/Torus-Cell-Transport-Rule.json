@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e00aa8f98356a1c4a437174fbc460db7a37bd8d2b2f509ead8dbcce92410f2e3",
+    "comparison": "reviews/Torus-Cell-Transport-Rule.codex.comparison.md",
+    "comparison_sha256": "9034402b48a47ade251325d6c3ebd770870e352f333b70423dd4d32d1a628ab8",
+    "reviewed_commit": "6c9c9ab9247b9de6dcac6c861046c0eef707fe47",
+    "date": "2026-12-17T08:13:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e00aa8f98356a1c4a437174fbc460db7a37bd8d2b2f509ead8dbcce92410f2e3",
+    "comparison": "reviews/Torus-Cell-Transport-Rule.antigravity.comparison.md",
+    "comparison_sha256": "a244186c14338e975887bbcdfb59eaefccb88bb1a75381435e32068d3dfcdf76",
+    "reviewed_commit": "d76f0ffc0682e2f7c8d787c76969a90d6d38729f",
+    "date": "2026-12-17T14:20:32+00:00"
+  }
+]

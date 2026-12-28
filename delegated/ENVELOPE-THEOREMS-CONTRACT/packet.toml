@@ -1,0 +1,17 @@
+id = "ENVELOPE-THEOREMS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ENVELOPE-THEOREMS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Envelope-Touching-Lemma.md",
+  "vault/AnalysisBase/Convex/Danskin-Unique-Maximizer.md",
+  "vault/AnalysisBase/Convex/Danskin-Supremum-Derivative.md",
+  "vault/AnalysisBase/Convex/Parametric-Legendre-Function.md",
+  "vault/AnalysisBase/Convex/Legendre-Tangent-Inequality.md",
+  "vault/AnalysisBase/Convex/Legendre-Optimal-Feedback.md",
+  "vault/AnalysisBase/Convex/Legendre-Gradient-In-Position.md",
+  "vault/AnalysisBase/Convex/Power-Minus-Linear-Maximum.md",
+  "Challenges/AnalysisBase/Convex/EnvelopeTheorems.lean",
+  "Challenges/AnalysisBase/Convex/EnvelopeTheorems.json",
+  "delegated/ENVELOPE-THEOREMS-CONTRACT/REPORT.md",
+]

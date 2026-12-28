@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1f01bd916cb51ca48c125b9746acf5e492e09385ded9fb3ee77b6d08977ec07a",
+    "comparison": "reviews/Cylinder-Sobolev-Test-Density.comparison.md",
+    "comparison_sha256": "c88c0f34a2d52df48acc4722c5e7b49ff18ea588a8ec4a9f62154e7fee321b42",
+    "reviewed_commit": "8089744d661e15294cc9c0385b551c2ac41ffa40",
+    "date": "2026-11-28T04:08:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1f01bd916cb51ca48c125b9746acf5e492e09385ded9fb3ee77b6d08977ec07a",
+    "comparison": "reviews/Cylinder-Sobolev-Test-Density.claude.comparison.md",
+    "comparison_sha256": "b3abb1f3a0be0642d7d5dcb06dc69541fd4faa4378246764ab308f57feee9499",
+    "reviewed_commit": "5e7f70e0caeee9668e04dbb527e41ed87584642c",
+    "date": "2026-11-28T21:25:57+00:00"
+  }
+]

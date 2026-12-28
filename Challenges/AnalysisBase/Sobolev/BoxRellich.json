@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BoxRellich",
+  "solution_module": "AnalysisBase.Sobolev.BoxRellich",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.box_c1_rellich_totallyBounded",
+    "AnalysisBase.Sobolev.box_c1_rellich_subsequence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

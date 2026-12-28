@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "647b0bdacd2be85ecb33976b3d210583b6deb05894ddf8ffc501b6024a0ab0e9",
+    "comparison": "reviews/Touching-By-C1-Function.comparison.md",
+    "comparison_sha256": "9dce26676cb18076d5516af23cf036f3872ed62e6ea2740f68ff3cd4460aa4cd",
+    "reviewed_commit": "a539bff7fa4680d33967c494bac3177c40325064",
+    "date": "2026-11-28T14:11:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "647b0bdacd2be85ecb33976b3d210583b6deb05894ddf8ffc501b6024a0ab0e9",
+    "comparison": "reviews/Touching-By-C1-Function.claude.comparison.md",
+    "comparison_sha256": "e3918b6c43766a27da9024df9d6b452fd0116e1bf7955a2faa6e8fc776b65a62",
+    "reviewed_commit": "9a42d07d4438c43927e4dee071c98c6a10bef42f",
+    "date": "2026-11-28T20:24:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "647b0bdacd2be85ecb33976b3d210583b6deb05894ddf8ffc501b6024a0ab0e9",
+    "comparison": "reviews/Touching-By-C1-Function.codex.comparison.md",
+    "comparison_sha256": "dda87be7177d6c5dfa6494aca2edbc59587dda5e2448daf036ed96d565dc56a4",
+    "reviewed_commit": "a1ac771d7e8164a46397b554a73e85c64b028188",
+    "date": "2026-12-10T11:16:29+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "849effd791f257ab6c6f1f64540964216f66a49c603bc85870e078ae782be361",
+    "comparison": "reviews/Wiener-Algebra-Derivative-Estimate.codex.comparison.md",
+    "comparison_sha256": "c2dc9427b32ba5d6a5d2e0ed497e2e113a617562b2860a102cc78582fc0e2786",
+    "reviewed_commit": "695a4a05e09718c8bb22b1b677b95ec855ce070d",
+    "date": "2026-12-16T19:54:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "849effd791f257ab6c6f1f64540964216f66a49c603bc85870e078ae782be361",
+    "comparison": "reviews/Wiener-Algebra-Derivative-Estimate.antigravity.comparison.md",
+    "comparison_sha256": "72e05810a41bfc815a3ac9d2c5aa80a6de322ca4026e1a31b7dad0f2ea76ea8a",
+    "reviewed_commit": "a81f6395373a21c765bfa46d98b0768737278c99",
+    "date": "2026-12-17T14:12:33+00:00"
+  }
+]

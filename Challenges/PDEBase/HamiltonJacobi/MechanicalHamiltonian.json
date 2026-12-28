@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.MechanicalHamiltonian",
+  "solution_module": "PDEBase.HamiltonJacobi.MechanicalHamiltonian",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.mechanicalHamiltonian_eq_iSup",
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_mechanical",
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_mechanical_biconjugate",
+    "PDEBase.HamiltonJacobi.powerHamiltonian_convexOn_iff",
+    "PDEBase.HamiltonJacobi.powerHamiltonian_uniform_superlinear",
+    "PDEBase.HamiltonJacobi.powerHamiltonian_tendsto_iInf_div_norm",
+    "PDEBase.HamiltonJacobi.powerHamiltonian_one_coercive",
+    "PDEBase.HamiltonJacobi.powerHamiltonian_one_not_superlinear"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

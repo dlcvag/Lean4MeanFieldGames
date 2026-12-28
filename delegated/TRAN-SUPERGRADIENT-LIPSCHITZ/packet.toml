@@ -1,0 +1,9 @@
+id = "TRAN-SUPERGRADIENT-LIPSCHITZ"
+assigned_to = "antigravity"
+priority = 82
+tasks = ["TRAN-SUPERGRADIENT-LIPSCHITZ"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/SupergradientLipschitz.lean",
+  "docs/proposals/TRAN-SUPERGRADIENT-LIPSCHITZ.md",
+  "delegated/TRAN-SUPERGRADIENT-LIPSCHITZ/REPORT.md"
+]

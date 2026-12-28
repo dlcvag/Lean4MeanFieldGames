@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e24c4f747b6b840785580272183dcb8c44450556d20a0922867798d9edc7727d",
+    "comparison": "reviews/FGU-Strong-Transport-Condition.comparison.md",
+    "reviewed_commit": "ba6aa4a20b0598a9fd1856911449d1fca7a09ece",
+    "date": "2026-11-04T03:51:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "73def371827217af1e764c61f290ba80ff3cce13cce64acc7e031ed4e2d74782",
+    "comparison": "reviews/FGU-Strong-Transport-Condition.comparison.md",
+    "comparison_sha256": "e07634c3f80199fc56cb230f82645a4d86b9ad91ac1cf6d18fd2c968c9c18b3a",
+    "reviewed_commit": "fee6e02eb6f888f5950e29425bba93802c913975",
+    "date": "2026-11-10T22:32:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "da4c3d26cb5a7b4ab39980288d1348d7981b6aa0b54a4d2937089b3f57c5326b",
+    "comparison": "reviews/FGU-Strong-Transport-Condition.antigravity.comparison.md",
+    "comparison_sha256": "504db0d4c533b616acb25c31df68b912c8ae2c2b143ced889f6acdfcaaa55035",
+    "reviewed_commit": "39393284845409a5b6cce494c6c6540fed32d979",
+    "date": "2026-11-28T16:02:35+00:00"
+  }
+]

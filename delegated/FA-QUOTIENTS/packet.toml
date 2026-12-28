@@ -1,0 +1,8 @@
+id = "FA-QUOTIENTS"
+assigned_to = "antigravity"
+tasks = ["FA-QUOTIENTS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/Quotients.lean",
+  "docs/proposals/FA-QUOTIENTS.md",
+  "delegated/FA-QUOTIENTS/REPORT.md",
+]

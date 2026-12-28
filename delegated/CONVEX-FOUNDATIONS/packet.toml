@@ -1,0 +1,4 @@
+id = "CONVEX-FOUNDATIONS"
+assigned_to = "antigravity"
+tasks = ["SUBGRADIENT-EXISTS", "FENCHEL-MOREAU"]
+allowed_paths = ["lean/AnalysisBase/Convex/Duality.lean", "delegated/CONVEX-FOUNDATIONS/REPORT.md"]

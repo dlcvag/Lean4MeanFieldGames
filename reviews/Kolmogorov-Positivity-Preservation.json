@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "15f6ebe99c902db723d2bd02fd0198bb48d71bc1cb55bb46ed87e235bd3230ac",
+    "comparison": "reviews/Kolmogorov-Positivity-Preservation.comparison.md",
+    "comparison_sha256": "196abf7646e44020e6ab2e3bcba79adb7d3a3949d188ec699ae619b427bd1937",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "15f6ebe99c902db723d2bd02fd0198bb48d71bc1cb55bb46ed87e235bd3230ac",
+    "comparison": "reviews/Kolmogorov-Positivity-Preservation.codex.comparison.md",
+    "comparison_sha256": "fb53a710813b582c62a170fae346f2b4243a312ad2a02f6ddc828c3574115b4e",
+    "reviewed_commit": "4db4cafdda7bfafbeaf8d9e9f52ec1acf9635352",
+    "date": "2026-12-05T10:01:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "15f6ebe99c902db723d2bd02fd0198bb48d71bc1cb55bb46ed87e235bd3230ac",
+    "comparison": "reviews/Kolmogorov-Positivity-Preservation.codex.comparison.md",
+    "comparison_sha256": "fdbe6e9c5034f00b01b6be03ec5eb3097e001781592005fa82ec91d640f5a7d9",
+    "reviewed_commit": "35d87d26c9fc700f30cb63b77efca34229ec71a8",
+    "date": "2026-12-05T14:58:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "15f6ebe99c902db723d2bd02fd0198bb48d71bc1cb55bb46ed87e235bd3230ac",
+    "comparison": "reviews/Kolmogorov-Positivity-Preservation.claude.comparison.md",
+    "comparison_sha256": "926f60d851c3ca8e687ade11719986ec1c9ba702c57f49cadaf0baf2de365ad7",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

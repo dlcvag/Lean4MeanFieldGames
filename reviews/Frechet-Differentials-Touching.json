@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0f8bc837538a29768ef0ffe6568ab27ff3a2039d9d1c893eb2eb52de61a6ef64",
+    "comparison": "reviews/Frechet-Differentials-Touching.comparison.md",
+    "comparison_sha256": "9c216776f1440f876f92bd59e513faa7391d000b19b01636cf874be7f2ab2765",
+    "reviewed_commit": "d9d0edffaddd1009e090790b51183ae0c7921166",
+    "date": "2026-11-30T15:10:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0f8bc837538a29768ef0ffe6568ab27ff3a2039d9d1c893eb2eb52de61a6ef64",
+    "comparison": "reviews/Frechet-Differentials-Touching.codex.comparison.md",
+    "comparison_sha256": "727096f7bf7201d3645382d41cb9de3e68ac52b21e1744020fc0dce9026b2db9",
+    "reviewed_commit": "a12c95d4f446e79c0f9935a9427c7e26b4b2c53a",
+    "date": "2026-12-04T13:18:56+00:00"
+  }
+]

@@ -1,0 +1,21 @@
+# Copy to tasks/<ID>.toml. Field meanings are in section 6 of plan.md.
+id = ""
+title = ""
+part = ""                 # AnalysisBase | PDEBase | NumericsBase | MFG | Papers
+chapter = ""              # A folder in book/structure.toml, or a paper slug
+group = ""
+stage = "statement"       # statement | review | proof | done
+status = "open"           # open | claimed | blocked | done | refuted
+review = "agent"          # agent | human
+attempts = 0
+claim_id = ""
+owner_system = ""
+owner_worker = ""
+claimed_at = ""
+note = ""
+challenge = ""
+module = ""
+paper = ""
+depends_on = []
+source = ""
+notes = ""

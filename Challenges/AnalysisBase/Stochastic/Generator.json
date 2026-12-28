@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.Generator",
+  "solution_module": "AnalysisBase.Stochastic.GeneratorExamples",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.HasGeneratorAt.unique",
+    "AnalysisBase.Stochastic.integral_comp_stoppedValue_eq_of_isItoProcessMultidim",
+    "AnalysisBase.Stochastic.hasGeneratorAt_of_isItoDiffusion",
+    "AnalysisBase.Stochastic.isItoDiffusion_add_brownian",
+    "AnalysisBase.Stochastic.hasGeneratorAt_add_brownian",
+    "AnalysisBase.Stochastic.isItoDiffusion_graph_brownian",
+    "AnalysisBase.Stochastic.hasGeneratorAt_graph_brownian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

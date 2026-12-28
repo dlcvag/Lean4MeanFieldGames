@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fe5c14fa0771322e005825dff7df925c3bcfd57483c20d141c0bd99d61a8e3ef",
+    "comparison": "reviews/Ito-Step-Probability-Estimate.codex.comparison.md",
+    "comparison_sha256": "a472dec5f9859596f4814359c60f8588f8b59e82b7d5eade1b816614949c532b",
+    "reviewed_commit": "2fb147c583504eef631e68502d87af5a82f232f0",
+    "date": "2026-12-19T06:21:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fe5c14fa0771322e005825dff7df925c3bcfd57483c20d141c0bd99d61a8e3ef",
+    "comparison": "reviews/Ito-Step-Probability-Estimate.codex.comparison.md",
+    "comparison_sha256": "ed51bcdf4ce7339d2568bd2fe096318cc7e8ea5958598b616d759c3cf582b89e",
+    "reviewed_commit": "f6dd9f117af423d003e58fa34d1ca827b0b7dc91",
+    "date": "2026-12-19T07:23:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fe5c14fa0771322e005825dff7df925c3bcfd57483c20d141c0bd99d61a8e3ef",
+    "comparison": "reviews/Ito-Step-Probability-Estimate.antigravity.comparison.md",
+    "comparison_sha256": "c57d04a2dfa5191384682206b6de2f018553266ace035ae2741e54129be079aa",
+    "reviewed_commit": "23f821e5e732d50333921046c4fcbfc729a09b20",
+    "date": "2026-12-19T08:02:36+00:00"
+  }
+]

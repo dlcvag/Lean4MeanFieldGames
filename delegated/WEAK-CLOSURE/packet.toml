@@ -1,0 +1,4 @@
+id = "WEAK-CLOSURE"
+assigned_to = "codex"
+tasks = ["MAZUR-TAIL", "MAZUR-INITIAL", "CONVEX-WEAK-LSC"]
+allowed_paths = ["lean/AnalysisBase/FunctionalAnalysis/WeakClosure.lean", "delegated/WEAK-CLOSURE/REPORT.md"]

@@ -1,0 +1,39 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "04cea2c193a52459d16f9b3b27cc3d743de518523999f8d2f8824fd62bdc84c4",
+    "comparison": "reviews/BV-Finite-Derivative-Representation.comparison.md",
+    "reviewed_commit": "7f64dac12a99b09c171775e13dc149411441b558",
+    "date": "2026-11-04T17:17:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "169233a1384bfedd49eafc12bd28028b74dcffefa507825698c3f3473552ea0d",
+    "comparison": "reviews/BV-Finite-Derivative-Representation.comparison.md",
+    "reviewed_commit": "1fd75eb111d1de7ab2c37117c191ec38f4fcd2b1",
+    "date": "2026-11-10T10:49:57+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "169233a1384bfedd49eafc12bd28028b74dcffefa507825698c3f3473552ea0d",
+    "date": "2026-11-11T05:48:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "169233a1384bfedd49eafc12bd28028b74dcffefa507825698c3f3473552ea0d",
+    "comparison": "reviews/BV-Finite-Derivative-Representation.claude.comparison.md",
+    "comparison_sha256": "2a6e89560af652000bb97e10e0ee6ae8f7f128224e84bac141f7d4067e6ac5de",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  }
+]

@@ -1,0 +1,9 @@
+id = "TRAN-DISCOUNTED-VALUE"
+assigned_to = "antigravity"
+priority = 98
+tasks = ["TRAN-DISCOUNTED-VALUE"]
+allowed_paths = [
+  "lean/PDEBase/Control/DiscountedValue.lean",
+  "docs/proposals/TRAN-DISCOUNTED-VALUE.md",
+  "delegated/TRAN-DISCOUNTED-VALUE/REPORT.md"
+]

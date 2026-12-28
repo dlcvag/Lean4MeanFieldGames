@@ -1,0 +1,29 @@
+id = "TORUS-FOURIER-HS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["TORUS-FOURIER-HS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Fourier-Weight.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Fourier-Coeff.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Space.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Completeness.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Trig-Poly-Dense.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Inclusion.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Rellich-Compact-Inclusion.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Zero-Equiv-L2.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-One-Equiv-W12.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Cr-Embedding.md",
+  "vault/AnalysisBase/Sobolev/Torus-Hs-Smooth-Representative.md",
+  "vault/PDEBase/Elliptic/Torus-Polyharmonic-Symbol.md",
+  "vault/PDEBase/Elliptic/Torus-Polyharmonic-Op-Equiv.md",
+  "vault/PDEBase/Elliptic/Torus-Polyharmonic-Resolvent-Compact-Hs.md",
+  "vault/PDEBase/Elliptic/Torus-Polyharmonic-Resolvent-Compact-L2.md",
+  "vault/PDEBase/Elliptic/Smooth-Periodic-To-Torus-Hs.md",
+  "Challenges/AnalysisBase/Sobolev/TorusFourierHs.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusFourierHs.json",
+  "Challenges/AnalysisBase/Sobolev/TorusHsEmbedding.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusHsEmbedding.json",
+  "Challenges/PDEBase/Elliptic/TorusPolyharmonicResolvent.lean",
+  "Challenges/PDEBase/Elliptic/TorusPolyharmonicResolvent.json",
+  "delegated/TORUS-FOURIER-HS-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "23b0abd7e4ed2ba76bd27b8a7b9cd042ef072ff93902853364640ef4008411ea",
+    "comparison": "reviews/GR-Theorem-Mainalt-Existence.comparison.md",
+    "comparison_sha256": "1d4ce0bc4e4ce39f9da5534e4250db76b5e9c15675c7e88f34b675c5a3cc728a",
+    "reviewed_commit": "fcae022b32c2ba55afbd75bc706dafaeb1c622b3",
+    "date": "2026-12-01T11:23:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "23b0abd7e4ed2ba76bd27b8a7b9cd042ef072ff93902853364640ef4008411ea",
+    "comparison": "reviews/GR-Theorem-Mainalt-Existence.antigravity.comparison.md",
+    "comparison_sha256": "2bf61805b3655945730d772c2daa3abeefa5c730287d2c1df41c67200a4a4aff",
+    "reviewed_commit": "8b617ecaa04a1d2887e47fb9a7574aeaa6e3d01d",
+    "date": "2026-12-02T06:04:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "23b0abd7e4ed2ba76bd27b8a7b9cd042ef072ff93902853364640ef4008411ea",
+    "comparison": "reviews/GR-Theorem-Mainalt-Existence.antigravity.comparison.md",
+    "comparison_sha256": "f5743f80bb1c88124806da01e32764f3e20c06586b0127ac5de1ce8ee1a440ba",
+    "reviewed_commit": "166eaaa45ce4a160a1d9ebb4e0090cf53147074c",
+    "date": "2026-12-02T15:03:11+00:00"
+  }
+]

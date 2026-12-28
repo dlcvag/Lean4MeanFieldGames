@@ -1,0 +1,9 @@
+id = "ET-PROJECTED-GRADIENT"
+assigned_to = "antigravity"
+priority = 72
+tasks = ["ET-PROJECTED-GRADIENT"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/ProjectedGradient.lean",
+  "docs/proposals/ET-PROJECTED-GRADIENT.md",
+  "delegated/ET-PROJECTED-GRADIENT/REPORT.md"
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5421b2b75b9aa278d3496c2741b8d72e55188729d708de0db0ec7d61886d9987",
+    "comparison": "reviews/Scalar-Riccati-Integrating-Factor.antigravity.comparison.md",
+    "comparison_sha256": "4b5e79bbd13cf4e750d897ac15cdc6045c12928e4d45e857b307acbd9b9071a1",
+    "reviewed_commit": "e8a86110b0937c25425ec63707593c70e605b176",
+    "date": "2026-12-15T17:13:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5421b2b75b9aa278d3496c2741b8d72e55188729d708de0db0ec7d61886d9987",
+    "comparison": "reviews/Scalar-Riccati-Integrating-Factor.codex.comparison.md",
+    "comparison_sha256": "020fc4157a9b14860952935c4550333110941e81c8f79147b3c7f6133eef58f6",
+    "reviewed_commit": "51547c37dc546c23aa2007922cd1af8c81a76669",
+    "date": "2026-12-15T17:19:36+00:00"
+  }
+]

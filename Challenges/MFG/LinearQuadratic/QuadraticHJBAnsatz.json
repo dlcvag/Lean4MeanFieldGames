@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.MFG.LinearQuadratic.QuadraticHJBAnsatz",
+  "solution_module": "MFG.LinearQuadratic.QuadraticHJBAnsatz",
+  "theorem_names": [
+    "MFG.LinearQuadratic.quadratic_hjb_iff",
+    "MFG.LinearQuadratic.quadratic_value_terminal_iff",
+    "MFG.LinearQuadratic.hamiltonian_completion_of_squares",
+    "MFG.LinearQuadratic.quadratic_strict_convexity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

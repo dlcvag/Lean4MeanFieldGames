@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ce0a6ee8125f913cc7e4018d80165547c99fca7a58be6d35f170cb7ac87e5782",
+    "comparison": "reviews/Borel-Decomposition-Lipschitz-Self-Map.codex.comparison.md",
+    "comparison_sha256": "4db82d3958b0c7a8d4acf6f7532cf905a043399b919027f70d04cac9cfd049b4",
+    "reviewed_commit": "921108a3623d509a1adf8d9db10a9e4b6782d58c",
+    "date": "2026-12-17T03:01:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ce0a6ee8125f913cc7e4018d80165547c99fca7a58be6d35f170cb7ac87e5782",
+    "comparison": "reviews/Borel-Decomposition-Lipschitz-Self-Map.antigravity.comparison.md",
+    "comparison_sha256": "777b0c85cd802f64b846f89a18e2c55d253550dd11fac502306821defc0c6982",
+    "reviewed_commit": "8c5de7fe1f4ce48bec68fd88ee5660959e1653a6",
+    "date": "2026-12-17T03:26:34+00:00"
+  }
+]

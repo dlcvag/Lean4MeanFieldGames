@@ -1,0 +1,11 @@
+id = "CONTROL-EULER-LAGRANGE-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["CONTROL-EULER-LAGRANGE-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Control/Euler-Lagrange-Equations.md",
+  "vault/PDEBase/Control/Hamiltons-ODE.md",
+  "Challenges/PDEBase/Control/EulerLagrange.lean",
+  "Challenges/PDEBase/Control/EulerLagrange.json",
+  "delegated/CONTROL-EULER-LAGRANGE-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-spec",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "af0f450e16d650b70661ea29e91d1d8c13d47aeb0526915b0847135cffb37892",
+    "comparison": "reviews/Torus-Sobolev-Space.comparison.md",
+    "reviewed_commit": "59b41f228f127969acabe7cecd459258a6bbd03e",
+    "date": "2026-11-04T15:45:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "54c0fca3cf328e718ff4834881d373a1934a70b23bce75daf2f329f6a22d37fb",
+    "comparison": "reviews/Torus-Sobolev-Space.comparison.md",
+    "comparison_sha256": "79f371938e3c73ddafa47e815d25e47527728877851b4030e4033fee6d312905",
+    "reviewed_commit": "8fad0cd4d051ac594d80a139f8e53b1cf34b9aea",
+    "date": "2026-11-10T19:54:10+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "54c0fca3cf328e718ff4834881d373a1934a70b23bce75daf2f329f6a22d37fb",
+    "date": "2026-11-19T07:22:25+00:00"
+  }
+]

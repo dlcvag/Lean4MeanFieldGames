@@ -1,0 +1,11 @@
+id = "MONOTONE-BROWDER-MINTY-CONTRACT"
+assigned_to = "codex"
+tasks = ["MONOTONE-BROWDER-MINTY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Monotone/Browder-Minty-Surjective.md",
+  "vault/AnalysisBase/Monotone/Strictly-Monotone-Injective.md",
+  "vault/AnalysisBase/Monotone/Strongly-Monotone-Inverse-Lipschitz.md",
+  "Challenges/AnalysisBase/Monotone/BrowderMinty.lean",
+  "Challenges/AnalysisBase/Monotone/BrowderMinty.json",
+  "delegated/MONOTONE-BROWDER-MINTY-CONTRACT/REPORT.md",
+]

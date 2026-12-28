@@ -1,0 +1,9 @@
+id = "TRAN-ALMOST-PERIODIC"
+assigned_to = "antigravity"
+priority = 85
+tasks = ["TRAN-ALMOST-PERIODIC"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/AlmostPeriodic.lean",
+  "docs/proposals/TRAN-ALMOST-PERIODIC.md",
+  "delegated/TRAN-ALMOST-PERIODIC/REPORT.md"
+]

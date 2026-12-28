@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianFlatParts",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianFlatParts",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.hasFlatPartAtMin_iff_of_isMinOn",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_half_sq_sub_eq_zero_near_zero",
+    "PDEBase.HamiltonJacobi.hasFlatPartAtMin_effectiveHamiltonian_half_sq_sub",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_half_sq_sub_fst",
+    "PDEBase.HamiltonJacobi.not_hasFlatPartAtMin_half_sq_sub_fst",
+    "PDEBase.HamiltonJacobi.not_trap_half_sq_sub_fst"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

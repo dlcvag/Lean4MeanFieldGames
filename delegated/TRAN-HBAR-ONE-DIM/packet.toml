@@ -1,0 +1,9 @@
+id = "TRAN-HBAR-ONE-DIM"
+assigned_to = "claude"
+priority = 151
+tasks = ["TRAN-HBAR-ONE-DIM"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianOneDim.lean",
+  "docs/proposals/TRAN-HBAR-ONE-DIM.md",
+  "delegated/TRAN-HBAR-ONE-DIM/REPORT.md"
+]

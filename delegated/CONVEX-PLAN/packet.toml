@@ -1,0 +1,4 @@
+id = "CONVEX-PLAN"
+assigned_to = "codex"
+tasks = ["CONVEX-PLAN"]
+allowed_paths = ["paper_registry/inventory/ConvexDualityLecture-classified.csv", "docs/CONVEX_DUALITY_PLAN.md", "delegated/CONVEX-PLAN/REPORT.md"]

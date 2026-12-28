@@ -1,0 +1,9 @@
+id = "GT-HARMONIC-CONVERGENCE"
+assigned_to = "antigravity"
+priority = 73
+tasks = ["GT-HARMONIC-CONVERGENCE"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/HarmonicConvergence.lean",
+  "docs/proposals/GT-HARMONIC-CONVERGENCE.md",
+  "delegated/GT-HARMONIC-CONVERGENCE/REPORT.md"
+]

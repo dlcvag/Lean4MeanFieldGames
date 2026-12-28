@@ -1,0 +1,10 @@
+id = "PHO-P-LAPLACE-FLUX"
+assigned_to = "claude"
+priority = 157
+tasks = ["PHO-P-LAPLACE-FLUX"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/PLaplaceFlux.lean",
+  "docs/proposals/PHO-P-LAPLACE-FLUX.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-P-LAPLACE-FLUX/REPORT.md"
+]

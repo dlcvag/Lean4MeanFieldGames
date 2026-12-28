@@ -1,0 +1,90 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "01b91ce683809c93f7272f99feaef41c8e25c5cbb42bab1d4dda9da0ce76e84e",
+    "comparison": "reviews/AG-Sector-Radial-Flow.codex.comparison.md",
+    "comparison_sha256": "e608f34ef5a9970529f6691f9356f39d4bfc005ad8c17145fffbf140f989daaa",
+    "reviewed_commit": "417807524f5615190e7b8c52119d5535adac3ea2",
+    "date": "2026-12-08T12:40:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "01b91ce683809c93f7272f99feaef41c8e25c5cbb42bab1d4dda9da0ce76e84e",
+    "comparison": "reviews/AG-Sector-Radial-Flow.antigravity.comparison.md",
+    "comparison_sha256": "29eaa71beb1cd7a0eed9376c7f63c7fda3c837dcae921f67407163c95167356d",
+    "reviewed_commit": "8278833b5d9cbc9b3ba41be696929c6e024fb23d",
+    "date": "2026-12-08T13:03:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "48d5d4719c0dd07416ef6418f011e683224e6edce0469021cce83c75deb5394d",
+    "comparison": "reviews/AG-Sector-Radial-Flow.antigravity.comparison.md",
+    "comparison_sha256": "0ae57d25a62d9af887e37853f0c1ef3e1bba5d82f1b87105000b3e238ba9e85b",
+    "reviewed_commit": "996c6e9b9ecfa72ecd6f4e565186cc3af940c250",
+    "date": "2026-12-15T10:54:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "48d5d4719c0dd07416ef6418f011e683224e6edce0469021cce83c75deb5394d",
+    "comparison": "reviews/AG-Sector-Radial-Flow.codex.comparison.md",
+    "comparison_sha256": "42bf4b331879e4c6f46401a0ee452e8e76241cc125b6b1109ef792e7a0c7ef64",
+    "reviewed_commit": "b97171409fa8cb555e267b82ac00b6f5c94d3161",
+    "date": "2026-12-15T10:57:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e1265e6400d630ee9c11b2447f98870935cf7d3f559b1ab2936e0ad0422dac25",
+    "comparison": "reviews/AG-Sector-Radial-Flow.antigravity.comparison.md",
+    "comparison_sha256": "c4b8b06b6b3ddeea42ac3f9e53164c6ec4e415371ac5377d1ffabdf6fe90faa4",
+    "reviewed_commit": "6e2d4ec0a42ef35b27347f466e02686026a53418",
+    "date": "2026-12-17T13:01:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e1265e6400d630ee9c11b2447f98870935cf7d3f559b1ab2936e0ad0422dac25",
+    "comparison": "reviews/AG-Sector-Radial-Flow.codex.comparison.md",
+    "comparison_sha256": "bae1c782c77463e4fb80ca7262e37ed61666808f9895ccdcff36587ceaca5d8a",
+    "reviewed_commit": "2fcfebb774365282d2de4c8b9fc8984f5056df33",
+    "date": "2026-12-17T13:01:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "78003a9aeeefa5050594a973562b7beab85de947fde32745bafc2c5103333fdf",
+    "comparison": "reviews/AG-Sector-Radial-Flow.codex.comparison.md",
+    "comparison_sha256": "cc143faf1b1b51c0aca9b27c8163428610c3e197626e631ec96bacac234e466a",
+    "reviewed_commit": "9fbddbbc0ecd255738272446e42e3b8e56dc488b",
+    "date": "2026-12-21T17:43:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "78003a9aeeefa5050594a973562b7beab85de947fde32745bafc2c5103333fdf",
+    "comparison": "reviews/AG-Sector-Radial-Flow.antigravity.comparison.md",
+    "comparison_sha256": "187e354c3896399aa50c936e8b17ec0cc9382adbf15236e383902fc4e9d2a61f",
+    "reviewed_commit": "8d5345d4c37b0d5c2120877d1f27cdd357f8a4ae",
+    "date": "2026-12-21T20:25:08+00:00"
+  }
+]

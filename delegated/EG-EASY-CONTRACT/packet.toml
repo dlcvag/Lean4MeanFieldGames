@@ -1,0 +1,33 @@
+id = "EG-EASY-CONTRACT"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["EG-EASY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Lipschitz-Extension-Into-Euclidean-Space.md",
+  "vault/AnalysisBase/Lp/Jacobian-Adjoint-Injective-Case.md",
+  "vault/AnalysisBase/Lp/Jacobian-Adjoint-Surjective-Case.md",
+  "vault/AnalysisBase/Lp/Lebesgue-Besicovitch-Closed-Balls.md",
+  "vault/AnalysisBase/Lp/Lebesgue-Points-Lp.md",
+  "vault/AnalysisBase/Lp/Hausdorff-Content-Zero.md",
+  "vault/AnalysisBase/Lp/Hausdorff-Measure-Zero-Is-Counting.md",
+  "vault/AnalysisBase/Lp/Hausdorff-Measure-Above-Dimension-Vanishes.md",
+  "vault/AnalysisBase/Lp/Region-Under-Graph-Null-Measurable.md",
+  "vault/AnalysisBase/Lp/Nonnegative-Function-Indicator-Series.md",
+  "vault/AnalysisBase/BoundedVariation/Isoperimetric-Inequality.md",
+  "vault/AnalysisBase/BoundedVariation/Relative-Isoperimetric-Inequality.md",
+  "Challenges/AnalysisBase/Lp/LipschitzExtension.lean",
+  "Challenges/AnalysisBase/Lp/LipschitzExtension.json",
+  "Challenges/AnalysisBase/Lp/JacobianAdjoint.lean",
+  "Challenges/AnalysisBase/Lp/JacobianAdjoint.json",
+  "Challenges/AnalysisBase/Lp/LebesgueBesicovitch.lean",
+  "Challenges/AnalysisBase/Lp/LebesgueBesicovitch.json",
+  "Challenges/AnalysisBase/Lp/HausdorffBasics.lean",
+  "Challenges/AnalysisBase/Lp/HausdorffBasics.json",
+  "Challenges/AnalysisBase/Lp/RegionUnderGraph.lean",
+  "Challenges/AnalysisBase/Lp/RegionUnderGraph.json",
+  "Challenges/AnalysisBase/Lp/DecompositionNonnegative.lean",
+  "Challenges/AnalysisBase/Lp/DecompositionNonnegative.json",
+  "Challenges/AnalysisBase/BoundedVariation/IsoperimetricInequalities.lean",
+  "Challenges/AnalysisBase/BoundedVariation/IsoperimetricInequalities.json",
+  "delegated/EG-EASY-CONTRACT/REPORT.md",
+]

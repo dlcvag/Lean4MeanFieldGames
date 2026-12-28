@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b55993716ce420068c1c96b66ae5e466f079048162adb71db5a68b189eeec706",
+    "comparison": "reviews/Gagliardo-Nirenberg-Sobolev-C1.comparison.md",
+    "comparison_sha256": "b39f2a11b43651a611ed611b52cd9aa99f1fd981c071a717420e7a3888c906a0",
+    "reviewed_commit": "be01264bcb43212340359d6ff07a880a7cb496b4",
+    "date": "2026-11-28T04:26:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b55993716ce420068c1c96b66ae5e466f079048162adb71db5a68b189eeec706",
+    "comparison": "reviews/Gagliardo-Nirenberg-Sobolev-C1.claude.comparison.md",
+    "comparison_sha256": "a5b0ad476effa7e3b83114ddd36b0047d8ff63193afc6955851edbfe305e722c",
+    "reviewed_commit": "b5719dba052adcca5f927e2c90a47343024caeab",
+    "date": "2026-11-28T21:18:47+00:00"
+  }
+]

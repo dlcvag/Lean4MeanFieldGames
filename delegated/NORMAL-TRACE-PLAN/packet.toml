@@ -1,0 +1,7 @@
+id = "NORMAL-TRACE-PLAN"
+assigned_to = "antigravity"
+tasks = ["NORMAL-TRACE-PLAN"]
+allowed_paths = [
+  "docs/NORMAL_TRACE_PLAN.md",
+  "delegated/NORMAL-TRACE-PLAN/REPORT.md",
+]

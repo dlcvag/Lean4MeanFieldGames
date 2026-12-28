@@ -1,0 +1,8 @@
+id = "LIPSCHITZ-WEAK-DERIVATIVES"
+assigned_to = "antigravity"
+tasks = ["LIPSCHITZ-WEAK-DERIVATIVES"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/LipschitzWeak.lean",
+  "docs/proposals/LIPSCHITZ-WEAK-DERIVATIVES.md",
+  "delegated/LIPSCHITZ-WEAK-DERIVATIVES/REPORT.md",
+]

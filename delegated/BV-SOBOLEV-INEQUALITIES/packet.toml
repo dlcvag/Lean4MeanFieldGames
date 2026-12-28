@@ -1,0 +1,8 @@
+id = "BV-SOBOLEV-INEQUALITIES"
+assigned_to = "antigravity"
+tasks = ["BV-SOBOLEV-INEQUALITIES"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/SobolevInequalities.lean",
+  "docs/proposals/BV-SOBOLEV-INEQUALITIES.md",
+  "delegated/BV-SOBOLEV-INEQUALITIES/REPORT.md",
+]

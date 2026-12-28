@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.Sectional",
+  "solution_module": "AnalysisBase.BoundedVariation.Sectional",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.bv_exists_right_continuous_representative",
+    "AnalysisBase.BoundedVariation.bv_rightLim_vectorMeasure",
+    "AnalysisBase.BoundedVariation.bv_vectorMeasure_eq_of_ae_eq",
+    "AnalysisBase.BoundedVariation.spatial_weakDeriv_sections",
+    "AnalysisBase.BoundedVariation.time_density_slicing",
+    "AnalysisBase.BoundedVariation.time_density_variation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

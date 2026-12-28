@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ViscosityUniqueness",
+  "solution_module": "PDEBase.HamiltonJacobi.ViscosityUniqueness",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.viscosity_comparison",
+    "PDEBase.HamiltonJacobi.viscositySolution_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

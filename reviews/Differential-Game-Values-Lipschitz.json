@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fffa0c81927865385aaf65a800cd9c8c7f6512fc24c3678bd578722e4ea336f8",
+    "comparison": "reviews/Differential-Game-Values-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "a1abf66dad0b9df0f6d0818f7b305021daa06f8d62ac7ba6e16827e33c8d1a6b",
+    "reviewed_commit": "9125365ddf1d4615947d8818f86a966099601490",
+    "date": "2026-12-11T04:13:56+00:00"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Optimality",
+  "solution_module": "AnalysisBase.Convex.Optimality",
+  "theorem_names": [
+    "AnalysisBase.Convex.zero_gap_iff_subgradients",
+    "AnalysisBase.Convex.subgradients_certify_optima",
+    "AnalysisBase.Convex.primal_minimizer_has_dual_partner",
+    "AnalysisBase.Convex.optima_satisfy_subgradients_of_strong_duality",
+    "AnalysisBase.Convex.sum_comp_subdifferential"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

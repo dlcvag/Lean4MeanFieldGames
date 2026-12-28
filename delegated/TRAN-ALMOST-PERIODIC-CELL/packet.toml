@@ -1,0 +1,11 @@
+id = "TRAN-ALMOST-PERIODIC-CELL"
+assigned_to = "antigravity"
+priority = 35
+tasks = ["TRAN-ALMOST-PERIODIC-CELL"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/AlmostPeriodicDiscounted.lean",
+  "lean/PDEBase/HamiltonJacobi/AlmostPeriodicCell.lean",
+  "lean/PDEBase/HamiltonJacobi/AlmostPeriodicEffectiveHamiltonian.lean",
+  "docs/proposals/TRAN-ALMOST-PERIODIC-CELL.md",
+  "delegated/TRAN-ALMOST-PERIODIC-CELL/REPORT.md",
+]

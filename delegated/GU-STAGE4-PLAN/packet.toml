@@ -1,0 +1,7 @@
+id = "GU-STAGE4-PLAN"
+assigned_to = "codex"
+tasks = ["GU-STAGE4-PLAN"]
+allowed_paths = [
+  "docs/GU_STAGE4_PLAN.md",
+  "delegated/GU-STAGE4-PLAN/REPORT.md",
+]

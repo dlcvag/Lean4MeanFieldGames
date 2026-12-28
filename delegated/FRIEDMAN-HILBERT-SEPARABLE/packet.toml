@@ -1,0 +1,9 @@
+id = "FRIEDMAN-HILBERT-SEPARABLE"
+assigned_to = "antigravity"
+priority = 67
+tasks = ["FRIEDMAN-HILBERT-SEPARABLE"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/SeparableHilbert.lean",
+  "docs/proposals/FRIEDMAN-HILBERT-SEPARABLE.md",
+  "delegated/FRIEDMAN-HILBERT-SEPARABLE/REPORT.md"
+]

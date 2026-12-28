@@ -1,0 +1,33 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-gamma-power",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e6e145cd61c42dbb4d65a277469591b90e1f090fa78a7654aba1e0e0f239905f",
+    "comparison": "reviews/Inner-Norm-Rpow-Smul-Sub-Nonneg.comparison.md",
+    "reviewed_commit": "3ee58cdb63d80fab83211884d6112ebefd56a84d",
+    "date": "2026-11-04T05:28:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "28528262f7a5c3df5caf20be5ef44a0f472775651078845d4172d7f8983636d6",
+    "comparison": "reviews/Inner-Norm-Rpow-Smul-Sub-Nonneg.comparison.md",
+    "reviewed_commit": "672cd980f69b5bfafefe7c50068348566acb3da6",
+    "date": "2026-11-10T14:31:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "28528262f7a5c3df5caf20be5ef44a0f472775651078845d4172d7f8983636d6",
+    "comparison": "reviews/Inner-Norm-Rpow-Smul-Sub-Nonneg.claude.comparison.md",
+    "comparison_sha256": "2e56e8978bf5483da0e9eb2996feddbfe0c235a9b39a8ae3f6162ba455a764e0",
+    "reviewed_commit": "586e89b00cca6cda997666ad0212104089048cf6",
+    "date": "2026-11-27T08:13:03+00:00"
+  }
+]

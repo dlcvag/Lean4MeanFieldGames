@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.SmoothVariation",
+  "solution_module": "AnalysisBase.BoundedVariation.SmoothVariation",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.smooth_strict_approximation",
+    "AnalysisBase.BoundedVariation.variation_eq_lintegral_fderiv"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,9 @@
+id = "MFG-ENERGY-TIME"
+assigned_to = "antigravity"
+priority = 39
+tasks = ["MFG-ENERGY-TIME"]
+allowed_paths = [
+  "lean/MFG/TimeDependentExistence/FirstOrderEnergy.lean",
+  "docs/proposals/MFG-ENERGY-TIME.md",
+  "delegated/MFG-ENERGY-TIME/REPORT.md"
+]

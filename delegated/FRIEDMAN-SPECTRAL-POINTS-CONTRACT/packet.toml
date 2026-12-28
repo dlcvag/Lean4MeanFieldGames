@@ -1,0 +1,14 @@
+id = "FRIEDMAN-SPECTRAL-POINTS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-SPECTRAL-POINTS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Family-Constant-Resolvent.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Family-Resolvent-Constant.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Family-Spectrum-Characterization.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Family-Eigenspace-Jump-Range.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Family-Eigenvalue-Jump.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SpectralFamilySpectrum.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SpectralFamilySpectrum.json",
+  "delegated/FRIEDMAN-SPECTRAL-POINTS-CONTRACT/REPORT.md",
+]

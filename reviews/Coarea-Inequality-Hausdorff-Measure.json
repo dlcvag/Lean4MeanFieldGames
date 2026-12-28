@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ed63e4cde1d1343f38fa79788df1a88514ad19a753f9eff0295c6a9315706d2d",
+    "comparison": "reviews/Coarea-Inequality-Hausdorff-Measure.codex.comparison.md",
+    "comparison_sha256": "96dd73ac54979e16f5586e225d18646a3940fc07d63d096f893eca0ad1dab4dc",
+    "reviewed_commit": "921108a3623d509a1adf8d9db10a9e4b6782d58c",
+    "date": "2026-12-17T03:01:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ed63e4cde1d1343f38fa79788df1a88514ad19a753f9eff0295c6a9315706d2d",
+    "comparison": "reviews/Coarea-Inequality-Hausdorff-Measure.antigravity.comparison.md",
+    "comparison_sha256": "3d52fb70aaeb361e45cc2397d428c0e18f0346ec29c55146d49f163a8357a576",
+    "reviewed_commit": "94f22d69de3b3084219429ade5d4067f47980d85",
+    "date": "2026-12-17T03:38:19+00:00"
+  }
+]

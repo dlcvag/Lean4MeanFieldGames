@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "de954cae0fc9295c5fabb4a47705c16fb8425e3cf89da06c10e20754e7fe8f97",
+    "comparison": "reviews/GU-Density.comparison.md",
+    "comparison_sha256": "134a51d15f296a6df109b28648b8678472f8ab91acd15929dafea5b4765b83e6",
+    "reviewed_commit": "94222de838a16e984a1cf5d610eb76869f83227f",
+    "date": "2026-11-28T18:07:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "92acda2546c7cd20d92484b03aabf3441313964b1e786549318e4d0dbdeb3020",
+    "comparison": "reviews/GU-Density.comparison.md",
+    "comparison_sha256": "0f6881538bc803de9e0ee2cf561f51de0c17b9d5dcea6cbd3ddadcfc00fc939e",
+    "reviewed_commit": "5407cea1fd9f62f98fe20847f66e3622972199ea",
+    "date": "2026-11-30T04:20:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "92acda2546c7cd20d92484b03aabf3441313964b1e786549318e4d0dbdeb3020",
+    "comparison": "reviews/GU-Density.antigravity.comparison.md",
+    "comparison_sha256": "abd66654c9405ea99126b4ad6083c898cd37e4faeba9b91f744b6e275022239c",
+    "reviewed_commit": "af41f85145866c4aa70d747c41e19ab9112de069",
+    "date": "2026-11-30T04:31:58+00:00"
+  }
+]

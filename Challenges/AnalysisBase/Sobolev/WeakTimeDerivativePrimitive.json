@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.WeakTimeDerivativePrimitive",
+  "solution_module": "AnalysisBase.Sobolev.WeakTimeDerivativePrimitive",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.ae_eq_primitive_of_weak",
+    "AnalysisBase.Sobolev.nonneg_of_ae_nonneg_of_continuousOn"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

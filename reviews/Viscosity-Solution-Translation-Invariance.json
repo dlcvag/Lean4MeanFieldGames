@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a204aaeb4fc04c4707e01546c9e28e3ac2d6f9f1eb6ad8ad58ca7a4fe0838a4d",
+    "comparison": "reviews/Viscosity-Solution-Translation-Invariance.comparison.md",
+    "comparison_sha256": "cb20c7453f7af2af0ce8cfbbe877ce40c7712edb6fea73fbec64512fb641adad",
+    "reviewed_commit": "895b6f3a29f86eb91fb984b641f9ce38b90fe617",
+    "date": "2026-12-01T12:06:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4e2dd0705a2208b00a23232d906a55734cab181c34c3c34be9916e99c72cd01a",
+    "comparison": "reviews/Viscosity-Solution-Translation-Invariance.comparison.md",
+    "comparison_sha256": "2b20dfa8f9269ffba3d2eed2e89825d200557d6c3b25ce859b658a6085ee2326",
+    "reviewed_commit": "38cba07b79f2f42e65f8ed5d9103f8079e7a7224",
+    "date": "2026-12-03T22:31:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4e2dd0705a2208b00a23232d906a55734cab181c34c3c34be9916e99c72cd01a",
+    "comparison": "reviews/Viscosity-Solution-Translation-Invariance.codex.comparison.md",
+    "comparison_sha256": "f79a0c92cc585d62bd7812c65fbb271974993746c8d29af919142c333507f84b",
+    "reviewed_commit": "3ad09e44915bc26af7a4db9077b00d4a925fadf8",
+    "date": "2026-12-03T22:40:29+00:00"
+  }
+]

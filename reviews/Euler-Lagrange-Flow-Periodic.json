@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fc0d2bb96b4aa2998a9c141639fe4c5dfe6bb1e262fbe2c961258363af88c06e",
+    "comparison": "reviews/Euler-Lagrange-Flow-Periodic.codex.comparison.md",
+    "comparison_sha256": "57bef3c6269c465f1713e9406a17f0c4ed3b4c0d8a8b23657ca3587b859e838a",
+    "reviewed_commit": "ab8cb97bb933ae996ee4b6bef52e4f2e0b5e4c56",
+    "date": "2026-12-13T11:23:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fc0d2bb96b4aa2998a9c141639fe4c5dfe6bb1e262fbe2c961258363af88c06e",
+    "comparison": "reviews/Euler-Lagrange-Flow-Periodic.antigravity.comparison.md",
+    "comparison_sha256": "295f53d2a1a85cd66506cdca319eab4ca5fa75f4e2a44e9aaa7d68f8cd38f75d",
+    "reviewed_commit": "1918fe28462822dcc9b3db218c90c89be69499a5",
+    "date": "2026-12-13T17:19:03+00:00"
+  }
+]

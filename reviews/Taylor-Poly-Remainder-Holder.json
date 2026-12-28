@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "27a087d8248543f0ff8239f288fd6c42500b8ea15290df123fda913be3166497",
+    "comparison": "reviews/Taylor-Poly-Remainder-Holder.codex.comparison.md",
+    "comparison_sha256": "78213d7f0f45e9df93103c0df06f2e0276abdbc5ba9fa2f7344d903addfff650",
+    "reviewed_commit": "a51d98c5159f71bfb66ec5dbab46141ed34e7a10",
+    "date": "2026-12-23T05:50:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "27a087d8248543f0ff8239f288fd6c42500b8ea15290df123fda913be3166497",
+    "comparison": "reviews/Taylor-Poly-Remainder-Holder.antigravity.comparison.md",
+    "comparison_sha256": "9d8d43a6d18235182c14dec9e7ffc1191ab6ffd8b851911d2a78b0c25440dc5a",
+    "reviewed_commit": "1c0911f813c0dfd2ecde38504d62a4a28161ba39",
+    "date": "2026-12-27T06:43:29+00:00"
+  }
+]

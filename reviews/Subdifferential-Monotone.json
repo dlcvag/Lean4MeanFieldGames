@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d4f906659e496280f3ee55c6ef4a143190253ac28600d06eb4dcad1f0eb13e5",
+    "comparison": "reviews/Subdifferential-Monotone.comparison.md",
+    "reviewed_commit": "87d6893e1b122c0feb0a4f73236c9f776f4d0f48",
+    "date": "2026-11-03T11:02:40+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "3d4f906659e496280f3ee55c6ef4a143190253ac28600d06eb4dcad1f0eb13e5",
+    "date": "2026-11-03T17:56:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d4f906659e496280f3ee55c6ef4a143190253ac28600d06eb4dcad1f0eb13e5",
+    "comparison": "reviews/Subdifferential-Monotone.comparison.md",
+    "reviewed_commit": "e1b702e2b4460a4acbd05bb90741ab742a5cc022",
+    "date": "2026-11-03T18:07:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "06385661a40a87aa8c154b05ab86254632c8d9fc0bd8d1a555ba526cf77180fb",
+    "comparison": "reviews/Subdifferential-Monotone.comparison.md",
+    "reviewed_commit": "b00a1272e2d034c151f06361f7687b2edc8b861a",
+    "date": "2026-11-10T15:12:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "06385661a40a87aa8c154b05ab86254632c8d9fc0bd8d1a555ba526cf77180fb",
+    "comparison": "reviews/Subdifferential-Monotone.codex.comparison.md",
+    "comparison_sha256": "263b992131986f8188a4e9aed062fc927b0057c1e7931907230f23d6bb5aacb1",
+    "reviewed_commit": "dae77b1e4f04cfb2dd91fc0193e544a9d6edcc13",
+    "date": "2026-11-27T10:24:03+00:00"
+  }
+]

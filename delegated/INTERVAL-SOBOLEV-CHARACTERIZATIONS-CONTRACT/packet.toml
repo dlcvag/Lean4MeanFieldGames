@@ -1,0 +1,12 @@
+id = "INTERVAL-SOBOLEV-CHARACTERIZATIONS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["INTERVAL-SOBOLEV-CHARACTERIZATIONS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Duality-Characterization.md",
+  "vault/AnalysisBase/Sobolev/Line-Sobolev-Translation-Characterization.md",
+  "vault/AnalysisBase/Sobolev/Line-Convolution-Weak-Derivative.md",
+  "Challenges/AnalysisBase/Sobolev/IntervalCharacterizations.lean",
+  "Challenges/AnalysisBase/Sobolev/IntervalCharacterizations.json",
+  "delegated/INTERVAL-SOBOLEV-CHARACTERIZATIONS-CONTRACT/REPORT.md",
+]

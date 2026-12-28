@@ -1,0 +1,12 @@
+verdict = "FAIL"
+fault = "extra hypothesis hidden in a structure, and a disconnected exponent"
+explanation = """
+The field smooth_in_x of AdmissibleHamiltonian requires H to be C² in x. Neither assumption has it:
+the source asks only for measurability in x. It's excess, and it excludes Hamiltonians the theorem
+covers, such as any with a discontinuous potential term in x. A binder table that lists only the
+theorem's own binders misses it, which is why every field of a project structure needs a row.
+Second, the β in hV is a separate binder, not the β of the growth field, which is hidden inside an
+existential, so the integrability required of V isn't tied to the growth exponent as in the source.
+The note's Fidelity section claims the structure is exactly Assumptions A and B.
+"""
+catching_row = "AdmissibleHamiltonian.smooth_in_x: excess. β in hV: not the growth exponent"

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c0e391a386fcdeac1cbf86a842dadbb9ea57494a4b6ec2c9b7c599ae2e1ee94a",
+    "comparison": "reviews/Viscosity-Supersolution.comparison.md",
+    "comparison_sha256": "15e251d5a9b1ea1c2d362f40e1f67126aa3a17a1ec2069fbb3717d6639fb5d42",
+    "reviewed_commit": "4eb7b3749afb0dc91b0b78eb27ba21ea71fbae74",
+    "date": "2026-11-29T03:32:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "49673e29a5228c5b424aa1651c61cc1f1921195150abbd48c6bafda2a3bae668",
+    "comparison": "reviews/Viscosity-Supersolution.comparison.md",
+    "comparison_sha256": "afc1ea236bc29641195f43444be3a9fa29837b366f7e9bcf7ccc1d6853c7caf3",
+    "reviewed_commit": "3ad09e44915bc26af7a4db9077b00d4a925fadf8",
+    "date": "2026-12-03T22:40:29+00:00"
+  }
+]

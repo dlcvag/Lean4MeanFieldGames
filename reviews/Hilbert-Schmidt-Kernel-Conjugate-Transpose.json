@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da1316a02e8474f789c9bb0d5aa08e155b560bf910b88f49d3f0dbbf642c78a2",
+    "comparison": "reviews/Hilbert-Schmidt-Kernel-Conjugate-Transpose.comparison.md",
+    "comparison_sha256": "d1c55dac2d6ad7638dc3f6737e2f587ce2fc0f3f19a25a9693a9362a3f30a551",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "da1316a02e8474f789c9bb0d5aa08e155b560bf910b88f49d3f0dbbf642c78a2",
+    "comparison": "reviews/Hilbert-Schmidt-Kernel-Conjugate-Transpose.antigravity.comparison.md",
+    "comparison_sha256": "377103f89cde28cae5141c7b350efce362ebd72ca6ea242e27fb64c785a6d0bf",
+    "reviewed_commit": "907ea60445f5c5788b3690fc6401975eff30d4e5",
+    "date": "2026-11-28T01:41:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da1316a02e8474f789c9bb0d5aa08e155b560bf910b88f49d3f0dbbf642c78a2",
+    "comparison": "reviews/Hilbert-Schmidt-Kernel-Conjugate-Transpose.comparison.md",
+    "comparison_sha256": "84154c8b9e87cdbbb9818218ecc86a475f668195151eb9be2814634e0d42ce30",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  }
+]

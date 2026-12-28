@@ -1,0 +1,15 @@
+id = "TRAN-RADIAL-WELLS"
+assigned_to = "antigravity"
+priority = 135
+tasks = ["TRAN-RADIAL-WELLS", "TRAN-LEM-4-34", "TRAN-THM-4-35"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianTwoWells.lean",
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianRadialWells.lean",
+  "lean/PDEBase/HamiltonJacobi/RadialWellsBranches.lean",
+  "lean/PDEBase/HamiltonJacobi/RadialWellsReflection.lean",
+  "lean/PDEBase/HamiltonJacobi/RadialWellsQuasiconcave.lean",
+  "lean/PDEBase/HamiltonJacobi/RadialWellsDeformation.lean",
+  "lean/PDEBase/HamiltonJacobi/RadialWellsInduction.lean",
+  "lean/PDEBase/HamiltonJacobi/RadialWellsLargeOscillation.lean",
+  "delegated/TRAN-RADIAL-WELLS/REPORT.md"
+]

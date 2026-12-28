@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5a1afd7c222388e86e54802a8f78f4c2574067b0709650b6dcef559759c28c7b",
+    "comparison": "reviews/Sphere-Measure-Is-Hausdorff-Measure.codex.comparison.md",
+    "comparison_sha256": "4cab17e9096e58f53121fc170540d4d958957a3d20534a66cc82ba5f831be024",
+    "reviewed_commit": "ed3927e81734c5d21820ec5310c64a73e07715ae",
+    "date": "2026-12-17T02:59:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5a1afd7c222388e86e54802a8f78f4c2574067b0709650b6dcef559759c28c7b",
+    "comparison": "reviews/Sphere-Measure-Is-Hausdorff-Measure.codex.comparison.md",
+    "comparison_sha256": "298e5e15d6b256492c38e1c3f675102319c6c6526d955377238691879a92ca30",
+    "reviewed_commit": "5ad1c9afc1504d5b4f75d08929b2a99fe09832dd",
+    "date": "2026-12-17T03:12:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5a1afd7c222388e86e54802a8f78f4c2574067b0709650b6dcef559759c28c7b",
+    "comparison": "reviews/Sphere-Measure-Is-Hausdorff-Measure.antigravity.comparison.md",
+    "comparison_sha256": "b529e202cbd2915fb7832e97c2002cf13db3ced05bbec9b7311e0d7b5fc4df44",
+    "reviewed_commit": "db9ebc9e83c9bfbcd8d3b4860bdaab0a7faff522",
+    "date": "2026-12-17T03:44:29+00:00"
+  }
+]

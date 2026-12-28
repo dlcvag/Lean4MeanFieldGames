@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "533e0712d0a80229678bf0d65cc6d091c542a3a9dbb5b641e886b3846580f6a1",
+    "comparison": "reviews/Interval-C1-Poincare-Top.comparison.md",
+    "comparison_sha256": "4a8faa6892c708e9c73c13e24158bf9673b5bfba30ef35c283a266fe6be0d6bf",
+    "reviewed_commit": "406eb97639bb7924034340dfc84c54d19baf6e97",
+    "date": "2026-11-30T10:05:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "533e0712d0a80229678bf0d65cc6d091c542a3a9dbb5b641e886b3846580f6a1",
+    "comparison": "reviews/Interval-C1-Poincare-Top.codex.comparison.md",
+    "comparison_sha256": "e33c04bef4b3a80ad35f476862838974e840b0933d3dea16a79ac422be6b51af",
+    "reviewed_commit": "226b2641db1d388480c292fa365beb626f8074ca",
+    "date": "2026-12-05T08:26:03+00:00"
+  }
+]

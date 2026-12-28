@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "64e5f4ee22b0a22c9ff07230c9c0b99baf7addcdf94ba2d5ee8568e26b1e61d2",
+    "comparison": "reviews/Integrable-Transverse-Power-Weight.codex.comparison.md",
+    "comparison_sha256": "690b9ff8f4e9da77e063a7f06cabadd5a6e049ded24d78df78a49472b12d4d80",
+    "reviewed_commit": "e0fb544ec749422e3a56563904c88de0ee314dfe",
+    "date": "2026-12-18T23:25:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "64e5f4ee22b0a22c9ff07230c9c0b99baf7addcdf94ba2d5ee8568e26b1e61d2",
+    "comparison": "reviews/Integrable-Transverse-Power-Weight.antigravity.comparison.md",
+    "comparison_sha256": "5174e9678f5b22c1efeeea97f81859cc857efd5c9c5c7a17eebaa3b9e7edf7c7",
+    "reviewed_commit": "908a847dd66b6d0bdcc32652402b58c9b3b0624e",
+    "date": "2026-12-19T09:31:26+00:00"
+  }
+]

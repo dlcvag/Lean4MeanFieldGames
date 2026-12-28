@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b878d6baf93792f9f5eeb1ecc5ca73f020a0b749664fed1ce69e45c2e5a47362",
+    "comparison": "reviews/Periodic-Action-Fixed-Endpoint-Minimizer.codex.comparison.md",
+    "comparison_sha256": "1a88252e8afca3a3af678df1cb9366b029e0d1d65a4b62f8a768262e291a340d",
+    "reviewed_commit": "26bd6c9a7dd6f7d53b2320b6cab6e61c15f5ddf5",
+    "date": "2026-12-11T09:59:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b878d6baf93792f9f5eeb1ecc5ca73f020a0b749664fed1ce69e45c2e5a47362",
+    "comparison": "reviews/Periodic-Action-Fixed-Endpoint-Minimizer.antigravity.comparison.md",
+    "comparison_sha256": "460864028d24da8c1a165db7adc58d6b4985ea89a025459f317ed354987add25",
+    "reviewed_commit": "ac3eb2c25b2387d8ace82f2e93add3d77798acbe",
+    "date": "2026-12-11T13:30:25+00:00"
+  }
+]

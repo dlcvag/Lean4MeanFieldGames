@@ -1,0 +1,8 @@
+id = "CONVEX-MINIMAX"
+assigned_to = "antigravity"
+tasks = ["CONVEX-MINIMAX"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/Minimax.lean",
+  "docs/proposals/CONVEX-MINIMAX.md",
+  "delegated/CONVEX-MINIMAX/REPORT.md",
+]

@@ -1,0 +1,12 @@
+id = "LP-SEQUENCE-SPACES-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-SEQUENCE-SPACES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Linfty-Sequences-Not-Separable.md",
+  "vault/AnalysisBase/Lp/C0-Dual-Is-L1.md",
+  "vault/AnalysisBase/Lp/Endpoint-Sequence-Spaces-Not-Reflexive.md",
+  "Challenges/AnalysisBase/Lp/SequenceSpaces.lean",
+  "Challenges/AnalysisBase/Lp/SequenceSpaces.json",
+  "delegated/LP-SEQUENCE-SPACES-CONTRACT/REPORT.md",
+]

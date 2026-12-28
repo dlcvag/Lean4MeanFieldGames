@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.NormRpowIntegral",
+  "solution_module": "AnalysisBase.Lp.NormRpowIntegral",
+  "theorem_names": [
+    "AnalysisBase.Lp.eLpNorm_real_eq_integral_rpow",
+    "AnalysisBase.Lp.lp_norm_rpow_eq_integral",
+    "AnalysisBase.Lp.memLp_of_norm_rpow_integrable"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

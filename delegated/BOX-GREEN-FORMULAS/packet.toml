@@ -1,0 +1,8 @@
+id = "BOX-GREEN-FORMULAS"
+assigned_to = "antigravity"
+tasks = ["BOX-GREEN-FORMULAS"]
+allowed_paths = [
+  "lean/AnalysisBase/Domains/BoxGreen.lean",
+  "docs/proposals/BOX-GREEN-FORMULAS.md",
+  "delegated/BOX-GREEN-FORMULAS/REPORT.md",
+]

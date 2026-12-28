@@ -1,0 +1,63 @@
+# Written by `python3 tools/mfg.py papers --write` from docs/ledger.csv and paper_registry/GomesPimentelSanchezMorgado2015.toml.
+# Don't edit it by hand.
+schema: "lean4mfg-formalization/1"
+paper:
+  slug: "GomesPimentelSanchezMorgado2015"
+  title: "Time-Dependent Mean-Field Games in the Subquadratic Case"
+  citekey: "gomesTimeDependentMeanFieldGames2015"
+  arxiv: "1310.4766"
+  source_file: "literature/papers/GomesPimentelSanchezMorgado2015/cpde_final.tex"
+  source_sha256: "1d3a05fe183ffbbf91cf6dd1075aeb1a48363e535f016a8296d4944e26ecf8c8"
+lean:
+  toolchain: "leanprover/lean4:v4.35.0"
+  mathlib: "074063781836922cb02701cd12943c9f51731afa"
+  permitted_axioms: ["propext", "Classical.choice", "Quot.sound"]
+package: "examples/GomesPimentelSanchezMorgado2015"
+challenge_configurations: ["examples/GomesPimentelSanchezMorgado2015/Challenges/Papers/GomesPimentelSanchezMorgado2015/ParameterLemma.json"]
+verify: "python3 tools/mfg.py verify-paper GomesPimentelSanchezMorgado2015"
+results:
+  - note: "GPSM15-Lemma-Parameters"
+    title: "The parameter lemma (Lemma 2.1)"
+    declaration: "SubquadraticMFGParameters.Theorems.admissible_of_lt_threshold"
+    solution_module: "Papers.GomesPimentelSanchezMorgado2015.ParameterLemma"
+    challenge_module: "Challenges.Papers.GomesPimentelSanchezMorgado2015.ParameterLemma"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["restricted"]
+  - note: "GPSM15-Remark-Threshold"
+    title: "The threshold exceeds 2/(d-2)"
+    declaration: "SubquadraticMFGParameters.Theorems.two_div_lt_threshold"
+    solution_module: "Papers.GomesPimentelSanchezMorgado2015.ParameterLemma"
+    challenge_module: "Challenges.Papers.GomesPimentelSanchezMorgado2015.ParameterLemma"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["generalized"]
+divergences:
+  - label: "techlemma"
+    note: "GPSM15-Lemma-Parameters"
+    correspondence: "restricted"
+    derivation: "The formal statement covers exponents strictly below the displayed bound, where the paper claims a range reaching strictly above it. It also chooses beta_0 of Section 10 with the other parameters, takes the dimension real, and states the ranges of gamma and alpha that the paper leaves to its assumptions A7 and A4."
+  - label: "lines 527 to 532"
+    note: "GPSM15-Remark-Threshold"
+    correspondence: "generalized"
+    derivation: "The same inequality, for a real dimension greater than 2."
+witnesses: []
+witness_modules: []
+definitions:
+  total: 2
+  approved: 1
+findings:
+  - id: "SUB-A10-COMPUTATION"
+    kind: "source-error"
+    status: "open"
+  - id: "SUB-LRSQC2-CONSTANT"
+    kind: "source-error"
+    status: "open"
+  - id: "SUB-COR2SEC10-EXPONENT"
+    kind: "source-error"
+    status: "open"
+  - id: "SUB-MHOLDER-MORREY"
+    kind: "source-error"
+    status: "open"

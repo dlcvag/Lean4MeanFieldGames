@@ -1,0 +1,5 @@
+id = "CONVEX-FR"
+assigned_to = "antigravity"
+priority = 5
+tasks = ["CONVEX-WEAK-DUALITY", "CONVEX-PERTURBATION-CONJUGATE", "CONVEX-PERTURBATION-PROPER-CONVEX-SUPPORTED", "CONVEX-CONTINUITY-QUALIFICATION-IFF", "CONVEX-FENCHEL-ROCKAFELLAR"]
+allowed_paths = ["lean/AnalysisBase/Convex/FenchelRockafellar.lean", "delegated/CONVEX-FR/REPORT.md"]

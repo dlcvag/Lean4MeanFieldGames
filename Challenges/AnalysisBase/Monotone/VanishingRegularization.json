@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.VanishingRegularization",
+  "solution_module": "AnalysisBase.Monotone.VanishingRegularization",
+  "theorem_names": [
+    "AnalysisBase.Monotone.weak_vi_of_strong_vi",
+    "AnalysisBase.Monotone.IsMonotoneOperator.add_smul",
+    "AnalysisBase.Monotone.weak_vi_of_regularized_weak_vi",
+    "AnalysisBase.Monotone.weak_vi_on_testSet_of_regularized_weak_vi",
+    "AnalysisBase.Monotone.weak_vi_of_regularized_strong_vi",
+    "AnalysisBase.Monotone.exists_weak_vi_of_regularized_strong_vi",
+    "AnalysisBase.Monotone.exists_strong_vi_of_regularized_strong_vi"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

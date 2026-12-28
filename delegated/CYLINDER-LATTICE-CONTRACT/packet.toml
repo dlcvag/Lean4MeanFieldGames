@@ -1,0 +1,13 @@
+id = "CYLINDER-LATTICE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["CYLINDER-LATTICE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Cylinder-Time-Positive-Part.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Space-Positive-Part.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Weak-Derivative-Zero-On-Zero-Set.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Sobolev-Max.md",
+  "Challenges/AnalysisBase/Sobolev/CylinderLattice.lean",
+  "Challenges/AnalysisBase/Sobolev/CylinderLattice.json",
+  "delegated/CYLINDER-LATTICE-CONTRACT/REPORT.md",
+]

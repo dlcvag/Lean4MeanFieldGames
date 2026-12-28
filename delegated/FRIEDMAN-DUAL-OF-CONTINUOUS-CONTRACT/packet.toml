@@ -1,0 +1,13 @@
+id = "FRIEDMAN-DUAL-OF-CONTINUOUS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-DUAL-OF-CONTINUOUS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/BoundedVariation/Riemann-Stieltjes-Integral-Unique.md",
+  "vault/AnalysisBase/BoundedVariation/Dual-Continuous-Icc-Normalized-BV.md",
+  "vault/AnalysisBase/BoundedVariation/Normalized-BV-Induces-Dual-Continuous-Icc.md",
+  "vault/AnalysisBase/BoundedVariation/Dual-Continuous-Icc-Iso-Normalized-BV.md",
+  "Challenges/AnalysisBase/BoundedVariation/DualOfContinuous.lean",
+  "Challenges/AnalysisBase/BoundedVariation/DualOfContinuous.json",
+  "delegated/FRIEDMAN-DUAL-OF-CONTINUOUS-CONTRACT/REPORT.md",
+]

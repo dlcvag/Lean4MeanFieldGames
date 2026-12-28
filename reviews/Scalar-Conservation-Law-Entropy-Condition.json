@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0781870639e6458217181ac51bc4f9b3043ce28d8718e222ea3cf4d8c26b3101",
+    "comparison": "reviews/Scalar-Conservation-Law-Entropy-Condition.comparison.md",
+    "comparison_sha256": "fd15907511ba828e9baf84bcc05950b5b77066084a6798feb56107e48ebb2246",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0781870639e6458217181ac51bc4f9b3043ce28d8718e222ea3cf4d8c26b3101",
+    "comparison": "reviews/Scalar-Conservation-Law-Entropy-Condition.claude.comparison.md",
+    "comparison_sha256": "7bcd7e2b964c6cf85cc73f547ec22d9186108f457832cfc16db90eb2807dd9ba",
+    "reviewed_commit": "4155782ea4e025fdb86de32152d2aec9e3372aac",
+    "date": "2026-11-29T13:42:12+00:00"
+  }
+]

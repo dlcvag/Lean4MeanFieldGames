@@ -1,0 +1,14 @@
+id = "PHO-P-HARMONIC-BASICS"
+assigned_to = "antigravity"
+priority = 158
+tasks = ["PHO-P-HARMONIC-BASICS"]
+writes_interface = true
+writes_interface_reason = "Restates the Mathlib or TauCeti results this task needs in `lean/PDEBase/Interface/PHarmonicSobolev.lean`, so that library statements can use them."
+allowed_paths = [
+  "lean/PDEBase/Elliptic/PHarmonic.lean",
+  "lean/PDEBase/Interface/PHarmonicSobolev.lean",
+  "docs/proposals/PHO-P-HARMONIC-BASICS.md",
+  "bibliography/proposed.bib",
+  "docs/SPEC_CHANGES.md",
+  "delegated/PHO-P-HARMONIC-BASICS/REPORT.md"
+]

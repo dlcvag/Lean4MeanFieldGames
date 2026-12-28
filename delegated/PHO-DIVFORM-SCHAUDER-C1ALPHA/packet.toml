@@ -1,0 +1,14 @@
+id = "PHO-DIVFORM-SCHAUDER-C1ALPHA"
+assigned_to = "antigravity"
+priority = 161
+tasks = ["PHO-DIVFORM-SCHAUDER-C1ALPHA"]
+writes_interface = true
+writes_interface_reason = "Restates the Mathlib or TauCeti results this task needs in `lean/PDEBase/Interface/Schauder.lean`, so that library statements can use them."
+allowed_paths = [
+  "lean/PDEBase/Elliptic/DivergenceSchauder.lean",
+  "lean/PDEBase/Interface/Schauder.lean",
+  "docs/proposals/PHO-DIVFORM-SCHAUDER-C1ALPHA.md",
+  "bibliography/proposed.bib",
+  "docs/SPEC_CHANGES.md",
+  "delegated/PHO-DIVFORM-SCHAUDER-C1ALPHA/REPORT.md"
+]

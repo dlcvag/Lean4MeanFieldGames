@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "46677f6ff796023686525c15dd97540bb5ab1bccc11f93a8c465cad2a1ac1f10",
+    "comparison": "reviews/Strong-VI-Reflexive.comparison.md",
+    "reviewed_commit": "9e3cf6cab566cd28bd4a0f7a662774086666b9b2",
+    "date": "2026-11-02T11:06:55+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "46677f6ff796023686525c15dd97540bb5ab1bccc11f93a8c465cad2a1ac1f10",
+    "date": "2026-11-02T15:48:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1b2e6a9c5978e19a9dc08248dc31ba899b705f8d6e80932046c57694cc9c000e",
+    "comparison": "reviews/Strong-VI-Reflexive.comparison.md",
+    "comparison_sha256": "e6393e49fe410a2804e5db0322047e6e4263a533c25f950e2863eb45bfcf4551",
+    "reviewed_commit": "a6302c41758f0a50298767cd0b80ba04b92beba4",
+    "date": "2026-11-10T19:35:09+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "1b2e6a9c5978e19a9dc08248dc31ba899b705f8d6e80932046c57694cc9c000e",
+    "date": "2026-11-19T18:14:09+00:00"
+  }
+]

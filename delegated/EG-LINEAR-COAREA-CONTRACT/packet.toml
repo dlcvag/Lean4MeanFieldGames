@@ -1,0 +1,14 @@
+id = "EG-LINEAR-COAREA-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["EG-LINEAR-COAREA-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Linear-Coarea-Formula-Euclidean.md",
+  "vault/AnalysisBase/Lp/Linear-Coarea-Slice-Measurable-Euclidean.md",
+  "vault/AnalysisBase/Lp/Linear-Coarea-Slice-Measurable.md",
+  "vault/AnalysisBase/Lp/Linear-Coarea-Formula.md",
+  "vault/AnalysisBase/Lp/Linear-Coarea-Formula-Polar.md",
+  "Challenges/AnalysisBase/Lp/LinearCoarea.lean",
+  "Challenges/AnalysisBase/Lp/LinearCoarea.json",
+  "delegated/EG-LINEAR-COAREA-CONTRACT/REPORT.md",
+]

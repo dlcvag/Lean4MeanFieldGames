@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-vi-dual",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "21f8f39b8b7fc72f76bd0414d8a4e19b430b3503215e5e4b712394542950949f",
+    "comparison": "reviews/Norm-Inner-LpPairing-Le.comparison.md",
+    "reviewed_commit": "39f74f4932b82442b4f837bdb243b65b6c276c5c",
+    "date": "2026-11-04T05:33:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e9b87195bfea3ced67ebf956eb9dcdb4c48538d41de8cc1a3faeb847e9c7521e",
+    "comparison": "reviews/Norm-Inner-LpPairing-Le.comparison.md",
+    "comparison_sha256": "4c9a0fcf048936f536618c9d500b6297d4a4b5c05f929bc9da6e3866aefccb05",
+    "reviewed_commit": "55aab35c2ee75a75bab9edd3ad51a2da627ddf65",
+    "date": "2026-11-10T18:56:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e9b87195bfea3ced67ebf956eb9dcdb4c48538d41de8cc1a3faeb847e9c7521e",
+    "comparison": "reviews/Norm-Inner-LpPairing-Le.claude.comparison.md",
+    "comparison_sha256": "37d049412b40d390c3fcf5d7c6ebb2fb71c848b0e6dea4f41f62a9e3836ea95e",
+    "reviewed_commit": "69b092a8e73410ec7b40fc50ce2e0206d1c3907a",
+    "date": "2026-11-27T07:40:48+00:00"
+  }
+]

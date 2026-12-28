@@ -1,0 +1,678 @@
+{
+ "reviews/BD-Contains-BV.codex.comparison.md": {
+  "original_sha256": "ae199375605efdc6239ecb63b547d23dc9f1699ea771d6986f85715e970ac56a",
+  "published_sha256": "e50a42fab90b69bcd98a873143435624feaf8dd6d56943995ea455f99df8627f"
+ },
+ "reviews/BD-Variation-Bounded-By-Component-Variations.codex.comparison.md": {
+  "original_sha256": "422a6b4e91e23da8422935d03e46b0c5fe7a0a8a9081f2b0d0083b372ed19c7b",
+  "published_sha256": "9a340e4a6b50d9f4c59e6e6a095f2ee0fbb79e2592473dc73472659446b6672c"
+ },
+ "reviews/Boundary-Inequality-Calculus.comparison.md": {
+  "original_sha256": "3b4d1385e7de2ed889baf7ab1e4cc54bcddf62e601f5aab43749f920f3a4f587",
+  "published_sha256": "20dd868e622e92b97632a4246d85722662510926edf1c9fa991f3ec4f7b6cdb8"
+ },
+ "reviews/Boundary-Inequality-Sobolev-Sense.comparison.md": {
+  "original_sha256": "6ac14b5040aaca96b34e8d8a3535d2cfd35d5df00f8c653946f3014754a34abc",
+  "published_sha256": "ec4751f35afabbf2d82178126a578f41b9df4e040e09e67bbeed7374b946e345"
+ },
+ "reviews/Boundary-Trace-Definitions.comparison.md": {
+  "original_sha256": "e74519edf03a5ede84d158d5dc2935400a6c9ee571d24fafe909a25d0a2422b2",
+  "published_sha256": "6d99f1d9b7dc868f5cb8fee3f17f21b1f951c8567f91aa56edb4d0a8f3913bec"
+ },
+ "reviews/Bounded-Deformation.codex.comparison.md": {
+  "original_sha256": "73512bfabd11e1ab7164342b1f1eb686c9be14a7cf4ff312c7fd7a23d976e297",
+  "published_sha256": "5ea15807b1f792d228f8e79ad0b6868ff276758d5d14ff25d2a7a910f8173284"
+ },
+ "reviews/Caratheodory-AE-Sections-Of-Product.comparison.md": {
+  "original_sha256": "3d06bcb89da7212a016de147883fb369db68de9d28433bc2a301193f7bcd5d0d",
+  "published_sha256": "46b922bf140a0eb9ab569f25361f7b715042df61371cb8540f6fce633f0b184e"
+ },
+ "reviews/Caratheodory-Measurable-Version.comparison.md": {
+  "original_sha256": "91dfc616cd7b46c8938dc9c7265b64978dcecc80ba42f5449d955d838f32cc02",
+  "published_sha256": "e4400b5c403326db2ac84f0e4102a37b0a6b9f642d0056f27b756f1102dee112"
+ },
+ "reviews/Cauchy-Existence-Perron-Lipschitz.codex.comparison.md": {
+  "original_sha256": "18eef65939a374134107b016c70acd0c4b6dfa5f50c64b6ce8101efd52368cb7",
+  "published_sha256": "ddc5c287d878f3329a9c256c35bd8a5688dd8eaf54e5e17cfe8da566e3f37257"
+ },
+ "reviews/Cauchy-Existence-Uniqueness-Lipschitz.codex.comparison.md": {
+  "original_sha256": "c0e5a085209f2526e0fa3e34680c6f5a4bc2e8ae7a9b655fd1b7b66cce9bb9e8",
+  "published_sha256": "5c568691b20aadad26d45d7d5f56edc02910e15be1e191be707e7a44844d333e"
+ },
+ "reviews/Cauchy-Lipschitz-Bounded-Data.codex.comparison.md": {
+  "original_sha256": "cfbf16c97e293beff259db7cf049ce0ac148d4aa11c804393a2401edfb15d7b3",
+  "published_sha256": "95492ed2e821dc07e0185d2aebe80a499f3293a329a7c69d6fc15cf8b09e1f87"
+ },
+ "reviews/Cauchy-Lipschitz-Estimates.codex.comparison.md": {
+  "original_sha256": "896858d2e49ce22fb5ba8321d42cc9235fe9c1779156dff14a28807571040994",
+  "published_sha256": "3a08308aaea059c407f29492a4b009fcc4c2905c4c87180f1703f489e77a0aab"
+ },
+ "reviews/Classical-Solution-Is-Viscosity-Solution.comparison.md": {
+  "original_sha256": "2260d46e5a4a3d0be358d5b352c4aedd381a8c78f9203287ceae8244d27317a6",
+  "published_sha256": "8a558d58d59d128dbe27f7aa568efa8565591fc469c6d55fbd985084be43a6fb"
+ },
+ "reviews/Conjugate-Indicator.codex.comparison.md": {
+  "original_sha256": "f207355ae1af17921a3dc90ed00410ca1cfe225fe32dcffbc3b19213b35b522c",
+  "published_sha256": "59d6b50f350dd2e7bf819942142b0000d6370558eb7c115cd6208ce75c33b8b1"
+ },
+ "reviews/Conjugate-Norm.codex.comparison.md": {
+  "original_sha256": "ff1a5c81c168e529c68d9d3ca78a96d6d3b484467f28573fdd0e3c76af4c0662",
+  "published_sha256": "d275e96b80a3e26e4e9a9f58999e3d761acda21300d8e0d6dbe93f221b7e5108"
+ },
+ "reviews/Conjugate-Translation.codex.comparison.md": {
+  "original_sha256": "f2442933a0d10e3f336740e265680aea1c699bfbb37d251a2fad756c0dded001",
+  "published_sha256": "7dc6fce34e381f9d081ad0fbbac27264106a41f7fc76001a5f423d6c78eaccf6"
+ },
+ "reviews/Continuous-Time-Finite-State-MFG-Solution.codex.comparison.md": {
+  "original_sha256": "a1aaaef997eb6802feda2e1351e39b16dba99ed35828d222de1a969f72b53d58",
+  "published_sha256": "889730784c45eaaa47f93f5287302aef34d31215cf145caf88fd961fa8e67413"
+ },
+ "reviews/Cylinder-Initial-Trace.codex.comparison.md": {
+  "original_sha256": "c080ca19d001edf0a06bdba09f084395bae1b153c4c24d02e171989417463459",
+  "published_sha256": "2f846f29b94e7dd6fdac122f5a1babc4839e9f7c61733efcddcf234d4627fde0"
+ },
+ "reviews/Discrete-Time-Finite-State-MFG-Solution.codex.comparison.md": {
+  "original_sha256": "6d19969bcb95b6082c3e2e699d436197e2e2c31d7404df499b9fb4a712a85f1f",
+  "published_sha256": "1907dd888e8cf70b203b970d51b4721a1b126e143f9aae3216edc44c502e4eb1"
+ },
+ "reviews/Discrete-Time-Finite-State-MFG-Unique.codex.comparison.md": {
+  "original_sha256": "8472366202cdebd821e18c306142f18118321d427c2a674cd94a1b493d673c04",
+  "published_sha256": "f372eec9b5d52476cb66c643fc27df1dd444d4200098745343d36baff77f627e"
+ },
+ "reviews/Discrete-Time-Verification-Equality.codex.comparison.md": {
+  "original_sha256": "37c4f3632b1433928c8519d584c13b4bddcd4ea690382f558aa66c4a982000a4",
+  "published_sha256": "260f48fa5be00a26d6984e80f44bac720adc7c31e36dc42e35a6e8304c6a14f3"
+ },
+ "reviews/Discrete-Time-Verification-Lower-Bound.codex.comparison.md": {
+  "original_sha256": "9b3702101fbcefe7804f37c47d0099a810ae8ae9365a7b2b15ab630d8b012475",
+  "published_sha256": "dccadbb2ddfe961256343f7b2b9467de940f05eb0cb89f52848a6a4b91c18e53"
+ },
+ "reviews/Distance-Duality.codex.comparison.md": {
+  "original_sha256": "5a3e890d766fef0dd9d94902db9e24ccfd9781b7c32cd9a77226d50b7d54ca9a",
+  "published_sha256": "d2287999ea96ffb02f60e0c5828b33f5d0cdf9f8db06bb930e53ccf279b27c7d"
+ },
+ "reviews/Distance-To-Boundary-Eikonal.codex.comparison.md": {
+  "original_sha256": "c606648ebb0d53c750d3c8576f1f6ee4aefbbcbed46065b4e229f1a6156666ee",
+  "published_sha256": "71d5773b0be17e7ded18b605e7a54fe90eb214ac319f46b84080fe020003908f"
+ },
+ "reviews/Ehrling-Lemma-Compact-Operator.comparison.md": {
+  "original_sha256": "ce2869c1b754b902359ce792e8ada094bc9953a762cfbab88ad2c0f4e542db95",
+  "published_sha256": "cac7de1062e87ea23976eb5bae901798bbf9abf4c696120261879a9c80eb3e69"
+ },
+ "reviews/Eikonal-1D-Example.codex.comparison.md": {
+  "original_sha256": "2b44bd19b386048bed379221f94086058e9d6bcdfe3796b6587413b16f8ceb95",
+  "published_sha256": "d1b658a55f572f4650062ea949f6a9442a9c3914ea75460cb2faddce8d87c32a"
+ },
+ "reviews/Essential-Supremum-Countable-Subfamily-Real.comparison.md": {
+  "original_sha256": "a733e2705a7cf285c471eea82fafc109b195106986062177b815b54d7a0bbcda",
+  "published_sha256": "771d75aa1c9e4a2e2ae65f99ab2dbc7b24b296a6efc945545d7bd4123a826d97"
+ },
+ "reviews/Essential-Supremum-Countable-Subfamily.comparison.md": {
+  "original_sha256": "9d474cbd7570f07718c4b76a2ace0a449803ccd4d35fa73199b2bd97603fa2ef",
+  "published_sha256": "273d7f17dbde25dea0ad011bb2680b5ef7ca4c2f328ec5311960e3e0141fecff"
+ },
+ "reviews/Essential-Supremum-Directed-Increasing.comparison.md": {
+  "original_sha256": "ffeb919484f7ea75eba43fc5cf30e352bb5c6b723532debaf66d40f418ad3f11",
+  "published_sha256": "1935258d812d8fee8305ed1cfdfe34f8df087a5af6b8f84cc85abe154f981ae6"
+ },
+ "reviews/Essential-Supremum-Family-Exists.comparison.md": {
+  "original_sha256": "bde395b11aae5f3c30aa1c54e9d41c694aa0d27638b95cc909905e2dfa3c0467",
+  "published_sha256": "6c33ea9d1eee4931389187634bb24da1ce19f2558f23cae2ddff4f402776dffe"
+ },
+ "reviews/Euclidean-Spatial-Laplacian.codex.comparison.md": {
+  "original_sha256": "b978eab8cb16f96e3536a5caeb8e5e487df83905c650463f5f97908899b4332d",
+  "published_sha256": "c61637ae11682bde198e2cf174f80bcb227724bb0c846224d7a1598fa68a75c9"
+ },
+ "reviews/Extragradient-Boundary-Step-Counterexample.codex.comparison.md": {
+  "original_sha256": "c519b7747c4c598dc0ccd3f4abc22d3f3e1e692fb83672a0b9753949ee746e5b",
+  "published_sha256": "6b9e49a772db5a182d68e3e638bc6b0709640dca3615c2a073554e651fbda086"
+ },
+ "reviews/Extragradient-Dual-Extrapolation.codex.comparison.md": {
+  "original_sha256": "6c5a648e913309b9ad65e201b549bfd268a1791489fd0a5c8b0d7276397f0e7e",
+  "published_sha256": "fd3cab9416769dcff10613ecaa53d7d0ac973876cc3c094f460c5f40a166ba25"
+ },
+ "reviews/Extragradient-Ergodic-Rate.codex.comparison.md": {
+  "original_sha256": "6bdd8cc5c505b7faff4b260754e1f13b6c18a9a29f9452b4df4724eceea53ce8",
+  "published_sha256": "cb05f6924c510f98e57e7655cbee79344e25980459f8536899eba4f9f48e42be"
+ },
+ "reviews/Extragradient-Regret-Bound.codex.comparison.md": {
+  "original_sha256": "d081b2789f03c833f101459a697441b178924c09933aea3218028c126943bc98",
+  "published_sha256": "24fe85f259fcbd9f4b510eae86e68c1bbd4424b20f0ef62d827d14e6e41cc1e2"
+ },
+ "reviews/Fenchel-Rockafellar.codex.comparison.md": {
+  "original_sha256": "df0e64c161e09f19a0920dab5b9bec1b9fbf3882b44e979940c7f4d5e31106e3",
+  "published_sha256": "5807c68334485746450cf7a53be78f321ad9fadc08a0d8299051ece18e71bf62"
+ },
+ "reviews/Finite-Speed-Of-Propagation.codex.comparison.md": {
+  "original_sha256": "06389e099412bc8c44bd74b2bf427036f3e9b204583fa740d1157fdd9e6b8b9c",
+  "published_sha256": "3cfdad39b92ff676bb563c97ff4710a96b5206099c38113a2286a352d8226102"
+ },
+ "reviews/Frechet-Differentials-Dense.codex.comparison.md": {
+  "original_sha256": "b63bd799c375406ef3e5a080b44a2d3c0628a230c807e992c1961d8d24e811fa",
+  "published_sha256": "21a92aaad54a79440b131857bd1ecc7bfab421f7370ff714e877bc3ae0d2b746"
+ },
+ "reviews/Frechet-Subdifferential-Within.codex.comparison.md": {
+  "original_sha256": "0d0674d1b77b55eb309929ea8258f17bf77e2f952250061417904fa4f3bbe0a8",
+  "published_sha256": "cb638957b82364f9f30f84447a08e4fe1ef0947b1d148054ba6806401afb0701"
+ },
+ "reviews/Frechet-Subdifferential.codex.comparison.md": {
+  "original_sha256": "86d164714df27980422c1d38fb9b4d01c9af9f478cd17ea0b675d6823edebfd3",
+  "published_sha256": "052930210bd04375c088618abce426b2df54b976dce79f379fc5672b1c84d2e5"
+ },
+ "reviews/Frechet-Subgradient.codex.comparison.md": {
+  "original_sha256": "dc47018549543bc0c7bbe2b4a27964235bc5058d7bc78e33a27101158d0d20f1",
+  "published_sha256": "e9f3a5bcff72d5b8104bce126a77c74dd63276fce3dc14c94efca4fb6154cf41"
+ },
+ "reviews/Frechet-Superdifferential-Within.codex.comparison.md": {
+  "original_sha256": "64a1bd3ed2f52fe898c8fc6389c0fbef1c120f112058d79a150b08feebca8ba6",
+  "published_sha256": "388459cfb63d578017c140b72443cc2a2f6a2c3817da9e5c57869b367e5f7bd6"
+ },
+ "reviews/Frechet-Superdifferential.codex.comparison.md": {
+  "original_sha256": "baf6e0ea697007fd454508c3cee12f0f21c6dda94dadf95ac51aa1febdc6af14",
+  "published_sha256": "4bfbc2bc50ba88ea7783dd6c7d0b8acd70ee6d284b87d5a22134a229c8d66b57"
+ },
+ "reviews/Frechet-Supergradient.codex.comparison.md": {
+  "original_sha256": "cfeb36d6b56edb21aafa8704bf55dbfb0fb9a148c0b3ee682665adb73c1c4237",
+  "published_sha256": "7c5f44ac6f4d5605e42a2a3bb803c069f9a836745ff98d99dd72c0ba236236b2"
+ },
+ "reviews/Front-Propagation-Cone-Bound.codex.comparison.md": {
+  "original_sha256": "c29d77d4870aff5243e6f5d965a68657d4a7c24727471771349849001bd95099",
+  "published_sha256": "9eb558845285625666924c487b503b6d83295766a140a6e12eefe3ff29822cd9"
+ },
+ "reviews/GR-Weak-Solution.comparison.md": {
+  "original_sha256": "52e9e752810cb935be1a78833cada4b52c7d9fcf855b4ad5c1a80e1dd72bb4a4",
+  "published_sha256": "897c8bda91f04ea6525760dc988d1d9984b83e143aae4b9ae3afe4459387e998"
+ },
+ "reviews/GU-Problem-Setting.comparison.md": {
+  "original_sha256": "4f33daea608de47b1a580f87e106a769d74c3b76217fdefb24e7751b8b51e9c9",
+  "published_sha256": "17b0db4fad8efc01f92bf00e3ac5167598e34c7aa9693f97d0fd6432f13c030b"
+ },
+ "reviews/GU-Theorem-Maximal-U-Exists.comparison.md": {
+  "original_sha256": "81b853ff271042dc54f384e75bb19316b037a7231f782239e1aee7d8cff6c604",
+  "published_sha256": "d74f43b0aec056d411c28d26d255c1d2b42e16ab5536d65a545ef226eb1225d4"
+ },
+ "reviews/GU-Theorem-Strong-Exists.comparison.md": {
+  "original_sha256": "06aae3514796ad86deac92d0fc281e5123357a45d9acc628a32e42d06d5c4293",
+  "published_sha256": "2e0e98a8d88835c9fc64fb5c65e3ccb31dc4a871ac36ab040fcb3698252159f1"
+ },
+ "reviews/GU-Theorem-Weak-Exists.comparison.md": {
+  "original_sha256": "9f8d0a959cb56a40fb0d82f97b4106929f2c5dd1de387203163f3bf3ee11a6ed",
+  "published_sha256": "6a49bc080cde7118c42f50ffb08bff8a2449e4ded258dabbd5e0a65af03d78d9"
+ },
+ "reviews/GU-Theorem-Weak-Is-Strong.comparison.md": {
+  "original_sha256": "136521262cebe4bda65e26b10b1e832bc68004b2d8d01430f373e1c94a9941fd",
+  "published_sha256": "533f67a0e883e6efe6ea90a9dee84881d2e5ad5fec93e6e16b3a3031699dec46"
+ },
+ "reviews/Hamiltonian-Energy-Conservation.comparison.md": {
+  "original_sha256": "6b440e79d2ff44807627341d8f5f300d11efde2e61d56d6b519023798003da75",
+  "published_sha256": "f01523d114bf0451e47d17606f1da441f3a42d05ee40efcda7af0e3437e2479a"
+ },
+ "reviews/Hardy-Littlewood-Strong-Type.comparison.md": {
+  "original_sha256": "6b4cc2425583958c9981d9eafa5913ff8f2066012e34998e3eaf6c97fb55af7a",
+  "published_sha256": "56aae102784dd0554adb80663f7879c153e01d91ffa7364a7c7b09977cdc8c2f"
+ },
+ "reviews/Hardy-Littlewood-Weak-Type.comparison.md": {
+  "original_sha256": "2a2926e4e230f996200f8cfc97ac9693eddc64551de1c68a95394e4611c1712f",
+  "published_sha256": "637bf9d8d5a92997a4a47f80b1e37aaffb1b203f8b6afb357e6a179dd91f056f"
+ },
+ "reviews/Heat-Backwards-Uniqueness-Interval.comparison.md": {
+  "original_sha256": "115bbbf4bb5e0d299545e4dccb29e94d62a038ee650d7b9fff933cea690a3807",
+  "published_sha256": "69bcdb37c58874338fd4e66884dd91f1165d31ff09f08986ba0bc366c5b5a635"
+ },
+ "reviews/Heat-Backwards-Uniqueness-Torus.comparison.md": {
+  "original_sha256": "1942236028accafa58de3afb79bf8590399a8d19ce17eae14ca24541b6c2bee8",
+  "published_sha256": "06ee6e73aabc08785f9113baf0aa6c826302eaafd28871a311bc64b31cfe24f2"
+ },
+ "reviews/Heat-Classical-Solution-Interval.codex.comparison.md": {
+  "original_sha256": "88b8252665d3c2a76fbab9e3fb4025fc7771a101bc43f0024a84d342243ef92a",
+  "published_sha256": "51fb2ff0729eccdf3adbe1fa410b1e7cc5430e3de4edf12d1a4094e5062a83b6"
+ },
+ "reviews/Heat-Energy-Uniqueness-Interval.comparison.md": {
+  "original_sha256": "b0036fd81f80dc4d9ba1381dce2bf97ba8533823eeebc3172943df52d29a6c3e",
+  "published_sha256": "f86c51e1ee70cb84251e8cd29cd16a662043e609854bbc522ac7b00b8dd664f5"
+ },
+ "reviews/Heat-Energy-Uniqueness-Torus.comparison.md": {
+  "original_sha256": "6d26e5162585a2b41c1d589b15164b780812160edbda4c168e116af8b79ae678",
+  "published_sha256": "f82fd5f0a3c9bc0f185f9150d3fb955e797ba52c2dfcfb138a2270ef1461a6a3"
+ },
+ "reviews/Hille-Yosida.codex.comparison.md": {
+  "original_sha256": "c9c9cea61df7b804c24fb23126f85605472b666d39ccb3052b1a6a69c7427f0d",
+  "published_sha256": "e71fec58dc2eb3d6e7fda7f437013053105cea1063c2d1bdcc0cf2c2d2436052"
+ },
+ "reviews/Infimal-Convolution-Subgradient.codex.comparison.md": {
+  "original_sha256": "ea58a567269230089f7be32f2e5f2e4ae3b1f87296a09d75d6903fe3d2cc98fe",
+  "published_sha256": "b15d26919a934ce6d8d3d535062e81a6694284ae3c32245fa6322cf286011df6"
+ },
+ "reviews/Interval-H1-Hilbert-Space.codex.comparison.md": {
+  "original_sha256": "6eeb76cb8c04705566046d2d840b26dad67234c97edf8c9d5576b4a894960e6b",
+  "published_sha256": "3b526e596bdcc03d7fa15b9d6b8223e9425ca518acda309556c9fad9f9872f5a"
+ },
+ "reviews/Interval-H1-Hilbert-Space.comparison.md": {
+  "original_sha256": "39e4b8890670de83afe4361b7f796a4ce9737cfca77a2383e075be377dd8198d",
+  "published_sha256": "838885ba6b63db9941c3eca1eeb7032bb5a1e9f86b8382549e6aeaabe4a35faf"
+ },
+ "reviews/Interval-Sobolev-Completeness.comparison.md": {
+  "original_sha256": "cd116cc7087fb417b98d5ea24108b83ae61ec1259159af665bdd375d253a8713",
+  "published_sha256": "fb3e47410f75d6a445c78083352877fe9d736fb5699339030925cc6fe57134f8"
+ },
+ "reviews/Interval-Sobolev-Density.codex.comparison.md": {
+  "original_sha256": "69e192b53043955bee28100d6fe50824170bac9d027d2a620684e49b06924188",
+  "published_sha256": "c6bf16ef3e9ac67b77f6e02ee7e87c030081855990cdb732693b431817e335c3"
+ },
+ "reviews/Interval-Sobolev-Dual.comparison.md": {
+  "original_sha256": "fc2ea230648c3bf08414e3aa98a51758bfe8cfbdd29265fef9bdb2795596516a",
+  "published_sha256": "22c7e450f37185223bcb935a3b20f4f406b324a33827ed93b5a23cccd88b8377"
+ },
+ "reviews/Interval-Sobolev-Reflexivity.comparison.md": {
+  "original_sha256": "09e2ea5e1610a0bb727db8580ee2ac7b5d96294670924372c08540d521f6810c",
+  "published_sha256": "368677c634263d09e066bd29d911812738c1beb55f4068ffc63d48284db0bddc"
+ },
+ "reviews/Interval-Sobolev-Separability.comparison.md": {
+  "original_sha256": "0a7fce36b3c6079d53ed0248bcb68f44c262351793784af7a24def81f0f4d1bb",
+  "published_sha256": "99927bedfa1b2f500f52472c00802c41d3f16a6b4b3a4a0e3ea48a6cf703a150"
+ },
+ "reviews/Interval-Sobolev-Space.codex.comparison.md": {
+  "original_sha256": "04dd544fadc4ee39ebfa4b05f00834f433f8bc42430f85212211df74298fb078",
+  "published_sha256": "b930fe6a7e633d9616e9f8fe2adf369199025df6f87e9cd6f2ac6db0daa5fe83"
+ },
+ "reviews/Interval-Sobolev-Space.comparison.md": {
+  "original_sha256": "8f6344e073f7f25bee3e07e85b90397730e275077b37adf0968ea1d413c52626",
+  "published_sha256": "2eb7d0e62af32badf9d4e6e57997f2910db78f2a7abfba95a8860befe46e6195"
+ },
+ "reviews/Interval-Sobolev-Spaces.codex.comparison.md": {
+  "original_sha256": "afd2adedbc490d6bce099e46bd5229735e989be31585990af6942905c47f275c",
+  "published_sha256": "dcdf17573cfb65ca6c6396974bdf821397d4a79d86ecde07bf3842cb432d118e"
+ },
+ "reviews/Interval-Sobolev-Spaces.comparison.md": {
+  "original_sha256": "9addff0f1b2c9006ce4a7754b2cb3425c0ce91204a021d06ed838bdafe138803",
+  "published_sha256": "0a95de0608883bfcee599f649f3098087e93fc381658528367cf493e8444f161"
+ },
+ "reviews/Interval-Sobolev-Zero-Dual-Bounded.codex.comparison.md": {
+  "original_sha256": "4c7dd1aacf37b4c38795fddde9334e50e9cd5e618eb61cd277d3fb69cffaa2c0",
+  "published_sha256": "aaeddf33be8e0b35aa28489f896b161fa4ae3a4f4447c6d3e64d21cc124569f3"
+ },
+ "reviews/Interval-Sobolev-Zero-Dual-Bounded.comparison.md": {
+  "original_sha256": "50d873c29ae0727f434bc8dd10cc0c49fbcbd5cd6441c453631a7b1b12c3e104",
+  "published_sha256": "fa670eefe40fc4d7e1ac96327f66f0176209a36e5d06da7d6c4ee1e1299ce3f5"
+ },
+ "reviews/Interval-Sobolev-Zero-Dual.comparison.md": {
+  "original_sha256": "261951d55f8dd255117da790bd811ade006c6a5824d0ad391524fc11ab8b1e50",
+  "published_sha256": "10a0095cf560bee5bdf6f342f67e3ea3759fa736477e765326c4995b08c9c1a9"
+ },
+ "reviews/Kolmogorov-Mass-Conservation.codex.comparison.md": {
+  "original_sha256": "12227b436ebb888d9b62539d3b26a91fae585ffa5d68074bd62ab9134d41df7f",
+  "published_sha256": "69d95479dc55e181f477748dcf1854511704b6138f7af51952fa9908d9e83969"
+ },
+ "reviews/Kolmogorov-Positivity-Preservation.codex.comparison.md": {
+  "original_sha256": "fdbe6e9c5034f00b01b6be03ec5eb3097e001781592005fa82ec91d640f5a7d9",
+  "published_sha256": "21d719c730f4fa1d94eb3ef8440dea422b004f0631e3a58dbe1e5a407c211b7c"
+ },
+ "reviews/Kolmogorov-ProbSimplex-Invariance.codex.comparison.md": {
+  "original_sha256": "e8d4e032dcaaecf67fa9596225e948dcb04c97a067e93121ffe4977ae7c7c57d",
+  "published_sha256": "9a325feb4fda6c6fe4f2221987c211633a95f4183ed77d7c661a9408fbd19f4d"
+ },
+ "reviews/Lasry-Lions-Monotone-Condition.codex.comparison.md": {
+  "original_sha256": "43e17055e471ada77aa7f5b410ffb5107d8c5f8022c0e31d7f62f3f92c2062ea",
+  "published_sha256": "ecd07c7f557e7dbba54928620c0d3f2883747f1258b7d429b10e50b10ffbe3e8"
+ },
+ "reviews/Lipschitz-Boundary.comparison.md": {
+  "original_sha256": "56b23445393a67413eb008f1053a647a0e449cce38fd7adb0c11049d0fd58cd6",
+  "published_sha256": "b93b75ff61d7feef85f957a1958b405f7b921806c0eadeae8264f8fe123f3366"
+ },
+ "reviews/Lipschitz-Domain-Compact-Embedding-Linfty.comparison.md": {
+  "original_sha256": "960ad202642446e746baf193696f68b0229f1be0957b07dc8ee4bb3bc58e17e2",
+  "published_sha256": "5078d72859ac7d27495aaa500fc36f045b743c3788bf0245d666722894a4dfb9"
+ },
+ "reviews/Lipschitz-Domain-Density.comparison.md": {
+  "original_sha256": "87f8a690baa8745e1a34eede0fed5822156820e47ca048831a32bd2f4412f51f",
+  "published_sha256": "617331b67318404fc1ee258d6a960c4208002afe81a8cb0bebe4f89ef4e46d37"
+ },
+ "reviews/Lipschitz-Domain-Ehrling.comparison.md": {
+  "original_sha256": "0b322094a6b2572cfeac2f0509c60e292443faa7f96b711aa9d2b8b4a686b00d",
+  "published_sha256": "ee73168c45093fb53aa718909074125ad249d05f35e14985514dca5690ffbdfe"
+ },
+ "reviews/Lipschitz-Domain-Extension.comparison.md": {
+  "original_sha256": "cc0d29282ed624a8bb959e31e383540ecb81bb05ffffb2ea6097cc0eeacc11b2",
+  "published_sha256": "8177790a8e0f791b46422217df2a52f0a0d0c1f2d25f644c1dcb48785a60ce7d"
+ },
+ "reviews/Lipschitz-Domain-Gauss-Green.codex.comparison.md": {
+  "original_sha256": "199bfe0f267fafdde8a7c149fca750b665b5877401ef2224e708b6c80db9d61d",
+  "published_sha256": "a396bd46e1b74e38568a3efb8c8443b9fdacfe0f50f05bc563a8bf55f7493943"
+ },
+ "reviews/Lipschitz-Domain-Integration-By-Parts.codex.comparison.md": {
+  "original_sha256": "b85d6444b8dd64357fbe8cb4276a24a2a643960b19f0fac767a9fdd26b018214",
+  "published_sha256": "4c6af01cce209f98e61e8e339630fe1659a40cb2393c1285ee9ed6b1f2d22ef2"
+ },
+ "reviews/Lipschitz-Domain-Morrey.comparison.md": {
+  "original_sha256": "0d3cb36eb4adcbcda62073eafb609cda64e552909132576c817ca973bef70c00",
+  "published_sha256": "7fc55fc5aaab01880a1993625ecbc6013358b07a9b5ab4cbdbe348ac82730073"
+ },
+ "reviews/Lipschitz-Domain-Outward-Normal.codex.comparison.md": {
+  "original_sha256": "287c0308076989437b72d4afe367e2308211e0a63c727ff3c68b733891644a25",
+  "published_sha256": "842821979c7b805340812f27d520ba18df0c367e77189390b34343613647e159"
+ },
+ "reviews/Lipschitz-Domain-Poincare-Sobolev.comparison.md": {
+  "original_sha256": "9b7ea32794d7a6cd68db79f833cb380e0b75ebc7c52f7392aa17ff34be76ac2f",
+  "published_sha256": "d45dea3cafda82917e475d64d471e66df60700aaa038c2732a5e9b29a0e4c886"
+ },
+ "reviews/Lipschitz-Domain-Rellich.comparison.md": {
+  "original_sha256": "f83a521aae98c52a59bcc9541c6d386d258c8d627b72d22fbfb3a2e3a3621022",
+  "published_sha256": "a0ccfd27cf9e14b5d8d50a906b6727b6e64484e339226361e6f51c92545992fb"
+ },
+ "reviews/Lipschitz-Domain-Sobolev-Embedding.comparison.md": {
+  "original_sha256": "f652e744cb32aff066e2830f6adf4a728c3f9ff167696a04ce712b57130c60b1",
+  "published_sha256": "1ad378b7e0e976cdbed86fd32cb35c81cdf7487a2709e9fd035e7aea37162304"
+ },
+ "reviews/Lipschitz-Domain-Surface-Measure-Finite.comparison.md": {
+  "original_sha256": "220f16b2f5f774545555f5b73e5eb51b8be52997614dce2df780befda40e6d2e",
+  "published_sha256": "2bfbce4bc367a4182aebd241d157d7b96c580e0ca7038afa7b80c877c813991f"
+ },
+ "reviews/Lipschitz-Domain-Trace-Boundary-Inequality.comparison.md": {
+  "original_sha256": "2cf22c4d7009e6279c007a8d3ca1328eb309c6b19a37bfb18e33e3a43aeb88e2",
+  "published_sha256": "b72c33cad179042d62611fcfa9033431122573b0ca5f3aa46b2f526e30afe78e"
+ },
+ "reviews/Lipschitz-Domain-Trace-Composition-Top.comparison.md": {
+  "original_sha256": "8312ce5455d02e29ef3562babe27f5cfcd4aecf2cc9f0b5740ba26a42da68bd4",
+  "published_sha256": "c66fd2d0ccba0f858532b4d57403b80a7d87062e38c659cc94f058cb98202473"
+ },
+ "reviews/Lipschitz-Domain-Trace-Composition.comparison.md": {
+  "original_sha256": "ebb7df9b1196b4271c11b2fa191afcd6d556f7387915bd7653610162ab89225f",
+  "published_sha256": "34145fbd5e95a0f0d2e69c6e65ce74102a2dbeba2eb8593478b49432b06e1cc3"
+ },
+ "reviews/Lipschitz-Domain-Trace-Maximum-Top.comparison.md": {
+  "original_sha256": "8a0e7a9d3d8c8fe4aed4586ba8e862ea9622e0800c5ababa231d2a7476855b66",
+  "published_sha256": "3bb88c08486679c5670c5a640cd3c3199d49898b336b621c345095c93a87d5a8"
+ },
+ "reviews/Lipschitz-Domain-Trace-Maximum.comparison.md": {
+  "original_sha256": "65e2fd956e787ba008792619ee08ab06e2c6c05b29afb485933021c6d6399c8a",
+  "published_sha256": "6570fbc761e2ae85f3261cdc8c69dba50328acff8feccbbe4bde5e0689d20cb7"
+ },
+ "reviews/Lipschitz-Domain-Trace-Top.comparison.md": {
+  "original_sha256": "9fcd47f0bd9fee632f7e66eb18eb2146f8813d4c75c9772e7e59922d126f01b3",
+  "published_sha256": "ba5cd6ea8860f5967071b93f743be153cba19b770c3b9801ab4d91102c0e7be3"
+ },
+ "reviews/Lipschitz-Domain-Trace.comparison.md": {
+  "original_sha256": "36248c98f6c150242e5af415af69321acb91320b330e4f6814862d46435d7ff1",
+  "published_sha256": "2eb682024abb459bea9828e01fbc44a26bfbcd5e90801785a4937c7503cd2689"
+ },
+ "reviews/Lipschitz-Domain-Zero-Trace.comparison.md": {
+  "original_sha256": "4f2468cde153fa08f24d099dd6a0e09b8ff3e7607e7a70f8caa54d7bf8de7de4",
+  "published_sha256": "a78190a39402a53d4793aeee0315712948e143e53bd22da58f982a9293aa731f"
+ },
+ "reviews/Lipschitz-Graph-Area-Formula.codex.comparison.md": {
+  "original_sha256": "059532ee3ae636c15d9389af07ee0ad8ee9694fe9b306f21e67c55e87ee8b9f5",
+  "published_sha256": "f52b5118d7ecb221801b05241419cf2a579ff8ac6d8f8ecdea95cff72c147c05"
+ },
+ "reviews/Lipschitz-Outer-Normal-Existence.codex.comparison.md": {
+  "original_sha256": "360de42933efffb28c7caaae16b10f7c8d694af419ddeb19fad167d07d7e2a2c",
+  "published_sha256": "6767a15f51fe70792287ec55cfbaa9baf7c6f56ca55dfca1b6dd8933235d9004"
+ },
+ "reviews/Lipschitz-Outward-Normal-Definition.codex.comparison.md": {
+  "original_sha256": "cbe6454cba0ac19ac810022f2a71b2f0c5934c8d6d833a21b70195b1a1118f58",
+  "published_sha256": "a192ef9316ef8c37697450da3b930396120016bc984b6f0adb6c420c57a56824"
+ },
+ "reviews/Lp-Norm-Distribution-Function.comparison.md": {
+  "original_sha256": "99fc81277ca1ac6712a3ecfd2f9b249ba2318c130808dfb6a54fcce4b36ff459",
+  "published_sha256": "8effcb7f40d9605ae2ce369c585d0e9033fb49c85956307d9a82c71648cd9d17"
+ },
+ "reviews/Lp-Subset-Weak-Lp.comparison.md": {
+  "original_sha256": "e2c5cad4fb12194a8a8e3dfa720dd014e31abc06240bd906847bd8d262b8c3d2",
+  "published_sha256": "aa3982517a183ac582a73d2ee64e561ceb04416c6b9beff6c7af4de6efedc4bb"
+ },
+ "reviews/Marcinkiewicz-Interpolation-Theorem.codex.comparison.md": {
+  "original_sha256": "89b1deb81ec3d18ecef2e01da9a200b13d3d5932039592923f066f13f78fc1a7",
+  "published_sha256": "812f3f98a369723bdc7a6b8e0b09218072c2d97b354673c932122473768383bb"
+ },
+ "reviews/Marcinkiewicz-Interpolation.comparison.md": {
+  "original_sha256": "1ffd5b0627f2680a5bee3e26769e4d7df040320bfa149889158138eed38eb209",
+  "published_sha256": "1027d8ae654f4c27803e3b5985ddb58d2fb1ba3a091a0e56de00f47b3810d403"
+ },
+ "reviews/Markov-Kernel-Pushforward-Mem-ProbSimplex.codex.comparison.md": {
+  "original_sha256": "601fa9b5f9138eddf51154d757c86255fd908c0e86363c3f1b69c9f2daedde0b",
+  "published_sha256": "0451416d95e0a4e8b04c4888c7e282c6c994b0ef25a6ce99a564d60e3a214c5b"
+ },
+ "reviews/Markov-Rate-Matrix-Weak-Generator-Identity.codex.comparison.md": {
+  "original_sha256": "4fe24ab121687e3553a01351f4de31d86ade9fec2b340ec6fa9f127234d7dc97",
+  "published_sha256": "09a7905eb5d322eb834297abee9d7bc3a28233a41040f9e6eaaf9ae0d89acdff"
+ },
+ "reviews/Metric-Outer-Measure-Coincidence.comparison.md": {
+  "original_sha256": "478b1cb53d86872b86c2af75e7b26e66fcb7f419ae1da73a178beeaa5ab2f6b6",
+  "published_sha256": "bec29d1b08b24bb30eaf5a73b61e39f7eaacb1383d8c18583b2ea9cc7ae66b2e"
+ },
+ "reviews/Non-Lebesgue-Measurable-Set.comparison.md": {
+  "original_sha256": "bf46cc709f03b7b1d68138eec0b43a6455f735236f53e16b7fc8a358a5b54468",
+  "published_sha256": "df6ffe0fcfe6dcd2674c702a0faa071d163ef3c7d0978bba7b3edf9e55d57c51"
+ },
+ "reviews/Norm-Eikonal-Viscosity.codex.comparison.md": {
+  "original_sha256": "aca77d192700d279342a3907baffbf009f0dc6961e2302614ad04c1c0e8e1d02",
+  "published_sha256": "d28600bbe0099f203d0af9d3de20f74d46f713a251c2a472ba81e69761deb0cd"
+ },
+ "reviews/Periodic-Viscosity-Comparison-Lipschitz-Subsolution.codex.comparison.md": {
+  "original_sha256": "6ea6a02f7855297f2427ce8631ff9356e03bb15257d803850a1fe8207be265f9",
+  "published_sha256": "3d7a68c0f5f42f5b33fc14ce383ba87aa834cc149d31878a18cbc7f87f95ed10"
+ },
+ "reviews/Periodic-Viscosity-Comparison-Lipschitz-Supersolution.codex.comparison.md": {
+  "original_sha256": "240ab676f29a0b86fdd9eaf804f6d3c2ac62065d92e088d30846c1215ad29e3a",
+  "published_sha256": "12df1e727ecbb8fdb42f40771457d7435ab92da94f11b2776437c2ebe96b71b1"
+ },
+ "reviews/Periodic-Viscosity-Uniqueness-Lipschitz.codex.comparison.md": {
+  "original_sha256": "03b5c086db429da942ff45b5b4925084e2b71a190d6de66ee25d5b2a130281b7",
+  "published_sha256": "dadc54385a7025ee7f8e479ef2dc2bdc8ed3d88b07b570847756f95f1f4be7de"
+ },
+ "reviews/Perron-Cauchy-Viscosity-Solution.codex.comparison.md": {
+  "original_sha256": "32d99d7f38c6f228858ff8d136da2e1b6e2458e794adbab86bafb35ddaa1f15f",
+  "published_sha256": "80e8694b5b268bd13388c5d56798a64d193920e27446d6db65717cfdf4e3c754"
+ },
+ "reviews/Perron-Static-Subsolutions.codex.comparison.md": {
+  "original_sha256": "d46516cbfe6996a60b639efd14fa124efe5338e6c2560584db049677913103be",
+  "published_sha256": "014f99a1ecd55329c994970588dc1dbaf1f83d46133bf1903142f52d84d3e4e6"
+ },
+ "reviews/Perron-Static-Supremum.codex.comparison.md": {
+  "original_sha256": "dbddf71022679cb5153b65c6c263f03981ded1367c4742265776f68050bbbb0a",
+  "published_sha256": "ffe038d8fc98da78038b0b129abcec94f48bb87edfc2c6d153951d3510c7dc84"
+ },
+ "reviews/Perron-Static-Uniqueness.codex.comparison.md": {
+  "original_sha256": "ed5cec0d64c13d309e4b268f404cfe2d05ffc3f8fc42a21b9b6dd369d96a9f9f",
+  "published_sha256": "6a632ff3182b469716c239a735739446edeb905d7942e3f537243e4f47ee7128"
+ },
+ "reviews/Perron-Static-Viscosity-Solution.codex.comparison.md": {
+  "original_sha256": "3c42320aa4bed6a1dddde488b5a7045b461c1ae226180bcbfe046f88466ec11c",
+  "published_sha256": "46db8b362ff2a15e3c35738e42c9fe0944263a2a4199eb516a7fea1b14e0321c"
+ },
+ "reviews/Perron-Subsolutions.codex.comparison.md": {
+  "original_sha256": "efea78d083673a963262f238a3a4fe8e3e0896cbb57d4a0ef39cac31008eb5ba",
+  "published_sha256": "27dc5e657b6aca0c55f144996b34be0d9262c987971818624308c9dd761077e6"
+ },
+ "reviews/Perron-Supremum.codex.comparison.md": {
+  "original_sha256": "fef4a1586489392238771ac94acacd7af3194d7c74929cf85b537f79405905bc",
+  "published_sha256": "da891325650c0b7b10718984ebe9382626f7dfec2165dde1454561bc04d03485"
+ },
+ "reviews/Perturbation-Conjugate.codex.comparison.md": {
+  "original_sha256": "e7ed5471b9941743d2f2848ed425b535acad93952ca9e177d16ac22ef0892945",
+  "published_sha256": "0ede1d711fe6ff627ca151aa6cffe8b418d4a5e22523b395bd3a3a6ad0ca73cf"
+ },
+ "reviews/Perturbation-Supported.codex.comparison.md": {
+  "original_sha256": "1b00e9d7fd74e74c4123868b927e0295b9e5813fe25fbe2549583f798d6c4a42",
+  "published_sha256": "b18a7fe4a20a11fffb05a46ff6a7317e690edd29c608a73939ecdf6d90bed0fe"
+ },
+ "reviews/Potential-Simplex-Minimizer-And-VI.codex.comparison.md": {
+  "original_sha256": "a0e913194a7e9ec798d97c2fbd5db1e5af2414e6c67486e0fce6332254b20654",
+  "published_sha256": "5962928de6e2d8bc03e351eecb88ce72c06ead8774c460c8118d5458a3a5b60d"
+ },
+ "reviews/Potential-Simplex-VI-Iff-KKT-On-Support.codex.comparison.md": {
+  "original_sha256": "d2fbe438879dc6aeadbf7744487cc8b41e5dbf24f7883d2debad55ba99d3c89f",
+  "published_sha256": "345d5d97abfc9235b7414c27b1e9a68bab62e8cbed4f438f9183cc70f5ae9bd2"
+ },
+ "reviews/ProbSimplex-Compact-And-Convex.codex.comparison.md": {
+  "original_sha256": "e82cb594a51aebe3bb3b22e0f5714bbc92b6bf9d3a22e4f17883d9b62681ce81",
+  "published_sha256": "57005523bd12c1f4b6faed689473eeafeef40ae429d524e90bdc42dbb845aff7"
+ },
+ "reviews/Qualification-Condition.codex.comparison.md": {
+  "original_sha256": "b435bc3d731dff76012f0c8ff2679fa35d9a97cbfb8666814d94eafa9bdab529",
+  "published_sha256": "97daade107758fbac43b1933260f2145dbb2b5367d1c0b68590e4b0579a14364"
+ },
+ "reviews/Reflexive-Weakly-Sequentially-Complete.comparison.md": {
+  "original_sha256": "37db07050ae81f9dbc93c0c78cd27a8fe6c58f1eaa9944a8cb8f1826fb113348",
+  "published_sha256": "99d4acafd63dd5429added0d0c9ce029963970899864039905a5e68f2303f6fd"
+ },
+ "reviews/Semigroup-Generator-Resolvent-Laplace.codex.comparison.md": {
+  "original_sha256": "7a6a8a6e70f790d96e30db649baab7e79c81db2ad8caf5e28c756ff9b62b92a5",
+  "published_sha256": "caa33ca88ba4a8d356c7b803c90024c657fe4eb93c75f0e603ea9979a84c585d"
+ },
+ "reviews/Signed-Riesz-Markov-Kakutani-Norm.comparison.md": {
+  "original_sha256": "d7fb2e49b8b3204de36c3f7d9249d52e349e3e947c5d423bc87a71cc727309ae",
+  "published_sha256": "fa71f02adb8d2776c7af6036b9990c77bc8a07b05ae7b9004209337b522c8bbc"
+ },
+ "reviews/Signed-Riesz-Markov-Kakutani.comparison.md": {
+  "original_sha256": "0096d5215219b39c16b4848c907a2fe0c6800c6efed813a9de0e5df22208adf2",
+  "published_sha256": "2332183438c179b8e16b0935f6bac75c0b3d1674a9be0b91235f56e0b5c99ed0"
+ },
+ "reviews/Sobolev-Restriction-Open-Sets.comparison.md": {
+  "original_sha256": "ac2402ed8253e5c8946317c04be0639d6eac3d5b63028b7f88069be9849cf9ef",
+  "published_sha256": "ac368c19f71fd378a0382943d8b35392b02accdfe359c41fed94a94d5691083d"
+ },
+ "reviews/Sobolev-Spaces-Open-Sets.comparison.md": {
+  "original_sha256": "fe8cb23cb2a816e2a2c4d8df0fff770e7166fd48240da8eb07a5c8aef8b39041",
+  "published_sha256": "eaeaf5a7f8641ac8da05737b084c1ed94655b8cf1d2ba288e4b55b0b11588049"
+ },
+ "reviews/Static-Classical-Solution-Is-Viscosity-Solution.codex.comparison.md": {
+  "original_sha256": "5c0218a56bd53f36f1bc69f70dcca5baa4118f9ea0c7fbfd23aa03da95f6ba35",
+  "published_sha256": "357f69c60075a257975e74ad62e2219fa6a2d420c03d758b91e77e0c138667f3"
+ },
+ "reviews/Static-Viscosity-Reflection.codex.comparison.md": {
+  "original_sha256": "3bde65dd07805ac2f3114f5d16b4eb559b8b705a2f43a5137f721a8731c02439",
+  "published_sha256": "c5848e29b7c55eae7f60a554e629df6bcd639f870a83a75c9f8ced88264436da"
+ },
+ "reviews/Static-Viscosity-Solution-Consistency.codex.comparison.md": {
+  "original_sha256": "df332767060a5e2322846f6bcca94d8761ffaaf87bf2f2f9fd4badabbf148f37",
+  "published_sha256": "72a2533a5c7ad6b0b7069c4064d0dfccc9703ac0829047d0369ca793e267c71e"
+ },
+ "reviews/Static-Viscosity-Solution.codex.comparison.md": {
+  "original_sha256": "b50a410029945033afe8cf58dcd27de6fb15fc3b63b77842837d96dc7a366e9b",
+  "published_sha256": "eeaff460e1e39ec0ef4bb9f3bd06be66aff76fb5a25f55f34dd4b73ae84edfda"
+ },
+ "reviews/Static-Viscosity-Subsolution.codex.comparison.md": {
+  "original_sha256": "437430aa6d65c8b135da733137c4b2c0213a3201d05fb209eae2b39f029b64e3",
+  "published_sha256": "e07aa54421134326675fb7a9d835ca07c1570729ff6e86b1363a5e49788aadb8"
+ },
+ "reviews/Static-Viscosity-Supersolution.codex.comparison.md": {
+  "original_sha256": "1631be79b558916e366f27c53fe289b99b4fe60d7fcd68938a35f03ffb576512",
+  "published_sha256": "cc458b7041fb9da6fa6ccd9c555479b1d08b4521594f331dbe4b7ac05f3287c0"
+ },
+ "reviews/Stationary-Discounted-Finite-State-MFG-Solution.codex.comparison.md": {
+  "original_sha256": "de6db39e51890d9658d6291c8171158c842823bdcaca9f927c523664e3013ccd",
+  "published_sha256": "c7186128ff4a9e359671235ecab03a081a1cddee7e1cb553b91499a9f32ec03f"
+ },
+ "reviews/Stationary-Ergodic-Finite-State-MFG-Solution.codex.comparison.md": {
+  "original_sha256": "4be15e1840764debba07378abe9842253e3a4f35f70e3c423c47f7b6396647a4",
+  "published_sha256": "9cedc44b8a80786928a0d356d187adeb5a65498b09a9e23888d4c128d50528b5"
+ },
+ "reviews/Surface-Measure-Euclidean-Hausdorff.codex.comparison.md": {
+  "original_sha256": "2158d717c625d15c77c9dd736f2fa2a82bf109343b2e471256dadc50c0156ff6",
+  "published_sha256": "9c28141ebc2f5a705dc4c8b7e53d4ba71e10c98d2e388ac36701c4570d3cb02b"
+ },
+ "reviews/Time-Dependent-First-Order-Energy-Bound.comparison.md": {
+  "original_sha256": "f53b3a4f77eac9e57f79a17b679c02fab53a7a1c204fd1e8e6a5f628d8254ae4",
+  "published_sha256": "c44cf8944bfa6fda745dc34cc44c54734cc0e96d94524166a51dcb21e2becbe2"
+ },
+ "reviews/Time-Dependent-Second-Order-Energy-Bound.comparison.md": {
+  "original_sha256": "5f201a8d24b9be86719c17c4f8ed7e41c3bd343b8e8a0c410c4d71dceddcdf72",
+  "published_sha256": "506a3c9ba74fa45d1723410301b0dbed5436e91378a6bea53dc9ec2a67f839e7"
+ },
+ "reviews/Touching-By-C1-Function-Open.codex.comparison.md": {
+  "original_sha256": "1752facc2c4219b5f255eea6d5c2ec06e6960304c0ae45ddbf8c19c526db720a",
+  "published_sha256": "c44d847b26c88b0ef41005aad2b6b2ce57c9798863d2cace081bef4ed1c04a20"
+ },
+ "reviews/Transport-Constant-Homogeneous-Solution.comparison.md": {
+  "original_sha256": "cd38419b19f6c7577be679ad3d115c5fd55f5cd9e44447cb55944e1e987d8395",
+  "published_sha256": "cbc680fbc21f3e856ae8644dc24e52df12de923683b1cff4148b32555d0d20d2"
+ },
+ "reviews/Transport-Constant-Homogeneous-Uniqueness.comparison.md": {
+  "original_sha256": "f544d4c99d433ab657db6e22b9956c4ad6eb29c6be1bbe6b42eb8f2193f3061b",
+  "published_sha256": "e6f08729d293c071053fa7598fec1d794837b9942009d37d437d3dc39b549c95"
+ },
+ "reviews/Transport-Constant-Nonhomogeneous-Solution.comparison.md": {
+  "original_sha256": "9a326025f7f062a9f72fe1770584c4c1bdcc2357d2f85894d790a7eb00ab4542",
+  "published_sha256": "600f19578974d18826a57379d660273b23395826d5d801b0e11104b6554c0e77"
+ },
+ "reviews/Transport-Constant-Nonhomogeneous-Uniqueness.comparison.md": {
+  "original_sha256": "7191fe60998ddeebe5ad6892ceadb495a952c2083286824747b35446c02621ae",
+  "published_sha256": "52ae8f8705c9f7e5ba6b62385bc045cbb1253076eed7bf7beb8b6cf66a903e7d"
+ },
+ "reviews/Unbounded-Resolvent-Identity.codex.comparison.md": {
+  "original_sha256": "8f066cc6a2e4174a32d7a1f41b9e5dc1fb273d84fe91133703ffc91c30e5a89f",
+  "published_sha256": "6b48c84fdd1ea6b507ce8f9401d7722a9e1313c7a3295a7459587841825fac02"
+ },
+ "reviews/Unbounded-Resolvent-Set.codex.comparison.md": {
+  "original_sha256": "b53a595a8126d9a072b4b8a7a0addb776b35d23d322d1bc85bba6e8d508feed7",
+  "published_sha256": "95ac6f3227766689ae66dd4c15fc3a6b1937b8b3e770b24e73cc70d99be4bd7f"
+ },
+ "reviews/Value-Function-Lower-Bound.comparison.md": {
+  "original_sha256": "94b0affb01ca135488c7f57f1e50dcb4f6a054f65787e20054c0488eef9c6b40",
+  "published_sha256": "6907701b0372ab9ce40a4b3d4e7e40a23a2f4cc978b72fca9e240811da405b1a"
+ },
+ "reviews/Viscosity-Comparison-Cauchy.codex.comparison.md": {
+  "original_sha256": "e95342147c835cd063632024641107343c369c0f42c1ccd946963cb75cb2b077",
+  "published_sha256": "50f832d8e06ec893e7e6b7516b898153774de9d769443ca96c830310bb189f3f"
+ },
+ "reviews/Viscosity-Smooth-Test-Equivalence.comparison.md": {
+  "original_sha256": "807b998a144aeb05c05210fa8a2fa4de563094a75399252257d23dc0b5b55fc5",
+  "published_sha256": "f69852cafca6920cb729718d1cc815555f5c029d93cc69c25c1b1ede389d9f66"
+ },
+ "reviews/Viscosity-Solution-Consistency.comparison.md": {
+  "original_sha256": "11e6d65a3393a22fdf7759f8ddb225f55ef1edd2643e546eaef6557479a143f3",
+  "published_sha256": "fd0dba633e70cfa3cdadf3b0e3758d15962888a9a3e427db745febc814a1e8ae"
+ },
+ "reviews/Viscosity-Solution-Translation-Invariance.codex.comparison.md": {
+  "original_sha256": "f79a0c92cc585d62bd7812c65fbb271974993746c8d29af919142c333507f84b",
+  "published_sha256": "ad6562621025663b3b212f80988b0f089b3536d9d60121f4079d3d71aedb6a6f"
+ },
+ "reviews/Viscosity-Solution.comparison.md": {
+  "original_sha256": "6dfaf055c80584c737e20c02abd3c1c561d1cabf27aa42d85f7303509891d860",
+  "published_sha256": "8096fc786b48993d1ea9c75f70dec704e53e3b05dcfb34f0c1b2d32a5701b916"
+ },
+ "reviews/Viscosity-Strict-Test-Equivalence.codex.comparison.md": {
+  "original_sha256": "b38a6e7af75694af15af519701189446fdd418d2f0c45a117f5d24cfb549328b",
+  "published_sha256": "9c68599dd7e8478ae5bdc6dff864900e48872fd58db077394c481f92d0e0c249"
+ },
+ "reviews/Viscosity-Subsolution-Difference.codex.comparison.md": {
+  "original_sha256": "917cc044fd32403253199fa7aa8769e3c46fca44ed896dba6c35e1f41354bc52",
+  "published_sha256": "68bf7ca518d9e608646e2ed8a108fd5af9c902afeb2e1e2635cad1bed0a2fac1"
+ },
+ "reviews/Viscosity-Subsolution-Supremum.codex.comparison.md": {
+  "original_sha256": "c3e9b08b3574754797e047073853c8965e04476eb9001c13cfffd6f3e10234ef",
+  "published_sha256": "5af0eef863bc7ca3a4147cfd16a78cae468da0adc34e4adf07be10afce686973"
+ },
+ "reviews/Viscosity-Subsolution.comparison.md": {
+  "original_sha256": "f95db5cfb0350c0128b342dde163200187b7a3f1ecd4f168617ed011837884a6",
+  "published_sha256": "cea3b7a4c15aa785f0d9332a1dedf6fbccd56d2432f58cd2c8d2e67e8fe5ae23"
+ },
+ "reviews/Viscosity-Supersolution.comparison.md": {
+  "original_sha256": "afc1ea236bc29641195f43444be3a9fa29837b366f7e9bcf7ccc1d6853c7caf3",
+  "published_sha256": "f7170ec4df59c50a3af35d50d127d0cdfc61dcef138031e4786f3e4c12626a4a"
+ },
+ "reviews/Viscosity-Terminal-Time-Extrema.codex.comparison.md": {
+  "original_sha256": "eaa6982dd6c4dcc9efcc06d29e706b36054693faa0a7690255c94afd7e1050b8",
+  "published_sha256": "14d06bee5bc8cbee5966fb9ae08d09b85dc8db4791166e89a66dfd71b23045f6"
+ },
+ "reviews/Viscosity-Uniqueness-Cauchy.codex.comparison.md": {
+  "original_sha256": "4208a089b95f2b6799f57734f7f076b2ad7ad5dabf0d66fd8e44c945ce59ae47",
+  "published_sha256": "582fa6a0539b0096dfe2d590d0e74b4163df96040bfb1f7b3d2189fb59a6e5a2"
+ },
+ "reviews/W1p0-Cutoff-Restriction.comparison.md": {
+  "original_sha256": "07b19937f7377b3235f9338ce305a8586dc8ee2ce428bef6f33baf6bdb13d72c",
+  "published_sha256": "d5b3871cafe0060022c0a8328cb3f5712c458c44466392957441e783bb2cd98d"
+ },
+ "reviews/W1p0-Domination.comparison.md": {
+  "original_sha256": "890cb0a10152a59aed3bd63c04ca641ce76d3977095019956a6eaf4921fdaa6c",
+  "published_sha256": "345770be292a44cd08a7b8f1ac3094711ac67aca3a4f1d75997c83cbc1cbf2c3"
+ },
+ "reviews/Weak-Duality.codex.comparison.md": {
+  "original_sha256": "3f7e7587e1e0bde98f3609f9ed1867434b76f5f46f86c588af15f7973a3d4776",
+  "published_sha256": "99237824f6f55d8a535b5c0fdc74b64ec5984ef2453d70b2526b45b4e73c5e32"
+ },
+ "reviews/Zero-Boundary-Integration-By-Parts.comparison.md": {
+  "original_sha256": "7ca0ae68531f3373c00288cf10bb26bb39bf41fe24da3a6d99b8e1d31bddff3b",
+  "published_sha256": "3f40633e29017b281df3a6c9be534ddf7887eeb9142dc8f6e855033e4b92ca61"
+ }
+}

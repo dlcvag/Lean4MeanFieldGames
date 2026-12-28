@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ac6e4c18836037703994d45d4e52dc2da63dec5d5771d5cd29082ff9e792336e",
+    "comparison": "reviews/BV-Differentiability-Dimension-One.antigravity.comparison.md",
+    "comparison_sha256": "208b5ac7d470921e72d739afa16ea34e51b81a2b6b4124ff7a6d45c2790ae62d",
+    "reviewed_commit": "0351e9dbb5b14de81f6fa92a43f46c1088865f35",
+    "date": "2026-12-17T14:18:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ac6e4c18836037703994d45d4e52dc2da63dec5d5771d5cd29082ff9e792336e",
+    "comparison": "reviews/BV-Differentiability-Dimension-One.codex.comparison.md",
+    "comparison_sha256": "07a7ce8ebc9577576c88cfe843cbca8fd05f1885ff894fea84ff1d1e287d214b",
+    "reviewed_commit": "d8f7b6a413dba8df0bb732117605d9a42f77c531",
+    "date": "2026-12-17T14:21:40+00:00"
+  }
+]

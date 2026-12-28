@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d49bb7b6df3cf5e4584b396c6e33f12b6a6021fb910d4960e6622bbb901b4f5c",
+    "comparison": "reviews/Affine-Minorant-Exists.comparison.md",
+    "reviewed_commit": "c56d0ab8da8509a753a648733ae40551e59c782e",
+    "date": "2026-11-03T11:58:34+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "d49bb7b6df3cf5e4584b396c6e33f12b6a6021fb910d4960e6622bbb901b4f5c",
+    "date": "2026-11-03T12:36:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d49bb7b6df3cf5e4584b396c6e33f12b6a6021fb910d4960e6622bbb901b4f5c",
+    "comparison": "reviews/Affine-Minorant-Exists.comparison.md",
+    "reviewed_commit": "72da5802e4dc356a7956b350fb24dc5c1e274ad1",
+    "date": "2026-11-03T18:06:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "98bfe4fc4bf63663b3ed3b269dae5f15ac691dde56d1939676ffd1206c83ded4",
+    "comparison": "reviews/Affine-Minorant-Exists.comparison.md",
+    "reviewed_commit": "5529acd0a96238988ee8f6b4c458c58132d0cc18",
+    "date": "2026-11-10T12:21:06+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "98bfe4fc4bf63663b3ed3b269dae5f15ac691dde56d1939676ffd1206c83ded4",
+    "date": "2026-11-19T18:16:10+00:00"
+  }
+]

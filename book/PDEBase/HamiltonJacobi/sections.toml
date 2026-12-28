@@ -1,0 +1,54 @@
+# Sections of the chapter "Hamilton–Jacobi equations and viscosity solutions", in order. Each lists
+# the Lean files whose notes it holds, named from the chapter's folder;
+# `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Viscosity solutions"
+files = ["Spec.Viscosity", "FrechetTouching", "TouchingOpen", "StrictExtremaStability",
+  "ViscosityBasics", "ViscosityStrictTest", "ViscosityTerminal", "ViscositySupremum",
+  "ViscosityStability", "VanishingViscosity", "VanishingViscosityCauchy"]
+
+[[section]]
+title = "Comparison and the Cauchy problem"
+files = ["ViscosityUniqueness", "FiniteSpeedLemmas", "FiniteSpeed", "FrontPropagation",
+  "CauchyLipschitz", "Spec.Perron", "PerronCauchy", "PerronCauchyExistence",
+  "CauchyExistenceUniqueness", "CauchyExistenceNoStructure"]
+
+[[section]]
+title = "The Hopf–Lax formula"
+files = ["Spec.LagrangianOfHamiltonian", "Spec.HopfLax", "LagrangianOfHamiltonian",
+  "MechanicalHamiltonian", "HopfLaxValue", "HopfLaxSolution", "HopfLaxSemiconcavity",
+  "HopfLaxEnvelope", "HopfLaxViscosity", "CauchyValueViscosity"]
+
+[[section]]
+title = "Differential games and the Isaacs equation"
+files = ["Spec.IsaacsHamiltonians", "Spec.TerminalViscosity", "IsaacsHamiltonians",
+  "IsaacsEquation", "TerminalViscosity", "GameRepresentation"]
+
+[[section]]
+title = "The static equation"
+files = ["Spec.StaticViscosity", "StaticViscosity", "StaticViscosityTest", "StaticSupremum",
+  "StaticComparison", "StaticComparisonLipschitz", "StaticComparisonModulus", "StaticLipschitz",
+  "StaticViscousFinal"]
+
+[[section]]
+title = "Perron's method and convex Hamiltonians"
+files = ["Spec.PerronStatic", "PerronStatic", "PerronStaticUnique", "ConvexSubsolutions",
+  "ConvexSolutions"]
+
+[[section]]
+title = "The eikonal equation and metric subsolutions"
+files = ["EikonalDistance", "EikonalExamples", "Spec.MetricSubsolutions", "MetricSubsolutions",
+  "MaximalSubsolutionExamples"]
+
+[[section]]
+title = "The cell problem and the effective Hamiltonian"
+files = ["Spec.CellProblem", "CellProblem", "CellProblemExistence", "Spec.CorrectorExamples",
+  "CorrectorExamples.OneDimLift", "CorrectorExamples.OneDimUniqueness", "EffectiveHamiltonian",
+  "EffectiveHamiltonianFormulas", "EffectiveHamiltonianConvex", "EffectiveHamiltonianOneDim",
+  "EffectiveHamiltonianLargeTime", "PeriodicHomogenization"]
+
+[[section]]
+title = "Classical solutions and viscous equations"
+files = ["BochnerIdentity", "HopfCole", "ClassicalComparison", "SubsolutionIntegralIdentity",
+  "SubsolutionControlBound.ControlBound"]

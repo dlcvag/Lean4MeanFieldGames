@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "85daad5198c16fc5dd9cf678b9e1ce86252b25983145702835c64b75fa29a6c9",
+    "comparison": "reviews/Saddle-Point-Set-Eq-Prod.comparison.md",
+    "comparison_sha256": "231f3a1c89390ad1cf7ce6dc394fc813d12af6cdd6184c16debdae988273da99",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "85daad5198c16fc5dd9cf678b9e1ce86252b25983145702835c64b75fa29a6c9",
+    "comparison": "reviews/Saddle-Point-Set-Eq-Prod.claude.comparison.md",
+    "comparison_sha256": "a12493c74700adc000d7f50ef0ae8145a68481d6354c97add208547f7497e158",
+    "reviewed_commit": "c5275e144254cc6523e7b38cfe603b7752c4a2c0",
+    "date": "2026-11-29T13:45:04+00:00"
+  }
+]

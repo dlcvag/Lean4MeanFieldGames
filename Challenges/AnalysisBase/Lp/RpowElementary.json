@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.RpowElementary",
+  "solution_module": "AnalysisBase.Lp.RpowElementary",
+  "theorem_names": [
+    "AnalysisBase.Lp.add_rpow_le_two_rpow_mul",
+    "AnalysisBase.Lp.add_add_rpow_le_three_rpow_mul",
+    "AnalysisBase.Lp.rpow_le_one_add_rpow",
+    "AnalysisBase.Lp.pi_norm_rpow_le_sum_abs_rpow",
+    "AnalysisBase.Lp.norm_rpow_le_sum_abs_rpow"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

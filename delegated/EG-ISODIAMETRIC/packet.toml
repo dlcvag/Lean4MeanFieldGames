@@ -1,0 +1,10 @@
+id = "EG-ISODIAMETRIC"
+assigned_to = "antigravity"
+priority = 53
+tasks = ["EG-ISODIAMETRIC"]
+allowed_paths = [
+  "lean/AnalysisBase/GeometricMeasure/SteinerSymmetrization.lean",
+  "lean/AnalysisBase/GeometricMeasure/Isodiametric.lean",
+  "docs/proposals/EG-ISODIAMETRIC.md",
+  "delegated/EG-ISODIAMETRIC/REPORT.md"
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "467386598cbddec157534db29112a4dfea0187d1535ab738d6c74ebb5b549c72",
+    "comparison": "reviews/Torus-Weak-Derivative-Translation.comparison.md",
+    "reviewed_commit": "15f318501326ee8bbe7f00684b62887367bd9b00",
+    "date": "2026-11-04T16:03:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "46a4f32b78a0980de12aea5d8f7540a7cc62bd5fd7260710e506f56b0842e450",
+    "comparison": "reviews/Torus-Weak-Derivative-Translation.comparison.md",
+    "comparison_sha256": "fda99804b66c6ba04445f0d84c6caf493401c49a33ab0298f010a341b25ea812",
+    "reviewed_commit": "a6064cba94f9f473a2da81bae8548ffb36e4ec42",
+    "date": "2026-11-10T21:41:29+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "46a4f32b78a0980de12aea5d8f7540a7cc62bd5fd7260710e506f56b0842e450",
+    "date": "2026-11-19T18:15:07+00:00"
+  }
+]

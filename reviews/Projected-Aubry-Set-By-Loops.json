@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b28d88c3c90aa7e3a16592a0d2d2da43918b60c9fb31ad18937c477303939810",
+    "comparison": "reviews/Projected-Aubry-Set-By-Loops.codex.comparison.md",
+    "comparison_sha256": "4376bff8a63c8b77c706679e38cf1e9b9be106b1c0379ddeabdd80d0223e90db",
+    "reviewed_commit": "5eb39f1c27ac95052297eeebcc6cd6653dee8de2",
+    "date": "2026-12-13T05:03:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b28d88c3c90aa7e3a16592a0d2d2da43918b60c9fb31ad18937c477303939810",
+    "comparison": "reviews/Projected-Aubry-Set-By-Loops.antigravity.comparison.md",
+    "comparison_sha256": "5774fa8ebc3f606328f5f711858a22edaaa51e37dbd0939bceee32154095d4ca",
+    "reviewed_commit": "88a79b7be7dd612f6a244d65165885bfa4ae21fe",
+    "date": "2026-12-13T06:38:01+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.Coarea",
+  "solution_module": "AnalysisBase.GeometricMeasure.Coarea",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.coarea_formula"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

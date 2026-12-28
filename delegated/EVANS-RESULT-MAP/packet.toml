@@ -1,0 +1,8 @@
+id = "EVANS-RESULT-MAP"
+assigned_to = "codex"
+priority = 66
+tasks = ["EVANS-RESULT-MAP"]
+allowed_paths = [
+  "paper_registry/inventory/Evans2010-map.csv",
+  "delegated/EVANS-RESULT-MAP/REPORT.md"
+]

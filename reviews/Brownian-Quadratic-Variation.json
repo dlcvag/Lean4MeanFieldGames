@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4f28bbd2c99da2bbe3e099c5b96f890f3cfa3f56828c4d16b9620611deabb667",
+    "comparison": "reviews/Brownian-Quadratic-Variation.codex.comparison.md",
+    "comparison_sha256": "9e371b9e1a44e705633627d0d76c3c59fc0a981f4de21078f62f6de5ef2dbc70",
+    "reviewed_commit": "b515b618f32f68d09b2d359b67fcb3ffd97f2b55",
+    "date": "2026-12-19T06:32:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4f28bbd2c99da2bbe3e099c5b96f890f3cfa3f56828c4d16b9620611deabb667",
+    "comparison": "reviews/Brownian-Quadratic-Variation.antigravity.comparison.md",
+    "comparison_sha256": "a405917d08c396655bef17afb379e71c33903238935cf5c7b8f6b9186f7230d9",
+    "reviewed_commit": "0b418803e769be40cc83bd389ffaecf2f094216b",
+    "date": "2026-12-19T08:11:01+00:00"
+  }
+]

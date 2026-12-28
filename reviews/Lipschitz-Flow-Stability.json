@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a5ecdd85cb10744fc1ed4483a0a50c2bdac7af511419363a234acfe39f7bead9",
+    "comparison": "reviews/Lipschitz-Flow-Stability.comparison.md",
+    "comparison_sha256": "134de0d80b186d6460d16fd7b5444cd366012e4238d304d89c416783532ed645",
+    "reviewed_commit": "1136e25cd573151e9600afbdcca056dd912300d7",
+    "date": "2026-11-28T09:24:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a5ecdd85cb10744fc1ed4483a0a50c2bdac7af511419363a234acfe39f7bead9",
+    "comparison": "reviews/Lipschitz-Flow-Stability.claude.comparison.md",
+    "comparison_sha256": "75d75612c8394b4826d1e13b9325b2011f5a4210788c36837ec360ff40bea951",
+    "reviewed_commit": "d5c2ad396222ed0b76334d01864db26619977c1c",
+    "date": "2026-11-29T00:46:22+00:00"
+  }
+]

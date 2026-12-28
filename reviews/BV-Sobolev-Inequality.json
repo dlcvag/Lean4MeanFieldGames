@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9ba18a9fb0db122163068033a531a17c524e414f4f68891fe49114dc73963082",
+    "comparison": "reviews/BV-Sobolev-Inequality.comparison.md",
+    "comparison_sha256": "d146880b1df7393f4920929fd9327f2ee5bff6d46552d76a2e0659eade5e3f18",
+    "reviewed_commit": "a41608ad2317bc110a5d5c4ed52cb18146fdc1e1",
+    "date": "2026-11-27T23:42:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9ba18a9fb0db122163068033a531a17c524e414f4f68891fe49114dc73963082",
+    "comparison": "reviews/BV-Sobolev-Inequality.claude.comparison.md",
+    "comparison_sha256": "29555c86eb405cd91851d962364aba073981e8655d6d5c5e2060068e236b938f",
+    "reviewed_commit": "d361f9e7810b6aa75aa4ff1de5936768bc481694",
+    "date": "2026-11-28T21:38:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9ba18a9fb0db122163068033a531a17c524e414f4f68891fe49114dc73963082",
+    "comparison": "reviews/BV-Sobolev-Inequality.comparison.md",
+    "comparison_sha256": "9d0fc43ab33123eeb1b3c4d6b38f958aa08ad40f35b2fc08e9392f4f1179923f",
+    "reviewed_commit": "02b33e16632c0888694f8d510f36795021bb9fe8",
+    "date": "2026-12-09T17:31:16+00:00"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.MorreyC1",
+  "solution_module": "AnalysisBase.Sobolev.MorreyC1",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.ball_average_potential_estimate_c1",
+    "AnalysisBase.Sobolev.morrey_inequality_c1",
+    "AnalysisBase.Sobolev.ball_poincare_c1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

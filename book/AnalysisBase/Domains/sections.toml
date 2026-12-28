@@ -1,0 +1,19 @@
+# Sections of the chapter "Domains and the torus", in order. Each lists the Lean files whose notes it
+# holds, named from the chapter's folder; `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "The torus and periodic functions"
+files = ["Spec.Torus", "Spec.CubeTorus", "CubeTorus", "PeriodicConvolution"]
+
+[[section]]
+title = "Calculus on rectangles"
+files = ["RectangleCalculus", "RectangleParts", "RectanglePotential"]
+
+[[section]]
+title = "Integration by parts and Green's identities on boxes"
+files = ["BoxIntegrationByParts", "BoxGreen"]
+
+[[section]]
+title = "Lipschitz domains and the Gauss–Green theorem"
+files = ["Spec.LipschitzBoundary", "Spec.OutwardNormal", "Spec.OuterNormal", "LipschitzArea",
+  "LipschitzGaussGreen", "OuterNormal", "C2CollarSurfaceMeasure"]

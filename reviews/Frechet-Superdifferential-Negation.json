@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f0c570acc94dcf3093465bbba14e0976fb5aea43343b1d124d2bd7cfeb322391",
+    "comparison": "reviews/Frechet-Superdifferential-Negation.comparison.md",
+    "comparison_sha256": "9b7c529309fc89e6ccae2c28942f61b90e5060133a8573aaf781cf22f98f85ca",
+    "reviewed_commit": "51c0ccae789b3b3eb3e13ba9a95bccea9b775f7e",
+    "date": "2026-11-30T09:43:37+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f0c570acc94dcf3093465bbba14e0976fb5aea43343b1d124d2bd7cfeb322391",
+    "comparison": "reviews/Frechet-Superdifferential-Negation.codex.comparison.md",
+    "comparison_sha256": "cc80cef379b78054be5604d5f5dc67fa1f098de937755fc4fe64f88ffc60dd15",
+    "reviewed_commit": "0608455ea5e2a2bb482f256124a02678f009ca78",
+    "date": "2026-12-04T13:26:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1153980571148586d0e1515e84692c685980e1b38ca368ac96156041c50636b9",
+    "comparison": "reviews/Frechet-Superdifferential-Negation.comparison.md",
+    "comparison_sha256": "483de793c4f360011a1914748ab06eca7a76c2b7c9bbcf7f1812e612a484a634",
+    "reviewed_commit": "e6259c0dd10167f4afc0ff4ae695c9b9fff415f1",
+    "date": "2026-12-05T14:21:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1153980571148586d0e1515e84692c685980e1b38ca368ac96156041c50636b9",
+    "comparison": "reviews/Frechet-Superdifferential-Negation.codex.comparison.md",
+    "comparison_sha256": "880bfe90f8020708a215d0c328e995b595fb8c4b9ec8a9750ce996c1abcad5a7",
+    "reviewed_commit": "7d8e02ee8265f5a21fdb8ce0054d8a48f5b39dca",
+    "date": "2026-12-05T15:08:05+00:00"
+  }
+]

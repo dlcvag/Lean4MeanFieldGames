@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "97a816a5e3652a30751547c50f94d1daf1f12bf063683c13a055e3210a23888c",
+    "comparison": "reviews/Log-Density-Lp-Split-Bound.comparison.md",
+    "comparison_sha256": "25d7ba1da25256a8a65c190b2b9cd6599c93cacc29e70509eec977c259671271",
+    "reviewed_commit": "1136e25cd573151e9600afbdcca056dd912300d7",
+    "date": "2026-11-28T09:24:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-c",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "97a816a5e3652a30751547c50f94d1daf1f12bf063683c13a055e3210a23888c",
+    "comparison": "reviews/Log-Density-Lp-Split-Bound.claude.comparison.md",
+    "comparison_sha256": "ae8ae1acefebeb009b652cbf287aa96b5d138ec2b2ecad64bdf4fc4b1d6c9e73",
+    "reviewed_commit": "af3ba29ae195037d93e3fec48f20dae3e0f4b9e9",
+    "date": "2026-12-05T14:16:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "bd072ce90ecbbdf7539c65ed4c7c815fa16d94318187a6f100bc45dc41a9ecaa",
+    "comparison": "reviews/Log-Density-Lp-Split-Bound.claude.comparison.md",
+    "comparison_sha256": "96529e6e0adb18dc38f4ecdde3dca0b1028a3403eddbfdb7499c0a9b96cb3904",
+    "reviewed_commit": "c6a4621492f67067453920c8e7d8c363790a78a5",
+    "date": "2026-12-06T13:07:50+00:00"
+  }
+]

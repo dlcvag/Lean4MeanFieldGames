@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "676071db21599040e04dc3a572c7f354fcd4cc9135c790c800dfdae6549403ac",
+    "comparison": "reviews/Order-Reversing-Involution.codex.comparison.md",
+    "comparison_sha256": "5dfdd97cd53b8aba0a84ac00f68dde1935b777bb3e1755a2bc307d4ea2f90d53",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "676071db21599040e04dc3a572c7f354fcd4cc9135c790c800dfdae6549403ac",
+    "comparison": "reviews/Order-Reversing-Involution.antigravity.comparison.md",
+    "comparison_sha256": "a731281ef8eeffd35fbddf05ca1f4396d35a781803b2cd5ea6fea3376ae242a3",
+    "reviewed_commit": "1e3d1805f64edca7588fc79d9ceb71bcaefd98df",
+    "date": "2026-12-11T14:15:58+00:00"
+  }
+]

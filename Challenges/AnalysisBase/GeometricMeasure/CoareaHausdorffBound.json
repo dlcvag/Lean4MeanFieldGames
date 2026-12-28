@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.CoareaHausdorffBound",
+  "solution_module": "AnalysisBase.GeometricMeasure.CoareaHausdorffBound",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.exists_measurable_slice_bound_hausdorff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

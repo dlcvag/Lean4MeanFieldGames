@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f982ac5374abebc957d3a27a6d4b6534dc6283bc330ed8b00e05fa5cdb6155e0",
+    "comparison": "reviews/Projected-Aubry-Set-Norm-Minus-Potential.codex.comparison.md",
+    "comparison_sha256": "247c0dd5651b438f998397afad1cf24647c474d7d2cb0507ae9ad1e86724b802",
+    "reviewed_commit": "d7fc194e2d8c1b7ed08c9f40a044cc1c164fc1f4",
+    "date": "2026-12-13T04:55:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f982ac5374abebc957d3a27a6d4b6534dc6283bc330ed8b00e05fa5cdb6155e0",
+    "comparison": "reviews/Projected-Aubry-Set-Norm-Minus-Potential.antigravity.comparison.md",
+    "comparison_sha256": "69da79d672f13a9b05c7a1c12e5ed4fed3ea99f853bc03a2b6442ea58ab77c85",
+    "reviewed_commit": "a7bb82a290bf2e8ebbeacad04ad6c0f9c40b522e",
+    "date": "2026-12-13T06:09:22+00:00"
+  }
+]

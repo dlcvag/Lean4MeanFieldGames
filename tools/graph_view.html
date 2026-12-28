@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lean4MFG dependency graph</title>
+<!-- Written by `python3 tools/mfg.py graph`, which puts the graph's data in place of the marker
+     below. Mathematics is typeset by KaTeX when the page can reach its CDN, and shown as source
+     otherwise. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+        onload="window.mathReady = true; typeset(document.body)"></script>
+<style>
+:root {
+  --bg: #fbfaf8; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e3e1dc;
+  --def: #eef3fb; --def-edge: #5b7fbf; --thm: #ffffff; --thm-edge: #3b3b38;
+  --open: #b4532a; --statement: #8a8984; --reads: #b9b8b2; --proof: #2f6fd6; --link: #c9a227;
+  --back: #c0392b; --hl: #ffe9a8; --sel: #2f6fd6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b1b1a; --panel: #242423; --ink: #ecebe7; --muted: #a09f9a; --line: #3a3a38;
+    --def: #22324d; --def-edge: #7fa2e0; --thm: #2b2b29; --thm-edge: #cfcdc6;
+    --open: #e08a5f; --statement: #8f8e88; --reads: #5c5b57; --proof: #6ea0f2; --link: #d8b54a;
+    --back: #e5675a; --hl: #5a4a17; --sel: #6ea0f2;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+#app { display: grid; grid-template-columns: 260px 1fr 380px; grid-template-rows: auto 1fr;
+  height: 100vh; }
+header { grid-column: 1 / 4; padding: 10px 16px; border-bottom: 1px solid var(--line);
+  display: flex; gap: 18px; align-items: baseline; flex-wrap: wrap; }
+header h1 { font-size: 16px; margin: 0; }
+header .stats { color: var(--muted); font-size: 13px; }
+nav { overflow-y: auto; border-right: 1px solid var(--line); padding: 8px 0; }
+nav .part { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+  padding: 12px 14px 4px; }
+nav a { display: flex; justify-content: space-between; gap: 8px; padding: 4px 14px;
+  color: var(--ink); text-decoration: none; cursor: pointer; font-size: 13px; }
+nav a:hover { background: var(--line); }
+nav a.on { background: var(--sel); color: #fff; }
+nav a .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+nav a.on .n { color: #fff; }
+nav a .warn { color: var(--back); font-weight: 600; margin-left: 4px; }
+nav a.on .warn { color: #fff; }
+main { position: relative; overflow: hidden; }
+#toolbar { position: absolute; top: 8px; left: 8px; right: 8px; z-index: 2; display: flex;
+  gap: 12px; flex-wrap: wrap; align-items: center; font-size: 12px; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; }
+#toolbar label { display: inline-flex; gap: 4px; align-items: center; cursor: pointer; }
+#toolbar .sw { display: inline-block; width: 16px; height: 0; border-top: 2px solid; }
+#toolbar input[type=search] { font: inherit; padding: 2px 6px; border: 1px solid var(--line);
+  border-radius: 4px; background: var(--bg); color: var(--ink); width: 160px; }
+svg { width: 100%; height: 100%; display: block; cursor: grab; user-select: none; }
+svg.drag { cursor: grabbing; }
+.node rect { stroke-width: 1.3; }
+.node text { font-size: 11px; fill: var(--ink); pointer-events: none; }
+.node { cursor: pointer; }
+.node.def rect { fill: var(--def); stroke: var(--def-edge); }
+.node.thm rect { fill: var(--thm); stroke: var(--thm-edge); }
+.node.open rect { stroke: var(--open); stroke-dasharray: 4 2; }
+.node.ext rect { fill: none; stroke: var(--muted); stroke-dasharray: 2 2; }
+.node.ext text { fill: var(--muted); font-style: italic; }
+.node.dim { opacity: .18; }
+.node.hl rect { fill: var(--hl); }
+.node.sel rect { stroke: var(--sel); stroke-width: 3; }
+.edge { fill: none; stroke-width: 1.1; }
+.edge.statement { stroke: var(--statement); }
+.edge.reads { stroke: var(--reads); stroke-dasharray: 2 3; }
+.edge.proof { stroke: var(--proof); }
+.edge.link { stroke: var(--link); stroke-dasharray: 5 3; }
+.edge.back { stroke: var(--back); stroke-width: 2; }
+.edge.dim { opacity: .07; }
+.edge.hl { stroke-width: 2.2; opacity: 1; }
+aside { overflow-y: auto; border-left: 1px solid var(--line); background: var(--panel); }
+.tabs { display: flex; border-bottom: 1px solid var(--line); position: sticky; top: 0;
+  background: var(--panel); z-index: 1; }
+.tabs button { flex: 1; font: inherit; background: none; border: 0; padding: 9px; cursor: pointer;
+  color: var(--muted); border-bottom: 2px solid transparent; }
+.tabs button.on { color: var(--ink); border-bottom-color: var(--sel); }
+.pane { padding: 12px 16px 40px; }
+.pane h2 { font-size: 15px; margin: 4px 0 8px; }
+.pane h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+  margin: 16px 0 6px; }
+.pane .meta { color: var(--muted); font-size: 12px; word-break: break-all; }
+.pane ul { margin: 0; padding-left: 18px; }
+.pane li { margin: 2px 0; }
+.pane a { color: var(--sel); cursor: pointer; text-decoration: none; }
+.pane a:hover { text-decoration: underline; }
+.tag { display: inline-block; font-size: 11px; padding: 0 6px; border-radius: 8px;
+  border: 1px solid var(--line); color: var(--muted); margin-right: 4px; }
+ol.order { padding-left: 0; list-style: none; counter-reset: none; }
+ol.order li { display: grid; grid-template-columns: 30px 1fr 52px; gap: 6px; font-size: 12px;
+  padding: 1px 0; }
+ol.order .num { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+ol.order .was { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+ol.order .was.moved { color: var(--ink); }
+.section-title { font-weight: 600; font-size: 13px; margin: 14px 0 4px; }
+.note-box { font-size: 12px; color: var(--muted); border-left: 3px solid var(--line);
+  padding: 4px 8px; margin: 8px 0; }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Lean4MFG dependency graph</h1>
+    <span class="stats" id="stats"></span>
+  </header>
+  <nav id="nav"></nav>
+  <main>
+    <div id="toolbar">
+      <label><input type="checkbox" data-kind="statement" checked>
+        <span class="sw" style="border-color:var(--statement)"></span>statement</label>
+      <label><input type="checkbox" data-kind="reads">
+        <span class="sw" style="border-color:var(--reads);border-top-style:dotted"></span>reads</label>
+      <label><input type="checkbox" data-kind="proof" checked>
+        <span class="sw" style="border-color:var(--proof)"></span>proof</label>
+      <label><input type="checkbox" data-kind="link">
+        <span class="sw" style="border-color:var(--link);border-top-style:dashed"></span>link</label>
+      <label title="Hide an edge when a longer path of shown edges already joins its ends">
+        <input type="checkbox" id="reduce" checked>hide implied</label>
+      <label title="Show the notes of other chapters that this chapter uses or is used by">
+        <input type="checkbox" id="external">other chapters</label>
+      <input type="search" id="find" placeholder="Find a note…">
+    </div>
+    <svg id="svg"><g id="viewport"></g></svg>
+  </main>
+  <aside>
+    <div class="tabs">
+      <button data-tab="order" class="on">Chapter order</button>
+      <button data-tab="note">Note</button>
+    </div>
+    <div class="pane" id="pane-order"></div>
+    <div class="pane" id="pane-note" hidden></div>
+  </aside>
+</div>
+<script>
+const DATA = /*GRAPH_DATA*/null;
+const KINDS = ["statement", "reads", "proof", "link"];
+const ORDER_KINDS = new Set(["statement", "reads", "proof"]);
+const NODE = Object.fromEntries(DATA.nodes.map(n => [n.id, n]));
+const chapterKey = n => n.library + "/" + n.chapter;
+const CHAPTERS = DATA.chapters.map(c => ({...c, key: c.library + "/" + c.folder}));
+const CHAPTER = Object.fromEntries(CHAPTERS.map(c => [c.key, c]));
+const CHAPTER_INDEX = Object.fromEntries(CHAPTERS.map((c, i) => [c.key, i]));
+const USES = {}, USED_BY = {};
+for (const n of DATA.nodes) { USES[n.id] = []; USED_BY[n.id] = []; }
+for (const e of DATA.edges) { USES[e.from].push(e); USED_BY[e.to].push(e); }
+const BACK = new Set(DATA.backward.map(e => e.from + ">" + e.to));
+const state = { chapter: "overview", selected: null, tab: "order",
+  kinds: new Set(["statement", "proof"]), reduce: true, external: false };
+
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
+}
+function typeset(el) {
+  if (window.mathReady && window.renderMathInElement) {
+    renderMathInElement(el, { delimiters: [{left: "$$", right: "$$", display: true},
+      {left: "$", right: "$", display: false}], throwOnError: false });
+  }
+}
+
+// ---------- statistics and navigation ----------
+function renderStats() {
+  const count = k => DATA.edges.filter(e => e.kind === k).length;
+  const before = CHAPTERS.reduce((s, c) => s + c.current_violations, 0);
+  const after = CHAPTERS.reduce((s, c) => s + c.proposed_violations, 0);
+  document.getElementById("stats").textContent =
+    `${DATA.nodes.length} notes · ${DATA.edges.length} edges (` +
+    KINDS.map(k => `${count(k)} ${k}`).join(", ") + `) · uses printed before what they use: ` +
+    `${before} now, ${after} proposed · ${DATA.backward.length} uses of a later chapter`;
+}
+function renderNav() {
+  const nav = document.getElementById("nav");
+  const back = {};
+  for (const e of DATA.backward) { const k = chapterKey(NODE[e.from]); back[k] = (back[k] || 0) + 1; }
+  let html = `<a data-ch="overview" class="${state.chapter === "overview" ? "on" : ""}">` +
+    `<span>Overview of chapters</span></a>`;
+  let part = null;
+  for (const c of CHAPTERS) {
+    if (c.part !== part) { part = c.part; html += `<div class="part">${esc(part)}</div>`; }
+    const warn = back[c.key] ? `<span class="warn" title="uses of a later chapter">↑${back[c.key]}</span>` : "";
+    html += `<a data-ch="${esc(c.key)}" class="${state.chapter === c.key ? "on" : ""}">` +
+      `<span>${esc(c.title)}</span><span class="n">${c.current.length}${warn}</span></a>`;
+  }
+  nav.innerHTML = html;
+  typeset(nav);
+  nav.querySelectorAll("a").forEach(a => a.onclick = () => showChapter(a.dataset.ch));
+}
+
+// ---------- layered layout ----------
+function transitiveReduction(ids, edges) {
+  const out = {};
+  for (const id of ids) out[id] = new Set();
+  for (const e of edges) out[e.from].add(e.to);
+  const keep = [];
+  for (const e of edges) {
+    // Is there another path from e.from to e.to of length two or more?
+    let found = false;
+    const stack = [...out[e.from]].filter(x => x !== e.to);
+    const seen = new Set(stack);
+    while (stack.length && !found) {
+      const x = stack.pop();
+      for (const y of out[x] || []) {
+        if (y === e.to) { found = true; break; }
+        if (!seen.has(y)) { seen.add(y); stack.push(y); }
+      }
+    }
+    if (!found) keep.push(e);
+  }
+  return keep;
+}
+
+function layout(ids, edges, label) {
+  // Layer 0 holds what uses nothing shown; each note sits one layer below the deepest it uses.
+  const uses = {}, users = {};
+  for (const id of ids) { uses[id] = []; users[id] = []; }
+  for (const e of edges) { uses[e.from].push(e.to); users[e.to].push(e.from); }
+  const layer = {}, visiting = new Set();
+  function depth(id) {
+    if (id in layer) return layer[id];
+    if (visiting.has(id)) return 0;
+    visiting.add(id);
+    let d = 0;
+    for (const u of uses[id]) d = Math.max(d, depth(u) + 1);
+    visiting.delete(id);
+    return layer[id] = d;
+  }
+  ids.forEach(depth);
+  const layers = [];
+  for (const id of ids) (layers[layer[id]] ||= []).push(id);
+  for (const l of layers) l && l.sort();
+  const pos = {};
+  const place = () => layers.forEach(l => l && l.forEach((id, i) => pos[id] = i));
+  place();
+  const bary = (id, nbrs) => nbrs[id].length
+    ? nbrs[id].reduce((s, x) => s + pos[x], 0) / nbrs[id].length : pos[id];
+  for (let sweep = 0; sweep < 8; sweep++) {
+    const down = sweep % 2 === 0;
+    const order = down ? layers.keys() : [...layers.keys()].reverse();
+    for (const i of order) {
+      if (!layers[i]) continue;
+      const nbrs = down ? uses : users;
+      const b = Object.fromEntries(layers[i].map(id => [id, bary(id, nbrs)]));
+      layers[i].sort((a, c) => b[a] - b[c]);
+      layers[i].forEach((id, k) => pos[id] = k);
+    }
+  }
+  const W = {}, H = 26, GAPX = 18, GAPY = 70;
+  for (const id of ids) W[id] = Math.max(60, label(id).length * 6.4 + 16);
+  // A layer wider than the page is folded into several rows, so that many notes with nothing
+  // between them don't make one long line.
+  const total = ids.reduce((s, id) => s + W[id] + GAPX, 0);
+  const maxW = Math.max(900, Math.sqrt(total * (H + GAPY)) * 2.2);
+  const rows = [];
+  for (const l of layers) {
+    if (!l) continue;
+    let row = [], x = 0;
+    for (const id of l) {
+      if (row.length && x + W[id] > maxW) { rows.push(row); row = []; x = 0; }
+      row.push(id); x += W[id] + GAPX;
+    }
+    rows.push(row);
+  }
+  const xy = {};
+  let width = 0;
+  rows.forEach((row, i) => {
+    let x = 0;
+    for (const id of row) { xy[id] = {x, y: i * (H + GAPY), w: W[id], h: H}; x += W[id] + GAPX; }
+    width = Math.max(width, x - GAPX);
+  });
+  rows.forEach(row => {
+    const last = xy[row[row.length - 1]];
+    const shift = (width - (last.x + last.w)) / 2;
+    row.forEach(id => xy[id].x += shift);
+  });
+  return {xy, width, height: rows.length * (H + GAPY)};
+}
+
+// ---------- drawing ----------
+const svg = document.getElementById("svg"), vp = document.getElementById("viewport");
+let view = {x: 0, y: 0, k: 1};
+function applyView() { vp.setAttribute("transform", `translate(${view.x},${view.y}) scale(${view.k})`); }
+function fit(width, height) {
+  const r = svg.getBoundingClientRect();
+  const k = Math.min(1.2, (r.width - 40) / Math.max(width, 1), (r.height - 90) / Math.max(height, 1));
+  view = {k: Math.max(k, 0.08), x: 0, y: 0};
+  view.x = (r.width - width * view.k) / 2;
+  view.y = 60;
+  applyView();
+}
+svg.addEventListener("wheel", ev => {
+  ev.preventDefault();
+  const r = svg.getBoundingClientRect(), mx = ev.clientX - r.left, my = ev.clientY - r.top;
+  const f = Math.exp(-ev.deltaY * 0.0015);
+  view.x = mx - (mx - view.x) * f; view.y = my - (my - view.y) * f; view.k *= f;
+  applyView();
+}, {passive: false});
+let drag = null;
+svg.addEventListener("mousedown", ev => { drag = {x: ev.clientX, y: ev.clientY, vx: view.x, vy: view.y};
+  svg.classList.add("drag"); });
+window.addEventListener("mousemove", ev => { if (!drag) return;
+  view.x = drag.vx + ev.clientX - drag.x; view.y = drag.vy + ev.clientY - drag.y; applyView(); });
+window.addEventListener("mouseup", () => { drag = null; svg.classList.remove("drag"); });
+
+function edgePath(a, b) {
+  // From the user (below) up to what it uses (above).
+  const x1 = a.x + a.w / 2, y1 = a.y, x2 = b.x + b.w / 2, y2 = b.y + b.h;
+  const my = (y1 + y2) / 2;
+  return `M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}`;
+}
+
+function drawChapter(key) {
+  const chapter = CHAPTER[key];
+  const ids = new Set(chapter.current);
+  let shown = DATA.edges.filter(e => state.kinds.has(e.kind));
+  let nodes = [...ids];
+  if (state.external) {
+    const extra = new Set();
+    for (const e of shown) {
+      if (ids.has(e.from) && !ids.has(e.to)) extra.add(e.to);
+      if (ids.has(e.to) && !ids.has(e.from)) extra.add(e.from);
+    }
+    nodes = nodes.concat([...extra]);
+  }
+  const inView = new Set(nodes);
+  shown = shown.filter(e => inView.has(e.from) && inView.has(e.to) && (ids.has(e.from) || ids.has(e.to)));
+  if (state.reduce) shown = transitiveReduction(nodes, shown);
+  const {xy, width, height} = layout(nodes, shown, id => id);
+  let g = "";
+  for (const e of shown) {
+    const back = BACK.has(e.from + ">" + e.to) ? " back" : "";
+    g += `<path class="edge ${e.kind}${back}" data-from="${esc(e.from)}" data-to="${esc(e.to)}" ` +
+      `d="${edgePath(xy[e.from], xy[e.to])}"><title>${esc(e.from)} uses ${esc(e.to)} (${e.kind})</title></path>`;
+  }
+  for (const id of nodes) {
+    const n = NODE[id], p = xy[id];
+    const cls = ["node", n.type === "definition" ? "def" : "thm"];
+    if (!ids.has(id)) cls.push("ext");
+    else if (n.type === "theorem" && n.label !== "Proved") cls.push("open");
+    g += `<g class="${cls.join(" ")}" data-id="${esc(id)}" transform="translate(${p.x},${p.y})">` +
+      `<rect width="${p.w}" height="${p.h}" rx="${n.type === "definition" ? 10 : 2}"></rect>` +
+      `<text x="8" y="17">${esc(id)}</text><title>${esc(n.title)}` +
+      (ids.has(id) ? "" : ` (${esc(chapterKey(n))})`) + `</title></g>`;
+  }
+  vp.innerHTML = g;
+  bindNodes();
+  fit(width, height);
+}
+
+function drawOverview() {
+  const counts = {};
+  for (const e of DATA.edges) {
+    if (!state.kinds.has(e.kind)) continue;
+    const a = chapterKey(NODE[e.from]), b = chapterKey(NODE[e.to]);
+    if (a === b) continue;
+    const k = a + ">" + b;
+    counts[k] = (counts[k] || 0) + 1;
+  }
+  const keys = CHAPTERS.map(c => c.key);
+  let edges = Object.entries(counts).map(([k, n]) => {
+    const [from, to] = k.split(">");
+    return {from, to, n};
+  });
+  const full = edges;
+  if (state.reduce) edges = transitiveReduction(keys, edges);
+  const label = k => CHAPTER[k].folder + "  " + CHAPTER[k].current.length;
+  const {xy, width, height} = layout(keys, edges, label);
+  let g = "";
+  for (const e of edges) {
+    const back = CHAPTER_INDEX[e.to] > CHAPTER_INDEX[e.from] ? " back" : "";
+    g += `<path class="edge statement${back}" style="stroke-width:${Math.min(1 + Math.log2(e.n), 6)}" ` +
+      `d="${edgePath(xy[e.from], xy[e.to])}"><title>${esc(e.from)} uses ${esc(e.to)}: ${e.n} edges` +
+      `${back ? " (a later chapter)" : ""}</title></path>`;
+  }
+  for (const k of keys) {
+    const p = xy[k];
+    g += `<g class="node thm" data-ch="${esc(k)}" transform="translate(${p.x},${p.y})">` +
+      `<rect width="${p.w}" height="${p.h}" rx="4"></rect><text x="8" y="17">${esc(label(k))}</text>` +
+      `<title>${esc(CHAPTER[k].title)} (${esc(k)})</title></g>`;
+  }
+  vp.innerHTML = g;
+  vp.querySelectorAll(".node").forEach(el => el.onclick = ev => { ev.stopPropagation();
+    showChapter(el.dataset.ch); });
+  fit(width, height);
+  const backs = full.filter(e => CHAPTER_INDEX[e.to] > CHAPTER_INDEX[e.from]);
+  document.getElementById("pane-order").innerHTML =
+    `<h2>Chapters</h2><p class="meta">Each box is a chapter with its number of notes; an arrow ` +
+    `runs up from a chapter to one it uses, thicker for more uses. Red arrows point to a chapter ` +
+    `printed later in the book. Click a chapter to open it.</p>` +
+    `<h3>Uses of a later chapter (${DATA.backward.length})</h3><ul>` +
+    DATA.backward.map(e => `<li><a data-go="${esc(e.from)}">${esc(e.from)}</a> ` +
+      `<span class="meta">(${esc(chapterKey(NODE[e.from]))})</span> uses ` +
+      `<a data-go="${esc(e.to)}">${esc(e.to)}</a> <span class="meta">(${esc(chapterKey(NODE[e.to]))}, ` +
+      `${e.kind})</span></li>`).join("") + `</ul>`;
+  bindLinks(document.getElementById("pane-order"));
+  setTab("order");
+}
+
+function bindNodes() {
+  vp.querySelectorAll(".node").forEach(el => {
+    el.onclick = ev => { ev.stopPropagation(); select(el.dataset.id); };
+    el.onmouseenter = () => highlight(el.dataset.id);
+    el.onmouseleave = () => highlight(state.selected);
+  });
+}
+
+function closure(id, dir) {
+  const out = new Set([id]), stack = [id];
+  while (stack.length) {
+    const x = stack.pop();
+    for (const e of (dir === "up" ? USES[x] : USED_BY[x])) {
+      if (!state.kinds.has(e.kind)) continue;
+      const y = dir === "up" ? e.to : e.from;
+      if (!out.has(y)) { out.add(y); stack.push(y); }
+    }
+  }
+  return out;
+}
+
+function highlight(id) {
+  const nodes = vp.querySelectorAll(".node"), edges = vp.querySelectorAll(".edge");
+  if (!id || state.chapter === "overview") {
+    nodes.forEach(n => n.classList.remove("dim", "hl", "sel"));
+    edges.forEach(e => e.classList.remove("dim", "hl"));
+    return;
+  }
+  const near = new Set([...closure(id, "up"), ...closure(id, "down")]);
+  nodes.forEach(n => {
+    n.classList.toggle("dim", !near.has(n.dataset.id));
+    n.classList.toggle("hl", near.has(n.dataset.id) && n.dataset.id !== id);
+    n.classList.toggle("sel", n.dataset.id === state.selected);
+  });
+  edges.forEach(e => {
+    const on = near.has(e.dataset.from) && near.has(e.dataset.to);
+    e.classList.toggle("dim", !on); e.classList.toggle("hl", on);
+  });
+}
+
+// ---------- side panel ----------
+function setTab(tab) {
+  state.tab = tab;
+  document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+  document.getElementById("pane-order").hidden = tab !== "order";
+  document.getElementById("pane-note").hidden = tab !== "note";
+}
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => setTab(b.dataset.tab));
+
+function bindLinks(el) {
+  el.querySelectorAll("[data-go]").forEach(a => a.onclick = () => go(a.dataset.go));
+  typeset(el);
+}
+
+function renderOrder(key) {
+  const c = CHAPTER[key];
+  const was = Object.fromEntries(c.current.map((id, i) => [id, i + 1]));
+  let html = `<h2>${esc(c.title)}</h2><p class="meta">${esc(key)} · ${c.current.length} notes</p>`;
+  html += `<p class="meta">Uses printed before what they use: <b>${c.current_violations}</b> in the ` +
+    `current order, <b>${c.proposed_violations}</b> in the proposed one.</p>`;
+  if (c.source_order) {
+    html += `<div class="note-box">A paper's chapter follows the paper. The book keeps that order, ` +
+      `and "now" below is its place there.</div>`;
+  }
+  if (!c.source_order) {
+    html += `<div class="meta">` + (c.curated
+      ? `Sections from book/${esc(key)}/sections.toml, each ordered by the graph.`
+      : `No section list yet: book/${esc(key)}/sections.toml would give one.`) + `</div>`;
+  }
+  for (const p of (c.problems || [])) html += `<div class="note-box">Section list: ${esc(p)}</div>`;
+  html += `<h3>Proposed order</h3><div class="meta">"now" is the note's place in the current book.</div>`;
+  let i = 0;
+  for (const s of c.sections) {
+    const files = s.files ? ` <span class="meta">${esc(s.files.join(", "))}</span>` : "";
+    if (s.title) html += `<div class="section-title">${esc(s.title)}${files}</div>`;
+    html += `<ol class="order">`;
+    for (const id of s.notes) {
+      i++;
+      const moved = Math.abs(was[id] - i) > 3 ? " moved" : "";
+      const kind = NODE[id].type === "definition" ? "def" : "thm";
+      html += `<li><span class="num">${i}</span><span><span class="tag">${kind}</span>` +
+        `<a data-go="${esc(id)}">${esc(id)}</a></span><span class="was${moved}">now ${was[id]}</span></li>`;
+    }
+    html += `</ol>`;
+  }
+  if ((c.section_uses || []).length) {
+    html += `<h3>Uses of a later section</h3><ul>` + c.section_uses.map(e =>
+      `<li><a data-go="${esc(e.from)}">${esc(e.from)}</a> uses <a data-go="${esc(e.to)}">${esc(e.to)}</a> ` +
+      `<span class="meta">(${e.kind})</span></li>`).join("") + `</ul>`;
+  }
+  const back = DATA.backward.filter(e => chapterKey(NODE[e.from]) === key);
+  if (back.length) {
+    html += `<h3>Uses of a later chapter</h3><ul>` + back.map(e =>
+      `<li><a data-go="${esc(e.from)}">${esc(e.from)}</a> uses <a data-go="${esc(e.to)}">${esc(e.to)}</a> ` +
+      `<span class="meta">(${esc(chapterKey(NODE[e.to]))}, ${e.kind})</span></li>`).join("") + `</ul>`;
+  }
+  const el = document.getElementById("pane-order");
+  el.innerHTML = html;
+  bindLinks(el);
+}
+
+function renderNote(id) {
+  const n = NODE[id];
+  const list = (edges, end) => {
+    const by = {};
+    for (const e of edges) (by[e.kind] ||= []).push(e[end]);
+    const parts = KINDS.filter(k => by[k]).map(k => `<li><span class="tag">${k}</span>` +
+      by[k].sort().map(x => `<a data-go="${esc(x)}">${esc(x)}</a>` +
+        (chapterKey(NODE[x]) !== chapterKey(n) ? ` <span class="meta">(${esc(chapterKey(NODE[x]))})</span>` : ""))
+        .join(", ") + `</li>`);
+    return parts.length ? `<ul>${parts.join("")}</ul>` : `<p class="meta">None.</p>`;
+  };
+  const status = n.type === "theorem" ? (n.label || "not proved") : "definition";
+  const el = document.getElementById("pane-note");
+  el.innerHTML = `<h2>${esc(n.title)}</h2><p class="meta">${esc(id)}</p>` +
+    `<p><span class="tag">${esc(status)}</span><span class="tag">review ${esc(n.review)}</span>` +
+    `<span class="tag">${n.in_book ? "in the book" : "not in the book"}</span></p>` +
+    (n.summary ? `<p>${esc(n.summary)}</p>` : "") +
+    `<p class="meta">Chapter: <a data-ch="${esc(chapterKey(n))}">${esc(chapterKey(n))}</a><br>` +
+    `Lean: ${esc(n.lean || "none")}<br>Module: ${esc(n.module || "none")}</p>` +
+    `<h3>Uses</h3>${list(USES[id], "to")}<h3>Used by</h3>${list(USED_BY[id], "from")}`;
+  bindLinks(el);
+  el.querySelectorAll("[data-ch]").forEach(a => a.onclick = () => showChapter(a.dataset.ch));
+}
+
+// ---------- actions ----------
+function showChapter(key) {
+  state.chapter = key;
+  state.selected = null;
+  renderNav();
+  if (key === "overview") { drawOverview(); return; }
+  drawChapter(key);
+  renderOrder(key);
+  setTab("order");
+}
+function select(id) {
+  state.selected = id;
+  renderNote(id);
+  setTab("note");
+  highlight(id);
+}
+function go(id) {
+  const key = chapterKey(NODE[id]);
+  if (state.chapter !== key) showChapter(key);
+  select(id);
+  const el = vp.querySelector(`.node[data-id="${CSS.escape(id)}"]`);
+  if (el) {
+    const t = el.transform.baseVal.consolidate().matrix, r = svg.getBoundingClientRect();
+    view.x = r.width / 2 - t.e * view.k - 60; view.y = r.height / 2 - t.f * view.k;
+    if (view.k < 0.5) { view.k = 0.8; view.x = r.width / 2 - t.e * 0.8 - 60;
+      view.y = r.height / 2 - t.f * 0.8; }
+    applyView();
+  }
+}
+svg.addEventListener("click", () => { if (state.chapter !== "overview") {
+  state.selected = null; highlight(null); renderOrder(state.chapter); setTab("order"); } });
+document.querySelectorAll("#toolbar input[data-kind]").forEach(box => {
+  box.onchange = () => { box.checked ? state.kinds.add(box.dataset.kind) : state.kinds.delete(box.dataset.kind);
+    showChapter(state.chapter); };
+});
+document.getElementById("reduce").onchange = ev => { state.reduce = ev.target.checked; showChapter(state.chapter); };
+document.getElementById("external").onchange = ev => { state.external = ev.target.checked; showChapter(state.chapter); };
+document.getElementById("find").onchange = ev => {
+  const q = ev.target.value.trim().toLowerCase();
+  if (!q) return;
+  const hit = DATA.nodes.find(n => n.id.toLowerCase() === q) ||
+    DATA.nodes.find(n => n.id.toLowerCase().includes(q)) ||
+    DATA.nodes.find(n => n.title.toLowerCase().includes(q));
+  if (hit) go(hit.id);
+};
+
+renderStats();
+const start = location.hash.slice(1);
+showChapter(CHAPTER[start] ? start : "overview");
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.Parabolic.WeakMaximumPrinciple",
+  "solution_module": "PDEBase.Parabolic.WeakMaximumPrinciple",
+  "theorem_names": [
+    "PDEBase.Parabolic.weak_maximum_principle",
+    "PDEBase.Parabolic.weak_maximum_principle_nonneg_zeroth_order",
+    "PDEBase.Parabolic.classical_comparison"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

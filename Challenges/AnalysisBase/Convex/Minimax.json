@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Minimax",
+  "solution_module": "AnalysisBase.Convex.Minimax",
+  "theorem_names": [
+    "AnalysisBase.Convex.isSaddlePointOn_iff_primal_dual_optimal",
+    "AnalysisBase.Convex.von_neumann_minimax",
+    "AnalysisBase.Convex.sion_minimax"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

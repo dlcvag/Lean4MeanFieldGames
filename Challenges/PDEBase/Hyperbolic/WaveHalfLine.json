@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.PDEBase.Hyperbolic.WaveHalfLine",
+  "solution_module": "PDEBase.Hyperbolic.WaveHalfLine",
+  "theorem_names": [
+    "PDEBase.Hyperbolic.waveHalfLine_intervalIntegrable",
+    "PDEBase.Hyperbolic.waveHalfLine_contDiffOn",
+    "PDEBase.Hyperbolic.waveHalfLine_wave",
+    "PDEBase.Hyperbolic.waveHalfLine_boundary",
+    "PDEBase.Hyperbolic.waveHalfLine_tendsto",
+    "PDEBase.Hyperbolic.waveHalfLine_tendsto_deriv"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

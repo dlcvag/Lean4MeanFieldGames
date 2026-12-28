@@ -1,0 +1,8 @@
+id = "BV-VARIATION-ALGEBRA"
+assigned_to = "antigravity"
+tasks = ["BV-VARIATION-ALGEBRA"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/VariationAlgebra.lean",
+  "docs/proposals/BV-VARIATION-ALGEBRA.md",
+  "delegated/BV-VARIATION-ALGEBRA/REPORT.md",
+]

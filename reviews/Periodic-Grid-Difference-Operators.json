@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "012f09b468863f5ddb61248bb29fceb44c147e8fda51d631f892fa304edcc60f",
+    "comparison": "reviews/Periodic-Grid-Difference-Operators.codex.comparison.md",
+    "comparison_sha256": "9e79b0df77e11e043de77e85bf58ce409d69aee1b019ae3f2cc254bbef87e8de",
+    "reviewed_commit": "3197c0890ff53b747f9a5bcd9971a15b797083a8",
+    "date": "2026-12-16T19:11:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "012f09b468863f5ddb61248bb29fceb44c147e8fda51d631f892fa304edcc60f",
+    "comparison": "reviews/Periodic-Grid-Difference-Operators.codex.comparison.md",
+    "comparison_sha256": "a5d4ebf8aa95c6ab40357c84adb39d38aa6e30f8e72937332ec6695ff50c8779",
+    "reviewed_commit": "1904de8821d929608b411a4ba814b7a9b712adf5",
+    "date": "2026-12-16T19:48:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "012f09b468863f5ddb61248bb29fceb44c147e8fda51d631f892fa304edcc60f",
+    "comparison": "reviews/Periodic-Grid-Difference-Operators.antigravity.comparison.md",
+    "comparison_sha256": "22ba148aa579746b48e12449622f778a53ae57a33a261420f9da5a5b414dca4d",
+    "reviewed_commit": "2b3f0a9ddbb28ebbf9f5e2f9784dd82e1305166d",
+    "date": "2026-12-17T11:42:43+00:00"
+  }
+]

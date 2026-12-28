@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusFourier",
+  "solution_module": "AnalysisBase.Sobolev.TorusFourier",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.torus_mFourierCoeff_gradient",
+    "AnalysisBase.Sobolev.torus_gradient_parseval",
+    "AnalysisBase.Sobolev.torus_h1_fourier_characterization",
+    "AnalysisBase.Sobolev.torus_poincare_sharp_l2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

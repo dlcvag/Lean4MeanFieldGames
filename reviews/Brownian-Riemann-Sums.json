@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b1bfae83d2d64aa9ef7cccdc25af9a7fef3da314f42d0924ce1e0598d9a51b4e",
+    "comparison": "reviews/Brownian-Riemann-Sums.codex.comparison.md",
+    "comparison_sha256": "6ea94ce5854c6a355a3f5258cf2e3d493678aea3ddb1333339ed2968b7ebc84f",
+    "reviewed_commit": "dc5309a62b33725699e9362d5ccc4d9b75b93c0d",
+    "date": "2026-12-19T05:58:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b1bfae83d2d64aa9ef7cccdc25af9a7fef3da314f42d0924ce1e0598d9a51b4e",
+    "comparison": "reviews/Brownian-Riemann-Sums.antigravity.comparison.md",
+    "comparison_sha256": "87ef97344260645202cf4792c7ddffe2cf09aeee87cfa69ccd0ebc1e8b9f6447",
+    "reviewed_commit": "775e6d027c38c0147b1cb2ea318ac8b15800c0a4",
+    "date": "2026-12-19T07:43:31+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.Papers.GomesPimentelSanchezMorgado2016.ParameterLemma",
+  "solution_module": "Papers.GomesPimentelSanchezMorgado2016.ParameterLemma",
+  "theorem_names": [
+    "SuperquadraticMFGParameters.Theorems.exists_parameters"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

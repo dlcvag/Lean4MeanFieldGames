@@ -1,0 +1,9 @@
+id = "FRIEDMAN-ADJOINT"
+assigned_to = "antigravity"
+priority = 64
+tasks = ["FRIEDMAN-ADJOINT"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/AdjointComplements.lean",
+  "docs/proposals/FRIEDMAN-ADJOINT.md",
+  "delegated/FRIEDMAN-ADJOINT/REPORT.md"
+]

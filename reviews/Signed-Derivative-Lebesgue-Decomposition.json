@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "55b60cd58fdcc35cd0d4d7d2a2ddd06d0487cec7b8f46b57883a56496236a3e8",
+    "comparison": "reviews/Signed-Derivative-Lebesgue-Decomposition.comparison.md",
+    "reviewed_commit": "adcb6002c809895aa988c25dd33a4b6ad4f9c03f",
+    "date": "2026-11-04T17:23:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5dc6c555a7826bfa9c87de6e578ac23fcc3b6a6957d4ec825750044f481f2fb6",
+    "comparison": "reviews/Signed-Derivative-Lebesgue-Decomposition.comparison.md",
+    "reviewed_commit": "1b52633af05b1f153a5f1ddcce6601e944f01d4e",
+    "date": "2026-11-10T11:43:25+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "5dc6c555a7826bfa9c87de6e578ac23fcc3b6a6957d4ec825750044f481f2fb6",
+    "date": "2026-11-11T05:53:05+00:00"
+  }
+]

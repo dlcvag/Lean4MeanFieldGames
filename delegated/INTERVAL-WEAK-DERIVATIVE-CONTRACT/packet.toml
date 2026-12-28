@@ -1,0 +1,13 @@
+id = "INTERVAL-WEAK-DERIVATIVE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["INTERVAL-WEAK-DERIVATIVE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Interval-Weak-Derivative-Zero-Constant.md",
+  "vault/AnalysisBase/Sobolev/Interval-Primitive-Weak-Derivative.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Continuous-Representative.md",
+  "vault/AnalysisBase/Sobolev/Interval-W1-Infty-Iff-Lipschitz.md",
+  "Challenges/AnalysisBase/Sobolev/IntervalWeakDerivative.lean",
+  "Challenges/AnalysisBase/Sobolev/IntervalWeakDerivative.json",
+  "delegated/INTERVAL-WEAK-DERIVATIVE-CONTRACT/REPORT.md",
+]

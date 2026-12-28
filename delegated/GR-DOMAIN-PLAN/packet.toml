@@ -1,0 +1,5 @@
+id = "GR-DOMAIN-PLAN"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GR-DOMAIN-PLAN"]
+allowed_paths = ["docs/GR_DOMAIN_PLAN.md", "delegated/GR-DOMAIN-PLAN/REPORT.md"]

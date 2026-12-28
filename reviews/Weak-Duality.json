@@ -1,0 +1,55 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b694129351bb5e6799f68c0bb60ab42b159513892ec1b08e220a3c5d9bff870d",
+    "comparison": "reviews/Weak-Duality.comparison.md",
+    "reviewed_commit": "f7319ad681f66d4445ddc0fa28edfbd06b63fd65",
+    "date": "2026-11-03T11:02:46+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "b694129351bb5e6799f68c0bb60ab42b159513892ec1b08e220a3c5d9bff870d",
+    "date": "2026-11-03T17:56:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b694129351bb5e6799f68c0bb60ab42b159513892ec1b08e220a3c5d9bff870d",
+    "comparison": "reviews/Weak-Duality.comparison.md",
+    "reviewed_commit": "c26b6ba537a29ab3a16b968f0e776744a0eed83c",
+    "date": "2026-11-03T18:07:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b452fe67c84494d058dd563ef5bcf5d3baab3a25f3c357a18f0c89811b37c6c9",
+    "comparison": "reviews/Weak-Duality.comparison.md",
+    "reviewed_commit": "102dcbf7b59b086ed696052b5d098cf848e49d93",
+    "date": "2026-11-10T15:39:13+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "b452fe67c84494d058dd563ef5bcf5d3baab3a25f3c357a18f0c89811b37c6c9",
+    "date": "2026-11-20T11:25:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b452fe67c84494d058dd563ef5bcf5d3baab3a25f3c357a18f0c89811b37c6c9",
+    "comparison": "reviews/Weak-Duality.codex.comparison.md",
+    "comparison_sha256": "3f7e7587e1e0bde98f3609f9ed1867434b76f5f46f86c588af15f7973a3d4776",
+    "reviewed_commit": "ce05c18e6f87b5a1a1093efe47f500049d8916dc",
+    "date": "2026-12-08T19:36:21+00:00"
+  }
+]

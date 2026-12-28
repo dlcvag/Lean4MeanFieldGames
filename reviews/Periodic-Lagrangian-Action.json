@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "90cf4b26dcb34df849e09eedefbf5f4f2845c5ae8a6e86127ecdade1a1df5175",
+    "comparison": "reviews/Periodic-Lagrangian-Action.codex.comparison.md",
+    "comparison_sha256": "d790442e14ce7b30aa8df38283b745bc51731e7c87fed741904e28959eb0e336",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "90cf4b26dcb34df849e09eedefbf5f4f2845c5ae8a6e86127ecdade1a1df5175",
+    "comparison": "reviews/Periodic-Lagrangian-Action.antigravity.comparison.md",
+    "comparison_sha256": "087327f3e5c0a49c0625836fa1ac648ffbbda92648dedabcad3f0ec3f7c45fc8",
+    "reviewed_commit": "d0092687b30e910f876045dd703021a86a71906f",
+    "date": "2026-12-11T14:17:39+00:00"
+  }
+]

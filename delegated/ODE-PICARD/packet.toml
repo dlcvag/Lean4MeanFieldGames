@@ -1,0 +1,8 @@
+id = "ODE-PICARD"
+assigned_to = "antigravity"
+tasks = ["ODE-PICARD"]
+allowed_paths = [
+  "lean/AnalysisBase/TimeSpaces/CauchyLipschitz.lean",
+  "docs/proposals/ODE-PICARD.md",
+  "delegated/ODE-PICARD/REPORT.md",
+]

@@ -1,0 +1,11 @@
+id = "FRIEDMAN-L1-NONREFLEXIVE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-L1-NONREFLEXIVE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Edge-case.md",
+  "vault/AnalysisBase/Lp/L1-Not-Reflexive.md",
+  "Challenges/AnalysisBase/Lp/L1NotReflexive.lean",
+  "Challenges/AnalysisBase/Lp/L1NotReflexive.json",
+  "delegated/FRIEDMAN-L1-NONREFLEXIVE-CONTRACT/REPORT.md",
+]

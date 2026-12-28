@@ -1,0 +1,10 @@
+id = "HEAT-ENERGY-UNIQUENESS"
+assigned_to = "codex"
+priority = 47
+tasks = ["HEAT-ENERGY-UNIQUENESS"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/EnergyUniqueness.lean",
+  "lean/PDEBase/Parabolic/EnergyUniquenessTorus.lean",
+  "docs/proposals/HEAT-ENERGY-UNIQUENESS.md",
+  "delegated/HEAT-ENERGY-UNIQUENESS/REPORT.md"
+]

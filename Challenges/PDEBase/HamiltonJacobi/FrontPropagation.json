@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.FrontPropagation",
+  "solution_module": "PDEBase.HamiltonJacobi.FrontPropagation",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.frontPropagation_ball_isViscositySolution",
+    "PDEBase.HamiltonJacobi.frontPropagation_ball_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

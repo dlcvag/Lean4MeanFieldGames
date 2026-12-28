@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "86fb4daeefdb39d1011d596ab9363eb0193c05982c837c683cbda593ec668c95",
+    "comparison": "reviews/Lp-Norm-Le-Of-Integral-Le.codex.comparison.md",
+    "comparison_sha256": "a00cf897f7f3eb3096662541a51b46e762a862ae93a52d2d3e40fb512aa07793",
+    "reviewed_commit": "0e75fe7a406e4803e7330f5a2d7761261bcbefc0",
+    "date": "2026-12-13T15:30:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "86fb4daeefdb39d1011d596ab9363eb0193c05982c837c683cbda593ec668c95",
+    "comparison": "reviews/Lp-Norm-Le-Of-Integral-Le.codex.comparison.md",
+    "comparison_sha256": "294193037d90e49ae7b2bad95c4d584dbfa986fa66dd7f765bd2a91884c41224",
+    "reviewed_commit": "ab0d7034e5fe7da474c24a02d506cc6956ab62b7",
+    "date": "2026-12-15T14:35:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "86fb4daeefdb39d1011d596ab9363eb0193c05982c837c683cbda593ec668c95",
+    "comparison": "reviews/Lp-Norm-Le-Of-Integral-Le.antigravity.comparison.md",
+    "comparison_sha256": "72b393451ebca2ab909f1d7602f3365aa81e2eafc39f93874cbef9141746b6d2",
+    "reviewed_commit": "dfffd08a1955f0032b650fb59dc9cc25466906a6",
+    "date": "2026-12-15T17:03:46+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+id = "LP-KR-COROLLARIES-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-KR-COROLLARIES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Kolmogorov-Riesz-Local.md",
+  "vault/AnalysisBase/Lp/Kolmogorov-Riesz-Tight.md",
+  "vault/AnalysisBase/Lp/Convolution-Compactness.md",
+  "Challenges/AnalysisBase/Lp/KolmogorovRieszCorollaries.lean",
+  "Challenges/AnalysisBase/Lp/KolmogorovRieszCorollaries.json",
+  "delegated/LP-KR-COROLLARIES-CONTRACT/REPORT.md",
+]

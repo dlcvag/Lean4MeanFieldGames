@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "277a0f9a084843b89e5bfd1041a334737d580bd5a253d331d818190d18583e29",
+    "comparison": "reviews/Fokker-Planck-Divergence-Integrability.codex.comparison.md",
+    "comparison_sha256": "8f6aa706a81bec900971569c54b376a9e4bbddfafd0a1c85fbd065b5dd02202b",
+    "reviewed_commit": "b87c66faa58766b964a9a1aef85d2ddcfb6d6418",
+    "date": "2026-12-11T19:53:18+00:00"
+  }
+]

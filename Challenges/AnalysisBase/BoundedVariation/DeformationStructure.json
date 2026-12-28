@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.DeformationStructure",
+  "solution_module": "AnalysisBase.BoundedVariation.DeformationStructure",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.memBD_iff_exists_hasBDDerivative",
+    "AnalysisBase.BoundedVariation.eq_rigid_of_deformationVariation_eq_zero",
+    "AnalysisBase.BoundedVariation.bd_smooth_strict_approximation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

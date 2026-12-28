@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d787f2a6f2ef0bb8b2b4e3c6f53d92d289d744393ea13b61984e4c88a3c94d34",
+    "comparison": "reviews/Dominated-Subsequence.comparison.md",
+    "reviewed_commit": "aa8b0380af669f91942fb1449d0566153c160044",
+    "date": "2026-11-03T18:05:43+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "d787f2a6f2ef0bb8b2b4e3c6f53d92d289d744393ea13b61984e4c88a3c94d34",
+    "date": "2026-11-03T18:21:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5ed593b23bc14bc5e8f4a14d614598da8434300324df1084e4db7ba7a1845ac6",
+    "comparison": "reviews/Dominated-Subsequence.comparison.md",
+    "comparison_sha256": "922730744d1bc5541a513f6806c8f27fd4a1d9b5d5717294d9724007f51cc489",
+    "reviewed_commit": "b3f6742a612c6324e0379893d34508742f8d5d9a",
+    "date": "2026-11-10T17:50:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5ed593b23bc14bc5e8f4a14d614598da8434300324df1084e4db7ba7a1845ac6",
+    "comparison": "reviews/Dominated-Subsequence.codex.comparison.md",
+    "comparison_sha256": "1895ac855cb1aa44bed1775efd3b8720d3d66b791ef43769b1763fd3844ee962",
+    "reviewed_commit": "4c52a5b07dfe0659a2019fc117c41df1072fce6e",
+    "date": "2026-11-27T11:22:01+00:00"
+  }
+]

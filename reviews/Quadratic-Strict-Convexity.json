@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5560afa99e05841085ffd023fdc5c7c0946fc29f6fefe545e6613e7871d577f8",
+    "comparison": "reviews/Quadratic-Strict-Convexity.antigravity.comparison.md",
+    "comparison_sha256": "930e5365cf3b5ec5cc3a2d5995a3fe8e5be1fc2fccc60e29889470904afba88b",
+    "reviewed_commit": "364e93657b1d02b6290e0c698549e08a0bed24be",
+    "date": "2026-12-15T17:17:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5560afa99e05841085ffd023fdc5c7c0946fc29f6fefe545e6613e7871d577f8",
+    "comparison": "reviews/Quadratic-Strict-Convexity.codex.comparison.md",
+    "comparison_sha256": "3a4bb2a4e4cecfe296df92af085c460cff37a892499f75257d8d34114ba987d8",
+    "reviewed_commit": "51547c37dc546c23aa2007922cd1af8c81a76669",
+    "date": "2026-12-15T17:19:36+00:00"
+  }
+]

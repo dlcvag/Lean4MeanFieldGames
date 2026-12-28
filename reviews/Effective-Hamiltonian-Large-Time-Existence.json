@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "16fe39de744a1b2216336890141c4208ee9715a26ef264d8d4720228a1a476cf",
+    "comparison": "reviews/Effective-Hamiltonian-Large-Time-Existence.codex.comparison.md",
+    "comparison_sha256": "4e59b9910580df6aa0b0026b68d906b84ca67d8a38fc89c9167ea577ce3acb25",
+    "reviewed_commit": "5af93c45dd7e34253cffb61aedef70ee5c1984c6",
+    "date": "2026-12-12T03:46:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "16fe39de744a1b2216336890141c4208ee9715a26ef264d8d4720228a1a476cf",
+    "comparison": "reviews/Effective-Hamiltonian-Large-Time-Existence.antigravity.comparison.md",
+    "comparison_sha256": "97e352cfb934a1b4afd5c6101001fd006bb6cbd0a68b8660b2dc9c91111c37e5",
+    "reviewed_commit": "341045f8258e0e31d1a3d3ddf166ad7ab7521466",
+    "date": "2026-12-12T13:04:37+00:00"
+  }
+]

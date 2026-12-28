@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.LaxOleinikLipschitz",
+  "solution_module": "PDEBase.Control.LaxOleinikLipschitz",
+  "theorem_names": [
+    "PDEBase.Control.laxOleinikSemigroup_lipschitz",
+    "PDEBase.Control.laxOleinikSemigroup_unique_of_lipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

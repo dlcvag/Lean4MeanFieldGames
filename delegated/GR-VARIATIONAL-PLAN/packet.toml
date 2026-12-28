@@ -1,0 +1,4 @@
+id = "GR-VARIATIONAL-PLAN"
+assigned_to = "codex"
+tasks = ["GR-VARIATIONAL-PLAN"]
+allowed_paths = ["docs/GR_VARIATIONAL_PLAN.md", "delegated/GR-VARIATIONAL-PLAN/REPORT.md"]

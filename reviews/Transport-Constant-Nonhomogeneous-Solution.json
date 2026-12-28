@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2a01a41f42ad3af2ef77ccf17e98f0f389ceec8a10a5259c6fbfdac74f2e8a95",
+    "comparison": "reviews/Transport-Constant-Nonhomogeneous-Solution.comparison.md",
+    "comparison_sha256": "0f5fb6454c0a9c5eae519d3bdb29cf65673e0ba86caa89b2bfc59b654a2608ef",
+    "reviewed_commit": "4c291b871fd88be059252997c6a8757b083552a5",
+    "date": "2026-11-29T03:04:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b4bc8938f069fe22e08cb46653ac833ebf06319dc001d468b7ad8077a8950bee",
+    "comparison": "reviews/Transport-Constant-Nonhomogeneous-Solution.comparison.md",
+    "comparison_sha256": "83477a478383839650c744a647fccb756d91cf5067346849fa5ed0c094a48e10",
+    "reviewed_commit": "219df6f0bb2c39f053697bcf255a941937c2112c",
+    "date": "2026-12-03T03:49:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b4bc8938f069fe22e08cb46653ac833ebf06319dc001d468b7ad8077a8950bee",
+    "comparison": "reviews/Transport-Constant-Nonhomogeneous-Solution.comparison.md",
+    "comparison_sha256": "9a326025f7f062a9f72fe1770584c4c1bdcc2357d2f85894d790a7eb00ab4542",
+    "reviewed_commit": "42c320824a2a2fbf3293f724dbe01f8bef91fdfd",
+    "date": "2026-12-03T16:42:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b4bc8938f069fe22e08cb46653ac833ebf06319dc001d468b7ad8077a8950bee",
+    "comparison": "reviews/Transport-Constant-Nonhomogeneous-Solution.claude.comparison.md",
+    "comparison_sha256": "bc12ff63003d7d1e81c0efcac52f2a26b722f85ab6da76f317fb8f4d2b948f62",
+    "reviewed_commit": "12ff1c8d06ba0ff665e61d4642e24f1fd4c8d8a4",
+    "date": "2026-12-03T16:52:43+00:00"
+  }
+]

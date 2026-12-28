@@ -1,0 +1,12 @@
+id = "FA-COMPACT-OPERATORS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-COMPACT-OPERATORS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Schauder-Compact-Adjoint.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Fredholm-Alternative.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Compact-Operator-Spectrum.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/CompactOperators.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/CompactOperators.json",
+  "delegated/FA-COMPACT-OPERATORS-CONTRACT/REPORT.md",
+]

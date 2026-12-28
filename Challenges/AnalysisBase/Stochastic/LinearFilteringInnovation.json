@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.LinearFilteringInnovation",
+  "solution_module": "AnalysisBase.Stochastic.LinearFilteringInnovation",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.exists_isFilteringEstimate",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.memLp_innovation",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.integral_innovation_increment_mul_eq_zero",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.integral_innovation_sq",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.linearClosedSpan_innovation_le",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.isGaussianProcess_innovation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

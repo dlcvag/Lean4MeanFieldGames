@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "31e3cd6379eeea17e09a6d0ce2670cdf43c3a8103215f3a79a72501951833a4e",
+    "comparison": "reviews/FGU-Theorem-Weak-Growth.comparison.md",
+    "comparison_sha256": "5a8d475bfa2f0bd994304c1beb497020597114b5ae4f50d5cc41741236fa7550",
+    "reviewed_commit": "6bd06e34d0a2568f7cc71dc6e884a7ede9f9cc4f",
+    "date": "2026-11-10T22:54:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "14f52c1dc399e17304e3a104da68500957d744802f9cc01296c3108da9aa87a3",
+    "comparison": "reviews/FGU-Theorem-Weak-Growth.comparison.md",
+    "comparison_sha256": "d61e0f5b4f0afbb8790bbc23f12640844fa388aab4caf428e0ff354ee99d97ac",
+    "reviewed_commit": "6cf1297ee1cf22eace84ae9f3d91d9e52528cae2",
+    "date": "2026-11-20T13:17:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "14f52c1dc399e17304e3a104da68500957d744802f9cc01296c3108da9aa87a3",
+    "comparison": "reviews/FGU-Theorem-Weak-Growth.comparison.md",
+    "comparison_sha256": "db3da7a214a1ff46ab8ef7af3be93fc2139e44c9c6986fbf5f6cac4fc46fd373",
+    "reviewed_commit": "88acc24d9682f86fb852d70111ca1835f1cb33cb",
+    "date": "2026-12-11T11:26:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0a7c4a4203aed2166b3c8952458e917262e5f44b078f2df636b3326aad11af03",
+    "comparison": "reviews/FGU-Theorem-Weak-Growth.comparison.md",
+    "comparison_sha256": "f3511e15e0f83faed11b38ea869d26d444391ea62a9d82259e3e86a5b9dbbb6f",
+    "reviewed_commit": "6ebf7a1fef697307e5d698ef4dfa08f19b591eb4",
+    "date": "2026-12-27T06:39:04+00:00"
+  }
+]

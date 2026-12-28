@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.ClarksonSecond",
+  "solution_module": "AnalysisBase.Lp.ClarksonSecond",
+  "theorem_names": [
+    "AnalysisBase.Lp.clarkson_second",
+    "AnalysisBase.Lp.uniformConvexSpace_lp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

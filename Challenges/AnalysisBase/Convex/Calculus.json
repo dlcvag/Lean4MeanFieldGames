@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Calculus",
+  "solution_module": "AnalysisBase.Convex.Calculus",
+  "theorem_names": [
+    "AnalysisBase.Convex.conjugate_indicator",
+    "AnalysisBase.Convex.conjugate_norm",
+    "AnalysisBase.Convex.conjugate_translate_add_linear",
+    "AnalysisBase.Convex.distance_dual_max",
+    "AnalysisBase.Convex.conjugate_sum_attained",
+    "AnalysisBase.Convex.infConvolution_subgradient_at_minimizer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

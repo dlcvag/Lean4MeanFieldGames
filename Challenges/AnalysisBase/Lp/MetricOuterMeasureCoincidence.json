@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.MetricOuterMeasureCoincidence",
+  "solution_module": "AnalysisBase.Lp.MetricOuterMeasureCoincidence",
+  "theorem_names": [
+    "AnalysisBase.Lp.mkMetric'_eq_boundedBy_of_class_cover"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

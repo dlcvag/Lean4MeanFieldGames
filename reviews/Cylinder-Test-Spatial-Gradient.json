@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fa53575e5879fee74b9dbec39bbc79e56bd3cc3da11204d73ee8f510e280e786",
+    "comparison": "reviews/Cylinder-Test-Spatial-Gradient.comparison.md",
+    "comparison_sha256": "261e6fab79146d856c7b66d47d27cf71216ebb69ad25515094551e6f1a0d49d5",
+    "reviewed_commit": "ea89d24e520373414982a2116c5f48863556c536",
+    "date": "2026-11-28T07:32:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fa53575e5879fee74b9dbec39bbc79e56bd3cc3da11204d73ee8f510e280e786",
+    "comparison": "reviews/Cylinder-Test-Spatial-Gradient.codex.comparison.md",
+    "comparison_sha256": "c4a2721a4cd3552e82d1020175239c402c840a0eee7a63a543f90bb2aebc5d5b",
+    "reviewed_commit": "0cf9b5f0abe38de87d2d838ee977df2ddfbe45b2",
+    "date": "2026-11-30T04:59:22+00:00"
+  }
+]

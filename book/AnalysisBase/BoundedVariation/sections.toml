@@ -1,0 +1,28 @@
+# Sections of the chapter "Functions of bounded variation", in order. Each lists the Lean files whose
+# notes it holds, named from the chapter's folder; `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Definitions and the derivative measure"
+files = ["Spec.Basic", "VariationAlgebra", "DerivativeInterface"]
+
+[[section]]
+title = "Smooth approximation and lower semicontinuity"
+files = ["CutoffExhaustion", "VariationDensity", "SmoothVariation", "WeakApproximation"]
+
+[[section]]
+title = "Compactness, Sobolev inequalities and perimeter"
+files = ["BoxCompactness", "SobolevInequalities", "IsoperimetricInequalities",
+  "Spec.MeasureTheoreticBoundary", "MeasureTheoreticBoundary", "Coarea"]
+
+[[section]]
+title = "Functions of one variable and slicing"
+files = ["IntervalRepresentative", "SignedDisintegration", "SectionalBridge", "Sectional"]
+
+[[section]]
+title = "Derivatives and traces on a rectangle"
+files = ["RectangleDerivative", "RectangleTrace.Traces", "RectangleTraceSlices", "RectangleLimit"]
+
+[[section]]
+title = "Fields of bounded deformation"
+files = ["Spec.Deformation", "DeformationBasic", "DeformationStructure", "DeformationLipschitz",
+  "DeformationCompactEmbedding"]

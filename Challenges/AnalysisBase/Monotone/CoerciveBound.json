@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.CoerciveBound",
+  "solution_module": "AnalysisBase.Monotone.CoerciveBound",
+  "theorem_names": [
+    "AnalysisBase.Monotone.eventually_cobounded_inf_principal_iff",
+    "AnalysisBase.Monotone.IsCoerciveOperator.exists_radius_for_single_midpoint",
+    "AnalysisBase.Monotone.IsCoerciveOperator.exists_radius_for_vi"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

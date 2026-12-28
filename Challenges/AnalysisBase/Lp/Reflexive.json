@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Reflexive",
+  "solution_module": "AnalysisBase.Lp.Reflexive",
+  "theorem_names": [
+    "AnalysisBase.Lp.reflexive_lp",
+    "AnalysisBase.Lp.separableSpace_dual_lp",
+    "AnalysisBase.Lp.exists_subseq_weakly_tendsto_lp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.Parabolic.HeatDuhamel",
+  "solution_module": "PDEBase.Parabolic.HeatDuhamel",
+  "theorem_names": [
+    "PDEBase.Parabolic.heatDuhamel_nonhomogeneous_problem"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,9 @@
+id = "TRAN-VISCOSITY-STABILITY"
+assigned_to = "antigravity"
+priority = 94
+tasks = ["TRAN-VISCOSITY-STABILITY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/ViscosityStability.lean",
+  "docs/proposals/TRAN-VISCOSITY-STABILITY.md",
+  "delegated/TRAN-VISCOSITY-STABILITY/REPORT.md"
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9614b85783389c9efd633e0879da2b322e8d0a4a47560a0f4ec02a8c14ff3d75",
+    "comparison": "reviews/Piola-Identity.codex.comparison.md",
+    "comparison_sha256": "f9275afa6f2cd63272a8fabcc54f2a6f78ccf4a488d858fa015b3bec94f77add",
+    "reviewed_commit": "6c9c9ab9247b9de6dcac6c861046c0eef707fe47",
+    "date": "2026-12-17T08:13:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9614b85783389c9efd633e0879da2b322e8d0a4a47560a0f4ec02a8c14ff3d75",
+    "comparison": "reviews/Piola-Identity.antigravity.comparison.md",
+    "comparison_sha256": "0a5992c631fa39e5fee71914a05b0093c4869523d4806589251ff01cfc10243f",
+    "reviewed_commit": "5ff3c2f03d50f465deaa85e663f837cca3108bca",
+    "date": "2026-12-17T14:16:13+00:00"
+  }
+]

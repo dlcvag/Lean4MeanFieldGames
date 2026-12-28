@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-composition",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1e9d853a04b89f3ffd075ffb88b4459bd26064e1e72a7226ec4e65c9c438dad0",
+    "comparison": "reviews/MemLp-Of-Mfg-Hamiltonian-Growth.comparison.md",
+    "reviewed_commit": "62a194ff6ab9b4eb3286fb0186bde596869bc878",
+    "date": "2026-11-04T05:38:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4579eb85970e9ff720af1a8b9b9f9e6edc846292917bf8ae7d61391b9e9a172a",
+    "comparison": "reviews/MemLp-Of-Mfg-Hamiltonian-Growth.comparison.md",
+    "comparison_sha256": "0c6ed3242543df7e80f4eb9635abebdcea9b0440eca5f3dd634310d3d1705b19",
+    "reviewed_commit": "d4ca497cf0566973f63370e29df9ccafe08200b9",
+    "date": "2026-11-10T18:38:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "4579eb85970e9ff720af1a8b9b9f9e6edc846292917bf8ae7d61391b9e9a172a",
+    "comparison": "reviews/MemLp-Of-Mfg-Hamiltonian-Growth.claude.comparison.md",
+    "comparison_sha256": "2b94c3caf266cf19b26b8be8c1f0e0df652146a67000e5ec5afd5f8ce812b79e",
+    "reviewed_commit": "69b092a8e73410ec7b40fc50ce2e0206d1c3907a",
+    "date": "2026-11-27T07:40:48+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a7a6004313d65e2594d2870338bfa9300212330a0de5113780a16e2efa254e86",
+    "comparison": "reviews/Hopf-Lax-Compact-Initial-Data.codex.comparison.md",
+    "comparison_sha256": "ea228803e94d6d61cc8dbed4fcfc8c4a7dda25461636c91cf92e725bf6dd336f",
+    "reviewed_commit": "9d8c06f0fd9e0ff7934a9bb9b9ee709830c67078",
+    "date": "2026-12-10T16:33:03+00:00"
+  }
+]

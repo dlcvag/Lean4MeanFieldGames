@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3ddd0d7c91417752475ef7e93d357ca4e0539a079cdceaebdae293e31a9e9616",
+    "comparison": "reviews/Transport-Mass-Conservation.comparison.md",
+    "comparison_sha256": "d79b61447886a9597964375865832845d9552b5337ffd523ee2ba1e50ad9c7e8",
+    "reviewed_commit": "4eb7b3749afb0dc91b0b78eb27ba21ea71fbae74",
+    "date": "2026-11-29T03:32:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3ddd0d7c91417752475ef7e93d357ca4e0539a079cdceaebdae293e31a9e9616",
+    "comparison": "reviews/Transport-Mass-Conservation.claude.comparison.md",
+    "comparison_sha256": "c6d40b20d7485e8ea5983a7f5f79cac167c8fd84f74fdf909ca85d24ea416cd1",
+    "reviewed_commit": "41aa27eb1038d5a14636a38537b01c2d50766c27",
+    "date": "2026-11-29T16:20:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3ddd0d7c91417752475ef7e93d357ca4e0539a079cdceaebdae293e31a9e9616",
+    "comparison": "reviews/Transport-Mass-Conservation.codex.comparison.md",
+    "comparison_sha256": "f585139c54ed4fee88681ab0ffcfb0afcf05c4bee614e0f3cbb02947fedb8bf8",
+    "reviewed_commit": "d3715f19af1df4c10517db79390e653cf2d6a2bf",
+    "date": "2026-12-05T03:43:00+00:00"
+  }
+]

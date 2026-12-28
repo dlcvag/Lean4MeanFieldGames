@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.CauchyValue",
+  "solution_module": "PDEBase.Control.CauchyValue",
+  "theorem_names": [
+    "PDEBase.Control.cauchyValue_zero",
+    "PDEBase.Control.cauchyValue_dpp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

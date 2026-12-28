@@ -1,0 +1,97 @@
+# Written by `python3 tools/mfg.py papers --write` from docs/ledger.csv and paper_registry/AlmadehBakaryanGomesUcer2026.toml.
+# Don't edit it by hand.
+schema: "lean4mfg-formalization/1"
+paper:
+  slug: "AlmadehBakaryanGomesUcer2026"
+  title: "Ranking Mean-Field Planning Games"
+  citekey: "almadehRankingMeanFieldPlanning2026"
+  arxiv: "2603.02921"
+  source_file: "literature/papers/AlmadehBakaryanGomesUcer2026/main.tex"
+  source_sha256: "f4f0e3d5644523bf01a1f53d9fe09b9549c8be96e364680cc787483162b70000"
+lean:
+  toolchain: "leanprover/lean4:v4.35.0"
+  mathlib: "074063781836922cb02701cd12943c9f51731afa"
+  permitted_axioms: ["propext", "Classical.choice", "Quot.sound"]
+package: "examples/AlmadehBakaryanGomesUcer2026"
+challenge_configurations: ["examples/AlmadehBakaryanGomesUcer2026/Challenges/Papers/AlmadehBakaryanGomesUcer2026/MainTheorems.json"]
+verify: "python3 tools/mfg.py verify-paper AlmadehBakaryanGomesUcer2026"
+results:
+  - note: "ABGU-Theorem-Example-Stationary"
+    title: "The stationary example (Example 2.5)"
+    declaration: "RankingMFPChallenge.Theorems.example_stationary"
+    solution_module: "Papers.AlmadehBakaryanGomesUcer2026.Example"
+    challenge_module: "Challenges.Papers.AlmadehBakaryanGomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["restricted"]
+  - note: "ABGU-Theorem-Existence-Weak"
+    title: "Existence of weak solutions (Theorem 1.6)"
+    declaration: "RankingMFPChallenge.Theorems.existence_weak"
+    solution_module: "Papers.AlmadehBakaryanGomesUcer2026.Existence.Main"
+    challenge_module: "Challenges.Papers.AlmadehBakaryanGomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+  - note: "ABGU-Theorem-Linking-MFP-To-Potential"
+    title: "Linking Lemma, from the game to the potential (Lemma 2.4 (ii))"
+    declaration: "RankingMFPChallenge.Theorems.linking_mfp_to_potential"
+    solution_module: "Papers.AlmadehBakaryanGomesUcer2026.LinkingConverse"
+    challenge_module: "Challenges.Papers.AlmadehBakaryanGomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+  - note: "ABGU-Theorem-Linking-Potential-To-MFP"
+    title: "Linking Lemma, from the potential to the game (Lemma 2.4 (i))"
+    declaration: "RankingMFPChallenge.Theorems.linking_potential_to_mfp"
+    solution_module: "Papers.AlmadehBakaryanGomesUcer2026.LinkingForward"
+    challenge_module: "Challenges.Papers.AlmadehBakaryanGomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+  - note: "ABGU-Theorem-Uniqueness-Associated"
+    title: "Uniqueness for the associated problem (Theorem 1.2)"
+    declaration: "RankingMFPChallenge.Theorems.uniqueness_associated"
+    solution_module: "Papers.AlmadehBakaryanGomesUcer2026.UniquenessAssociated"
+    challenge_module: "Challenges.Papers.AlmadehBakaryanGomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+  - note: "ABGU-Theorem-Uniqueness-MFP"
+    title: "Uniqueness for the ranking planning problem (Corollary 1.3)"
+    declaration: "RankingMFPChallenge.Theorems.uniqueness_mfp"
+    solution_module: "Papers.AlmadehBakaryanGomesUcer2026.UniquenessMFP"
+    challenge_module: "Challenges.Papers.AlmadehBakaryanGomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+divergences:
+  - label: "ex:smooth_construction"
+    note: "ABGU-Theorem-Example-Stationary"
+    correspondence: "restricted"
+    derivation: "One explicit stationary instance of the construction, with T = 1, and not a statement of the paper: it is the non-vacuity check for the classical definitions."
+witnesses:
+  - note: "ABGU-Theorem-Example-Stationary"
+    summary: "For an explicit quadratic Hamiltonian and an affine density, the assumptions hold and an explicit potential is a classical solution of the associated problem."
+    illustrates: ["ABGU-Theorem-Uniqueness-Associated", "ABGU-Theorem-Linking-Potential-To-MFP"]
+witness_modules:
+  - file: "lean/Papers/AlmadehBakaryanGomesUcer2026/Example.lean"
+    says: "Stationary smooth example for Ranking Mean-Field Planning Games"
+definitions:
+  total: 17
+  approved: 17
+findings:
+  - id: "ABGU-HEMICONTINUITY-CITATION"
+    kind: "source-error"
+    status: "open"
+  - id: "ABGU-POSITIVITY-WHERE"
+    kind: "deviation"
+    status: "open"
+  - id: "ABGU-ESTIMATES-EPSILON-RANGE"
+    kind: "deviation"
+    status: "open"

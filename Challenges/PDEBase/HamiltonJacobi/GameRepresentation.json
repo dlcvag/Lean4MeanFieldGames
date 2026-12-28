@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.GameRepresentation",
+  "solution_module": "PDEBase.HamiltonJacobi.GameRepresentation",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.terminalViscositySolution_eq_lowerGameValue",
+    "PDEBase.HamiltonJacobi.exists_measurable_ball_control_iff",
+    "PDEBase.HamiltonJacobi.viscositySolution_eq_lowerGameValue"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

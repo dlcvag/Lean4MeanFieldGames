@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.SupergradientLipschitz",
+  "solution_module": "AnalysisBase.Convex.SupergradientLipschitz",
+  "theorem_names": [
+    "AnalysisBase.Convex.lipschitzWith_of_forall_isSupergradient_norm_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

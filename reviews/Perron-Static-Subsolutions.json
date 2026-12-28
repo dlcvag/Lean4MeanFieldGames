@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "815838d59638478ec822205fc019f86bffe44c22c32dc764133f74e709935f95",
+    "comparison": "reviews/Perron-Static-Subsolutions.comparison.md",
+    "comparison_sha256": "fd69ed233a0fe99e8cf77c68bc6a3efbe8e5514bf0ca355090fdc37f0853d5b6",
+    "reviewed_commit": "c3755697fefb9d5365e7966a39504472b4c05af6",
+    "date": "2026-11-30T16:57:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "815838d59638478ec822205fc019f86bffe44c22c32dc764133f74e709935f95",
+    "comparison": "reviews/Perron-Static-Subsolutions.codex.comparison.md",
+    "comparison_sha256": "6d423360b8260f08cf1766c1d0a9a22cb80fb3ff0ed13b88529010a04d63adc8",
+    "reviewed_commit": "a944f026e2fa9fa54dbe8a62827ebb6b7759c117",
+    "date": "2026-12-04T13:17:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9ad137351599d3be7ab077365a7706ad5420fa8149f8944d7656496476acf0dd",
+    "comparison": "reviews/Perron-Static-Subsolutions.codex.comparison.md",
+    "comparison_sha256": "d46516cbfe6996a60b639efd14fa124efe5338e6c2560584db049677913103be",
+    "reviewed_commit": "1c60346971ef830086f8269cc8f37e8820001266",
+    "date": "2026-12-07T11:40:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9ad137351599d3be7ab077365a7706ad5420fa8149f8944d7656496476acf0dd",
+    "comparison": "reviews/Perron-Static-Subsolutions.comparison.md",
+    "comparison_sha256": "33981e76ee3fb7d71d2e23a5ebcaa55e3b6ac0bf8b38406c7d18cbdb1d27d412",
+    "reviewed_commit": "c38c783c5361a566aba4c80c151a5f48634d6c0b",
+    "date": "2026-12-07T11:41:56+00:00"
+  }
+]

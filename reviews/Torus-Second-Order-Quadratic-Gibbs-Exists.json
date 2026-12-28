@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2cf847f49e6f24b5a2039c16146d5bab606eae2774bcdc14eb4963c5909b9957",
+    "comparison": "reviews/Torus-Second-Order-Quadratic-Gibbs-Exists.comparison.md",
+    "comparison_sha256": "e200653f442441804822b24998d1c1c66326e9d58b6cd8d3d04ee875c84884c6",
+    "reviewed_commit": "4c291b871fd88be059252997c6a8757b083552a5",
+    "date": "2026-11-29T03:04:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2cf847f49e6f24b5a2039c16146d5bab606eae2774bcdc14eb4963c5909b9957",
+    "comparison": "reviews/Torus-Second-Order-Quadratic-Gibbs-Exists.codex.comparison.md",
+    "comparison_sha256": "3e011fe5d9511972abc6444e3ff7b78861effe9d4ac14b3d6f0a684439acff7e",
+    "reviewed_commit": "2b77b2f213416f026b95b5384c6640c40d923d4b",
+    "date": "2026-12-05T09:50:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-a",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2cf847f49e6f24b5a2039c16146d5bab606eae2774bcdc14eb4963c5909b9957",
+    "comparison": "reviews/Torus-Second-Order-Quadratic-Gibbs-Exists.claude.comparison.md",
+    "comparison_sha256": "8573d87f742a9efa99fc63da7f6df341f4bfddbc56959a6b4e6d7011af9c690f",
+    "reviewed_commit": "08c2ccbb9c5d5f5564fab1aa5cac016a346f856d",
+    "date": "2026-12-05T14:19:45+00:00"
+  }
+]

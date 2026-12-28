@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8b80b6f4dbf2877c765e695f2502595bd46dc16d2865d1925a62323f73e151db",
+    "comparison": "reviews/Ergodic-LQG-MFG-Isotropic-Exists.comparison.md",
+    "comparison_sha256": "3d59aca3f509999a74cab9788a732878fd5f2246e9c273844328c99236b7d5fc",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8b80b6f4dbf2877c765e695f2502595bd46dc16d2865d1925a62323f73e151db",
+    "comparison": "reviews/Ergodic-LQG-MFG-Isotropic-Exists.codex.comparison.md",
+    "comparison_sha256": "3f2e43321bd8cdf6c32070ce995f5d8b4a05ab96754ccb96de1d62b7d49d30c9",
+    "reviewed_commit": "1b98b7d586724f6bab4c3eb4d9d32fb3569ddf06",
+    "date": "2026-12-05T10:07:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-a",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8b80b6f4dbf2877c765e695f2502595bd46dc16d2865d1925a62323f73e151db",
+    "comparison": "reviews/Ergodic-LQG-MFG-Isotropic-Exists.claude.comparison.md",
+    "comparison_sha256": "dc5ecb20dcd53803ab8e41ef06947ddc977e746ea58be133ef1bd81aa474d6df",
+    "reviewed_commit": "7ae88bfd706f83c4392421c6d53ba1967b5152b3",
+    "date": "2026-12-05T14:18:34+00:00"
+  }
+]

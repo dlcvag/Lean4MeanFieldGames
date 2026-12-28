@@ -1,0 +1,9 @@
+id = "TORUS-LIPSCHITZ-CHAIN-RULE"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["TORUS-LIPSCHITZ-CHAIN-RULE"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusChainRule.lean",
+  "docs/proposals/TORUS-LIPSCHITZ-CHAIN-RULE.md",
+  "delegated/TORUS-LIPSCHITZ-CHAIN-RULE/REPORT.md",
+]

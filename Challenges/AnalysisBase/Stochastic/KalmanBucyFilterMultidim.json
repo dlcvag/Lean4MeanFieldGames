@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.KalmanBucyFilterMultidim",
+  "solution_module": "AnalysisBase.Stochastic.KalmanBucyFilterMultidim",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsLinearFilteringProblemMultidim.exists_continuous_condExp_state",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblemMultidim.kalmanBucy_filter",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblemMultidim.riccati_integral",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblemMultidim.hasDerivWithinAt_riccati"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

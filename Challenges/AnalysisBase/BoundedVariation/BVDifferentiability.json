@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.BVDifferentiability",
+  "solution_module": "AnalysisBase.BoundedVariation.BVDifferentiability",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.bv_ae_lpstar_differentiable",
+    "AnalysisBase.BoundedVariation.bv_ae_l1_differentiable",
+    "AnalysisBase.BoundedVariation.bv_ae_approxDifferentiableAt",
+    "AnalysisBase.BoundedVariation.bv_ae_hasApproxFDerivAt_density",
+    "AnalysisBase.BoundedVariation.bv_ae_hasApproxFDerivAt_of_weakGradient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,4 @@
+id = "LP-YOUNG"
+assigned_to = "antigravity"
+tasks = ["LP-YOUNG", "LP-YOUNG-EUCLIDEAN"]
+allowed_paths = ["lean/AnalysisBase/Lp/Young.lean", "delegated/LP-YOUNG/REPORT.md"]

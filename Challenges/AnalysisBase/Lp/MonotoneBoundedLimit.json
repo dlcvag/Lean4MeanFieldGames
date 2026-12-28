@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.MonotoneBoundedLimit",
+  "solution_module": "AnalysisBase.Lp.MonotoneBoundedLimit",
+  "theorem_names": [
+    "AnalysisBase.Lp.integrable_and_tendsto_L1_of_monotone",
+    "AnalysisBase.Lp.exists_ae_tendsto_of_monotone_bddAbove"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

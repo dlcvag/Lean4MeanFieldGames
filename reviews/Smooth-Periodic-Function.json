@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-spec",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "72dd94b72d2767d8f350eee406158e4d1d876b3db6370d949ec117ba58ee14dd",
+    "comparison": "reviews/Smooth-Periodic-Function.comparison.md",
+    "reviewed_commit": "edbf3446e987f8c7dc6d7ea6ebef63815a977ddb",
+    "date": "2026-11-04T15:43:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ca7317199ccb8fc1a55405061336c5dee25cc268b3865d394f059241659dd318",
+    "comparison": "reviews/Smooth-Periodic-Function.comparison.md",
+    "reviewed_commit": "986635b40ed17548405de64a02ea72ee1b78c4c2",
+    "date": "2026-11-10T15:50:05+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "ca7317199ccb8fc1a55405061336c5dee25cc268b3865d394f059241659dd318",
+    "date": "2026-11-20T03:47:39+00:00"
+  }
+]

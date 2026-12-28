@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoIntegralTime",
+  "solution_module": "AnalysisBase.Stochastic.ItoIntegralTime",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.itoIntegral_time"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

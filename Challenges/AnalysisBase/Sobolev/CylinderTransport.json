@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.CylinderTransport",
+  "solution_module": "AnalysisBase.Sobolev.CylinderTransport",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.cylinder_quotient_measurePreserving",
+    "AnalysisBase.Sobolev.cylinder_quotient_eLpNorm",
+    "AnalysisBase.Sobolev.memLp_cylinder_gradient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

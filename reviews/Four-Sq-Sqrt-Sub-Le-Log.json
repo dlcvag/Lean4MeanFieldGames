@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "410c71fa06362aabfef5b2deaa868ded9712ad5d3bf80f4d77452b1e8b795950",
+    "comparison": "reviews/Four-Sq-Sqrt-Sub-Le-Log.codex.comparison.md",
+    "comparison_sha256": "a3d5647b868be8bdcb0fcc2f25acf14246102370bfa200eb408e469d1aa99e60",
+    "reviewed_commit": "f33b707d2827e807b983495380fa2dcefa31e194",
+    "date": "2026-12-15T04:32:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "410c71fa06362aabfef5b2deaa868ded9712ad5d3bf80f4d77452b1e8b795950",
+    "comparison": "reviews/Four-Sq-Sqrt-Sub-Le-Log.antigravity.comparison.md",
+    "comparison_sha256": "2dc8b89807e73a1f124dad97e81005963f44d876d23ac898eadb139949103c98",
+    "reviewed_commit": "508d6f7e7aed7b0131d37fb235eae6c7f0ee55e3",
+    "date": "2026-12-15T11:04:50+00:00"
+  }
+]

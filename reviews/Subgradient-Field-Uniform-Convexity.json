@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c14858fdf3b34a240ade2b131d522af580ae3116711345d8444452a79eb5b76d",
+    "comparison": "reviews/Subgradient-Field-Uniform-Convexity.codex.comparison.md",
+    "comparison_sha256": "7ea26352f4a3baa4e75c114e99098c4b673ca3aec71a4af0e40a21cc6bf1c32a",
+    "reviewed_commit": "b913aef416b6b4231ec27a8790796fc908388394",
+    "date": "2026-12-15T04:03:14+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ceff688da309fe572674f54696239ff19fc6ecc33bc7a910ade7615e06425204",
+    "comparison": "reviews/Subgradient-Field-Uniform-Convexity.codex.comparison.md",
+    "comparison_sha256": "e96d110632abceebff53e9d4d7f50efa3bdee587051f4c165b44739557243551",
+    "reviewed_commit": "8c53d7e3de1843dbc369a3ba2f48b4de18e09f48",
+    "date": "2026-12-15T04:33:50+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ceff688da309fe572674f54696239ff19fc6ecc33bc7a910ade7615e06425204",
+    "comparison": "reviews/Subgradient-Field-Uniform-Convexity.codex.comparison.md",
+    "comparison_sha256": "95e9fd0cb62924c5bac234b21a5a57d9c9d1ca3c0dc3fba1efbdf5ad809a9f67",
+    "reviewed_commit": "38f617133e4b120612bf33716e875c26297020f7",
+    "date": "2026-12-15T04:45:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "540676dff94d5e6c132c75b35eb6a52f921b76c13c865c45c95e1a5521758bbc",
+    "comparison": "reviews/Subgradient-Field-Uniform-Convexity.codex.comparison.md",
+    "comparison_sha256": "700f656ef2dbdbb1a579abaccc02fe1cb5350e6b14dc1eeef171807579ee2455",
+    "reviewed_commit": "ba6ff66b30ef9692b614b72a9fffbee017c07fa6",
+    "date": "2026-12-15T08:57:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "540676dff94d5e6c132c75b35eb6a52f921b76c13c865c45c95e1a5521758bbc",
+    "comparison": "reviews/Subgradient-Field-Uniform-Convexity.antigravity.comparison.md",
+    "comparison_sha256": "0e3dbb994b029619a9f1f6ecc0bdbe6446f656bce6a25dbab0bd80eee8648018",
+    "reviewed_commit": "f01d3de144a443c2ad4dc89d82fe6faa2fe34430",
+    "date": "2026-12-15T11:13:02+00:00"
+  }
+]

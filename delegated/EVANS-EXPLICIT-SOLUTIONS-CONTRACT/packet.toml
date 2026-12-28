@@ -1,0 +1,19 @@
+id = "EVANS-EXPLICIT-SOLUTIONS-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["EVANS-EXPLICIT-SOLUTIONS-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Hyperbolic/KdV-Soliton.md",
+  "vault/PDEBase/Hyperbolic/KdV-Soliton-Smoothness.md",
+  "vault/PDEBase/Hyperbolic/KdV-Soliton-Equation.md",
+  "vault/PDEBase/Parabolic/Barenblatt-Exponents-And-Profile.md",
+  "vault/PDEBase/Parabolic/Barenblatt-Positivity-Set.md",
+  "vault/PDEBase/Parabolic/Barenblatt-Power-FDeriv.md",
+  "vault/PDEBase/Parabolic/Barenblatt-Porous-Medium-Solution.md",
+  "vault/PDEBase/Parabolic/Barenblatt-Compact-Support.md",
+  "Challenges/PDEBase/Hyperbolic/KdVSoliton.lean",
+  "Challenges/PDEBase/Hyperbolic/KdVSoliton.json",
+  "Challenges/PDEBase/Parabolic/Barenblatt.lean",
+  "Challenges/PDEBase/Parabolic/Barenblatt.json",
+  "delegated/EVANS-EXPLICIT-SOLUTIONS-CONTRACT/REPORT.md",
+]

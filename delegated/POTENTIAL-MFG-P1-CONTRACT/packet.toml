@@ -1,0 +1,19 @@
+id = "POTENTIAL-MFG-P1-CONTRACT"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["POTENTIAL-MFG-P1-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/Potential/Coupling-Fenchel-Defect-and-Vacuum-Complementarity.md",
+  "vault/MFG/Potential/Clipped-Hamilton-Jacobi-Source-Preserves-Half-Line-Conjugate.md",
+  "vault/MFG/Potential/Pointwise-Hamiltonian-Flux-Fenchel-Defect-Nonnegativity.md",
+  "vault/MFG/Potential/Pointwise-Hamiltonian-Flux-Defect-Vanishing-Characterization.md",
+  "vault/MFG/Potential/Classical-Cylinder-Potential-MFG-Weak-Duality.md",
+  "vault/MFG/Potential/Classical-Potential-MFG-Solution-Minimizes-Primal-and-Dual-Functionals.md",
+  "vault/MFG/Potential/Smooth-Primal-Potential-MFG-Minimizer-Euler-Lagrange-Complementarity.md",
+  "vault/MFG/Potential/Stationary-Torus-Potential-MFG-Saddle-Point-Optimality.md",
+  "Challenges/MFG/Potential/Defect.lean",
+  "Challenges/MFG/Potential/Defect.json",
+  "Challenges/MFG/Potential/ClassicalOptimality.lean",
+  "Challenges/MFG/Potential/ClassicalOptimality.json",
+  "delegated/POTENTIAL-MFG-P1-CONTRACT/REPORT.md",
+]

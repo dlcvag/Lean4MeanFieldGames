@@ -1,0 +1,8 @@
+id = "EKELAND-TEMAM-REMAINING-PLAN"
+assigned_to = "codex"
+priority = 68
+tasks = ["EKELAND-TEMAM-REMAINING-PLAN"]
+allowed_paths = [
+  "docs/ET_REMAINING_PLAN.md",
+  "delegated/EKELAND-TEMAM-REMAINING-PLAN/REPORT.md"
+]

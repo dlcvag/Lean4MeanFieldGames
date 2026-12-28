@@ -1,0 +1,26 @@
+-- Not compiled. A seeded fixture for testing auditors.
+
+/-- The unit cube, standing for the torus. -/
+def Cube (d : ℕ) : Set (Fin d → ℝ) := Set.pi Set.univ fun _ => Set.Ico 0 1
+
+/-- A test pair: a bounded density with a positive lower bound, and a Lipschitz potential. -/
+def IsTestPair (d : ℕ) (μ υ : (Fin d → ℝ) → ℝ) (Dυ : (Fin d → ℝ) → Fin d → ℝ) : Prop :=
+  (∃ c > 0, ∀ x, c ≤ μ x) ∧ MemLp μ ⊤ (volume.restrict (Cube d)) ∧
+    MemLp υ ⊤ (volume.restrict (Cube d)) ∧ ∀ i, MemLp (fun x => Dυ x i) ⊤ (volume.restrict (Cube d))
+
+/-- The weak inequality of Definition 2.1, for `H(x,p,m) = |p|²/2 - g m`. The divergence term is
+written after integrating by parts against `υ - u`. -/
+def WeakInequality (d : ℕ) (g : ℝ → ℝ) (V m u : (Fin d → ℝ) → ℝ)
+    (Du : (Fin d → ℝ) → Fin d → ℝ) : Prop :=
+  ∀ μ υ Dυ, IsTestPair d μ υ Dυ →
+    0 ≤ ∫ x in Cube d,
+      (μ x - m x) * (υ x + (∑ i, Dυ x i ^ 2) / 2 - g (μ x) - V x) +
+      (υ x - u x) * (μ x - 1) + μ x * ∑ i, Dυ x i * (Dυ x i - Du x i)
+
+theorem exists_weak_solution (d : ℕ) (g : ℝ → ℝ) (hg : Continuous g) (hmono : Monotone g)
+    (C : ℝ) (hgrowth : ∀ m, |g m| ≤ C * (1 + |m|))
+    (V : (Fin d → ℝ) → ℝ) (hV : MemLp V 2 (volume.restrict (Cube d))) :
+    ∃ m u : (Fin d → ℝ) → ℝ, ∃ Du : (Fin d → ℝ) → Fin d → ℝ,
+      (∀ x, 0 ≤ m x) ∧ MemLp m 2 (volume.restrict (Cube d)) ∧
+      WeakInequality d g V m u Du := by
+  sorry

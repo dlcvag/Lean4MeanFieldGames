@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoFormula",
+  "solution_module": "AnalysisBase.Stochastic.ItoFormula",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isItoProcess_comp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

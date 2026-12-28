@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a899e98bc70bac095bcca72aa0e8f5aa54cc7b8dc30e2b0f481d9e25b112b99f",
+    "comparison": "reviews/Almost-Periodic-Effective-Hamiltonian-AE-Formula.codex.comparison.md",
+    "comparison_sha256": "a693a8ce5bbced2aff4dff74189f016e7395f0087b07a154bdc9cf0d15d82799",
+    "reviewed_commit": "c3765ddc77917bc0bb5b4bee5aeb3b065ee48669",
+    "date": "2026-12-13T04:32:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a899e98bc70bac095bcca72aa0e8f5aa54cc7b8dc30e2b0f481d9e25b112b99f",
+    "comparison": "reviews/Almost-Periodic-Effective-Hamiltonian-AE-Formula.antigravity.comparison.md",
+    "comparison_sha256": "9ee5ecf3881f7cc6e3345b70dc9da1960dcc201d0f183e16b8aa4bebdbb834f1",
+    "reviewed_commit": "833daf0de883e9956653ffa1445b239b4ea6275f",
+    "date": "2026-12-13T05:11:17+00:00"
+  }
+]

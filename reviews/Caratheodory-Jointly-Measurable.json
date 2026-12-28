@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b42c512b80570ffaa787ebc381541d8ced928d8e5021c08ae300336655a621bb",
+    "comparison": "reviews/Caratheodory-Jointly-Measurable.comparison.md",
+    "comparison_sha256": "3954d7a634c68cc07345fa3def2ea124ae5b67703d6f7591da9601be5d12847b",
+    "reviewed_commit": "0f3189dd85bf2e1c218d37f85b83231799a194a9",
+    "date": "2026-11-28T02:05:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b42c512b80570ffaa787ebc381541d8ced928d8e5021c08ae300336655a621bb",
+    "comparison": "reviews/Caratheodory-Jointly-Measurable.claude.comparison.md",
+    "comparison_sha256": "7e78a535c6be7822da623bc5980137ca347dc98be48b21f6a579e6abe6435f8f",
+    "reviewed_commit": "70f1b1e84ec80de6be4e30c863fb8d7141ec14a1",
+    "date": "2026-11-28T20:39:16+00:00"
+  }
+]

@@ -1,0 +1,8 @@
+id = "INTERVAL-DIRICHLET"
+assigned_to = "antigravity"
+tasks = ["INTERVAL-DIRICHLET"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/IntervalDirichlet.lean",
+  "docs/proposals/INTERVAL-DIRICHLET.md",
+  "delegated/INTERVAL-DIRICHLET/REPORT.md",
+]

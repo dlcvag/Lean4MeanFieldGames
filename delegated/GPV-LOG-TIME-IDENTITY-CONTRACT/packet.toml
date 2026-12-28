@@ -1,0 +1,11 @@
+id = "GPV-LOG-TIME-IDENTITY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GPV-LOG-TIME-IDENTITY-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/TimeDependentExistence/GPV-Proposition-4-5-Inv-Density.md",
+  "vault/MFG/TimeDependentExistence/GPV-Lemma-9-1.md",
+  "Challenges/MFG/TimeDependentExistence/LogarithmicIdentity.lean",
+  "Challenges/MFG/TimeDependentExistence/LogarithmicIdentity.json",
+  "delegated/GPV-LOG-TIME-IDENTITY-CONTRACT/REPORT.md",
+]

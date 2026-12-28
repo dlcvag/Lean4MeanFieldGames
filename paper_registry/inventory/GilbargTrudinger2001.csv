@@ -1,0 +1,313 @@
+label,chapter,book_page,marked_key,name
+Result 2.1,2,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 2.2,2,15,,Let Au ~O (~O) in a and suppose there exists a point y E afor which
+Theorem 2.3,2,15,,"Let u E C 2 (U) n cl(U) with Au ~ 0 (~O) in a. Then, provided a is"
+Theorem 2.4,2,15,,"Let u, v E C 2 (a) n CO(Q) satisfy Au=Av in a, U=V on aa. Then"
+Theorem 2.5,2,16,,Let u be a non-negative harmonic/unction in Q. Then/or any bounded
+Theorem 2.6,2,20,,Let B = BR(O) and cp he a continuousfunction on oB. Then the function
+Theorem 2.7,2,21,,A CO(.Q) function u is harmonic if and only if for every ball
+Theorem 2.8,2,21,,The limit ofa uniformly convergent sequence ofharmonic functions is
+Theorem 2.9,2,22,,Let {un} be a monotone increasing sequence of harmonic functions
+Theorem 2.10,2,23,,Let u be harmonic in Q and let Q' be any compact subset ofQ. Then
+Theorem 2.11,2,23,,Any bounded sequence ofharmonic functions on a domain Q contains
+Theorem 2.12,2,24,,Thefunction u(x)= sup v(x) is harmonic in D.
+Lemma 2.13,2,25,,Let u he the harmonic junction defined in a by the Perron method
+Theorem 2.14,2,26,,The classical Dirichlet problem in a bounded domain is solvable for
+Theorem 3.1,3,32,,Let L be elliptic in the bounded domain Q. Suppose that
+Corollary 3.2,3,33,,Let L be elliptic in the bounded domain O. Suppose that in a
+Theorem 3.3,3,33,,Let L be elliptic in 0 with c~O in Q. Suppose that u and v are
+Lemma 3.4,3,34,,Suppose that L is uniformly elliptic. c=O and Lu~O in U. Let
+Theorem 3.5,3,35,,"Let L be uniformly elliptic, c=O and Lu~O( ~O) in a domain D"
+Theorem 3.6,3,35,,Letu E e 2(Q) n eO(Q) be a solution olLu=O in the bounded domain
+Theorem 3.7,3,36,,"Let Lu ~ I ( = j) in a bounded domain Q, where L is elliptic, c ~ 0,"
+Corollary 3.8,3,37,,"Let Lu = f in a bounded domain D, where L is elliptic and u E"
+Theorem 3.9,3,41,,"Let u E C2(D) satisfy Poisson's equation, L1u= f, in D. Then"
+Theorem 3.10,3,41,,Let u be a non-negative C 2 solution of
+Corollary 3.11,3,44,,Let the hypotheses of Theorem 3.10 hold in a domain fl c R2. Then
+Corollary 3.12,3,44,,"If the equation Lu =auxx + 2bu x , + cUyy=O is uniformly elliptic in"
+Lemma 4.1,4,54,,"Let J be bounded and integrable in D, and let W be the Newtonian"
+Lemma 4.2,4,55,,Letfbe bounded and locally Holder continuous (with exponent (X~ 1)
+Theorem 4.3,4,56,,Let a be a bounded domain and suppose that each point 0/ 00 is
+Lemma 4.4,4,57,,"Let BI = BR(x O)' B2 = B 2R (X O) be concentric balls in IR"". Suppose"
+Theorem 4.5,4,60,,"Let u E Cg(lR""), f E q(lR""), satisfy Poisson's equation ,1u =f in"
+Theorem 4.6,4,60,,"Let Qbeadomain in IR"" and let u E C 2(Q),fE C'(Q), satish' Poisson's"
+Corollary 4.7,4,61,,Any bounded sequence of solutions of Poisson's equation Au=f
+Theorem 4.8,4,62,,"Let ue C 2 (U), fe C«(U) satisfy Au=f in an open set Q of R""."
+Theorem 4.9,4,62,,"Let Bbeaball in R""andfafunction in CII(B)for which sup d;-Plf(x)1"
+Lemma 4.10,4,64,,"LetfE Ca(B;), and let w be the Newtonian potential offin B;. Then"
+Result 4.11,4,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 4.12,4,66,,"Let 0 be an open set in R: with a boundary portion Ton x""=O,"
+Theorem 4.13,4,66,,"Let B be a ball in R"" and u and f functions on B satisfying u E"
+Corollary 4.14,4,67,,"Let qJ e C 2 .,""(.8), / e C'""(B). Then the Dirichlet problem, Au= /"
+Theorem 4.15,4,68,,"Let Q be a domain in ~n, and let u satisfy Poisson's equation (4.33),"
+Theorem 4.16,4,69,,"Let u E CO(Bi) satisfy Poisson's equation (4.33), where f E C~(Bi),"
+Theorem 5.1,5,74,,"A contraction mapping T in a Banach space ~ has a uniquefixedpoint,"
+Theorem 5.2,5,75,,"Let fJI be a Banach space, ""I' a normed linear space and let L o' L."
+Theorem 5.3,5,76,,"Let T be a compact linear mapping of a normed linear space ""Y into"
+Lemma 5.4,5,76,,"Let ""Y be a normed linear space and vii a proper closed subspace of"
+Theorem 5.5,5,78,,A compact linear mapping T of a normed linear space into itselfpos-
+Theorem 5.6,5,81,,Let vi( be a closed subspace 0/ a Hilbert space~. Then/or every
+Theorem 5.7,5,82,,For every bounded linear functional F on a Hilbert space Jf. there
+Result 5.8,5,,,"Not read from the OCR text: kind, page and statement unknown"
+Lemma 5.9,5,84,,"If T is compact, then T* is also compact."
+Lemma 5.10,5,84,,The closure of the range of T is the orthogonal complement of the null
+Theorem 5.11,5,84,,Let Yf' bea Hilbert space and Ta compact mapping ofYf' into itself.
+Theorem 5.12,5,85,,A bounded sequence in a H ilber! space contains a weakly convergent
+Result 6.1,6,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 6.2,6,90,,"Let Q be an open suhset olIW, and let u E c ,a(Q) be a bounded solu-"
+Corollary 6.3,6,93,,"Let u E C 2 ,1l(Q), f E CIl(Q) satisfy Lu = f in a bounded domain 0"
+Lemma 6.4,6,95,,"Let 0 be an open subset of~:, with a boundary portion Ton xn = O."
+Lemma 6.5,6,96,,"Let Q be a C2.~ domain in IRn , and let u E C2'~(Q) be a solution of"
+Theorem 6.6,6,98,,"Let D be a C2.~ domain in 1Jil"" and let u e c2·~(n) be a solution of"
+Corollary 6.7,6,100,,"Let aelR n be a domain with a C 2 ., boundary portion Teea. Let"
+Result 6.8,6,,,"Not read from the OCR text: kind, page and statement unknown"
+Corollary 6.9,6,101,,"In Theorem 6.8 let a be a ball B, and let the operator L satisfy the"
+Lemma 6.10,6,102,,"Let T be a boundary portion (possib~v empty) of a ball B in R"", and"
+Theorem 6.11,6,103,,The function u(x)= sup v(x) lies in C 2.1ll(0) and satisfies Lu=f
+Lemma 6.12,6,104,,"Let u be the solution 0/ Lu =/ in 0 defined by Theorem 6.11, where"
+Theorem 6.13,6,106,,Let L be strictly elliptic in a bounded domain a. with c~O. and let
+Theorem 6.14,6,107,,"Let L be strictly elliptic in a bounded domain D, with c~O, and"
+Theorem 6.15,6,107,,Let L=aiiDjj+biDi+c be strictly elliptic with coefficients in
+Lemma 6.16,6,109,,"Let u be a C 2 (Q) solution of the equation Lu=f in an open set D,"
+Theorem 6.17,6,109,,"Let u be a C 2 (Q) solution of the equation Lu=fin an open set D,"
+Lemma 6.18,6,111,,Let DbeadomainwithaC2'~boundaryportion T.andletcp E C2·~(O).
+Theorem 6.19,6,111,,Let D be a C H2 .:t domain (k~O) and let cp E C k+ 2 ·:t(O). Suppose
+Lemma 6.20,6,112,,"Let u E C 2 • ~(Q) satisfy the equation Lu =f in an open set a of ~.,"
+Lemma 6.21,6,113,,Let L be strictly elliptic (satisfying (6.2». with c~O and with coeffi
+Theorem 6.22,6,115,,"Let B be a ball in [Rn andf afunction in C""'(B) such that Ifl~~;;~ < O"
+Corollary 6.23,6,116,,"Under the hypotheses of Theorem 6.22, if cP E CO(B) there exists"
+Theorem 6.24,6,118,,Let L be strictly elliptic (satisfying (6.2» in a bounded domain a.
+Theorem 6.25,6,120,,Let the operator L in (6.1) be elliptic in a C 2 domain 0 with c ~ 0 i
+Theorem 6.26,6,123,,"Let 8 1 = BR(x O)' B2 = B 2R(X O) denote balls with center Xo E iR:,"
+Lemma 6.27,6,125,,Let Q be a bounded open set in IR: with boundary portion Ton
+Lemma 6.28,6,125,,Under the same hypotheses as in Lemma 6.27 let u satisfy Lou=1
+Lemma 6.29,6,126,,"Let Q be a bounded open set in IR':, with a boundary portion Ton"
+Theorem 6.30,6,127,,"Let D be a C 2 •• domain in IR"", and let u E C2.~(Q) be a solution in"
+Theorem 6.31,6,128,,Let L be a strict(r elliptic operator with c~O and coefficients in
+Lemma 6.32,6,130,,"Suppose j + {J < k + a, where j, k = 0, I, 2, ...• and O:S;; a, {J:s;;"
+Lemma 6.33,6,133,,"Let Q be a bounded open set in ~""and let S be a bounded subset of"
+Lemma 6.34,6,134,,"Suppose j+/3<k +IX, where j, k=O, J, 2, ... , and 0"";;'1X,/3,,;;, I."
+Lemma 6.35,6,135,,"Suppose j + (3 < k + a., where j = 0, I, 2, ... , k = I, 2, ... , and"
+Lemma 6.36,6,136,,"Let D be a C k,,, domain in iii"" (with k?: 1) and let S be a bounded"
+Lemma 6.37,6,136,,"Let D be a C k.« domain in iii"" (with k?: 1) and let D' be an open set"
+Lemma 6.38,6,137,,"Let D be a C k,,, domain in ~n(k ~ I) and let D' be an open set contai"
+Result 7.1,7,,,"Not read from the OCR text: kind, page and statement unknown"
+Lemma 7.2,7,148,,Let UE Lroc(Q)(U(a». p<oo. Then uh converges to u in the sense
+Lemma 7.3,7,150,,"Let u E'L.'o.,(O), ex a multi-index, and suppose that IYu exists. Then"
+Result 7.4,7,,,"Not read from the OCR text: kind, page and statement unknown"
+Lemma 7.5,7,151,,LetJE Cl(~)J' E L~(~)andu E Wl(Q). ThenthecompositeJunction
+Result 7.6,7,,,"Not read from the OCR text: kind, page and statement unknown"
+Lemma 7.7,7,152,,Let u E Wl(Q). Then Du=O a.e. on any set where u is constant.
+Result 7.8,7,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 7.9,7,154,,"The subspace COO(Q) n Wk,P(Q) is dense in Wk,P(Q)."
+Theorem 7.10,7,162,,"In fact, this weaker version would be adequate for the purposes of"
+Result 7.11,7,,,"Not read from the OCR text: kind, page and statement unknown"
+Lemma 7.12,7,159,,"The operator VII maps LP(.o) continuously into Lq(.o) for any q,"
+Lemma 7.13,7,160,,Let fe U(O) and g= Vllpf Then there exist constants c i and c2
+Lemma 7.14,7,161,,Let u E W~·l(O). Then
+Theorem 7.15,7,162,,"Let uE Wci ,ft(D). Then there exist constants ci and c2 depending"
+Lemma 7.16,7,162,,Let D be convex and u E WI. 1(0). Then
+Theorem 7.17,7,163,,"Let u E W~·P(Q),p>n. Then u E CY(U), where y= I-nip. Further-"
+Result 7.18,7,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 7.19,7,165,,"Let u E Wi, 1(.0), and suppose there exist positive constants K,"
+Lemma 7.20,7,165,,"Let f E M P(D) (P> 1) and g = VJ, Jl. = p - I. Then there exist con-"
+Result 7.21,7,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 7.22,7,167,,The spaces W~·P(U) are compactly imbedded (i) in the spaces U(.Q)
+Result 7.23,7,,,"Not read from the OCR text: kind, page and statement unknown"
+Lemma 7.24,7,169,,"Let u E U(Q), I <p < 00, and suppose there exists a constant K"
+Theorem 7.25,7,170,,"Let a be a C""-l,l domain in ~"", k ~ 1. Then (i) CO(D) is dense in"
+Theorem 7.26,7,171,,"Let D be a CO,I domain in IR"". Then,"
+Theorem 7.27,7,171,,"Let UE W~P(Q). Then for any e > 0, °< IPI < k,"
+Theorem 7.28,7,173,,"Let Q be a C 1 ,1 domain in ~"" and u E W"",P(Q). Then for any"
+Theorem 8.1,8,217,,and part (a) to obtain the result
+Corollary 8.2,8,180,,Let u E W~·2(.Q) satisfy Lu=O in.Q. Then u=O in.Q.
+Theorem 8.3,8,181,,"Let the operator L satisfy conditions (8.5), (8.6) and (8.8). Then for"
+Lemma 8.4,8,181,,Let L satisfy conditions (8.5) and (8.6). Then
+Result 8.5,8,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 8.6,8,182,,Let the operator L satisfy conditions (8.5) and (8.6). Then there exis
+Corollary 8.7,8,183,,"Let UE W I • 2 (U) satisfy Lau=g+DJ i, U=qJ on cU with (1¢E."
+Theorem 8.8,8,183,,"Let u E W I ,2(U) bea weak solution of the equation Lu= fin U where"
+Theorem 8.9,8,185,,Let the operator L be strictly elliptic in D and have coefficients
+Theorem 8.10,8,186,,Let u E W I • 2 (Q) be a weak solution of the equation Lu= f in Q
+Corollary 8.11,8,186,,Let u E Wi. 2(Q) be a weak solution of the strictly elliptic equation
+Theorem 8.12,8,186,,"Let us assume, in addition to the hypotheses of Theorem 8.8, that"
+Result 8.13,8,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 8.14,8,188,,Let the operator L (given by (8.21» be strictly elliptic in Q and
+Result 8.15,8,,,"Not read from the OCR text: kind, page and statement unknown"
+Result 8.16,8,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 8.17,8,194,,Let the operator L satisfy conditions (8.5). (8.6) and suppose that
+Theorem 8.18,8,194,,"Let the operator L satisfy conditions (8.5), (8.6) and suppose that"
+Theorem 8.19,8,198,,"Let the operator L satisfy conditions (8.5), (8.6) and (8.8) and let"
+Theorem 8.20,8,199,,"Let the operator L satisfy conditions (8.5) and (8.6), and let"
+Result 8.21,8,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 8.22,8,200,,"Let the operator L satisfy conditions (8.5), (8.6), and suppose that"
+Lemma 8.23,8,201,,"Let w be a non-decreasing function on an interval (0, RoJ satisfying,"
+Theorem 8.24,8,202,,"Let the operator L satisfy conditions (8.5) and (8.6), and suppose"
+Result 8.25,8,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 8.26,8,203,,"Let the operator L satisfy conditions (8.5), (8.6) and suppose that"
+Theorem 8.27,8,203,,"Let the operator L satisfy conditions (8.5), (8.6) and suppose that"
+Corollary 8.28,8,205,,"In addition to the hypotheses of Theorem 8.27, let us assume that"
+Theorem 8.29,8,205,,"Let the operator L satisfy conditions (8.5), (8.6), let P E U(a),"
+Theorem 8.30,8,206,,"Lettheoperator Lsatisfr conditions (8.5), (8.6), (8.8)andp E Lq(Q)."
+Theorem 8.31,8,209,,"Let the operator L satisfy conditions (8.5), (8.6), (8.8) and t E U(a)"
+Theorem 8.32,8,210,,Let u E C1'~(Q) be a weak solution of(8.83) in a bounded domain Q.
+Theorem 8.33,8,210,,"Let u E Cl.a(Q) be a weak solution of (8.83) in a Cl.a domain Q,"
+Theorem 8.34,8,211,,"Let Q be a cI,a domain and L an operator satisfying (8.5), (8,8) and"
+Corollary 8.35,8,212,,"Under the hypotheses of Theorem 8.33, ifu E W l ,2(D) and u - ({J E"
+Corollary 8.36,8,212,,"Let T be a (possibly empty) Ct."" boundary portion of a domain D,"
+Theorem 8.37,8,214,,Let L be a self-adjoint operator satisfying (8.5) and (8.6). Then L ha
+Theorem 8.38,8,214,,Let L be a self-adjoint operator satisfying (8.5) and (8.6). Then the
+Theorem 9.1,9,220,,"Let Lu ~ f in a bounded domain Q and u E CO(n) n Wfo'c""(Q). Then"
+Result 9.2,9,,,"Not read from the OCR text: kind, page and statement unknown"
+Lemma 9.3,9,222,,"For u E C 2 (Q) n CO(Q), we have"
+Lemma 9.4,9,223,,"Let 9 be a nonnegative, locally integrable function on IR"". Thenfor an"
+Theorem 9.5,9,225,,Let L be elliptic in the bounded domain Q and satisfy (9.3). Suppose t
+Theorem 9.6,9,225,,"If u E W?o'c""(Q) satisfies Lu ;:, 0 in Q and c = 0 (c ~ 0), then II ca"
+Lemma 9.7,9,227,,"For any p > 0 and If IP E L I(Q), we have"
+Result 9.8,9,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 9.9,9,230,,"Let f E U(D), 1 < p < 00, and let w be the Newtonian potential off."
+Corollary 9.10,9,235,,"Let Q be a domain in IR"", u E W~'P(Q), 1 < p < 00. Then"
+Theorem 9.11,9,235,,"Let Q be an open set in IR"" and u E Wro/(Q) n U(Q), 1 < p < 00, a"
+Lemma 9.12,9,238,,"Let U E W6' I(Q+), f E U(Q+), 1 < p < 00, saitisfy L1u = f weakly"
+Theorem 9.13,9,239,,"Let Q be a domain in IRn with a CI,I boundary portion T c iJQ. Let"
+Result 9.14,9,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 9.15,9,241,,"Let U be a C 1 , 1 domain in IRn, and let the operator L be strictly"
+Lemma 9.16,9,241,,"In addition to the hypotheses of Theorem 9.13, suppose that f e U(U)"
+Lemma 9.17,9,242,,Let the operator L satisfy the hypotheses of Theorem 9.15. Then there
+Corollary 9.18,9,243,,"Let Q be a el. I domain in IRft, and let the operator L be strictly"
+Theorem 9.19,9,243,,Let 1/ be a W~o/(Q) solution of the elliptic equation Lu = I in a
+Theorem 9.20,9,244,,"Let II E W 2,""(Q) and sllppose LII ~ j, where j E L""(D). ThenJor any"
+Corollary 9.21,9,246,,"Let u E W 2, n(Q) and suppose Lu :::; f, ( = f), where f E U(Q). Then,"
+Theorem 9.22,9,246,,"Let u E w2.n(Q) satisfy Lu :::; fin Q, where f E L n(Q), and suppose"
+Lemma 9.23,9,248,,"Let Ko be a cube in IRn, WE L I(Ko); and,for k E IR, set"
+Corollary 9.24,9,250,,"Let II E W 2, n(D) satisfy the eqllation Lu = fin D. Then,for any ball"
+Corollary 9.25,9,250,,"Let U E W 2 '""(D) satisfy Lu = 0, II ~ 0 in D. Then for any ball"
+Theorem 9.26,9,250,,"Let u E W 2 '""(D) n C°(Q) satisfy Lu ~ fin 0, u ~ 0 on B n aD"
+Theorem 9.27,9,251,,"Let u E W 2. n(D) satisfy Lu ~ fin 0, u ~ 0 in B n 0, where B ="
+Corollary 9.28,9,251,,"Let u E wl;;.,n(D) satisfy Lu = fin 0 where f E L n(D), and suppose"
+Corollary 9.29,9,252,,"Let u E W 2 .""(.Q) n CO(Q) satish Lu = I in Q, u = <p on JQ where"
+Theorem 9.30,9,252,,Let L be strictly elliptic in a bounded domain Q with coefficients
+Theorem 9.31,9,253,,Let U E w;~~n(B+) n C°(iJ+) satisfy the equation Lu = f in the
+Theorem 10.1,10,263,,"Let u, v E Com) n C 2 (Q) satisfy Qu ~ Qv in Q, u ~ von aQ, where"
+Theorem 10.2,10,264,,"Let u, v E COm) n C 2(Q), satisfy Qu = Qv in Q, U = v on iJQ,"
+Theorem 10.3,10,264,,Let Q be elliptic in Q and suppose that there exist non-negative con-
+Theorem 10.4,10,265,,Let Q be elliptic in Q and suppose there exist non-negative constants
+Theorem 10.5,10,266,,Let Q be elliptic in the bounded domain D and suppose there exist
+Corollary 10.6,10,267,,Let u E CoCO) (\ C 2 (D) be a solution of the prescribed mean
+Theorem 10.7,10,268,,"Let u, v E C 1 (D) satisfy Qu ~ 0 in a, Qv ~ 0 in a and u ~ von aa,"
+Lemma 10.8,10,271,,"Let U E COm) n C1(U) satisfy Qu ;;?: 0 in a, and suppose that Q"
+Theorem 10.9,10,272,,Let u E CO(Q) n C 1(Q) satisfy Qu ~ 0 (=0) in Q and suppose that
+Theorem 10.10,10,275,,Let U E Com) n C 1(Q) satisfy Qu ~ O( =0) in 0 and suppose
+Theorem 11.1,11,279,,Let 6 be a compact convex set in a Banach space 9J and let T be a
+Corollary 11.2,11,280,,Let 6 be a closed convex set in a Banach space m and let T be a
+Theorem 11.3,11,280,,"Let T be a compact mapping of a Banach space m into itself, and"
+Theorem 11.4,11,281,,"Let Q be a bounded domain in IR"" and suppose that Q is elliptic in"
+Theorem 11.5,11,283,,"Let Q have either of the forms (11. 7) or (11.8), and suppose that"
+Theorem 11.6,11,286,,Le/~bea Banach space and let Tbeacompactmappingof'!J x [0.1]
+Lemma 11.7,11,286,,Let B=B\(O) denote the unit ball in '!J and let T be a continuous
+Theorem 11.8,11,287,,"Let 0 be a bounded domain in IR"" with boundary 00 E C2.~ and let"
+Theorem 11.9,11,289,,Let I be regular with F jointly convex in z and p. Then the variationa
+Theorem 11.10,11,290,,"Let FEC\QxlRxlR n ) and suppose that F,DzF,D FE"
+Theorem 11.11,11,291,,Let u be a K-quasisolution of problem f!J such that
+Lemma 12.1,12,295,,"Let w = p + iq be (K, K' )-quasiconformal in a disk BR = BR(zo),"
+Lemma 12.2,12,298,,"Let WE CI(m, and let Dc cU with dist (0, am> R. Suppose"
+Theorem 12.3,12,299,,"Let w be (K, K')-quasiconformal in a domain Q, with K> I, K'~O,"
+Theorem 12.4,12,302,,Let u be a bounded C 2 (D) solution of
+Theorem 12.5,12,305,,"Let a be a domain in R2 satisfying an exterior sphere condition,"
+Lemma 12.6,12,311,,"Let a be a bounded domain in IR z, and let cp be afunction defined on"
+Theorem 12.7,12,312,,"Let 0 be a bounded domain in R2 and assume that the equation,"
+Theorem 13.1,13,320,,Let u E C 2 (Q) satisfy Qu=O in D where Q is elliptic in D and is
+Theorem 13.2,13,323,,Let u e C 2 (Q) satisfy Qu=O in a where Q is elliptic in Q and is
+Theorem 13.3,13,323,,"Let u e C 2 ( Q) satisfy Qu = 0 in a c R2, where Q is elliptic in a an"
+Theorem 13.4,13,324,,Let u E C 2(Q) satisfy Qu=O in Qc 1R2 where Q is elliptic in Q and
+Lemma 13.5,13,328,,"Let WI' ... , WN , WI' ... WN ~ 0 be non-decreasing functions on an"
+Theorem 13.6,13,328,,Let u E C 2 (Q) satisfy Qu=O in Q where Q is elliptic in Q and the
+Theorem 13.7,13,331,,Let u E ('2(0) satisy Qu=O in Q where Q is elliptic in 0 and the
+Theorem 13.8,13,331,,"Let Q be a bounded domain in lR""and suppose that the operator Q"
+Theorem 14.1,14,337,,Let u E C 2 (0) n C1(Q) satisfy Qu=O in 0 and U=q> on 00.
+Theorem 14.2,14,338,,"Let u, cp E C 2 (Q) (""'\ CI(m satisfy Qu=O in Q and u=cp on aQ"
+Corollary 14.3,14,338,,Let u E C 2(Q) n CI(m satisfy Qu=O in Q and u=cp on cQ.
+Theorem 14.4,14,339,,"Let u, qJ E C 2 (Q) (\ C1(Q) satisfy Qu=O in Q and U=qJ on oQ."
+Corollary 14.5,14,340,,Let u E C 2 (Q) n C1(Q) satisfy Qu=O in a and u=cp on ca.
+Theorem 14.6,14,344,,"Let u E C 2(U) '""""' C 1 (U), lp E C 2(U) satisfy Qu=O in U and U=lp"
+Corollary 14.7,14,345,,"Let u E C 2 (Q) n CI(Q), cp E C 2 (Q) satisfy Qu=O in D and u=cp"
+Corollary 14.8,14,345,,Let u be a C 2 (Q) n CI(Q) solution of equation (14.35) in D with
+Theorem 14.9,14,346,,"Let u E C 2 (Q) "" C I(Q), q> E C 2(Q) satisfy Qu=O in Q and"
+Theorem 14.10,14,347,,Let 0 be a bounded domain in Rft and T a relatively open C 1 portion
+Theorem 14.11,14,350,,"Let Q be a bounded domain in IR"" and suppose that the operator Q"
+Theorem 14.12,14,352,,Let D be a bounded C 2 domain in Rn and suppose that the operator
+Corollary 14.13,14,352,,Let D be a bounded C 2 domain in Rn and suppose that at some
+Theorem 14.14,14,352,,"Let Dbea boundedC 2 .y domain in R"", O<y< l. Then the Dirichlet"
+Theorem 14.15,14,353,,"Let u, cp E CO(.Q) n C 2 (Q) satisfy Qu=O in Q and u=cp on cQ."
+Lemma 14.16,14,355,,Let D be bounded and aD E CkJor k ~ 2. Then there exists a positive
+Lemma 14.17,14,355,,"Let D and Jl satisJy the conditions oj Lemma 14.16 and let Xo E r"","
+Theorem 15.1,15,362,,Let u E C 2 (Q) n C 1(Q) satisfy equation (15.1) in the bounded
+Theorem 15.2,15,367,,Let u E C 2(Q) n Ct(Q) satisfy equation (15.1) in the bounded
+Theorem 15.3,15,372,,Let u E C 2 (Q) satisfy (15.1) in the domain Q. Suppose that the oper-
+Lemma 15.4,15,372,,"Let u E W 2 '""(Q) satisfy the inequality"
+Theorem 15.5,15,373,,Let u E C 2 (a) satisfy (15.1) in the domain a and suppose that the
+Theorem 15.6,15,374,,Let u E C 2 (Q) satisfy equation (15.56) in the bounded domain 0
+Theorem 15.7,15,379,,Let u E Ct(Q) be a weak solution of equation (r5.56) in the domain
+Theorem 15.8,15,379,,Let u E C 2 (Q) satisfy equation (15.57) in the domain Q and suppose
+Theorem 15.9,15,380,,Let u E C 2 (Q) n CO (D) satisfy equation (15.57) in the bounded
+Theorem 15.10,15,380,,"Let Q be a bounded domain in IR"" and suppose that the operator Q"
+Theorem 15.11,15,381,,"Let Q be a bounded domain in Ill"" and suppose that the operator Q is"
+Theorem 15.12,15,382,,"Let D be a bounded domain in IR"" and suppose that the operator Q"
+Theorem 15.13,15,382,,"Let D be a bounded domain in IR"" with coefficients d i , bE"
+Theorem 15.14,15,382,,"Let D be a uniformly convex domain in IR"" and suppose that the"
+Theorem 15.15,15,383,,Let U be a uniformly convex domain in IIl n and suppose that the
+Theorem 15.16,15,384,,"Let Q be a bounded domain in IR"" and suppose that the operator Q"
+Theorem 15.17,15,384,,"Let Q be a bounded domain in IR"" and suppose that the operator Q"
+Theorem 15.18,15,385,,Let 0 be a bounded domain in ~n satisfying an exterior sphere
+Theorem 15.19,15,385,,Let 0 be a bounded domain in ~n satisfying an exterior sphere
+Lemma 16.1,16,390,,"Letting dA denote the area element in e, we have"
+Lemma 16.2,16,393,,"Let 9 be a non-negatit'e, subharmonic function on a C 2 minimal"
+Lemma 16.3,16,396,,Let 9 be a non-negative/unction in Cl(~). Then/or any point)' E 6
+Lemma 16.4,16,398,,"Let gE C 1(o/I), n=2 and suppose there exist constants K>O and"
+Theorem 16.5,16,406,,"Let Q be a domain in IR"" and u a function in C 2(Q). Then, for any"
+Corollary 16.6,16,406,,"Let Q be a domain in IR"" and u a non-negatil'e function in C 2(Q)."
+Corollary 16.7,16,407,,"Let Q be a domain in !R"" and u afunction in C 2 (Q) whose graph has"
+Theorem 16.8,16,407,,"Let Q be a bounded C 2 domain in !R"". Then the Dirichlet problem"
+Theorem 16.9,16,407,,"Let Q be a bounded domain in !R"" with oQ E c 2 ., for some 0:,"
+Theorem 16.10,16,408,,"Let Q be a bounded domain in IR n I\'ith cQ E 2 ., for some rx.c"
+Theorem 16.11,16,409,,Let Q be a bounded C 2 domain in IRn. Then the Dirichlet problem
+Theorem 16.12,16,412,,"Let UE C2(~2) satisfy equation (16.63) on the whole of~2, with"
+Lemma 16.13,16,418,,"Suppose tp is a (K, K')-qulIsiconformal C t mapping from e into 1."
+Theorem 16.14,16,420,,"Suppose fP is a (K, K')-quasiconformal C t mappingfrom 6 into 2."
+Theorem 16.15,16,422,,"Suppose tp is a (K, K')-quasicon(orma/ C 1 mappingfrom 6 into l:."
+Lemma 16.16,16,425,,"Suppose Gis (K, K')-quasiconf'ormal. Then"
+Lemma 16.17,16,427,,Suppose G is (K. K')-quasil'Onjormal. Then there is a constant 0 E
+Theorem 16.18,16,429,,"Suppose Gis (K, K')-quasiconformal. Then"
+Corollary 16.19,16,429,,Suppose G is (K. O)-quasiconformal and Q=R2. Then u is a
+Theorem 16.20,16,430,,"Suppose (16.63), (16.64), (16.65) llnd (16.1 03) hold. Then ilK l' ""2'"
+Theorem 16.21,16,432,,"Suppose (16.63), (16.64) hold. b=O. and suppose the functions"
+Theorem 17.1,17,443,,"Let u, v E CO(Q) n C 2(0) satisfy F[u] ~ F[v] in 0, u ~ von 00,"
+Corollary 17.2,17,444,,"Let u, v E CO(Q) n C 2(Q) satisfy F[u] = F[v] in Q u = von aQ"
+Theorem 17.3,17,445,,Let F be elliptic in D and suppose there exist non-negative constants
+Theorem 17.4,17,445,,Let F be given by (17.4) and suppose there exist non-negativefunc-
+Result 17.5,17,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 17.6,17,447,,Let ~1' ~2 and X be Banach spaces and G a mappingfrom an open
+Theorem 17.7,17,448,,The equation F[u] = 0 is solvablefor UEU provided the set S is
+Theorem 17.8,17,449,,"Let D be a bounded domain in IR"" with boundary aD E C 2 "", 0 < (X"
+Theorem 17.9,17,451,,"Let U E C 3(Q) satisfy F[u] = 0 in 0 c ~2, where FE C 1(r), F is"
+Theorem 17.10,17,452,,"Let u E C 3(Q) n C 2 (Q) satisfy F[u] = 0 in Q c ~2, U = cf> on cQ"
+Theorem 17.11,17,452,,Let u E C 3 (Q) satisfy F[u] = 0 in Q c ~2 and assume the structure
+Theorem 17.12,17,453,,Let 0 be a bounded domain in 1R2 with boundary 00 E C 3 and let
+Lemma 17.13,17,454,,"Let SEA, A] denote the set of positive matrices in IRn xn with eigen-"
+Theorem 17.14,17,461,,"Let u E C4 (Q) satisfy F[u] = 0 in Q where FE C 2(r), F is elliptic"
+Theorem 17.15,17,462,,Let u E C 4 (Q) satisfy F[u] = 0 in Q c ~n and suppose that F is
+Lemma 17.16,17,463,,Let 1I E C 2(.Q) satisfy F[u] = 0 in.Q where F is elliptic with respec
+Theorem 17.17,17,464,,Let Q be a bounded domain in IRn satisfying an exterior sphere con-
+Theorem 17.18,17,466,,Let Q be a bounded domain in [Rn satisfying an exterior sphere
+Theorem 17.19,17,470,,Let u E C 2 (Q) be a convex soilition of(17.63) in a domain Q where
+Theorem 17.20,17,471,,"Let Ii E C 3(Q) be a convex solution oIequation (17.64) in 0, where"
+Theorem 17.21,17,472,,"Let u E C°(Q) n C 2(Q), cp E c2 (D) n CO.I(Q) be convexfimctions"
+Theorem 17.22,17,473,,Let Q be a uniformly convex domain in 1R2 with boundary cQE C 3 .
+Theorem 17.23,17,474,,Let Q be a uniformly convex domain in lRo with boundary j)Q E C 4 .
+Theorem 17.24,17,474,,Let Q be a uniformly convex domain in lRo and suppose that I is a
+Corollary 17.25,17,474,,Let Q be a uniformly convex domain in lRo and K a positive junction
+Theorem 17.26,17,476,,Let Q be a bounded domain in Rn with boundary oQ E C 4 and let
+Result 17.27,17,,,"Not read from the OCR text: kind, page and statement unknown"
+Theorem 17.28,17,483,,"Let Q be a C 2 ., domain in IR"", 0< !'.J. < 1, U an open subset o{the"
+Lemma 17.29,17,484,,Let F be a quasilinear operator of the form (17.106) with coefficients
+Theorem 17.30,17,485,,"Let Q be a C 2 .• domain in !R"",O < ry, < 1, and suppose that Q is"

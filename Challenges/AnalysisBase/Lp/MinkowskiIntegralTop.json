@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.MinkowskiIntegralTop",
+  "solution_module": "AnalysisBase.Lp.MinkowskiIntegralTop",
+  "theorem_names": [
+    "AnalysisBase.Lp.eLpNorm_lintegral_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

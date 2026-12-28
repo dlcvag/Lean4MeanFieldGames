@@ -1,0 +1,5 @@
+id = "WEAK-LSC"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["WEAK-LSC"]
+allowed_paths = ["lean/AnalysisBase/Convex/WeakLowerSemicontinuity.lean", "delegated/WEAK-LSC/REPORT.md"]

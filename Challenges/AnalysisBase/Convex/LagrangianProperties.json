@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.LagrangianProperties",
+  "solution_module": "AnalysisBase.Convex.Lagrangian",
+  "theorem_names": [
+    "AnalysisBase.Convex.lagrangian_concave_and_upperSemicontinuous",
+    "AnalysisBase.Convex.lagrangian_convex_fst",
+    "AnalysisBase.Convex.isSaddlePointOn_lagrangian_iff",
+    "AnalysisBase.Convex.primal_optimal_iff_exists_saddlePoint_of_stable"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

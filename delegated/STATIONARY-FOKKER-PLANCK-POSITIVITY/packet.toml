@@ -1,0 +1,10 @@
+id = "STATIONARY-FOKKER-PLANCK-POSITIVITY"
+assigned_to = "antigravity"
+priority = 50
+tasks = ["STATIONARY-FOKKER-PLANCK-POSITIVITY"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/StationaryPositivity.lean",
+  "docs/proposals/STATIONARY-FOKKER-PLANCK-POSITIVITY.md",
+  "bibliography/proposed.bib",
+  "delegated/STATIONARY-FOKKER-PLANCK-POSITIVITY/REPORT.md",
+]

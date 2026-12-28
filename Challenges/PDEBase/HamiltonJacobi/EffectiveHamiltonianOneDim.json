@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianOneDim",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianOneDim",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isPeriodicCoerciveHamiltonian_quadratic",
+    "PDEBase.HamiltonJacobi.isPeriodicCoerciveHamiltonian_norm",
+    "PDEBase.HamiltonJacobi.existsUnique_lambda_sqrt",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_quadratic_of_le_mean",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_quadratic_of_integral_eq",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_quadratic",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_norm"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8c677b1c285816e11e0e9a9a606124bfe18431016e30908260667e6ee0691142",
+    "comparison": "reviews/Wiener-Algebra-Convolution.codex.comparison.md",
+    "comparison_sha256": "c451d8f62f5cae8886dd6db407df5b3836b14b7e471d38b23ed1686ffc82fbbc",
+    "reviewed_commit": "695a4a05e09718c8bb22b1b677b95ec855ce070d",
+    "date": "2026-12-16T19:54:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8c677b1c285816e11e0e9a9a606124bfe18431016e30908260667e6ee0691142",
+    "comparison": "reviews/Wiener-Algebra-Convolution.antigravity.comparison.md",
+    "comparison_sha256": "aabc7e2123bce5937c6bf752c68f1527593d052d2677f343e5cc8859a972988f",
+    "reviewed_commit": "a6fdc2e2356dce0238120c8a1c3d21237b39b2d1",
+    "date": "2026-12-17T12:38:56+00:00"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.LinearCoarea",
+  "solution_module": "AnalysisBase.Lp.LinearCoarea",
+  "theorem_names": [
+    "AnalysisBase.Lp.aemeasurable_euclideanHausdorffMeasure_inter_preimage_singleton",
+    "AnalysisBase.Lp.lintegral_euclideanHausdorffMeasure_inter_preimage_singleton_of_polar",
+    "AnalysisBase.Lp.lintegral_euclideanHausdorffMeasure_inter_preimage_singleton",
+    "AnalysisBase.Lp.aemeasurable_euclideanHausdorffMeasure_inter_preimage_singleton_euclideanSpace",
+    "AnalysisBase.Lp.lintegral_euclideanHausdorffMeasure_inter_preimage_singleton_euclideanSpace"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

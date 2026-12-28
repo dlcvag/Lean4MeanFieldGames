@@ -1,0 +1,10 @@
+id = "HEAT-CAUCHY"
+assigned_to = "antigravity"
+priority = 46
+tasks = ["HEAT-CAUCHY"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/HeatCauchy.lean",
+  "lean/PDEBase/Parabolic/HeatDuhamel.lean",
+  "docs/proposals/HEAT-CAUCHY.md",
+  "delegated/HEAT-CAUCHY/REPORT.md"
+]

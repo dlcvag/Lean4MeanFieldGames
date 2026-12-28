@@ -1,0 +1,18 @@
+id = "BREZIS-MAXIMAL-MONOTONE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["BREZIS-MAXIMAL-MONOTONE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Monotone/Monotone-Linear-Operator.md",
+  "vault/AnalysisBase/Monotone/Maximal-Monotone-Linear-Operator.md",
+  "vault/AnalysisBase/Monotone/Monotone-Resolvent.md",
+  "vault/AnalysisBase/Monotone/Yosida-Approximation.md",
+  "vault/AnalysisBase/Monotone/Maximal-Monotone-Dense-Closed-Resolvent.md",
+  "vault/AnalysisBase/Monotone/Yosida-Approximation-Properties.md",
+  "vault/AnalysisBase/Monotone/Maximal-Monotone-Symmetric-Is-Self-Adjoint.md",
+  "Challenges/AnalysisBase/Monotone/MaximalMonotoneLinear.lean",
+  "Challenges/AnalysisBase/Monotone/MaximalMonotoneLinear.json",
+  "Challenges/AnalysisBase/Monotone/MaximalMonotoneAdjoint.lean",
+  "Challenges/AnalysisBase/Monotone/MaximalMonotoneAdjoint.json",
+  "delegated/BREZIS-MAXIMAL-MONOTONE-CONTRACT/REPORT.md",
+]

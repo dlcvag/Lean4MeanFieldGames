@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "52b16ec34cf2bca60b2c42150f548034badc0bb6bde0ad29a77fddd409dd7447",
+    "comparison": "reviews/Mollifier-Tendsto-Lp.comparison.md",
+    "comparison_sha256": "942990dcb734e60b23ba9cd27ad22468ec93dc8273d7339ecbe101a38c0ec86f",
+    "reviewed_commit": "45b1762f44166f1a2644148b2996756bf765dbc5",
+    "date": "2026-11-22T09:37:49+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "52b16ec34cf2bca60b2c42150f548034badc0bb6bde0ad29a77fddd409dd7447",
+    "comparison": "reviews/Mollifier-Tendsto-Lp.codex.comparison.md",
+    "comparison_sha256": "1140dd60a7105c09bf75213a97a91b82e517a495940b948173a24b7b20f186ce",
+    "reviewed_commit": "e95341592b3bc9aca10af9f0a65eba0245c34741",
+    "date": "2026-11-23T05:40:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "52b16ec34cf2bca60b2c42150f548034badc0bb6bde0ad29a77fddd409dd7447",
+    "comparison": "reviews/Mollifier-Tendsto-Lp.codex.comparison.md",
+    "comparison_sha256": "2be4e5a72d4a9c80950a60f3d049d845022c6fb4b23ce039078df036040896bf",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "52b16ec34cf2bca60b2c42150f548034badc0bb6bde0ad29a77fddd409dd7447",
+    "comparison": "reviews/Mollifier-Tendsto-Lp.codex.comparison.md",
+    "comparison_sha256": "bd9185e6f4ddf5b90471eb7d56619e8abe0d0d09fc84a11af4749dd43f9b7520",
+    "reviewed_commit": "994a7bedfb53c43d0f1117e0c701d47d75afa2fe",
+    "date": "2026-12-09T19:30:42+00:00"
+  }
+]

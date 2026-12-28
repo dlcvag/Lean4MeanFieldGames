@@ -1,0 +1,12 @@
+id = "EG-CONVEX-GRADIENT-BOUND-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["EG-CONVEX-GRADIENT-BOUND-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Convex-Local-Lipschitz-Average-Bound.md",
+  "vault/AnalysisBase/Convex/Convex-Local-Derivative-Average-Bound.md",
+  "vault/AnalysisBase/Convex/Convex-Second-Derivative-Symmetric-Nonneg.md",
+  "Challenges/AnalysisBase/Convex/ConvexGradientBound.lean",
+  "Challenges/AnalysisBase/Convex/ConvexGradientBound.json",
+  "delegated/EG-CONVEX-GRADIENT-BOUND-CONTRACT/REPORT.md",
+]

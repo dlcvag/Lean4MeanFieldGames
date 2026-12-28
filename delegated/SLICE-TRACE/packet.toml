@@ -1,0 +1,6 @@
+id = "SLICE-TRACE"
+assigned_to = "antigravity"
+tasks = ["SLICE-TRACE", "CYLINDER-SOBOLEV"]
+allowed_paths = [
+  "delegated/SLICE-TRACE/REPORT.md",
+]

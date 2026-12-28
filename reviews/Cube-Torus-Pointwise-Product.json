@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "275a8a69d2dd2dac9d4d90cbb12e4f62f3dd1d35d1b0f2aa916477cda74a7084",
+    "comparison": "reviews/Cube-Torus-Pointwise-Product.comparison.md",
+    "comparison_sha256": "dd2752ef9180a53b33c1e2f3b26be7ab5b319e86e086a94ab225a474d5c375d6",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "275a8a69d2dd2dac9d4d90cbb12e4f62f3dd1d35d1b0f2aa916477cda74a7084",
+    "comparison": "reviews/Cube-Torus-Pointwise-Product.codex.comparison.md",
+    "comparison_sha256": "dfb4c39d08c6b566bf151993763bc7f083a1c7da475aea30a175209b14e3c2cf",
+    "reviewed_commit": "89b12f2730f4135cd990193851ba49a096015e8d",
+    "date": "2026-12-05T09:43:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "275a8a69d2dd2dac9d4d90cbb12e4f62f3dd1d35d1b0f2aa916477cda74a7084",
+    "comparison": "reviews/Cube-Torus-Pointwise-Product.claude.comparison.md",
+    "comparison_sha256": "ab699ff5ec00cdb8a0818c5f648cab204491398b1886df33d02deaa894c37bf0",
+    "reviewed_commit": "f249db441026a16293835e8e72cfdc6a808899ad",
+    "date": "2026-12-13T02:44:31+00:00"
+  }
+]

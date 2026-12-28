@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b1b3c7d1a4f2ea2c9d4f97eab8e606aa790e4ddd02dd244efa5d9d781362ec6a",
+    "comparison": "reviews/GU-Cylinder.comparison.md",
+    "comparison_sha256": "f582ad3ddbca844ba4ece9dc7bc19d6aeb79e5e25995abffae2b880880923bca",
+    "reviewed_commit": "94222de838a16e984a1cf5d610eb76869f83227f",
+    "date": "2026-11-28T18:07:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b1b3c7d1a4f2ea2c9d4f97eab8e606aa790e4ddd02dd244efa5d9d781362ec6a",
+    "comparison": "reviews/GU-Cylinder.antigravity.comparison.md",
+    "comparison_sha256": "baab5740398c89da4c1cdc45017664b3e9afedee059c1c8653060dde98316612",
+    "reviewed_commit": "b272748ccd0a2130d8c1873088707872dfc1fc71",
+    "date": "2026-11-28T23:38:53+00:00"
+  }
+]

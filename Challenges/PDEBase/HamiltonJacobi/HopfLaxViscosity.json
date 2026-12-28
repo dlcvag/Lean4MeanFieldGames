@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.HopfLaxViscosity",
+  "solution_module": "PDEBase.HamiltonJacobi.HopfLaxViscosity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.hopfLax_isViscositySubsolution",
+    "PDEBase.HamiltonJacobi.hopfLax_isViscositySupersolution",
+    "PDEBase.HamiltonJacobi.hopfLax_isViscositySolution_of_lagrangian",
+    "PDEBase.HamiltonJacobi.hopfLax_isViscositySolution",
+    "PDEBase.HamiltonJacobi.isViscositySolution_eq_hopfLax_of_lipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

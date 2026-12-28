@@ -1,0 +1,10 @@
+id = "CYLINDER-RELLICH-CONTRACT"
+assigned_to = "codex"
+tasks = ["CYLINDER-RELLICH-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Cylinder-Rellich-Subsequence.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Rellich-Strong-Weak-Limit.md",
+  "Challenges/AnalysisBase/Sobolev/CylinderRellich.lean",
+  "Challenges/AnalysisBase/Sobolev/CylinderRellich.json",
+  "delegated/CYLINDER-RELLICH-CONTRACT/REPORT.md",
+]

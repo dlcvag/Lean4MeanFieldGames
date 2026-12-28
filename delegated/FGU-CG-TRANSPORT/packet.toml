@@ -1,0 +1,10 @@
+id = "FGU-CG-TRANSPORT"
+assigned_to = "codex"
+tasks = ["FGU-CG-TRANSPORT"]
+public_contract = "exempt"
+public_contract_reason = "Internal lemmas of one proof. The public contract is the note FGU-Theorem-Congestion-Growth and its challenge, which this packet does not prove."
+allowed_paths = [
+  "examples/FerreiraGomesUcer2025/lean/Papers/FerreiraGomesUcer2025/Congestion/Transport.lean",
+  "delegated/FGU-CG-TRANSPORT/PROPOSAL.md",
+  "delegated/FGU-CG-TRANSPORT/REPORT.md",
+]

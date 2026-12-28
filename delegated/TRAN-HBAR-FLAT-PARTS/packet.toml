@@ -1,0 +1,9 @@
+id = "TRAN-HBAR-FLAT-PARTS"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["TRAN-HBAR-FLAT-PARTS"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianFlatParts.lean",
+  "docs/proposals/TRAN-HBAR-FLAT-PARTS.md",
+  "delegated/TRAN-HBAR-FLAT-PARTS/REPORT.md",
+]

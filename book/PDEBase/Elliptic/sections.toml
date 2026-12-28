@@ -1,0 +1,14 @@
+# Sections of the chapter "Elliptic equations", in order. Each lists the Lean files whose notes it holds,
+# named from the chapter's folder; `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Maximum principles"
+files = ["WeakMaximumPrinciple", "HarmonicMaximum"]
+
+[[section]]
+title = "Boundary value problems on an interval"
+files = ["IntervalDirichlet", "IntervalSturmLiouville", "IntervalMaximumPrinciple"]
+
+[[section]]
+title = "Interior $W^{2,p}$ estimates"
+files = ["W2pContinuousCoefficients"]

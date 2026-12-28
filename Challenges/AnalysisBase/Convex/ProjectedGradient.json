@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.ProjectedGradient",
+  "solution_module": "AnalysisBase.Convex.ProjectedGradient",
+  "theorem_names": [
+    "AnalysisBase.Convex.projected_gradient_descent_step",
+    "AnalysisBase.Convex.projected_gradient_minimizing_sequence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

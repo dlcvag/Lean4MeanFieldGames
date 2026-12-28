@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9554e11f61c6080960ecec3665aad75e264507ea656973228c18c449e9e2bc41",
+    "comparison": "reviews/Cutoff-Exhaustion.codex.comparison.md",
+    "comparison_sha256": "5a0828932389d26104ae0608b8c30a37831cc7fa0b2007d1571914539a14c347",
+    "reviewed_commit": "6e9c363f2a1023f3be6def33635940d09a7da339",
+    "date": "2026-12-10T21:59:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9554e11f61c6080960ecec3665aad75e264507ea656973228c18c449e9e2bc41",
+    "comparison": "reviews/Cutoff-Exhaustion.antigravity.comparison.md",
+    "comparison_sha256": "24f568199ebb28b154ac51b64809d711826344260495d26669790764e968c70c",
+    "reviewed_commit": "547c28478dfc697054e6b86d7655a3058a27a22b",
+    "date": "2026-12-11T04:53:17+00:00"
+  }
+]

@@ -1,0 +1,9 @@
+id = "ABGU-RECTANGLE-SLICES"
+assigned_to = "antigravity"
+priority = 1
+tasks = ["ABGU-RECTANGLE-SLICES"]
+allowed_paths = [
+  "lean/AnalysisBase/Domains/RectangleCalculus.lean",
+  "docs/proposals/ABGU-RECTANGLE-SLICES.md",
+  "delegated/ABGU-RECTANGLE-SLICES/REPORT.md",
+]

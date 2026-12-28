@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b37ffb168d2512515009d68aee87438e02be7492ea55cead217f3a68ef315553",
+    "comparison": "reviews/Eberlein-Smulian-Reflexive.comparison.md",
+    "comparison_sha256": "4aa9cc42b82fb7a9e9353d7e3f5b24b0f8ef7272d028355d959ca90a4bffbc32",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b37ffb168d2512515009d68aee87438e02be7492ea55cead217f3a68ef315553",
+    "comparison": "reviews/Eberlein-Smulian-Reflexive.codex.comparison.md",
+    "comparison_sha256": "3f28296ac57a90c1eda7790b8140d3f607292455c82b325475f2cde315d98650",
+    "reviewed_commit": "75e8a3284b87132dfcf3c7068c789c7bfa08fadd",
+    "date": "2026-11-23T03:48:39+00:00"
+  }
+]

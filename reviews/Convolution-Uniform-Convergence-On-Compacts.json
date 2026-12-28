@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3a6d7dfcc9d491eb75031181999e3ce59c01fb509a97e74831362007ca9744ad",
+    "comparison": "reviews/Convolution-Uniform-Convergence-On-Compacts.comparison.md",
+    "comparison_sha256": "acc19447c6d8a02cd63a7687f745bd6307ac5f1919749b2bf22d2ffb40b1ec97",
+    "reviewed_commit": "d4a01583e56eb8cfff0c3038f2fe35439c96ddcc",
+    "date": "2026-11-22T09:43:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3a6d7dfcc9d491eb75031181999e3ce59c01fb509a97e74831362007ca9744ad",
+    "comparison": "reviews/Convolution-Uniform-Convergence-On-Compacts.codex.comparison.md",
+    "comparison_sha256": "5a9158fb5425e3e65df17b2049388e0b7eb0da6276ca9c69916863e4549b3f1f",
+    "reviewed_commit": "0a3e0322d3ed9b87cf6685ef8273242712f1ccf8",
+    "date": "2026-11-22T22:24:17+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3a6d7dfcc9d491eb75031181999e3ce59c01fb509a97e74831362007ca9744ad",
+    "comparison": "reviews/Convolution-Uniform-Convergence-On-Compacts.codex.comparison.md",
+    "comparison_sha256": "8547408595163e8c40fca86682d8a9fb8c04fcec140f9528f7fc3ef605d4483f",
+    "reviewed_commit": "994a7bedfb53c43d0f1117e0c701d47d75afa2fe",
+    "date": "2026-12-09T19:30:42+00:00"
+  }
+]

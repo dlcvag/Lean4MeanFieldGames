@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "be23b6ffa69a263700a38613ac23a0dde790e946f19422264a7fa12243c2b02a",
+    "comparison": "reviews/Hamiltonian-Completion-Of-Squares.antigravity.comparison.md",
+    "comparison_sha256": "21e8b1b8507be64dff56c311e7882003b2f74878861ed54db9d51d38f5161281",
+    "reviewed_commit": "91686efdf7fff95f826c78c899226849a73e2050",
+    "date": "2026-12-15T17:16:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "be23b6ffa69a263700a38613ac23a0dde790e946f19422264a7fa12243c2b02a",
+    "comparison": "reviews/Hamiltonian-Completion-Of-Squares.codex.comparison.md",
+    "comparison_sha256": "d43ca9d6ca3335b624fe1a1b4a4e8cbbe274bcaba828e39fb9f57371a6d7e963",
+    "reviewed_commit": "51547c37dc546c23aa2007922cd1af8c81a76669",
+    "date": "2026-12-15T17:19:36+00:00"
+  }
+]

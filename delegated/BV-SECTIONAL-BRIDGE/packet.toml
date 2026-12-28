@@ -1,0 +1,7 @@
+id = "BV-SECTIONAL-BRIDGE"
+assigned_to = "codex"
+tasks = ["INTEGRATED-SECTIONAL-VARIATION", "INTERVAL-DISTRIBUTIONAL-BV-AND-NORMALIZED-REPRESENTATIVE", "TEMPORAL-SECTIONAL-DERIVATIVE-RECONSTRUCTION"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/SectionalBridge.lean",
+  "delegated/BV-SECTIONAL-BRIDGE/REPORT.md",
+]

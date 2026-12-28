@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusLattice",
+  "solution_module": "AnalysisBase.Sobolev.TorusLattice",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.TorusLattice.hasWeakDeriv_comp_smooth",
+    "AnalysisBase.Sobolev.TorusLattice.hasWeakDeriv_posPart",
+    "AnalysisBase.Sobolev.TorusLattice.gradient_eq_zero_on_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

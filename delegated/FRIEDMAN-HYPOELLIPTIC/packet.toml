@@ -1,0 +1,9 @@
+id = "FRIEDMAN-HYPOELLIPTIC"
+assigned_to = "antigravity"
+priority = 67
+tasks = ["FRIEDMAN-HYPOELLIPTIC"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/Hypoelliptic.lean",
+  "docs/proposals/FRIEDMAN-HYPOELLIPTIC.md",
+  "delegated/FRIEDMAN-HYPOELLIPTIC/REPORT.md"
+]

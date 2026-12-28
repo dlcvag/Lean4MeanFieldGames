@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "90d0fa97e9dc0266bef280ada02b8093efa68c61bc13643f7248ae8192dcb3e1",
+    "comparison": "reviews/Interval-Sobolev-Reflexivity.comparison.md",
+    "comparison_sha256": "ce2aefc26be9706991abf6c577df576c6c7bfb64c1fbe2a1e66ae145df67964e",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d8d2efa95ae2ef1dbbcf0ae20eb604e56fe92e36d28d8594f85ecd64b2d89ad",
+    "comparison": "reviews/Interval-Sobolev-Reflexivity.comparison.md",
+    "comparison_sha256": "686b2f31ce9470ace05b99777a1f3447c172fbaff49548eab18f2d37d5c8dcea",
+    "reviewed_commit": "64108a316d259faf0465d590470504110377e991",
+    "date": "2026-12-03T03:39:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d8d2efa95ae2ef1dbbcf0ae20eb604e56fe92e36d28d8594f85ecd64b2d89ad",
+    "comparison": "reviews/Interval-Sobolev-Reflexivity.comparison.md",
+    "comparison_sha256": "404d705058bc0316c773d83a0fe9da0b7225620c3c69f92ed5a2c7c49a15d4bb",
+    "reviewed_commit": "f229504905f09c486553f9e47ffae8bd9b8d8511",
+    "date": "2026-12-03T09:54:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d8d2efa95ae2ef1dbbcf0ae20eb604e56fe92e36d28d8594f85ecd64b2d89ad",
+    "comparison": "reviews/Interval-Sobolev-Reflexivity.comparison.md",
+    "comparison_sha256": "09e2ea5e1610a0bb727db8580ee2ac7b5d96294670924372c08540d521f6810c",
+    "reviewed_commit": "42c320824a2a2fbf3293f724dbe01f8bef91fdfd",
+    "date": "2026-12-03T16:42:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3d8d2efa95ae2ef1dbbcf0ae20eb604e56fe92e36d28d8594f85ecd64b2d89ad",
+    "comparison": "reviews/Interval-Sobolev-Reflexivity.claude.comparison.md",
+    "comparison_sha256": "e999f1eda1b3d91da8070d47ee30334c3a2cd92c5338e72b707af1944c4111c1",
+    "reviewed_commit": "c99381d0579c77a653c52b0dea92d59ce994b683",
+    "date": "2026-12-03T16:48:17+00:00"
+  }
+]

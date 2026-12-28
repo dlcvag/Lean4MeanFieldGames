@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a0991157556584a957680ecaa6b7c53efde3668a81464f3e49c52cef0147a46f",
+    "comparison": "reviews/Uzawa-Algorithm-Convergence.comparison.md",
+    "comparison_sha256": "b40c10f4e16879ca867b806c44d099c67cf8b429512b59a8f39a479ffac4fa21",
+    "reviewed_commit": "4eb7b3749afb0dc91b0b78eb27ba21ea71fbae74",
+    "date": "2026-11-29T03:32:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a0991157556584a957680ecaa6b7c53efde3668a81464f3e49c52cef0147a46f",
+    "comparison": "reviews/Uzawa-Algorithm-Convergence.claude.comparison.md",
+    "comparison_sha256": "06168d5f7670de7661970b985ed8ce8e673a75d31c93cf4436f6bab4f668041c",
+    "reviewed_commit": "033a1c15fa143eac6bc1135bc523021a8beb190f",
+    "date": "2026-11-29T15:21:56+00:00"
+  }
+]

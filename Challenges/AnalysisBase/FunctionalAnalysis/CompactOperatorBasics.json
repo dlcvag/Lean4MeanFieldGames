@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.CompactOperatorBasics",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.CompactOperatorBasics",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.isCompact_closure_image_closedBall_of_tendsto_finiteRank",
+    "AnalysisBase.FunctionalAnalysis.isCompact_closedBall_iff_finiteDimensional"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

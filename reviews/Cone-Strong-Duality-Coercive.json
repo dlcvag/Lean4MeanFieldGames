@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8d10d0ac8a0a82a25566a2d26bbb6f8b2a1144558c5b699cd4efdaac97b19048",
+    "comparison": "reviews/Cone-Strong-Duality-Coercive.comparison.md",
+    "comparison_sha256": "736492a642f53b4be7ce6ef7dab9b0937715deab4bf083c2ebec0940a3323724",
+    "reviewed_commit": "d4a01583e56eb8cfff0c3038f2fe35439c96ddcc",
+    "date": "2026-11-22T09:43:05+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8d10d0ac8a0a82a25566a2d26bbb6f8b2a1144558c5b699cd4efdaac97b19048",
+    "comparison": "reviews/Cone-Strong-Duality-Coercive.codex.comparison.md",
+    "comparison_sha256": "93e13b1f27f1c936cae928fb5b29f5ce7cfaec4647e1e09e85981c827d2454c7",
+    "reviewed_commit": "0a3e0322d3ed9b87cf6685ef8273242712f1ccf8",
+    "date": "2026-11-22T22:24:17+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8d10d0ac8a0a82a25566a2d26bbb6f8b2a1144558c5b699cd4efdaac97b19048",
+    "comparison": "reviews/Cone-Strong-Duality-Coercive.codex.comparison.md",
+    "comparison_sha256": "0cfae8f8ded7c7c9b581440de153721f116c3161708b72e16f9666e4d72cdb68",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  }
+]

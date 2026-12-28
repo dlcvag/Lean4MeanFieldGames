@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "65d13a7b1a81593afac4afbfe74aacaae95fecb59ab900392b3057d9bf824ff1",
+    "comparison": "reviews/Viscosity-Strict-Test-Equivalence.codex.comparison.md",
+    "comparison_sha256": "b38a6e7af75694af15af519701189446fdd418d2f0c45a117f5d24cfb549328b",
+    "reviewed_commit": "e37749d3cd6532c4180f339445f93c372467a58a",
+    "date": "2026-12-07T08:30:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "65d13a7b1a81593afac4afbfe74aacaae95fecb59ab900392b3057d9bf824ff1",
+    "comparison": "reviews/Viscosity-Strict-Test-Equivalence.antigravity.comparison.md",
+    "comparison_sha256": "65286b08b383db35f5238b990bf1ee98822a19ca63b9acebdb91d27e0d660e66",
+    "reviewed_commit": "56ab9130b51a61ee5d313178a5acb0f1e4d78187",
+    "date": "2026-12-07T10:25:13+00:00"
+  }
+]

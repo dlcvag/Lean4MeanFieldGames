@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ce5d3f90b9cd5d941e7a90c3c05a31aea94204e249d0c6291986832dc11bea2d",
+    "comparison": "reviews/Heat-Kernel-Smoothness-And-PDE.comparison.md",
+    "comparison_sha256": "ab180bfdde5491e17c80ae2229b42315dd3113fd1c8341baaabbbeb5616ef59f",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ce5d3f90b9cd5d941e7a90c3c05a31aea94204e249d0c6291986832dc11bea2d",
+    "comparison": "reviews/Heat-Kernel-Smoothness-And-PDE.claude.comparison.md",
+    "comparison_sha256": "303871cd15a6612524bad624e9751a7342c00e5a4b0997bebb0488ecd5b648c3",
+    "reviewed_commit": "03879c71bdf428a93c3322ecae5cd2f46fc671f0",
+    "date": "2026-11-27T08:31:48+00:00"
+  }
+]

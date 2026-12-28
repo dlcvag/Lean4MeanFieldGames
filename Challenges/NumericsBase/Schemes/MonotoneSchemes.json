@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.NumericsBase.Schemes.MonotoneSchemes",
+  "solution_module": "NumericsBase.Schemes.MonotoneSchemes",
+  "theorem_names": [
+    "NumericsBase.Schemes.monotoneScheme_limit_isStaticViscositySolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,7 @@
+id = "LASRY-LIONS-PLAN"
+assigned_to = "antigravity"
+tasks = ["LASRY-LIONS-PLAN"]
+allowed_paths = [
+  "docs/LASRY_LIONS_PLAN.md",
+  "delegated/LASRY-LIONS-PLAN/REPORT.md",
+]

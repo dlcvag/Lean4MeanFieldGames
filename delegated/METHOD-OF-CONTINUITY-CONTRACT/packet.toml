@@ -1,0 +1,13 @@
+id = "METHOD-OF-CONTINUITY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["METHOD-OF-CONTINUITY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Surjective-Bounded-Below-Continuous-Linear-Equiv.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Surjective-Operator-Small-Perturbation.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Method-Of-Continuity.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Method-Of-Continuity-Equiv.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/MethodOfContinuity.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/MethodOfContinuity.json",
+  "delegated/METHOD-OF-CONTINUITY-CONTRACT/REPORT.md",
+]

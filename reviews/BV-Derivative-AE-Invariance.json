@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "775950bb68c11304584d7f1f5e4d0602b3c72f257691f1c11774f8611a67a45a",
+    "comparison": "reviews/BV-Derivative-AE-Invariance.comparison.md",
+    "reviewed_commit": "704171b14a5290550b4a7c46b36c2c5a4b5156c2",
+    "date": "2026-11-04T17:15:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1b1a2315cb83af1cebc2662f11f3bdbe8c1ac90485391c428e9a12175cb3ed88",
+    "comparison": "reviews/BV-Derivative-AE-Invariance.comparison.md",
+    "reviewed_commit": "ce67aad185b33edab529baa12922f44d6011ecb9",
+    "date": "2026-11-10T10:40:29+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "1b1a2315cb83af1cebc2662f11f3bdbe8c1ac90485391c428e9a12175cb3ed88",
+    "date": "2026-11-11T04:47:24+00:00"
+  }
+]

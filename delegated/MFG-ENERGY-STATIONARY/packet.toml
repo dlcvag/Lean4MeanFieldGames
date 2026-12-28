@@ -1,0 +1,9 @@
+id = "MFG-ENERGY-STATIONARY"
+assigned_to = "antigravity"
+priority = 38
+tasks = ["MFG-ENERGY-STATIONARY"]
+allowed_paths = [
+  "lean/MFG/StationaryExistence/FirstOrderEnergy.lean",
+  "docs/proposals/MFG-ENERGY-STATIONARY.md",
+  "delegated/MFG-ENERGY-STATIONARY/REPORT.md"
+]

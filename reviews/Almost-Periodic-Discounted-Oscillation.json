@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2ff6347604d47ce1fd957aa3661e425662f6c673482855251fd3fc3b9034ddc6",
+    "comparison": "reviews/Almost-Periodic-Discounted-Oscillation.codex.comparison.md",
+    "comparison_sha256": "cd242594822c546448795f0c4517734bd7ebce35efae0a9b2ae302326b9a1637",
+    "reviewed_commit": "c3765ddc77917bc0bb5b4bee5aeb3b065ee48669",
+    "date": "2026-12-13T04:32:26+00:00"
+  }
+]

@@ -1,0 +1,11 @@
+id = "C1-MORREY-POINCARE-BALL-CONTRACT"
+assigned_to = "codex"
+tasks = ["C1-MORREY-POINCARE-BALL-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Ball-Average-Potential-Estimate-C1.md",
+  "vault/AnalysisBase/Sobolev/Morrey-Inequality-C1.md",
+  "vault/AnalysisBase/Sobolev/Ball-Poincare-C1.md",
+  "Challenges/AnalysisBase/Sobolev/MorreyC1.lean",
+  "Challenges/AnalysisBase/Sobolev/MorreyC1.json",
+  "delegated/C1-MORREY-POINCARE-BALL-CONTRACT/REPORT.md",
+]

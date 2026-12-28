@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8d0dcff9324c7babd3a4c7bddd061ead17e31820fa30ffca2bafbebc007c7da3",
+    "comparison": "reviews/BV-Rectangle-Traces-Gauss-Green.codex.comparison.md",
+    "comparison_sha256": "796f39db8ce73087177d165fbe4e638d43cdceb6a2259ecf3ca7fa131bb12a7d",
+    "reviewed_commit": "bfc1de8d062c54c611b187242ec7173679100116",
+    "date": "2026-12-11T19:48:15+00:00"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-gamma-power",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3779c42201702175faa39ff4570809303de1350dc6d8d7cb8318f6854d53c834",
+    "comparison": "reviews/Continuous-Norm-Rpow-Smul.comparison.md",
+    "reviewed_commit": "973ef9d333d22c7b050b8783f3aeac4abe05b78a",
+    "date": "2026-11-04T05:28:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e400cdb4de0389c32e0e2a39ecae084457d204db005c65332be787a70c85cd00",
+    "comparison": "reviews/Continuous-Norm-Rpow-Smul.comparison.md",
+    "reviewed_commit": "1378e27c7744d782085ecd28a8ad65a0a882e27c",
+    "date": "2026-11-10T13:46:30+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "e400cdb4de0389c32e0e2a39ecae084457d204db005c65332be787a70c85cd00",
+    "date": "2026-11-20T11:20:33+00:00"
+  }
+]

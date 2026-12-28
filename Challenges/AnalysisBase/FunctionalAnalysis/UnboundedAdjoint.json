@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.UnboundedAdjoint",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.UnboundedAdjoint",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.isClosable_iff_exists_least_closed_extension",
+    "AnalysisBase.FunctionalAnalysis.isClosable_iff_tendsto_eq_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

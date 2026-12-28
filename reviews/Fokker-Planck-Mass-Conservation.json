@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "466c488030ee0c0641767e2241b4f56d617fa84589b0a2794befab5c87e6306d",
+    "comparison": "reviews/Fokker-Planck-Mass-Conservation.comparison.md",
+    "comparison_sha256": "55d821dbf3bebb1fde9dc7659adde6e3a31d9cbd186175dc92b1caa65bd3d958",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "466c488030ee0c0641767e2241b4f56d617fa84589b0a2794befab5c87e6306d",
+    "comparison": "reviews/Fokker-Planck-Mass-Conservation.claude.comparison.md",
+    "comparison_sha256": "41327fe24d9d52e4a0679f68eb87b3c0753a21b08994cfa62c427e0ffc6daa38",
+    "reviewed_commit": "594e83e253ee4d142f11d3c91e159def9b054b77",
+    "date": "2026-11-27T07:47:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "466c488030ee0c0641767e2241b4f56d617fa84589b0a2794befab5c87e6306d",
+    "comparison": "reviews/Fokker-Planck-Mass-Conservation.codex.comparison.md",
+    "comparison_sha256": "0a14ad6b0c0fc2fe62f607224f26f7c3e9d9f398fd46e2952aaced5e0582f361",
+    "reviewed_commit": "d3715f19af1df4c10517db79390e653cf2d6a2bf",
+    "date": "2026-12-05T03:43:00+00:00"
+  }
+]

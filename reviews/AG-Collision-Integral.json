@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "06230fa91d6966531cfe865a53b9998c154c96cabfbda94988ada497758018d8",
+    "comparison": "reviews/AG-Collision-Integral.codex.comparison.md",
+    "comparison_sha256": "d80a14483e82625ab14b1f4ecae0555ddd809be0c329d56677340e2ebb9784b5",
+    "reviewed_commit": "df251973ad463a2fea0b0ce2be8b1f2665954e6a",
+    "date": "2026-12-08T12:42:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "06230fa91d6966531cfe865a53b9998c154c96cabfbda94988ada497758018d8",
+    "comparison": "reviews/AG-Collision-Integral.antigravity.comparison.md",
+    "comparison_sha256": "c54bf55ac601e36a2ee9b05381e10d2b0a619204c67a08fb99b502087faeff3a",
+    "reviewed_commit": "1f344ba6728e46984b97b36c1a36f632ca27e590",
+    "date": "2026-12-08T13:12:30+00:00"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Lyapunov",
+  "solution_module": "AnalysisBase.Lp.Lyapunov",
+  "theorem_names": ["AnalysisBase.Lp.eLpNorm_lyapunov"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

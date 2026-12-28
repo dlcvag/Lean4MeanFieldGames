@@ -1,0 +1,9 @@
+id = "GT-POISSON-BALL"
+assigned_to = "antigravity"
+priority = 76
+tasks = ["GT-POISSON-BALL"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/PoissonBall.lean",
+  "docs/proposals/GT-POISSON-BALL.md",
+  "delegated/GT-POISSON-BALL/REPORT.md"
+]

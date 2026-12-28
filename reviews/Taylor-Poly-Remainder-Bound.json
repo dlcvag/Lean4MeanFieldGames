@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "664df6692c98942ae5066bec5c84045e9026aebb0f99770b07bac734d667816a",
+    "comparison": "reviews/Taylor-Poly-Remainder-Bound.codex.comparison.md",
+    "comparison_sha256": "64f892d991c7b95451cb86a754d21c59c088c8aa1008b5f08fa85ea4224e42c7",
+    "reviewed_commit": "a51d98c5159f71bfb66ec5dbab46141ed34e7a10",
+    "date": "2026-12-23T05:50:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "664df6692c98942ae5066bec5c84045e9026aebb0f99770b07bac734d667816a",
+    "comparison": "reviews/Taylor-Poly-Remainder-Bound.antigravity.comparison.md",
+    "comparison_sha256": "10c0877b97a1947497fe81233d6aa2c8c9d002c5d5d60fe8cb2bdb5f1b03f619",
+    "reviewed_commit": "0271d36dd068d5ea742274362b674ab67f0ddf17",
+    "date": "2026-12-27T06:42:41+00:00"
+  }
+]

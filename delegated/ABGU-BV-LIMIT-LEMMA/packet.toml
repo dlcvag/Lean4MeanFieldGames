@@ -1,0 +1,9 @@
+id = "ABGU-BV-LIMIT-LEMMA"
+assigned_to = "antigravity"
+priority = 4
+tasks = ["ABGU-BV-LIMIT-LEMMA"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/RectangleLimit.lean",
+  "docs/proposals/ABGU-BV-LIMIT-LEMMA.md",
+  "delegated/ABGU-BV-LIMIT-LEMMA/REPORT.md",
+]

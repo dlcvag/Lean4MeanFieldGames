@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d7bf0169cd0097b7e0dba21dcdcca446f6309320308a79ba1f159f3295230739",
+    "comparison": "reviews/Torus-Phase-Space.codex.comparison.md",
+    "comparison_sha256": "9c2fe0b5673be0e25f9e1babd3adb24139e2c7777272be20f8afa421c1985e4e",
+    "reviewed_commit": "ab8cb97bb933ae996ee4b6bef52e4f2e0b5e4c56",
+    "date": "2026-12-13T11:23:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dd77ba3e99a7e031ec2758ca75ead254517c59e263ce242c942f9346c4b2d2fc",
+    "comparison": "reviews/Torus-Phase-Space.codex.comparison.md",
+    "comparison_sha256": "8eeaf257f7a9d1d0eff65331ff90c60f59552b6ba6846317c9068eb17dd870e8",
+    "reviewed_commit": "dcd43c85d2573dc3e18275beaade401b0e9b298c",
+    "date": "2026-12-13T11:42:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "dd77ba3e99a7e031ec2758ca75ead254517c59e263ce242c942f9346c4b2d2fc",
+    "comparison": "reviews/Torus-Phase-Space.antigravity.comparison.md",
+    "comparison_sha256": "d7ed8d31db5b3e5c3bc0066513ed03142696ca43cf54945ea6e5937dd6698551",
+    "reviewed_commit": "2fe01269fd118ed33561d456916a5c8419144d07",
+    "date": "2026-12-13T17:50:13+00:00"
+  }
+]

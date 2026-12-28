@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "99f980d30eda25fba11cf9e6233742a5ae6d3613868ef31f07e37966a825ee30",
+    "comparison": "reviews/Boundary-Viscosity-One-Dimensional-Equivalence.codex.comparison.md",
+    "comparison_sha256": "e4fec9519662562ec73d42d27bc83d085dc190de8da491129d8104fad414d4ad",
+    "reviewed_commit": "e05186202d26cd08bd4dcf6fd89af92db150c87f",
+    "date": "2026-12-13T02:28:34+00:00"
+  }
+]

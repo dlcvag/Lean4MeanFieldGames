@@ -1,0 +1,9 @@
+id = "ET-SLATER-MULTIPLIERS"
+assigned_to = "antigravity"
+priority = 74
+tasks = ["ET-SLATER-MULTIPLIERS"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/SlaterMultipliers.lean",
+  "docs/proposals/ET-SLATER-MULTIPLIERS.md",
+  "delegated/ET-SLATER-MULTIPLIERS/REPORT.md"
+]

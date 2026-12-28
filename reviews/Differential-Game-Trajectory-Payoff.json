@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ae30081a9be21050406b11080decfc670ec30fbc494aefb8d34cba2d9e7bd299",
+    "comparison": "reviews/Differential-Game-Trajectory-Payoff.codex.comparison.md",
+    "comparison_sha256": "c11b8f56c17c248aa0b883472e4e48c1005246934d4563f264f973a590cc2c3c",
+    "reviewed_commit": "9125365ddf1d4615947d8818f86a966099601490",
+    "date": "2026-12-11T04:13:56+00:00"
+  }
+]

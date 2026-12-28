@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "93979cad80979c3f8411f199fc08314ce9377cb79f1dccd2b33f5f1bb2913600",
+    "comparison": "reviews/Periodic-C1-Wirtinger-Unit-Period.codex.comparison.md",
+    "comparison_sha256": "a0a6efb3ca3e600f1f3006c5f6d4b3dcfb6635f5e8725d2eb64428cd67890581",
+    "reviewed_commit": "3197c0890ff53b747f9a5bcd9971a15b797083a8",
+    "date": "2026-12-16T19:11:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "93979cad80979c3f8411f199fc08314ce9377cb79f1dccd2b33f5f1bb2913600",
+    "comparison": "reviews/Periodic-C1-Wirtinger-Unit-Period.antigravity.comparison.md",
+    "comparison_sha256": "15c8d23e19e6fd169741615428c5724801298351622a0b7ed31e14a748cbe3ed",
+    "reviewed_commit": "e4bc971c699063237d49c051f7de905027824a81",
+    "date": "2026-12-17T14:34:49+00:00"
+  }
+]

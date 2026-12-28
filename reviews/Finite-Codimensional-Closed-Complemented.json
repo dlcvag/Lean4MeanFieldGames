@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "7dc6fb87c0a6ace710dd9326dd431a324324a0de6c1533c8e8e103b6f93441c9",
+    "comparison": "reviews/Finite-Codimensional-Closed-Complemented.comparison.md",
+    "comparison_sha256": "77970d4fbba4e86f1209c4881a7595c3cc160f5819d0dd85864ac5dac5496ed8",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7dc6fb87c0a6ace710dd9326dd431a324324a0de6c1533c8e8e103b6f93441c9",
+    "comparison": "reviews/Finite-Codimensional-Closed-Complemented.codex.comparison.md",
+    "comparison_sha256": "aa0124169593ac2afde2c6ef7e8c8f35b5eb2d29f51997fab44864c85e339633",
+    "reviewed_commit": "75e8a3284b87132dfcf3c7068c789c7bfa08fadd",
+    "date": "2026-11-23T03:48:39+00:00"
+  }
+]

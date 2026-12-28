@@ -1,0 +1,13 @@
+id = "LIB-CLEANUP-1"
+assigned_to = "antigravity"
+priority = 2
+tasks = ["LIB-CLEANUP-1"]
+allowed_paths = [
+  "lean/AnalysisBase/Monotone/CoerciveCriteria.lean",
+  "lean/AnalysisBase/Monotone/Pullback.lean",
+  "lean/AnalysisBase/Monotone/PowerMap.lean",
+  "examples/FerreiraGomesUcer2025/lean/Papers/FerreiraGomesUcer2025/SimplePower/Regularized.lean",
+  "examples/FerreiraGomesUcer2025/lean/Papers/FerreiraGomesUcer2025/Congestion/Regularized.lean",
+  "docs/proposals/LIB-CLEANUP-1.md",
+  "delegated/LIB-CLEANUP-1/REPORT.md",
+]

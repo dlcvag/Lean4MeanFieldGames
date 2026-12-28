@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.StochasticDifferentialEquation",
+  "solution_module": "AnalysisBase.Stochastic.StochasticDifferentialEquation",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_isSDESolution",
+    "AnalysisBase.Stochastic.ae_eq_of_isSDESolution",
+    "AnalysisBase.Stochastic.existsUnique_isSDESolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d52c8dab92f41f296da7cd7febd305f5baa8808774ab335a7c782c9c8895f45c",
+    "comparison": "reviews/Harmonic-Unimodal-No-Critical-Points.codex.comparison.md",
+    "comparison_sha256": "cb00e6b17a9a5431bc4def8a0a4c5d73fd899ec7674698bbd48f35a545468fd9",
+    "reviewed_commit": "4b37bc2a64993b7cb16e9f3b5f0ae58fda6455a8",
+    "date": "2026-12-18T23:55:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d52c8dab92f41f296da7cd7febd305f5baa8808774ab335a7c782c9c8895f45c",
+    "comparison": "reviews/Harmonic-Unimodal-No-Critical-Points.antigravity.comparison.md",
+    "comparison_sha256": "ad7e8a3e010629cb6a73eacf4311663633792796485a928fe4e7a1c6030910bc",
+    "reviewed_commit": "53249cc32d2b313f61fbee12e8990c17ec1a4914",
+    "date": "2026-12-19T09:43:34+00:00"
+  }
+]

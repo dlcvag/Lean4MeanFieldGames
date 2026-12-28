@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.AffineConstraint",
+  "solution_module": "AnalysisBase.Convex.AffineConstraint",
+  "theorem_names": [
+    "AnalysisBase.Convex.affine_constraint_conjugate",
+    "AnalysisBase.Convex.affine_constraint_proper_closed_convex"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

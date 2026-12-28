@@ -1,0 +1,12 @@
+id = "ABGU-MINTY"
+assigned_to = "claude"
+priority = 7
+tasks = ["ABGU-MINTY"]
+public_contract = "exempt"
+public_contract_reason = "A step of one proof. The public contract is the paper's challenge and its notes, which the last packet, ABGU-EXISTENCE-MAIN, connects."
+allowed_paths = [
+  "examples/AlmadehBakaryanGomesUcer2026/lean/Papers/AlmadehBakaryanGomesUcer2026/Existence/Minty.lean",
+  "examples/AlmadehBakaryanGomesUcer2026/lean/Papers/AlmadehBakaryanGomesUcer2026/Existence/MintyLimits.lean",
+  "delegated/ABGU-MINTY/PROPOSAL.md",
+  "delegated/ABGU-MINTY/REPORT.md",
+]

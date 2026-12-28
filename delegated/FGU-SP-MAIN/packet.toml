@@ -1,0 +1,11 @@
+id = "FGU-SP-MAIN"
+assigned_to = "codex"
+tasks = ["FGU-SP-MAIN"]
+public_contract = "exempt"
+public_contract_reason = "Proves the statement of the note FGU-Theorem-Simple-Power-Growth in the paper package; the challenge comparison is wired in a later step, once the configuration can name a partial solution module."
+allowed_paths = [
+  "examples/FerreiraGomesUcer2025/lean/Papers/FerreiraGomesUcer2025/SimplePower/Limit.lean",
+  "examples/FerreiraGomesUcer2025/lean/Papers/FerreiraGomesUcer2025/SimplePower/Main.lean",
+  "delegated/FGU-SP-MAIN/PROPOSAL.md",
+  "delegated/FGU-SP-MAIN/REPORT.md",
+]

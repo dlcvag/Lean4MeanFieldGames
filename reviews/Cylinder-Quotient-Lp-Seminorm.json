@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-spec",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1e9400454d7110595fabd077d777beb9f96cd3099890632796c7d5ed4671a5fd",
+    "comparison": "reviews/Cylinder-Quotient-Lp-Seminorm.comparison.md",
+    "reviewed_commit": "3a3927caa6c0f5c7fc09ca4398a48f4e8d12f823",
+    "date": "2026-11-04T15:39:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ea16e98469c1a88a3c3183cea25b310d5ba26adc3fd823df51dac9eba583ccb",
+    "comparison": "reviews/Cylinder-Quotient-Lp-Seminorm.comparison.md",
+    "comparison_sha256": "ff93340b1108cfd22d826008a3ffdf58cd70ef282bc406f1892025156ee17e9c",
+    "reviewed_commit": "d86490d127a5e60608a815dd29ae00fc1dd39d33",
+    "date": "2026-11-10T20:14:40+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "8ea16e98469c1a88a3c3183cea25b310d5ba26adc3fd823df51dac9eba583ccb",
+    "date": "2026-11-19T10:19:30+00:00"
+  }
+]

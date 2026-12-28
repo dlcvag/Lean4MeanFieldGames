@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.HausdorffBasics",
+  "solution_module": "AnalysisBase.Lp.HausdorffBasics",
+  "theorem_names": [
+    "AnalysisBase.Lp.hausdorffMeasure_eq_zero_of_content_eq_zero",
+    "AnalysisBase.Lp.hausdorffMeasure_zero_eq_count",
+    "AnalysisBase.Lp.hausdorffMeasure_eq_zero_of_lt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

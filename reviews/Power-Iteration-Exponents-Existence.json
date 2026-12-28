@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "283662d8ff7e5c48da824d8ba552ae829135e18cb06b12540195526273a49772",
+    "comparison": "reviews/Power-Iteration-Exponents-Existence.codex.comparison.md",
+    "comparison_sha256": "0a4ccd122785186bbf426a98b25db5c063996a7beba1b2f63d3ad8e823248179",
+    "reviewed_commit": "b87c66faa58766b964a9a1aef85d2ddcfb6d6418",
+    "date": "2026-12-11T19:53:18+00:00"
+  }
+]

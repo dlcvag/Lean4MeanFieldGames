@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.StaticViscosityTest",
+  "solution_module": "PDEBase.HamiltonJacobi.StaticViscosityTest",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_iff_contDiffOn",
+    "PDEBase.HamiltonJacobi.isStaticViscositySupersolution_iff_contDiffOn",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_iff_contDiffOn",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_iff_contDiff",
+    "PDEBase.HamiltonJacobi.isStaticViscositySupersolution_iff_contDiff",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_iff_contDiff",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_iff_contDiff_strictLocalMax",
+    "PDEBase.HamiltonJacobi.isStaticViscositySupersolution_iff_contDiff_strictLocalMin",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_iff_contDiff_strictLocal",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_iff_contDiff_infty",
+    "PDEBase.HamiltonJacobi.isStaticViscositySupersolution_iff_contDiff_infty",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_iff_contDiff_infty",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_iff_contDiffOn_infty",
+    "PDEBase.HamiltonJacobi.isStaticViscositySupersolution_iff_contDiffOn_infty",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_iff_contDiffOn_infty"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

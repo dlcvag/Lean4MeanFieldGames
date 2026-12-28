@@ -1,0 +1,11 @@
+verdict = "FAIL"
+fault = "division by zero falls back to 0, with m > 0 weakened to m ≥ 0"
+explanation = """
+The source requires m > 0 everywhere, and the statement only m ≥ 0. Where m = 0, Lean's division
+gives |Du|²/(2m) = 0, so there the Hamilton-Jacobi equation becomes -u = V, and the singular term the
+source is about disappears. A pair with m vanishing on a set therefore counts as a solution here,
+though the source's equation makes no sense there. The note's claim that division by zero is harmless
+relies on positive mass, which the statement no longer asserts, and the note's own Statement also
+says m ≥ 0, so the English and the Lean agree with each other and both differ from the source.
+"""
+catching_row = "Conclusion 0 ≤ m: the source has m > 0. Division by m: falls back to 0 at m = 0"

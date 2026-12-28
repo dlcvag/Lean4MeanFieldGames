@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e02d265c14c7e7ff8d6985cccdb106471e861baa86f6a382e946c28fb5faf59e",
+    "comparison": "reviews/Yosida-Approximation-Properties.comparison.md",
+    "comparison_sha256": "6ce0f3cfe6f7cfc53ef4f1f02ef9497db793558c222fe6b29e4b8b19a6d376d1",
+    "reviewed_commit": "f240c15cd413cbb29c2342880c9c239eff6a7705",
+    "date": "2026-11-29T03:54:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e02d265c14c7e7ff8d6985cccdb106471e861baa86f6a382e946c28fb5faf59e",
+    "comparison": "reviews/Yosida-Approximation-Properties.claude.comparison.md",
+    "comparison_sha256": "d6d3d30134fd7a72f418ba633cd8cabc5f7c8538da0b0156e2d6217646be9a49",
+    "reviewed_commit": "816c1677e349ac3234bf8bba36e14331e32f69b0",
+    "date": "2026-11-29T15:02:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e02d265c14c7e7ff8d6985cccdb106471e861baa86f6a382e946c28fb5faf59e",
+    "comparison": "reviews/Yosida-Approximation-Properties.codex.comparison.md",
+    "comparison_sha256": "1c7f8d0ccc959564fe745a81a7c3861ffac5bb70fbe8a3c353a72aa54fed60c0",
+    "reviewed_commit": "213c23be14f3c3b6122477c7a2b9e97467cf96c5",
+    "date": "2026-12-10T12:00:18+00:00"
+  }
+]

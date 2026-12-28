@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.WeakApproximation",
+  "solution_module": "AnalysisBase.BoundedVariation.WeakApproximation",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.strict_convergence_weak_derivatives"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

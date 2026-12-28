@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.GeometricBrownianMotion",
+  "solution_module": "AnalysisBase.Stochastic.GeometricBrownianMotion",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isContinuousItoProcess_geometricBrownian",
+    "AnalysisBase.Stochastic.integral_geometricBrownian",
+    "AnalysisBase.Stochastic.ae_eq_geometricBrownian_of_isSDESolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

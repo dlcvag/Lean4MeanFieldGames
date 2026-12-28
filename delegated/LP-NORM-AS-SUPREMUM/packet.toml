@@ -1,0 +1,9 @@
+id = "LP-NORM-AS-SUPREMUM"
+assigned_to = "antigravity"
+priority = 114
+tasks = ["LP-NORM-AS-SUPREMUM"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/NormAsSupremum.lean",
+  "docs/proposals/LP-NORM-AS-SUPREMUM.md",
+  "delegated/LP-NORM-AS-SUPREMUM/REPORT.md"
+]

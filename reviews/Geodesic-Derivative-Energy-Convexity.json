@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "af34e5869d2853c4bc79fbae608b2e3180ad1c3c05432e1ed0bc8ff111022b2e",
+    "comparison": "reviews/Geodesic-Derivative-Energy-Convexity.codex.comparison.md",
+    "comparison_sha256": "46db0098319dbc2f3159e3bbc6905755f7ddcea7aab2b1817b56f778bf29f7c0",
+    "reviewed_commit": "35e318820ea3fb4802ade96e3cb4a116170f93b3",
+    "date": "2026-12-16T19:02:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "af34e5869d2853c4bc79fbae608b2e3180ad1c3c05432e1ed0bc8ff111022b2e",
+    "comparison": "reviews/Geodesic-Derivative-Energy-Convexity.antigravity.comparison.md",
+    "comparison_sha256": "e35da6532602093ae18387db8dab7086f7c8eb92ddf7213bb486e0aff48c60f6",
+    "reviewed_commit": "d0fbaba95146621c4d41ff0f2c3f0ef7f6ab1ee3",
+    "date": "2026-12-17T04:12:48+00:00"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fe76be033cbc9ed335a97c05d1cf03e7a8339c1ce82e75b4dfe221c413d9d30b",
+    "comparison": "reviews/Ball-Poincare-C1.comparison.md",
+    "comparison_sha256": "60ee95f50313e275db3dd913a949ad786e65aeb39de59c89624688954dcaf065",
+    "reviewed_commit": "820133c892a516827c55d4767ed213c001388e7b",
+    "date": "2026-11-17T18:22:32+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "fe76be033cbc9ed335a97c05d1cf03e7a8339c1ce82e75b4dfe221c413d9d30b",
+    "date": "2026-11-19T10:16:58+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "fe76be033cbc9ed335a97c05d1cf03e7a8339c1ce82e75b4dfe221c413d9d30b",
+    "comparison": "reviews/Ball-Poincare-C1.claude.comparison.md",
+    "comparison_sha256": "1371f3aa1c63b0587e337e183375734a9921dc0f3082bed08d1490140f1f0e54",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "04e379478bdf0c41b9e7579252b6d8e9dc841f6f47066f40570a5847bc2ef666",
+    "comparison": "reviews/Ball-Poincare-C1.claude.comparison.md",
+    "comparison_sha256": "dbf8c9482846c88fca74614d1339d71ef9780eed2d4491922348dc7a906adf35",
+    "reviewed_commit": "b481179811cbd2be17ec986c1d9987d1da6c1543",
+    "date": "2026-12-06T20:49:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "04e379478bdf0c41b9e7579252b6d8e9dc841f6f47066f40570a5847bc2ef666",
+    "comparison": "reviews/Ball-Poincare-C1.comparison.md",
+    "comparison_sha256": "ad5ffbe946dffd4dc1e217346a0c7ebc4167f1e5ac7597ae07c5c345a51cc3b7",
+    "reviewed_commit": "eafb02c51e35b81d12e9a4b00f97b6b33c28a6d7",
+    "date": "2026-12-07T03:14:26+00:00"
+  }
+]

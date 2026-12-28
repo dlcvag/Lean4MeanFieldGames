@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0e33fd2009d2d8c64268a159315e023c8f3cd2c755f804efc773a1611e5463fc",
+    "comparison": "reviews/Stationary-Ergodic-Finite-State-MFG-Solution.comparison.md",
+    "comparison_sha256": "28e70c494050dc0adfdf13a5c52c39f8b1b0a864f27202797cf03ad698606ff6",
+    "reviewed_commit": "6c786bd24ccdc3942483912345deac3a020e8eb9",
+    "date": "2026-11-29T02:31:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "90ac25cf5cc370209873565b0c00f8a77ced132357cc157d13e393f819c3c369",
+    "comparison": "reviews/Stationary-Ergodic-Finite-State-MFG-Solution.codex.comparison.md",
+    "comparison_sha256": "4be15e1840764debba07378abe9842253e3a4f35f70e3c423c47f7b6396647a4",
+    "reviewed_commit": "4a38730a7076f9566ee95d5f95805f4bec1dd886",
+    "date": "2026-12-05T23:02:18+00:00"
+  }
+]

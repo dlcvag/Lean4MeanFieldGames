@@ -1,0 +1,9 @@
+id = "TRAN-BERNSTEIN-CAUCHY"
+assigned_to = "claude"
+priority = 145
+tasks = ["TRAN-BERNSTEIN-CAUCHY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/BernsteinCauchy.lean",
+  "docs/proposals/TRAN-BERNSTEIN-CAUCHY.md",
+  "delegated/TRAN-BERNSTEIN-CAUCHY/REPORT.md"
+]

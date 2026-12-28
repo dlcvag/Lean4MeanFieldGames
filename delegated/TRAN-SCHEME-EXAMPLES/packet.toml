@@ -1,0 +1,9 @@
+id = "TRAN-SCHEME-EXAMPLES"
+assigned_to = "antigravity"
+priority = 119
+tasks = ["TRAN-SCHEME-EXAMPLES"]
+allowed_paths = [
+  "lean/NumericsBase/Schemes/SchemeExamples.lean",
+  "docs/proposals/TRAN-SCHEME-EXAMPLES.md",
+  "delegated/TRAN-SCHEME-EXAMPLES/REPORT.md"
+]

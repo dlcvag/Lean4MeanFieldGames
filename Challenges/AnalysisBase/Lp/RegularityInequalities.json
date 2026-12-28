@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.RegularityInequalities",
+  "solution_module": "AnalysisBase.Lp.RegularityInequalities",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_integral_abs_log_rpow_le",
+    "AnalysisBase.Lp.concaveOn_Ici_log_rpow",
+    "AnalysisBase.Lp.exists_pos_concaveOn_log_rpow",
+    "AnalysisBase.Lp.exists_setIntegral_log_inv_rpow_le",
+    "AnalysisBase.Lp.exists_setIntegral_log_inv_rpow_le_of_log_integral_inv_le",
+    "AnalysisBase.Lp.integral_rpow_mul_le_rpow_mul_rpow_of_kappa",
+    "AnalysisBase.Lp.integral_rpow_mul_le_of_sobolev_bound",
+    "AnalysisBase.Lp.integral_rpow_mul_le_rpow_mul_rpow_iterated",
+    "AnalysisBase.Lp.integral_mul_rpow_le_rpow_mul_rpow",
+    "AnalysisBase.Lp.integral_mul_rpow_le_add_integral"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,6 @@
+id = "TORUS-SOBOLEV"
+assigned_to = "codex"
+tasks = ["TORUS-SOBOLEV"]
+allowed_paths = [
+  "delegated/TORUS-SOBOLEV/REPORT.md",
+]

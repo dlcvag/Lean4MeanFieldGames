@@ -1,0 +1,124 @@
+# Cheap checks only: the Python tests, run module by module, and `mfg.py preflight`.
+# No secrets are used, and nothing here compiles Lean. A sketch of the Lean build job, disabled,
+# is at the bottom. See docs/release/CLEAN_BUILD.md for what a Lean build in CI needs.
+
+name: CI
+
+on:
+  push:
+  pull_request:
+
+# A new push to a branch or pull request cancels the run of the previous one.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  quick:
+    name: Python tests and preflight
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # Some tests make throwaway Git repositories and commit in them.
+      GIT_AUTHOR_NAME: ci
+      GIT_AUTHOR_EMAIL: ci@example.invalid
+      GIT_COMMITTER_NAME: ci
+      GIT_COMMITTER_EMAIL: ci@example.invalid
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # `preflight` finds the branch's base with `git merge-base`, so it needs the history
+          # of `main` and of the branch, not a shallow clone.
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Never `python3 -m unittest discover -s tests`: it would also run
+      # tests/test_lean_checkers.py, which runs Lean builds with `lake` and needs elan and the
+      # Mathlib store. Every other module runs, a new one included, and each on its own so that
+      # one failure doesn't hide the others. They only name `lake` in fixture text, and build
+      # throwaway fixtures in temporary folders. `-s tests` puts tests/ on the path, which
+      # test_landing needs to import test_coherence.
+      - name: Python tests
+        run: |
+          failed=""
+          for path in tests/test_*.py; do
+            module="$(basename "$path" .py)"
+            if [ "$module" = test_lean_checkers ]; then continue; fi
+            echo "::group::$module"
+            python3 -m unittest discover -s tests -p "$module.py" || failed="$failed $module"
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then
+            echo "Failed modules:$failed"
+            exit 1
+          fi
+
+      # Checks the notes and challenge configurations the branch changes, without compiling.
+      # The base is the pull request's target branch, or `origin/main` otherwise.
+      - name: Preflight
+        if: ${{ !cancelled() }}  # Also when a test failed.
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="origin/${{ github.base_ref }}"
+          else
+            base="origin/main"
+          fi
+          python3 tools/mfg.py preflight --base "$base"
+
+# DISABLED: a sketch of the Lean build job. It has never run. Before enabling it, read
+# docs/release/CLEAN_BUILD.md: `mfg.py doctor` and `check` need `.lake/packages` to be a link to a
+# store under ~/WorkLocal/lean4mfg/mathlib-store/<key>, which a fresh clone doesn't have, and the
+# store's name (v4.35.0-074063781836 today) must follow the pin. Run it once from a clean clone
+# elsewhere first. A full `check` is long, so run it only on main or on request.
+#
+#  build:
+#    name: Lean build
+#    needs: quick
+#    if: github.event_name == 'workflow_dispatch'
+#    runs-on: ubuntu-latest
+#    timeout-minutes: 180
+#    env:
+#      LEAN4MFG_JOBS: 1
+#      LEAN_NUM_THREADS: 2
+#    steps:
+#      - uses: actions/checkout@v4
+#      - uses: actions/setup-python@v5
+#        with:
+#          python-version: "3.12"
+#      - name: Install elan
+#        run: |
+#          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+#            | sh -s -- -y --default-toolchain none
+#          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+#      # The store holds Mathlib, TauCeti and their dependencies. The key changes only with the pin.
+#      - name: Restore the store
+#        id: store
+#        uses: actions/cache@v4
+#        with:
+#          path: ~/WorkLocal/lean4mfg/mathlib-store
+#          key: store-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}
+#      - name: Fetch Mathlib's build cache
+#        if: steps.store.outputs.cache-hit != 'true'
+#        run: lake exe cache get
+#      - name: Move the packages into the store and link it
+#        if: steps.store.outputs.cache-hit != 'true'
+#        run: |
+#          store="$HOME/WorkLocal/lean4mfg/mathlib-store/v4.35.0-074063781836"
+#          mkdir -p "$(dirname "$store")"
+#          mv .lake/packages "$store"
+#      - name: Link the store
+#        run: python3 tools/mfg.py link-store
+#      - name: Build
+#        run: |
+#          lake build
+#          lake build Challenges
+#      - name: Gates
+#        run: python3 tools/mfg.py check
+#      - name: Nothing generated is stale
+#        run: git diff --exit-code

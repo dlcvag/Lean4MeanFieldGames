@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ecd4090eb525dae4f3c8053e50228391302b196a506abadc2096a09954d81731",
+    "comparison": "reviews/Box-Riemann-Integral-Eq-Lebesgue-Integral.comparison.md",
+    "comparison_sha256": "223714f38505999140a31442c0b17cc8ef6230e64cfb263d2c05ff9c8bb83328",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ecd4090eb525dae4f3c8053e50228391302b196a506abadc2096a09954d81731",
+    "comparison": "reviews/Box-Riemann-Integral-Eq-Lebesgue-Integral.antigravity.comparison.md",
+    "comparison_sha256": "06c9bf4ea1ee1a9b4f9e9befdd30c12aeed5d114d58fef1a00192fca2eb5792c",
+    "reviewed_commit": "e427ed1547fa29a5a4ccca3ae100c0fedd16a26a",
+    "date": "2026-11-25T01:08:29+00:00"
+  }
+]

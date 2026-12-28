@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.ComplexHilbert",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.ComplexHilbert",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_unique_norm_sub_eq_iInf_complex",
+    "AnalysisBase.FunctionalAnalysis.bijective_of_norm_inner_ge"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.Hyperbolic.RiemannProblem",
+  "solution_module": "PDEBase.Hyperbolic.RiemannProblem",
+  "theorem_names": [
+    "PDEBase.Hyperbolic.fluxDerivInv_spec",
+    "PDEBase.Hyperbolic.riemann_problem_shock",
+    "PDEBase.Hyperbolic.riemann_problem_rarefaction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

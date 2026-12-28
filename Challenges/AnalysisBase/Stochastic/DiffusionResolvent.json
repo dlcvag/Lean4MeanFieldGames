@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.DiffusionResolvent",
+  "solution_module": "AnalysisBase.Stochastic.DiffusionResolvent",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.continuous_diffusionResolvent",
+    "AnalysisBase.Stochastic.diffusionResolvent_mul_sub_diffusionOperator",
+    "AnalysisBase.Stochastic.hasGeneratorAt_diffusionResolvent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "22c3f702d120c09580c3889aa413118d693e54d35c2cbfba1c376ec9da1ab512",
+    "comparison": "reviews/Interval-Sobolev-Cutoff-Product.comparison.md",
+    "comparison_sha256": "b586ced78f681c649866262c6ea8df9a38807184d9b1b8b537130a2a454b6be9",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "22c3f702d120c09580c3889aa413118d693e54d35c2cbfba1c376ec9da1ab512",
+    "comparison": "reviews/Interval-Sobolev-Cutoff-Product.codex.comparison.md",
+    "comparison_sha256": "7a917931de97a108a5972e88f6c1d01967a2e5faaafcd343ee06cdef65a8170c",
+    "reviewed_commit": "75e8a3284b87132dfcf3c7068c789c7bfa08fadd",
+    "date": "2026-11-23T03:48:39+00:00"
+  }
+]

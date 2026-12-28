@@ -1,0 +1,4 @@
+id = "REFLEXIVE"
+assigned_to = "antigravity"
+tasks = ["REFLEXIVE-PROD", "REFLEXIVE-PI", "REFLEXIVE-SUBSPACE", "REFLEXIVE-WEAK-SEQ", "REFLEXIVE-LP", "REFLEXIVE-LP-SEPARABLE", "REFLEXIVE-LP-WEAK-SEQ"]
+allowed_paths = ["lean/AnalysisBase/FunctionalAnalysis/Reflexive.lean", "lean/AnalysisBase/Lp/Reflexive.lean", "delegated/REFLEXIVE/REPORT.md"]

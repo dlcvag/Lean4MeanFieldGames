@@ -1,0 +1,13 @@
+id = "MARCINKIEWICZ-FULL"
+assigned_to = "codex"
+priority = 30
+model = "gpt-6-astra"
+effort = "ultra"
+tasks = ["MARCINKIEWICZ-FULL"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/MarcinkiewiczFull.lean",
+  "lean/AnalysisBase/Lp/MarcinkiewiczFullTruncation.lean",
+  "lean/AnalysisBase/Lp/MarcinkiewiczFullFinite.lean",
+  "lean/AnalysisBase/Lp/MarcinkiewiczFullEndpoint.lean",
+  "delegated/MARCINKIEWICZ-FULL/REPORT.md",
+]

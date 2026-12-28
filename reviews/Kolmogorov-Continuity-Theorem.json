@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a703593e37fd7a3f2c40ce2059c3888e4eaa1c6948e5ea7ce5631efaec32107f",
+    "comparison": "reviews/Kolmogorov-Continuity-Theorem.codex.comparison.md",
+    "comparison_sha256": "97115a9782277f86667fbb808d0e6b5014e4e251285b209dd1b91333126dbac0",
+    "reviewed_commit": "bad935a3954b68ea52b4b99f3d94de93f06d7ce6",
+    "date": "2026-12-19T05:46:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a703593e37fd7a3f2c40ce2059c3888e4eaa1c6948e5ea7ce5631efaec32107f",
+    "comparison": "reviews/Kolmogorov-Continuity-Theorem.antigravity.comparison.md",
+    "comparison_sha256": "a5bcc1d0f8e437e3767c1624e9147c1d401ae886720e1f6efc0deba3ce488360",
+    "reviewed_commit": "e9575b9654669a41fce258355f7b1b9f52b15a5e",
+    "date": "2026-12-19T07:30:22+00:00"
+  }
+]

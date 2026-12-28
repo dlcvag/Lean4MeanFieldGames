@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ViscosityStability",
+  "solution_module": "PDEBase.HamiltonJacobi.ViscosityStability",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.exists_isLocalMax_subseq_tendsto_of_strictLocalMax_spacetime",
+    "PDEBase.HamiltonJacobi.isViscositySubsolution_of_tendstoLocallyUniformly",
+    "PDEBase.HamiltonJacobi.isViscositySupersolution_of_tendstoLocallyUniformly",
+    "PDEBase.HamiltonJacobi.isViscositySolution_of_tendstoLocallyUniformly"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

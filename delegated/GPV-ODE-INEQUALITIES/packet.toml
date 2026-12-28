@@ -1,0 +1,9 @@
+id = "GPV-ODE-INEQUALITIES"
+assigned_to = "antigravity"
+priority = 31
+tasks = ["GPV-ODE-INEQUALITIES"]
+allowed_paths = [
+  "lean/AnalysisBase/TimeSpaces/DifferentialInequalities.lean",
+  "docs/proposals/GPV-ODE-INEQUALITIES.md",
+  "delegated/GPV-ODE-INEQUALITIES/REPORT.md"
+]

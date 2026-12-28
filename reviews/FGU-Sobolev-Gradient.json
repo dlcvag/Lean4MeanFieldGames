@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3e97f4dc4782ce70ecd791942a78717ae14e594454c97b8abb797e8aa4bf60b4",
+    "comparison": "reviews/FGU-Sobolev-Gradient.comparison.md",
+    "comparison_sha256": "471b4731c23b6cf79f2c67c77a73ad38aeba0d66398ec42f121a7d766dcf4e78",
+    "reviewed_commit": "5a1f17dc2c5935d6ea0a9636aa49d230472cb5b1",
+    "date": "2026-11-28T14:52:55+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3e97f4dc4782ce70ecd791942a78717ae14e594454c97b8abb797e8aa4bf60b4",
+    "comparison": "reviews/FGU-Sobolev-Gradient.codex.comparison.md",
+    "comparison_sha256": "dd049bc04e49fb0900fda54d33b6302818c61a6fa33d0db79ab415cdbb89f3c3",
+    "reviewed_commit": "cbb51a237d3b6ecfe267a7e79278195107575ff3",
+    "date": "2026-11-28T16:05:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1219df35c2d064806452ff8e34607fcdca1da75345bf3330708f1f73ab4744ce",
+    "comparison": "reviews/FGU-Sobolev-Gradient.codex.comparison.md",
+    "comparison_sha256": "05e06bdd1016a6c1c4768a3e5d39a70f4a429c8927bd762b9ab8df716ab82ff2",
+    "reviewed_commit": "0cf9b5f0abe38de87d2d838ee977df2ddfbe45b2",
+    "date": "2026-11-30T04:59:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1219df35c2d064806452ff8e34607fcdca1da75345bf3330708f1f73ab4744ce",
+    "comparison": "reviews/FGU-Sobolev-Gradient.comparison.md",
+    "comparison_sha256": "8c51a0774d144c4f0cb07e2a98b78136fc4869c386eb3fbd79ca91113c264b75",
+    "reviewed_commit": "d89760c61ad4949565a033281a4bd18d20d853cc",
+    "date": "2026-11-30T05:15:24+00:00"
+  }
+]

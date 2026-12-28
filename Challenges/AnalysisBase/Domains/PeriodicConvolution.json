@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.PeriodicConvolution",
+  "solution_module": "AnalysisBase.Domains.PeriodicConvolution",
+  "theorem_names": [
+    "AnalysisBase.Domains.young_periodic",
+    "AnalysisBase.Domains.young_periodic_L1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

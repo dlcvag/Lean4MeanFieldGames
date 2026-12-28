@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cd8887a9f7565c9c2ac8b8a016480ee8e7d2d22be5ce99845e7e206671d49f33",
+    "comparison": "reviews/Viscous-HJ-Bernstein-Gradient-Bound.codex.comparison.md",
+    "comparison_sha256": "b2171ef6f8a31d9345bd28d21ca923c606845449d3b219ac7b3246e055840270",
+    "reviewed_commit": "d4fd0ccc8017dded80402d7f3a0e453f90ab8401",
+    "date": "2026-12-11T07:57:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cd8887a9f7565c9c2ac8b8a016480ee8e7d2d22be5ce99845e7e206671d49f33",
+    "comparison": "reviews/Viscous-HJ-Bernstein-Gradient-Bound.antigravity.comparison.md",
+    "comparison_sha256": "22c97bb96f1d75bc165eb3c45065766920db140f4acc597c58615bcc8d5a1883",
+    "reviewed_commit": "986676dd8d2e26e9493eedbfc2eb44aa90b5efcc",
+    "date": "2026-12-11T10:46:22+00:00"
+  }
+]

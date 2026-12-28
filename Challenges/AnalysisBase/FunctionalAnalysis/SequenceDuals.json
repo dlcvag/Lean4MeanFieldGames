@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.SequenceDuals",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.SequenceDuals",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.annihilator_finiteDimensional_and_finrank_eq",
+    "AnalysisBase.FunctionalAnalysis.preannihilator_finiteDimensional_and_finrank_eq",
+    "AnalysisBase.FunctionalAnalysis.separableSpace_lp_and_c0_and_c",
+    "AnalysisBase.FunctionalAnalysis.convergentSequences_strongDual_representation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

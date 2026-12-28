@@ -1,0 +1,75 @@
+name = "Lean4MFG"
+version = "0.1.0"
+keywords = ["math", "mean-field-games", "pde", "analysis"]
+defaultTargets = ["AnalysisBase", "PDEBase", "NumericsBase", "MFG"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+autoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+# Mathlib is pinned to the commit TauCeti's release tag uses, and the two move together
+# (plan.md, section 14, "Dependencies and vendoring").
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "074063781836922cb02701cd12943c9f51731afa"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "v4.35.0"
+
+# Part IA. The explicit glob builds every module, including unimported ones.
+[[lean_lib]]
+name = "AnalysisBase"
+srcDir = "lean"
+globs = ["AnalysisBase.*"]
+
+# Part IB.
+[[lean_lib]]
+name = "PDEBase"
+srcDir = "lean"
+globs = ["PDEBase.*"]
+
+# Part IC.
+[[lean_lib]]
+name = "NumericsBase"
+srcDir = "lean"
+globs = ["NumericsBase.*"]
+
+# Part II.
+[[lean_lib]]
+name = "MFG"
+srcDir = "lean"
+globs = ["MFG.*"]
+
+# Part III has no library here: each paper is its own package, in examples/<Slug>/, which requires
+# this one (plan.md, section 2, "Paper packages").
+
+# Target statements. Not a default target: these contain `sorry` by design.
+[[lean_lib]]
+name = "Challenges"
+globs = ["Challenges.*"]
+
+[[lean_exe]]
+name = "check_challenge"
+root = "tools.lean.CheckChallenge"
+supportInterpreter = true
+
+[[lean_exe]]
+name = "check_axioms"
+root = "tools.lean.CheckAxioms"
+supportInterpreter = true
+
+[[lean_exe]]
+name = "check_replay"
+root = "tools.lean.CheckReplay"
+supportInterpreter = true
+
+[[lean_exe]]
+name = "lean4mfg_export"
+root = "tools.lean.Export"
+supportInterpreter = true

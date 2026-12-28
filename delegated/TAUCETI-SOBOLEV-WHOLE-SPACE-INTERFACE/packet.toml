@@ -1,0 +1,12 @@
+id = "TAUCETI-SOBOLEV-WHOLE-SPACE-INTERFACE"
+assigned_to = "antigravity"
+priority = 34
+tasks = ["TAUCETI-SOBOLEV-WHOLE-SPACE-INTERFACE"]
+writes_interface = true
+writes_interface_reason = "Restates three results of TauCeti on Sobolev spaces of Evans's Chapter 5, on open sets and the whole space, in the new interface module `AnalysisBase/Interface/SobolevWholeSpace.lean`."
+allowed_paths = [
+  "lean/AnalysisBase/Interface/SobolevWholeSpace.lean",
+  "docs/SPEC_CHANGES.md",
+  "docs/proposals/TAUCETI-SOBOLEV-WHOLE-SPACE-INTERFACE.md",
+  "delegated/TAUCETI-SOBOLEV-WHOLE-SPACE-INTERFACE/REPORT.md"
+]

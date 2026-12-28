@@ -1,0 +1,8 @@
+id = "FA-MAZUR-COMPLEMENTS"
+assigned_to = "antigravity"
+tasks = ["FA-MAZUR-COMPLEMENTS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/MazurComplements.lean",
+  "docs/proposals/FA-MAZUR-COMPLEMENTS.md",
+  "delegated/FA-MAZUR-COMPLEMENTS/REPORT.md",
+]

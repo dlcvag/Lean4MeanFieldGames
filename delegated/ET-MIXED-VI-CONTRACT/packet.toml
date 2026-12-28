@@ -1,0 +1,15 @@
+id = "ET-MIXED-VI-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["ET-MIXED-VI-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Monotone/ET-Mixed-VI-FiniteDim-Bounded.md",
+  "vault/AnalysisBase/Monotone/ET-Mixed-VI-FiniteDim.md",
+  "vault/AnalysisBase/Monotone/ET-Mixed-VI-Minty-Lemma.md",
+  "vault/AnalysisBase/Monotone/ET-Mixed-VI-Existence.md",
+  "Challenges/AnalysisBase/Monotone/MixedVIFiniteDimension.lean",
+  "Challenges/AnalysisBase/Monotone/MixedVIFiniteDimension.json",
+  "Challenges/AnalysisBase/Monotone/MixedVariationalInequality.lean",
+  "Challenges/AnalysisBase/Monotone/MixedVariationalInequality.json",
+  "delegated/ET-MIXED-VI-CONTRACT/REPORT.md",
+]

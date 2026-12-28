@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.RectangleTraceSlices",
+  "solution_module": "AnalysisBase.BoundedVariation.RectangleTraceSlices",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.rectangle_bv_traces_tendsto_strip_averages",
+    "AnalysisBase.BoundedVariation.rectangle_bv_traces_ge_of_ae_ge_near_sides",
+    "AnalysisBase.BoundedVariation.rectangle_bv_traces_le_of_ae_le_near_sides"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

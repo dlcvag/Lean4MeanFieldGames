@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.HopfCole",
+  "solution_module": "PDEBase.HamiltonJacobi.HopfCole",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.laplacian_neg_log",
+    "PDEBase.HamiltonJacobi.hopf_cole_iff",
+    "PDEBase.HamiltonJacobi.hopf_cole_fokker_planck_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

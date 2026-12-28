@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d5606576618a0855ba89ea7e22880867cabfef19c5f2ded69261a7b04a4f82be",
+    "comparison": "reviews/Stampacchia-Complex.comparison.md",
+    "comparison_sha256": "ac43b909e3fbb01755877f69ac87bb355e40200a53593e79bc822868f88ccc4d",
+    "reviewed_commit": "9bc1bd7784b73be8905fde2b6d9b78ef9394d12c",
+    "date": "2026-11-29T02:00:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d5606576618a0855ba89ea7e22880867cabfef19c5f2ded69261a7b04a4f82be",
+    "comparison": "reviews/Stampacchia-Complex.claude.comparison.md",
+    "comparison_sha256": "ca1348973453bd5ae2c360379a76ff66dd27703d36d9650bcc2f567baf534d05",
+    "reviewed_commit": "ff8e96243503747cebae5cd4972013649ef038bf",
+    "date": "2026-11-29T14:59:27+00:00"
+  }
+]

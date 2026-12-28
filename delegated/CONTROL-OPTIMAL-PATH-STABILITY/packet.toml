@@ -1,0 +1,9 @@
+id = "CONTROL-OPTIMAL-PATH-STABILITY"
+assigned_to = "claude"
+priority = 5
+tasks = ["CONTROL-OPTIMAL-PATH-STABILITY"]
+allowed_paths = [
+  "lean/PDEBase/Control/OptimalPathStability.lean",
+  "docs/proposals/CONTROL-OPTIMAL-PATH-STABILITY.md",
+  "delegated/CONTROL-OPTIMAL-PATH-STABILITY/REPORT.md"
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "55bdb93834e91490b694bd2e7c5538d7fcad2a5d7bca923bb50e1a40102dbc00",
+    "comparison": "reviews/Non-Anticipating-Strategy.codex.comparison.md",
+    "comparison_sha256": "39e1f2d8e1a9adf653b57645ed39d38818ec11f60047bcfb410158f5bd8d5dad",
+    "reviewed_commit": "9125365ddf1d4615947d8818f86a966099601490",
+    "date": "2026-12-11T04:13:56+00:00"
+  }
+]

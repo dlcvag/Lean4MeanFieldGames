@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "af8343ac3e3a6c6a2a571d2d7964e1c1778722fb70be1a4dd33ad021af72c52c",
+    "comparison": "reviews/Strict-Extrema-Stability-Space-Time.comparison.md",
+    "comparison_sha256": "8f49947da42502da986e459877cb443a81dca1587677ffd310ce86915862199f",
+    "reviewed_commit": "ecd57877bb369a128c797823e544c259491c6200",
+    "date": "2026-12-01T08:40:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "af8343ac3e3a6c6a2a571d2d7964e1c1778722fb70be1a4dd33ad021af72c52c",
+    "comparison": "reviews/Strict-Extrema-Stability-Space-Time.codex.comparison.md",
+    "comparison_sha256": "d299914e2f2eba8ec07ad97021a9e585735777113f840e1b6239641fe79d09c9",
+    "reviewed_commit": "626c9751286cbba44c413e30dcf8d61a28f5a7ae",
+    "date": "2026-12-05T09:31:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "af8343ac3e3a6c6a2a571d2d7964e1c1778722fb70be1a4dd33ad021af72c52c",
+    "comparison": "reviews/Strict-Extrema-Stability-Space-Time.codex.comparison.md",
+    "comparison_sha256": "aacfa23980a9f5035e69d2ac946356d961d8849570baf07013b4e7248efe9fbe",
+    "reviewed_commit": "994a7bedfb53c43d0f1117e0c701d47d75afa2fe",
+    "date": "2026-12-09T19:30:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "af8343ac3e3a6c6a2a571d2d7964e1c1778722fb70be1a4dd33ad021af72c52c",
+    "comparison": "reviews/Strict-Extrema-Stability-Space-Time.codex.comparison.md",
+    "comparison_sha256": "f1053b9c58bf52a64ecf8eaa95ea93c07c286365e391b10634d32ef426cd4d15",
+    "reviewed_commit": "a1ac771d7e8164a46397b554a73e85c64b028188",
+    "date": "2026-12-10T11:16:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "af8343ac3e3a6c6a2a571d2d7964e1c1778722fb70be1a4dd33ad021af72c52c",
+    "comparison": "reviews/Strict-Extrema-Stability-Space-Time.comparison.md",
+    "comparison_sha256": "753711ff4c3abe389d6dc6006bf2abd572fab60c0964067177945060facd4854",
+    "reviewed_commit": "ebadccdd45c49a8c1da63c7b3f4d69a8f81d6634",
+    "date": "2026-12-10T16:01:21+00:00"
+  }
+]

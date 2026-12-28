@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.SobolevLines",
+  "solution_module": "AnalysisBase.Sobolev.SobolevLines",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.sobolev_one_variable_absolutelyContinuous",
+    "AnalysisBase.Sobolev.sobolev_restricted_to_lines"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

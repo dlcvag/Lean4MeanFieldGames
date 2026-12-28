@@ -1,0 +1,14 @@
+id = "FRIEDMAN-MEASURE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-MEASURE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Measure-Continuity-Set-Limit.md",
+  "vault/AnalysisBase/Lp/Completeness-Convergence-In-Measure.md",
+  "vault/AnalysisBase/Lp/Simple-Function-Integrability-Equivalence.md",
+  "vault/AnalysisBase/Lp/Set-Integral-Tendsto-Zero-Of-Set-Limit-Null.md",
+  "vault/AnalysisBase/Lp/Absolute-Continuity-Epsilon-Delta.md",
+  "Challenges/AnalysisBase/Lp/MeasureComplements.lean",
+  "Challenges/AnalysisBase/Lp/MeasureComplements.json",
+  "delegated/FRIEDMAN-MEASURE-CONTRACT/REPORT.md",
+]

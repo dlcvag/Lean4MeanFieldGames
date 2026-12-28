@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b7792d18655e6bd1a4d59f7238c24a9d829281739ecd0263d05c25975599c239",
+    "comparison": "reviews/Hopf-Lax-Minimizer-Exists.comparison.md",
+    "comparison_sha256": "0b373261a86d4f6b99ffb2675fe8b0bd6b74a55682bb7dc8429196c4035d2268",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b7792d18655e6bd1a4d59f7238c24a9d829281739ecd0263d05c25975599c239",
+    "comparison": "reviews/Hopf-Lax-Minimizer-Exists.claude.comparison.md",
+    "comparison_sha256": "303ab168742ffde6b600aa2f7650ddae8691b0dd0fb24cd6f48e2f0cca435e38",
+    "reviewed_commit": "a92ebc6066bce523877a14137606aa1ab87f12ac",
+    "date": "2026-11-27T08:19:44+00:00"
+  }
+]

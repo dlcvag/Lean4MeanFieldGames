@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8e7a2d8cc3ebf40a4828e88ec406036ea850d49c021b2438dc9e93326dd06e85",
+    "comparison": "reviews/Ball-Sobolev-Poincare.codex.comparison.md",
+    "comparison_sha256": "374d31222f4275a0d61171f7fc2341ee20c517479e4c2f46806080de95a3d3e1",
+    "reviewed_commit": "f3873bce2525c5eeea24f6b7b9352e1897754cb9",
+    "date": "2026-12-19T12:04:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8e7a2d8cc3ebf40a4828e88ec406036ea850d49c021b2438dc9e93326dd06e85",
+    "comparison": "reviews/Ball-Sobolev-Poincare.antigravity.comparison.md",
+    "comparison_sha256": "bdb366be29ce09226ea0ad2169564f71ffaae264a0e07e8bc198b46ad710f783",
+    "reviewed_commit": "0bec9572d11f9ce56d12376c6b0063dbbfdc62ac",
+    "date": "2026-12-19T14:17:39+00:00"
+  }
+]

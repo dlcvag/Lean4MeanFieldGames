@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.PeriodicC1Wirtinger",
+  "solution_module": "AnalysisBase.Sobolev.PeriodicC1Wirtinger",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.wirtinger_unit_period",
+    "AnalysisBase.Sobolev.periodic_c1_poincare_sharp",
+    "AnalysisBase.Sobolev.integral_comp_lift_mul_deriv"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

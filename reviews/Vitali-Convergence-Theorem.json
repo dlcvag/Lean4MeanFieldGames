@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "21fc3e9104215ba6a5a81b091cd09169852ef737ffdb1af2a6f938ddba257b74",
+    "comparison": "reviews/Vitali-Convergence-Theorem.comparison.md",
+    "comparison_sha256": "2b153293f8eab996aebf28af102b4111cf9dce82bc74b8059324d440e9ba5007",
+    "reviewed_commit": "63f868d525c32bf2db298384b1a9179dafd15097",
+    "date": "2026-11-28T03:06:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "21fc3e9104215ba6a5a81b091cd09169852ef737ffdb1af2a6f938ddba257b74",
+    "comparison": "reviews/Vitali-Convergence-Theorem.claude.comparison.md",
+    "comparison_sha256": "ee3bb0324107be670fb5dbc80d67d9091357946881eac2b53ee7eb0c1deb4dcf",
+    "reviewed_commit": "b2e72117655ea9f7fada96210772ad577e227bd1",
+    "date": "2026-11-28T21:00:45+00:00"
+  }
+]

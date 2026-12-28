@@ -1,0 +1,99 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4da09cc312e8f2eb338fb354b91a2521122b62c21dbe4057c6a57696e60089e3",
+    "comparison": "reviews/Weak-Limit-Of-L1-Limit.comparison.md",
+    "reviewed_commit": "6799c1598bc435e0432652f16df2d9e257331128",
+    "date": "2026-11-04T03:51:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4da09cc312e8f2eb338fb354b91a2521122b62c21dbe4057c6a57696e60089e3",
+    "comparison": "reviews/Weak-Limit-Of-L1-Limit.comparison.md",
+    "reviewed_commit": "7b4d847240355805ebaf4ae355725ff6f4f08170",
+    "date": "2026-11-04T04:59:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "58a2822bd06bab7eba784f39c780cf2e118740bff705aa42df8b0cfad340fec0",
+    "comparison": "reviews/Weak-Limit-Of-L1-Limit.comparison.md",
+    "comparison_sha256": "39de30df38fa89e6c26e2355e30963879b91c8df698a3dd2f9f608c758ee4207",
+    "reviewed_commit": "39e9f68c87b2d0d8a70ed68bbf231b67cb8a8254",
+    "date": "2026-11-10T19:07:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "58a2822bd06bab7eba784f39c780cf2e118740bff705aa42df8b0cfad340fec0",
+    "comparison": "reviews/Weak-Limit-Of-L1-Limit.codex.comparison.md",
+    "comparison_sha256": "2ac7af4067e2f538680f5647406e52f341b51ca3b7894d8abee5be3ddb90679c",
+    "reviewed_commit": "9282af691b9311e6062e3cc070cbc09c52afd59b",
+    "date": "2026-11-27T13:03:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f7e649a2a26e80601328f0ad7a3ceaa01bf99cdd689d5c02d2baa87001f1a4f0",
+    "comparison": "reviews/Weak-Limit-Of-L1-Limit.codex.comparison.md",
+    "comparison_sha256": "f961767c93e1d8d1acfb180673edfaa49c48708126659e8406928e25477b72df",
+    "reviewed_commit": "cfa3f58b5ba7fc6736dc6b1c535b71137ebb84b8",
+    "date": "2026-11-30T07:27:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f7e649a2a26e80601328f0ad7a3ceaa01bf99cdd689d5c02d2baa87001f1a4f0",
+    "comparison": "reviews/Weak-Limit-Of-L1-Limit.antigravity.comparison.md",
+    "comparison_sha256": "7f69d2337c8e476fb9fe6c4f8a430fffc0b96d66f1e397c57a0f21fc622ebfe8",
+    "reviewed_commit": "ae500b9cd4a402ab47acbec1d461df95d94bb783",
+    "date": "2026-12-02T20:26:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fb497d0d6d85a44344730e4eb2b87b4254d532396e41085148508734e1abad87",
+    "comparison": "reviews/Weak-Limit-Of-L1-Limit.antigravity.comparison.md",
+    "comparison_sha256": "5f0a8030f9e6f9ab5067d665c18871df55a945d8dcc651a8f14381170a7b7725",
+    "reviewed_commit": "4517adb0e1ecd0192168b721521f7ea4ba0c35e3",
+    "date": "2026-12-03T09:46:59+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fb497d0d6d85a44344730e4eb2b87b4254d532396e41085148508734e1abad87",
+    "comparison": "reviews/Weak-Limit-Of-L1-Limit.codex.comparison.md",
+    "comparison_sha256": "d04cdc5b47118cf252e3896ae817df820ff7acce65a54ebaa962e2a70a7aac34",
+    "reviewed_commit": "87e8417852f13ba31fd1ac2091e7966f22ea5b50",
+    "date": "2026-12-04T13:29:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fb497d0d6d85a44344730e4eb2b87b4254d532396e41085148508734e1abad87",
+    "comparison": "reviews/Weak-Limit-Of-L1-Limit.codex.comparison.md",
+    "comparison_sha256": "8b2c9bde0cec10a36e06cfc34a76b5d187b2f9f632e619c7538ec102a1a04e7f",
+    "reviewed_commit": "7d8e02ee8265f5a21fdb8ce0054d8a48f5b39dca",
+    "date": "2026-12-05T15:08:05+00:00"
+  }
+]

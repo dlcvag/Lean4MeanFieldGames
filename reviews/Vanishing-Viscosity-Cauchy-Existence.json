@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "62cb0a78266a50c56a5bb080919a5c04d836cc44a42afca3374fa4a77403bf52",
+    "comparison": "reviews/Vanishing-Viscosity-Cauchy-Existence.codex.comparison.md",
+    "comparison_sha256": "4fdfaeb3d4da4379b6994562227e1bac16d40b675d85805174cf7f20c4231200",
+    "reviewed_commit": "d4fd0ccc8017dded80402d7f3a0e453f90ab8401",
+    "date": "2026-12-11T07:57:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "62cb0a78266a50c56a5bb080919a5c04d836cc44a42afca3374fa4a77403bf52",
+    "comparison": "reviews/Vanishing-Viscosity-Cauchy-Existence.antigravity.comparison.md",
+    "comparison_sha256": "85c685661efc77d5d02ff020d7bb41448a841193de1f16463be0c4bab398117b",
+    "reviewed_commit": "a0791a22d1079f0bfddd9e9e9845035d5ed76abf",
+    "date": "2026-12-11T10:53:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2e236fc81a762b98e36327ecf8e466949703317ad45bc36042dfdefe71313d1b",
+    "comparison": "reviews/Vanishing-Viscosity-Cauchy-Existence.codex.comparison.md",
+    "comparison_sha256": "d76adb19ef1f8a6c3af0a9a1ac9d7c83e76c345246b156ca69fdcdee9486ab0e",
+    "reviewed_commit": "dc70ec6369f3138382868f2d72b13ef2d34177a7",
+    "date": "2026-12-11T19:10:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2e236fc81a762b98e36327ecf8e466949703317ad45bc36042dfdefe71313d1b",
+    "comparison": "reviews/Vanishing-Viscosity-Cauchy-Existence.antigravity.comparison.md",
+    "comparison_sha256": "7dbae0ecf4d1c5b371a3050f0718551223bbf7c34866818cceca5bdacbb804c6",
+    "reviewed_commit": "2b7606ccbf09f0f59c065416a6a5753a74187267",
+    "date": "2026-12-12T03:37:01+00:00"
+  }
+]

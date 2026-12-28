@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.VitaliSet",
+  "solution_module": "AnalysisBase.Lp.VitaliSet",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_not_nullMeasurableSet_real"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

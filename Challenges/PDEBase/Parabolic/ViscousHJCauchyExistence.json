@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.Parabolic.ViscousHJCauchyExistence",
+  "solution_module": "PDEBase.Parabolic.ViscousHJCauchyExistence",
+  "theorem_names": [
+    "PDEBase.Parabolic.tran_theorem_1_25"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

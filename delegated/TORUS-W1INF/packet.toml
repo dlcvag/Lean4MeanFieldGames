@@ -1,0 +1,9 @@
+id = "TORUS-W1INF"
+assigned_to = "codex"
+priority = 80
+tasks = ["TORUS-SOBOLEV-TRANSLATION-ESTIMATE-TOP", "TORUS-RELLICH-COMPACTNESS-TOP", "TORUS-RELLICH-SUBSEQUENCE-TOP"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusLipschitz.lean",
+  "docs/proposals/TORUS-W1INF.md",
+  "delegated/TORUS-W1INF/REPORT.md",
+]

@@ -1,0 +1,9 @@
+id = "TRAN-LAX-OLEINIK-SEMIGROUP"
+assigned_to = "antigravity"
+priority = 132
+tasks = ["TRAN-LAX-OLEINIK-SEMIGROUP"]
+allowed_paths = [
+  "lean/PDEBase/Control/LaxOleinikSemigroup.lean",
+  "docs/proposals/TRAN-LAX-OLEINIK-SEMIGROUP.md",
+  "delegated/TRAN-LAX-OLEINIK-SEMIGROUP/REPORT.md"
+]

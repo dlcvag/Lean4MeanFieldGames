@@ -1,0 +1,7 @@
+id = "PARABOLIC-PLAN"
+assigned_to = "antigravity"
+tasks = ["PARABOLIC-PLAN"]
+allowed_paths = [
+  "docs/PARABOLIC_PLAN.md",
+  "delegated/PARABOLIC-PLAN/REPORT.md",
+]

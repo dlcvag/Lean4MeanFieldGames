@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "578536aa998ee479e0bf0694828471d80511592e442576b48599a1b66e9b29db",
+    "comparison": "reviews/Subgradient-Upper-Bound.comparison.md",
+    "reviewed_commit": "5b6b1f670f0a0f94266cab1f2214c8a7493c2add",
+    "date": "2026-11-03T11:58:28+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "578536aa998ee479e0bf0694828471d80511592e442576b48599a1b66e9b29db",
+    "date": "2026-11-03T17:56:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "578536aa998ee479e0bf0694828471d80511592e442576b48599a1b66e9b29db",
+    "comparison": "reviews/Subgradient-Upper-Bound.comparison.md",
+    "reviewed_commit": "39d4de473e3bbfae6e97a802bc3cf6fde2bbd0d3",
+    "date": "2026-11-03T18:06:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fe6a8f5e78eda9e95c602d8a91ddd92ba3ef8822e33900e0438ee50362fc6969",
+    "comparison": "reviews/Subgradient-Upper-Bound.comparison.md",
+    "reviewed_commit": "a6b894d3c82fad29d18d2f61b8da2e08e42b4620",
+    "date": "2026-11-10T15:30:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fe6a8f5e78eda9e95c602d8a91ddd92ba3ef8822e33900e0438ee50362fc6969",
+    "comparison": "reviews/Subgradient-Upper-Bound.codex.comparison.md",
+    "comparison_sha256": "4246ea81de07dcd3bdba78a99ff8a3683e105f3d0bdc798fe53275cc2ead7028",
+    "reviewed_commit": "dae77b1e4f04cfb2dd91fc0193e544a9d6edcc13",
+    "date": "2026-11-27T10:24:03+00:00"
+  }
+]

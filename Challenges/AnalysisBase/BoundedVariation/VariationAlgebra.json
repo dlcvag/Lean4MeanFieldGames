@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.VariationAlgebra",
+  "solution_module": "AnalysisBase.BoundedVariation.VariationAlgebra",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.variation_seminorm",
+    "AnalysisBase.BoundedVariation.bv_linear_space",
+    "AnalysisBase.BoundedVariation.variation_monotone_domain",
+    "AnalysisBase.BoundedVariation.variation_translation_invariance"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,7 @@
+id = "GR-SIGNED-RIESZ"
+assigned_to = "codex"
+tasks = ["SIGNED-RIESZ-REPRESENTATION", "SIGNED-RIESZ-NORM", "COORDINATE-RIESZ-REPRESENTATION", "COORDINATE-SIGNED-INTEGRAL-EXISTS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/SignedRiesz.lean",
+  "delegated/GR-SIGNED-RIESZ/REPORT.md",
+]

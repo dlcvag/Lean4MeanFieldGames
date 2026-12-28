@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "dd1cedbab9271868640192d0380b00284033282c3f8fe733c3a2109809036300",
+    "comparison": "reviews/Linfty-Sequences-Not-Separable.comparison.md",
+    "comparison_sha256": "13514017fd170e35e306c658abe39b0806de80877dac74963bd54b796f094c43",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dd1cedbab9271868640192d0380b00284033282c3f8fe733c3a2109809036300",
+    "comparison": "reviews/Linfty-Sequences-Not-Separable.codex.comparison.md",
+    "comparison_sha256": "7e305a03cc39e5b9ab124b381f8a73e4c0a697dfd29e4d10117f6c202c312be8",
+    "reviewed_commit": "1dcd1df4b168c32c2120165a56c9fbf31d68138c",
+    "date": "2026-11-23T04:30:15+00:00"
+  }
+]

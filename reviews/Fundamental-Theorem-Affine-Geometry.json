@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4640cac38c0ff1e480be0b84dc414f5322fcca29cb8b7fd6d1846102eabc15c",
+    "comparison": "reviews/Fundamental-Theorem-Affine-Geometry.codex.comparison.md",
+    "comparison_sha256": "858d55b659de1cd7cad329173804859c0165eef9ef4176c3b50f2b6530e3703f",
+    "reviewed_commit": "4f13021ecb6dfaa10f19af269c549410f1093425",
+    "date": "2026-12-11T09:55:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c4640cac38c0ff1e480be0b84dc414f5322fcca29cb8b7fd6d1846102eabc15c",
+    "comparison": "reviews/Fundamental-Theorem-Affine-Geometry.antigravity.comparison.md",
+    "comparison_sha256": "386e8912b70fd4d48b452ee98113afb5a4669acc273f34097ce011ee1dfca6de",
+    "reviewed_commit": "59d07458ed0b0989d3f07b0c1113c479bb14c481",
+    "date": "2026-12-11T12:54:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4640cac38c0ff1e480be0b84dc414f5322fcca29cb8b7fd6d1846102eabc15c",
+    "comparison": "reviews/Fundamental-Theorem-Affine-Geometry.codex.comparison.md",
+    "comparison_sha256": "b1e7cdb773f4c95b597d0d0cc630b6bf04b8c5622a612009c014d346493bdf1f",
+    "reviewed_commit": "6131fafaa4f178b3bb0c7ec704759037717bf920",
+    "date": "2026-12-13T04:57:48+00:00"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "02e29ad2c2de3884feec8d3f109f1aae94fb27963d8b4df01d3f305179c27ec5",
+    "comparison": "reviews/Torus-Poincare-Wirtinger-One-Dimensional-Smooth.comparison.md",
+    "reviewed_commit": "84ed3b48cbd7de4dc7fa0dbbf7246e7e1af3cefb",
+    "date": "2026-11-04T15:49:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bd846d5397558225aaca2aae3a02e5bf89962d351fde0be014fd8e5a0fad83d4",
+    "comparison": "reviews/Torus-Poincare-Wirtinger-One-Dimensional-Smooth.comparison.md",
+    "comparison_sha256": "46d6048372ed2a338fcb0533265d53934be2ca17d14d8b92f831e0041cb0a81b",
+    "reviewed_commit": "2a546947bdad0932505d3570910c8e568ea642c2",
+    "date": "2026-11-10T20:55:28+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "bd846d5397558225aaca2aae3a02e5bf89962d351fde0be014fd8e5a0fad83d4",
+    "date": "2026-11-19T15:54:57+00:00"
+  }
+]

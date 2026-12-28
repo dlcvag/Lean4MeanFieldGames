@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.DiscountedValueRegularity",
+  "solution_module": "PDEBase.Control.DiscountedValueRegularity",
+  "theorem_names": [
+    "PDEBase.Control.abs_discountedValue_le",
+    "PDEBase.Control.discountedValue_lipschitz_of_gt",
+    "PDEBase.Control.discountedValue_holder_of_eq",
+    "PDEBase.Control.discountedValue_holder_of_lt",
+    "PDEBase.Control.discountedValue_uniformContinuous",
+    "PDEBase.Control.abs_discountedValue_le_of_compact",
+    "PDEBase.Control.discountedValue_lipschitz_of_gt_of_compact",
+    "PDEBase.Control.discountedValue_holder_of_eq_of_compact",
+    "PDEBase.Control.discountedValue_holder_of_lt_of_compact",
+    "PDEBase.Control.discountedValue_uniformContinuous_of_compact"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

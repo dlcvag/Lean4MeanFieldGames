@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e033a9d65d7c134cffe768737624d920eb641857bd852a7aa6fab6590c7cb428",
+    "comparison": "reviews/Smooth-Primal-Potential-MFG-Minimizer-Euler-Lagrange-Complementarity.comparison.md",
+    "comparison_sha256": "50267112b3d50ea780cf7d8948cbaff051ebb63dd28c9522c7f3c69de1637f8f",
+    "reviewed_commit": "9bc1bd7784b73be8905fde2b6d9b78ef9394d12c",
+    "date": "2026-11-29T02:00:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e033a9d65d7c134cffe768737624d920eb641857bd852a7aa6fab6590c7cb428",
+    "comparison": "reviews/Smooth-Primal-Potential-MFG-Minimizer-Euler-Lagrange-Complementarity.claude.comparison.md",
+    "comparison_sha256": "0b0fa685b28da74a9a7b9c6181f595199d894cf7f65f494f6e298f064aeeb0f6",
+    "reviewed_commit": "3775933363d2983665066c3af8c055bb6f96fdd5",
+    "date": "2026-11-29T16:09:07+00:00"
+  }
+]

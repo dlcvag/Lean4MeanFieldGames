@@ -1,0 +1,9 @@
+id = "ABGU-BV-RECTANGLE-DERIVATIVES"
+assigned_to = "antigravity"
+priority = 2
+tasks = ["ABGU-BV-RECTANGLE-DERIVATIVES"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/RectangleDerivative.lean",
+  "docs/proposals/ABGU-BV-RECTANGLE-DERIVATIVES.md",
+  "delegated/ABGU-BV-RECTANGLE-DERIVATIVES/REPORT.md",
+]

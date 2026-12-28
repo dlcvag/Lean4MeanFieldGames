@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4137d024970b45710857e803737919c4e9ccbbb2b9cfa94742f3caeedd41ddcf",
+    "comparison": "reviews/Regularized-Strong-Variational-Inequality.comparison.md",
+    "comparison_sha256": "ab5a4798d31f83c92583ed76614dc997e7b7608c89c28b91cb68e1cfa60cc43e",
+    "reviewed_commit": "2a2f23fb89c11d1a6a5d5b42f5e5d34279c58791",
+    "date": "2026-11-24T08:35:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4137d024970b45710857e803737919c4e9ccbbb2b9cfa94742f3caeedd41ddcf",
+    "comparison": "reviews/Regularized-Strong-Variational-Inequality.codex.comparison.md",
+    "comparison_sha256": "18a160519f4abafaac7e8c305021cd05a14394d0564751bfdd43faf299d7497b",
+    "reviewed_commit": "b38cc4beffd2e7934571bffea1016c53204a2b3e",
+    "date": "2026-12-04T13:40:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4137d024970b45710857e803737919c4e9ccbbb2b9cfa94742f3caeedd41ddcf",
+    "comparison": "reviews/Regularized-Strong-Variational-Inequality.antigravity.comparison.md",
+    "comparison_sha256": "3ab0a98869b5b1306f13e8eec2e7f221c487ded512c7ee52a1b83e69bbaea37b",
+    "reviewed_commit": "0934398e9a59364621720e513f0a9fbf186163d6",
+    "date": "2026-12-15T07:21:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "4137d024970b45710857e803737919c4e9ccbbb2b9cfa94742f3caeedd41ddcf",
+    "comparison": "reviews/Regularized-Strong-Variational-Inequality.claude.comparison.md",
+    "comparison_sha256": "fad552aaa7ab3cf3b8e29e1f4701d87bfd860f7a29c8ee4bddf61961a2c1ee38",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

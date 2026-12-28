@@ -1,0 +1,4 @@
+id = "GR-PROOF-GRAPH"
+assigned_to = "codex"
+tasks = ["GR-PROOF-GRAPH"]
+allowed_paths = ["paper_registry/analysis/GomesRicciardi2026-graph.md", "paper_registry/analysis/GomesRicciardi2026-graph.csv", "delegated/GR-PROOF-GRAPH/REPORT.md"]

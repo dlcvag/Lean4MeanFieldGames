@@ -1,0 +1,14 @@
+id = "HOLDER-SPACES"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["TAUCETI-HOLDER-SPACE-INTERFACE", "HOLDER-CK-SPACES", "PARABOLIC-HOLDER-SPACES"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's normed space of bounded Hölder maps in the interface layer, in `AnalysisBase/Interface/Holder.lean`, so that the C^{k,α} and parabolic Hölder spaces can be built on it."
+allowed_paths = [
+  "lean/AnalysisBase/Interface/Holder.lean",
+  "lean/AnalysisBase/Holder/CkSpace.lean",
+  "lean/AnalysisBase/Holder/ParabolicSpace.lean",
+  "docs/proposals/HOLDER-SPACES.md",
+  "bibliography/proposed.bib",
+  "delegated/HOLDER-SPACES/REPORT.md",
+]

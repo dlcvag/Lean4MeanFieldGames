@@ -1,0 +1,9 @@
+id = "TRAN-FRECHET-DENSITY"
+assigned_to = "antigravity"
+priority = 92
+tasks = ["TRAN-FRECHET-DENSITY"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/FrechetDifferentialsDensity.lean",
+  "docs/proposals/TRAN-FRECHET-DENSITY.md",
+  "delegated/TRAN-FRECHET-DENSITY/REPORT.md"
+]

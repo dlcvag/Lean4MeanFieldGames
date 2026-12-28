@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-cylinder",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b2066e25fcdbb5dac06eda869979f03fd47cd132306d1028f9bd7a2ff4c092bf",
+    "comparison": "reviews/Torus-C1-Integral-Partial-Derivative-Zero.comparison.md",
+    "reviewed_commit": "4cb8faa9246e9df53dc926927c25a4ce9ae74c53",
+    "date": "2026-11-04T15:04:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bb869ad6c5e89c1ab0bdb31cf88319c4337a73f4d811ef8da895f9b8a5429976",
+    "comparison": "reviews/Torus-C1-Integral-Partial-Derivative-Zero.comparison.md",
+    "comparison_sha256": "e686e29e515f7f8b881c10de637cfd5bdb90e46d31de079b143e6e11156da412",
+    "reviewed_commit": "dd180afdf7b6d6c91aae794bc65c98b831d8384f",
+    "date": "2026-11-10T20:43:36+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "bb869ad6c5e89c1ab0bdb31cf88319c4337a73f4d811ef8da895f9b8a5429976",
+    "date": "2026-11-19T10:40:04+00:00"
+  }
+]

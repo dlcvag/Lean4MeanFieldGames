@@ -1,0 +1,20 @@
+id = "WEAK-LIMIT-TOOLS-CONTRACT"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["WEAK-LIMIT-TOOLS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Weakly-Tendsto-Prod-Iff.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Weakly-Tendsto-Pi-Iff.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Exists-Subseq-Weakly-Tendsto-Prod.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Mem-Of-Weakly-Tendsto.md",
+  "vault/AnalysisBase/Lp/Convex-NonnegCone.md",
+  "vault/AnalysisBase/Lp/IsClosed-NonnegCone.md",
+  "vault/AnalysisBase/Lp/Ae-Nonneg-Of-Weakly-Tendsto.md",
+  "vault/AnalysisBase/Lp/Tendsto-Integral-Mul-Of-Weakly-Tendsto.md",
+  "vault/AnalysisBase/Lp/Tendsto-Integral-Mul-Of-Weakly-Tendsto-Of-Tendsto.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/WeakProduct.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/WeakProduct.json",
+  "Challenges/AnalysisBase/Lp/NonnegCone.lean",
+  "Challenges/AnalysisBase/Lp/NonnegCone.json",
+  "delegated/WEAK-LIMIT-TOOLS-CONTRACT/REPORT.md",
+]

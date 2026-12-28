@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.CylinderRepresentative",
+  "solution_module": "AnalysisBase.Sobolev.CylinderRepresentative",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.CylinderRepresentative.eLpNorm_intervalSlice_le",
+    "AnalysisBase.Sobolev.CylinderRepresentative.memLp_intervalSlice",
+    "AnalysisBase.Sobolev.CylinderRepresentative.eLpNorm_one_intervalSlice_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

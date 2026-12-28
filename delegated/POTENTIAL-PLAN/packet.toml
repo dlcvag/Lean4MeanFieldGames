@@ -1,0 +1,7 @@
+id = "POTENTIAL-PLAN"
+assigned_to = "antigravity"
+tasks = ["POTENTIAL-PLAN"]
+allowed_paths = [
+  "docs/POTENTIAL_MFG_PLAN.md",
+  "delegated/POTENTIAL-PLAN/REPORT.md",
+]

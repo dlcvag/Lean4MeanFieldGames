@@ -1,0 +1,4 @@
+id = "GU-EARLY-PLAN"
+assigned_to = "codex"
+tasks = ["GU-EARLY-PLAN"]
+allowed_paths = ["docs/GU_EARLY_PLAN.md", "delegated/GU-EARLY-PLAN/REPORT.md"]

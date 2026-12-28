@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e00431aca9ec0f7399edd2713c3fb25249e4345f992ce32b722f94196d44dd18",
+    "comparison": "reviews/Viscous-HJ-Classical-Comparison-Time-Dependent.comparison.md",
+    "comparison_sha256": "00e0b27768a893f6874764c14fc3fcb6c3158543245c3e02bbd81f2d1ba00348",
+    "reviewed_commit": "f240c15cd413cbb29c2342880c9c239eff6a7705",
+    "date": "2026-11-29T03:54:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e00431aca9ec0f7399edd2713c3fb25249e4345f992ce32b722f94196d44dd18",
+    "comparison": "reviews/Viscous-HJ-Classical-Comparison-Time-Dependent.claude.comparison.md",
+    "comparison_sha256": "9f0ecc4d00a634b15cb6dd1c61808890ac39701d7c7f86e571b1bb2d87517b0f",
+    "reviewed_commit": "b347267f2b32d327192c3ec7eacb6253c5576e12",
+    "date": "2026-11-29T14:31:44+00:00"
+  }
+]

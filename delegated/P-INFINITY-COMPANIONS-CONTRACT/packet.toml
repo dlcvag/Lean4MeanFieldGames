@@ -1,0 +1,12 @@
+id = "P-INFINITY-COMPANIONS-CONTRACT"
+assigned_to = "codex"
+tasks = ["P-INFINITY-COMPANIONS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Minkowski-Integral-Inequality-ELpNorm.md",
+  "vault/AnalysisBase/Lp/Nemytskii-Linfty.md",
+  "Challenges/AnalysisBase/Lp/MinkowskiIntegralTop.lean",
+  "Challenges/AnalysisBase/Lp/MinkowskiIntegralTop.json",
+  "Challenges/AnalysisBase/Lp/NemytskiiTop.lean",
+  "Challenges/AnalysisBase/Lp/NemytskiiTop.json",
+  "delegated/P-INFINITY-COMPANIONS-CONTRACT/REPORT.md",
+]

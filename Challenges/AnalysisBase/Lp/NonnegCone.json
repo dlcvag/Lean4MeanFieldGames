@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.NonnegCone",
+  "solution_module": "AnalysisBase.Lp.NonnegCone",
+  "theorem_names": [
+    "AnalysisBase.Lp.convex_nonnegCone",
+    "AnalysisBase.Lp.isClosed_nonnegCone",
+    "AnalysisBase.Lp.ae_nonneg_of_weakly_tendsto",
+    "AnalysisBase.Lp.tendsto_integral_mul_of_weakly_tendsto",
+    "AnalysisBase.Lp.tendsto_integral_mul_of_weakly_tendsto_of_tendsto"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

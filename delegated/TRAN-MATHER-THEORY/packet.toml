@@ -1,0 +1,26 @@
+id = "TRAN-MATHER-THEORY"
+assigned_to = "antigravity"
+priority = 130
+tasks = [
+  "TRAN-MATHER-THEORY",
+  "TRAN-THM-7-9-MATHER-MIN",
+  "TRAN-LEM-7-12-MATHER-CALIBRATED",
+  "TRAN-LEM-7-13-ENERGY-LEVEL",
+  "TRAN-THM-7-14-UNIQUENESS-SET",
+  "TRAN-THM-7-15-SECOND-DIFFERENCE",
+  "TRAN-THM-7-16-LIPSCHITZ-GRAPH",
+  "TRAN-THM-7-18-RELAXED",
+  "TRAN-THM-7-45-MATHER-AUBRY"
+]
+allowed_paths = [
+  "lean/PDEBase/Control/MatherMeasures.lean",
+  "lean/PDEBase/Control/MatherTimeAverages.lean",
+  "lean/PDEBase/Control/MatherMinimization.lean",
+  "lean/PDEBase/Control/MatherCalibration.lean",
+  "lean/PDEBase/Control/MatherUniquenessSet.lean",
+  "lean/PDEBase/Control/MatherSecondDifference.lean",
+  "lean/PDEBase/Control/MatherLipschitzGraph.lean",
+  "lean/PDEBase/Control/MatherRelaxed.lean",
+  "lean/PDEBase/Control/MatherAubry.lean",
+  "delegated/TRAN-MATHER-THEORY/REPORT.md"
+]

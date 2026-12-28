@@ -1,0 +1,9 @@
+id = "GPV-CHAPTER-5"
+assigned_to = "antigravity"
+priority = 60
+tasks = ["GPV-CHAPTER-5"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/AdjointEstimates.lean",
+  "docs/proposals/GPV-CHAPTER-5.md",
+  "delegated/GPV-CHAPTER-5/REPORT.md"
+]

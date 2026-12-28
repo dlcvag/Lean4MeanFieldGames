@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9d72047db518658bed949f59d6379c1f40fe7a5dd3dc3707e11ca64405734b03",
+    "comparison": "reviews/Zmatrix-Invertible-Inverse-Nonneg.codex.comparison.md",
+    "comparison_sha256": "e46f5d65384c43f45c47774d31f60cd14a9c0666d1df2b64b1d8edd0c4f63fa3",
+    "reviewed_commit": "f33b707d2827e807b983495380fa2dcefa31e194",
+    "date": "2026-12-15T04:32:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "14793c01982a3803640bf39ba921508e14cc599381ab4774d8b2c560bdf90b25",
+    "comparison": "reviews/Zmatrix-Invertible-Inverse-Nonneg.codex.comparison.md",
+    "comparison_sha256": "f47c9b2cdf2829c144c0cfaaf0e2ad0201b80848b99a66831b8627f10cf0eb52",
+    "reviewed_commit": "23d93dc4a84ae414d9d4cf5d7cb37873539d14e7",
+    "date": "2026-12-15T04:40:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "14793c01982a3803640bf39ba921508e14cc599381ab4774d8b2c560bdf90b25",
+    "comparison": "reviews/Zmatrix-Invertible-Inverse-Nonneg.antigravity.comparison.md",
+    "comparison_sha256": "f0f358834346477151c6bfed3b119a92dff3528dcfeb38ac27246cb643f1a3ba",
+    "reviewed_commit": "bdd539678a841146237ebd24ce0698979b7d3c66",
+    "date": "2026-12-15T12:05:25+00:00"
+  }
+]

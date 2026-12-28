@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EvaluationCones",
+  "solution_module": "PDEBase.HamiltonJacobi.EvaluationCones",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.convex_evalSet",
+    "PDEBase.HamiltonJacobi.evalCone_isConvexCone",
+    "PDEBase.HamiltonJacobi.evalSetZero_convex_and_evalConeZero_isConvexCone",
+    "PDEBase.HamiltonJacobi.isPeriodicContinuousOnBall_grad_inner",
+    "PDEBase.HamiltonJacobi.grad_inner_mem_evalConeZero",
+    "PDEBase.HamiltonJacobi.linearMap_grad_inner_eq_zero_of_nonneg_on_evalConeZero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

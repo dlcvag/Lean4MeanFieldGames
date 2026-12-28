@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Subgradient",
+  "solution_module": "AnalysisBase.Convex.Subgradient",
+  "theorem_names": [
+    "AnalysisBase.Convex.hasFDerivAt_of_continuous_subgradient",
+    "AnalysisBase.Convex.contDiff_of_continuous_subgradient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

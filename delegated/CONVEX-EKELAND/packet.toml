@@ -1,0 +1,8 @@
+id = "CONVEX-EKELAND"
+assigned_to = "antigravity"
+tasks = ["CONVEX-EKELAND"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/Ekeland.lean",
+  "docs/proposals/CONVEX-EKELAND.md",
+  "delegated/CONVEX-EKELAND/REPORT.md",
+]

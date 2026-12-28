@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.NumericalRangeConvex",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.NumericalRangeConvex",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.convex_numericalRange"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

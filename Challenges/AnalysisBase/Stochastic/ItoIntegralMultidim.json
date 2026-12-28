@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoIntegralMultidim",
+  "solution_module": "AnalysisBase.Stochastic.ItoIntegralMultidim",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.itoIntegralMatrix_add_itoIntegralMatrix",
+    "AnalysisBase.Stochastic.itoIntegralMatrix_const_mul_add",
+    "AnalysisBase.Stochastic.integral_itoIntegralMatrix",
+    "AnalysisBase.Stochastic.aestronglyMeasurable_itoIntegralMatrix",
+    "AnalysisBase.Stochastic.martingale_itoIntegralMatrix"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

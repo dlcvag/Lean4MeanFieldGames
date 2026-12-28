@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e0a76811a3310e7fff3c91a3f29037790a4e227fa52b2ce8c8cf381935af3527",
+    "comparison": "reviews/AG-Kernel-Lemma.codex.comparison.md",
+    "comparison_sha256": "12f4ff153bf05c6db5d6c2e02f0ab934582e6fb64fcc3793d45090db58521600",
+    "reviewed_commit": "71f7f733f6e3afcdf29187620293c2529e436f95",
+    "date": "2026-12-08T12:34:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e0a76811a3310e7fff3c91a3f29037790a4e227fa52b2ce8c8cf381935af3527",
+    "comparison": "reviews/AG-Kernel-Lemma.antigravity.comparison.md",
+    "comparison_sha256": "b62ce02ced5ea809c755ab9f4a45f1ed64e55f618f3fd6283dc7f8df031d51aa",
+    "reviewed_commit": "52fa2c5e0beafe9f3bcc67188bd1aec892e3c1ec",
+    "date": "2026-12-08T12:42:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ee87be9ac065117885bb30b136754f9d4850976d6c7ba4520f480c0346253ad9",
+    "comparison": "reviews/AG-Kernel-Lemma.codex.comparison.md",
+    "comparison_sha256": "1014974e24d490952a274b767f2fcccff1b019959e93d20c8038bbda7999a564",
+    "reviewed_commit": "b1fb3a96ff56b4ef35dd92bf295fb89546d6f9c1",
+    "date": "2026-12-21T12:41:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7805410df4fdb21d8ec73f59ab88ef8d30a78a01e5f0e691e3390b3f534de2f5",
+    "comparison": "reviews/AG-Kernel-Lemma.codex.comparison.md",
+    "comparison_sha256": "0803414b1e46f234a060b890e154b295dee1660ae1a7835baf7152465a441e01",
+    "reviewed_commit": "32ea52a02595cfb0568d89f023da5905b4d0b37b",
+    "date": "2026-12-21T17:42:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7805410df4fdb21d8ec73f59ab88ef8d30a78a01e5f0e691e3390b3f534de2f5",
+    "comparison": "reviews/AG-Kernel-Lemma.antigravity.comparison.md",
+    "comparison_sha256": "33d9dfb8b9b24c90051edbe806a3f442c4dc4d7a40d218fd0e156f5a4ef0612d",
+    "reviewed_commit": "6a445a715bfd74f10eedde97254f5b2dd18b861d",
+    "date": "2026-12-21T20:19:40+00:00"
+  }
+]

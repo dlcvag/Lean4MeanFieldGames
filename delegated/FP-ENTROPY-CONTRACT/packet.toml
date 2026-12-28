@@ -1,0 +1,12 @@
+id = "FP-ENTROPY-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["FP-ENTROPY-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/FokkerPlanck/Fokker-Planck-Entropy-Dissipation.md",
+  "vault/PDEBase/FokkerPlanck/Fokker-Planck-Log-Entropy-Dissipation.md",
+  "vault/PDEBase/FokkerPlanck/Fokker-Planck-Grad-Log-L2-Bound.md",
+  "Challenges/PDEBase/FokkerPlanck/EntropyDissipation.lean",
+  "Challenges/PDEBase/FokkerPlanck/EntropyDissipation.json",
+  "delegated/FP-ENTROPY-CONTRACT/REPORT.md",
+]

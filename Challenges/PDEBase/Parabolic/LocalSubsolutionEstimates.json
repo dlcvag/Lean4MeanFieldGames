@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.Parabolic.LocalSubsolutionEstimates",
+  "solution_module": "PDEBase.Parabolic.LocalSubsolutionEstimates",
+  "theorem_names": [
+    "PDEBase.Parabolic.LocalSubsolutionEstimates.parabolic_mean_value_inequality",
+    "PDEBase.Parabolic.LocalSubsolutionEstimates.parabolic_density_drop",
+    "PDEBase.Parabolic.LocalSubsolutionEstimates.parabolic_uniform_radius_pair_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

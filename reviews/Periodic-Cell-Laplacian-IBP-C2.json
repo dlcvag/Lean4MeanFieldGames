@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5d88a2c00d2bed37b17285e70bce9a8d100304ff65498cfb7ed38c7045939e59",
+    "comparison": "reviews/Periodic-Cell-Laplacian-IBP-C2.comparison.md",
+    "comparison_sha256": "4153ef83bc55473889e7ed58639bb708085449229b509889a1437d3dcb2d5e91",
+    "reviewed_commit": "7ab0e910f73b7e114bd474c7b63e18df9a40f037",
+    "date": "2026-11-28T23:16:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5d88a2c00d2bed37b17285e70bce9a8d100304ff65498cfb7ed38c7045939e59",
+    "comparison": "reviews/Periodic-Cell-Laplacian-IBP-C2.claude.comparison.md",
+    "comparison_sha256": "df003b2d1ace37cafe1bc8836adcb90ed7dbd0d68293bc54f4ff6779bdaa9fac",
+    "reviewed_commit": "222ce27d98476988727d740bce2f1bd8f8a85849",
+    "date": "2026-11-29T13:21:20+00:00"
+  }
+]

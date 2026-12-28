@@ -1,0 +1,13 @@
+id = "LAX-OLEINIK-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["LAX-OLEINIK-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Hyperbolic/Lax-Oleinik-Formula.md",
+  "vault/PDEBase/Hyperbolic/Lax-Oleinik-One-Sided-Jump.md",
+  "Challenges/PDEBase/Hyperbolic/LaxOleinik.lean",
+  "Challenges/PDEBase/Hyperbolic/LaxOleinik.json",
+  "Challenges/PDEBase/Hyperbolic/LaxOleinikEntropy.lean",
+  "Challenges/PDEBase/Hyperbolic/LaxOleinikEntropy.json",
+  "delegated/LAX-OLEINIK-CONTRACT/REPORT.md",
+]

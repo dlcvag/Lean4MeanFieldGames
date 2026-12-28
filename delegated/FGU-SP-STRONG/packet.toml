@@ -1,0 +1,10 @@
+id = "FGU-SP-STRONG"
+assigned_to = "codex"
+tasks = ["FGU-SP-STRONG"]
+public_contract = "exempt"
+public_contract_reason = "Internal lemmas of one proof. The public contract is the note FGU-Theorem-Simple-Power-Growth and its challenge, which this packet does not prove."
+allowed_paths = [
+  "examples/FerreiraGomesUcer2025/lean/Papers/FerreiraGomesUcer2025/SimplePower/StrongProperty.lean",
+  "delegated/FGU-SP-STRONG/PROPOSAL.md",
+  "delegated/FGU-SP-STRONG/REPORT.md",
+]

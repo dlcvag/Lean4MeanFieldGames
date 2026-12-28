@@ -1,0 +1,11 @@
+id = "TORUS-LIPSCHITZ-CHAIN-RULE-CONTRACT"
+assigned_to = "codex"
+tasks = ["TORUS-LIPSCHITZ-CHAIN-RULE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Torus-Weak-Gradient-Zero-On-Level-Set.md",
+  "vault/AnalysisBase/Sobolev/Torus-Weak-Gradient-Zero-On-Null-Preimage.md",
+  "vault/AnalysisBase/Sobolev/Torus-Lipschitz-Chain-Rule.md",
+  "Challenges/AnalysisBase/Sobolev/TorusChainRule.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusChainRule.json",
+  "delegated/TORUS-LIPSCHITZ-CHAIN-RULE-CONTRACT/REPORT.md",
+]

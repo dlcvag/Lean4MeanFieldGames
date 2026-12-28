@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f1ba47e3e12cae44ff5a92dac89afbba2ec9b8c3395d95d7d324912e458f1d2d",
+    "comparison": "reviews/Stationary-Adjoint-Density.codex.comparison.md",
+    "comparison_sha256": "2addd21ea9bec63b26cbf7053109a918b4fb8700b8fd1a1b2cc29dd3a567eb71",
+    "reviewed_commit": "1224da9f3b8250f13f2a86b5cff857de0c1a60d7",
+    "date": "2026-12-13T11:18:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6c1a1a28eed021c98e536762c1c902f06d23ea4ab2b25b191a5a582a002a8dd6",
+    "comparison": "reviews/Stationary-Adjoint-Density.codex.comparison.md",
+    "comparison_sha256": "83dcd8c7ac5fd03bef7f6c91399e8713eb8b86fb5ff4a79da16b1e6b7c2435fb",
+    "reviewed_commit": "0ddd40fe06fb06e478a2de7e995c5c785061f4c3",
+    "date": "2026-12-13T11:59:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6c1a1a28eed021c98e536762c1c902f06d23ea4ab2b25b191a5a582a002a8dd6",
+    "comparison": "reviews/Stationary-Adjoint-Density.antigravity.comparison.md",
+    "comparison_sha256": "c525d285166101d1e81ef7a03790e9e149246e4a79dc9f7f9587d444ba24d661",
+    "reviewed_commit": "dcde33faabcca5da9ab806fec28e2a78e9cc6726",
+    "date": "2026-12-13T12:44:22+00:00"
+  }
+]

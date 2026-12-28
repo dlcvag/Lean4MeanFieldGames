@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Interfaces",
+  "solution_module": "AnalysisBase.Convex.Interfaces",
+  "theorem_names": [
+    "AnalysisBase.Convex.convexOn_iff_convex_real_epigraph",
+    "AnalysisBase.Convex.lowerSemicontinuous_iff_closed_real_epigraph",
+    "AnalysisBase.Convex.continuous_of_dominated_local_upper_bound",
+    "AnalysisBase.Convex.quantitative_strict_separation",
+    "AnalysisBase.Convex.closed_convex_eq_support_halfspaces"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

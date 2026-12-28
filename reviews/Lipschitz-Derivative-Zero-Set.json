@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3e9eb8437e59305bee70e80a283819d7f75658fb833679ed2832189941500427",
+    "comparison": "reviews/Lipschitz-Derivative-Zero-Set.comparison.md",
+    "comparison_sha256": "36f15e08b0940f8c118a68ee454693c85dbc9b13c64ca5708bbb6a9dd0ba1b52",
+    "reviewed_commit": "1136e25cd573151e9600afbdcca056dd912300d7",
+    "date": "2026-11-28T09:24:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3e9eb8437e59305bee70e80a283819d7f75658fb833679ed2832189941500427",
+    "comparison": "reviews/Lipschitz-Derivative-Zero-Set.claude.comparison.md",
+    "comparison_sha256": "793246f951b836a61b39dfae10b3cb4518e3b73747362ca117c3d58a1634cac9",
+    "reviewed_commit": "582df45d332bf605eb17f6fcd804a4a9b83dd640",
+    "date": "2026-11-28T20:06:29+00:00"
+  }
+]

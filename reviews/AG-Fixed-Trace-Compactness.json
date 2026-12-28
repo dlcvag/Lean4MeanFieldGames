@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "071da9fef7600a031e8dcce360bac5297c5fc102ea1fa6d2d22aeec535ba2701",
+    "comparison": "reviews/AG-Fixed-Trace-Compactness.codex.comparison.md",
+    "comparison_sha256": "28b113826b8c8810c67c1162800bc41628b0eedd8134480b4d682c3959282e36",
+    "reviewed_commit": "b1fb3a96ff56b4ef35dd92bf295fb89546d6f9c1",
+    "date": "2026-12-21T12:41:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "071da9fef7600a031e8dcce360bac5297c5fc102ea1fa6d2d22aeec535ba2701",
+    "comparison": "reviews/AG-Fixed-Trace-Compactness.antigravity.comparison.md",
+    "comparison_sha256": "98b39fde30ad952a8f8c3cb0fb84dfc150f5b58d99d8cbb6b2813db900b23646",
+    "reviewed_commit": "6f226b292416e0b656c045e455d86b43e7939ea5",
+    "date": "2026-12-21T20:32:04+00:00"
+  }
+]

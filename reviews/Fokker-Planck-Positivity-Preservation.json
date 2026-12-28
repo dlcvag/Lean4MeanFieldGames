@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4bdd64306af27c0e17d208768a2304f803a46a6b8feea1a30b8b8bd8945b3fa",
+    "comparison": "reviews/Fokker-Planck-Positivity-Preservation.comparison.md",
+    "comparison_sha256": "3e5ac369924f7c810e505ed4235ae83dee1f30ec5b7ce72fb4543b019924ac83",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c4bdd64306af27c0e17d208768a2304f803a46a6b8feea1a30b8b8bd8945b3fa",
+    "comparison": "reviews/Fokker-Planck-Positivity-Preservation.claude.comparison.md",
+    "comparison_sha256": "cea2c0a34bfd2b701c4219c1e3f26162c9b7dd5252ba32c134784502bd519f8a",
+    "reviewed_commit": "594e83e253ee4d142f11d3c91e159def9b054b77",
+    "date": "2026-11-27T07:47:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4bdd64306af27c0e17d208768a2304f803a46a6b8feea1a30b8b8bd8945b3fa",
+    "comparison": "reviews/Fokker-Planck-Positivity-Preservation.codex.comparison.md",
+    "comparison_sha256": "66c2a0cde290c132024825dfabc2eeb5726f9cf3b2f3d6416db69c49f731b680",
+    "reviewed_commit": "d3715f19af1df4c10517db79390e653cf2d6a2bf",
+    "date": "2026-12-05T03:43:00+00:00"
+  }
+]

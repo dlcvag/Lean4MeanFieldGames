@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.ConvergenceTheorems",
+  "solution_module": "AnalysisBase.Lp.ConvergenceTheorems",
+  "theorem_names": [
+    "AnalysisBase.Lp.lebesgue_dominated_convergence",
+    "AnalysisBase.Lp.beppo_levi_monotone_convergence",
+    "AnalysisBase.Lp.lp_limit_dominated_ae_subsequence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0c4cdceacedfda83cd5d857383a7e9909f248c3e857a22554e749ca7055a06c7",
+    "comparison": "reviews/Sup-Convolution-Of-Viscosity-Subsolution.codex.comparison.md",
+    "comparison_sha256": "fc5db37fd260b852e45caec0a13eb105c8ca14bb319e79d1b450e4c84c669dd3",
+    "reviewed_commit": "26bd6c9a7dd6f7d53b2320b6cab6e61c15f5ddf5",
+    "date": "2026-12-11T09:59:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0c4cdceacedfda83cd5d857383a7e9909f248c3e857a22554e749ca7055a06c7",
+    "comparison": "reviews/Sup-Convolution-Of-Viscosity-Subsolution.antigravity.comparison.md",
+    "comparison_sha256": "3736ebc429c14a9e930f26d6ade23ae5f3e4ad00fb01e41f79087b857a848fcb",
+    "reviewed_commit": "32906032e5bb07fc33292a337b97c0e2bbfa5746",
+    "date": "2026-12-11T13:39:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0c4cdceacedfda83cd5d857383a7e9909f248c3e857a22554e749ca7055a06c7",
+    "comparison": "reviews/Sup-Convolution-Of-Viscosity-Subsolution.codex.comparison.md",
+    "comparison_sha256": "004b071e181c2014cefed651ca58d20d1f9910d367df48abb8e511b4d8610eb4",
+    "reviewed_commit": "6131fafaa4f178b3bb0c7ec704759037717bf920",
+    "date": "2026-12-13T04:57:48+00:00"
+  }
+]

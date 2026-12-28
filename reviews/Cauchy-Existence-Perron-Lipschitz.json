@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "40a7968f448bb88d67139e3380d64d853a31e6d23969f64161537f4dc96d29a0",
+    "comparison": "reviews/Cauchy-Existence-Perron-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "18eef65939a374134107b016c70acd0c4b6dfa5f50c64b6ce8101efd52368cb7",
+    "reviewed_commit": "6de6137915ec7744eb8e3283609584b4d740c813",
+    "date": "2026-12-07T12:14:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "40a7968f448bb88d67139e3380d64d853a31e6d23969f64161537f4dc96d29a0",
+    "comparison": "reviews/Cauchy-Existence-Perron-Lipschitz.antigravity.comparison.md",
+    "comparison_sha256": "6e068d83aaa1cc6a2973cc1ebcb3d26dbd0510d47d18ed1282ed19834a695c60",
+    "reviewed_commit": "07db6aee0c48f89a6e3f2a6a82a1d5ec890236fe",
+    "date": "2026-12-07T12:16:45+00:00"
+  }
+]

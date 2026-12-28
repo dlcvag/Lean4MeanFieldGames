@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "aedd23db89a9f6580e8e68f4ec07b058352fb5d1bd90962a283e488af6182fe7",
+    "comparison": "reviews/FGU-Strong-Solution.comparison.md",
+    "reviewed_commit": "09ca267dfa85784923a9514b7d14dec4ceb65d74",
+    "date": "2026-11-04T03:51:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "319310e04806be396ad42d21689d42ae0c59e2ae068a865a38ee622dc8cae217",
+    "comparison": "reviews/FGU-Strong-Solution.comparison.md",
+    "comparison_sha256": "270354734c0cf6d08983b9969a663adcc5c37b69a4aa4cd585dfb58dcbb18bb2",
+    "reviewed_commit": "d105a8fbdf1e637387d6c9ee4956fba6726dcd85",
+    "date": "2026-11-10T22:28:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "138e925bc1365530b80924405c60d2e940adaaa334501e5a82f7af4f02bb5de0",
+    "comparison": "reviews/FGU-Strong-Solution.antigravity.comparison.md",
+    "comparison_sha256": "532c0d4eff2f7e8bf9277d29ecd221d76451a2eb1b3f62d770a901f57fbd1230",
+    "reviewed_commit": "26a443652a101e46c39c86fb0e1516784dc68192",
+    "date": "2026-11-28T15:56:21+00:00"
+  }
+]

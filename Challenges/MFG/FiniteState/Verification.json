@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.MFG.FiniteState.Verification",
+  "solution_module": "MFG.FiniteState.Verification",
+  "theorem_names": [
+    "MFG.FiniteState.discrete_time_verification_le_cost",
+    "MFG.FiniteState.discrete_time_verification_eq_cost",
+    "MFG.FiniteState.verification_le_cost_of_hj_solution",
+    "MFG.FiniteState.verification_eq_cost_of_optimal_feedback"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

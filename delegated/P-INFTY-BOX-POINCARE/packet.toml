@@ -1,0 +1,15 @@
+id = "P-INFTY-BOX-POINCARE"
+assigned_to = "codex"
+priority = 30
+model = "gpt-6-astra"
+effort = "high"
+tasks = ["P-INFTY-BOX-POINCARE"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/BoxPoincare.lean",
+  "lean/AnalysisBase/Sobolev/BoxPoincareEndpoint.lean",
+  "vault/AnalysisBase/Sobolev/Interval-C1-Poincare-Top.md",
+  "vault/AnalysisBase/Sobolev/Box-C1-Poincare-Wirtinger-Top.md",
+  "delegated/P-INFTY-BOX-POINCARE/REPORT.md",
+]
+writes_statements = true
+writes_statements_reason = "Owner rulings R12 and R15 (pending_decisions.md): drop the p ≠ ∞ exclusion from the existing statement, with the change logged in docs/SPEC_CHANGES.md."

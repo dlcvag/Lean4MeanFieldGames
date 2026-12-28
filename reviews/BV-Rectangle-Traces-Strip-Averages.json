@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ed38fcffe0fc63b36b8bae07c21c8c1c08b54593951aa3d876467e6dce362fc6",
+    "comparison": "reviews/BV-Rectangle-Traces-Strip-Averages.codex.comparison.md",
+    "comparison_sha256": "031fd10b3796c7a603bd8ffaac9b0d263c9e6dad549b6501802deef05911f8ad",
+    "reviewed_commit": "bfc1de8d062c54c611b187242ec7173679100116",
+    "date": "2026-12-11T19:48:15+00:00"
+  }
+]

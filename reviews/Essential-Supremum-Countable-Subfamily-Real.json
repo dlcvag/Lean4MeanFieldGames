@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3feb42e53e04c53f8e9087e626cc24851681e9785ec209d1b6f035bb95f40963",
+    "comparison": "reviews/Essential-Supremum-Countable-Subfamily-Real.comparison.md",
+    "comparison_sha256": "802af391f2cd1dd97916445d9f142dd1603b30f5cac5c6332c6fcb77acb64692",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3feb42e53e04c53f8e9087e626cc24851681e9785ec209d1b6f035bb95f40963",
+    "comparison": "reviews/Essential-Supremum-Countable-Subfamily-Real.comparison.md",
+    "comparison_sha256": "1c3d45bb46da60bae86878bf4d5e8e70c04ecd599028c18feb2273654aa91fd4",
+    "reviewed_commit": "4270132f9c7155bb159bf4cd7a9797ed9d0c8a31",
+    "date": "2026-12-02T07:51:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "96d81f06b7a7f3234ca9759c2bac1708a3de015c8fd73499b069de0a1d69a9f2",
+    "comparison": "reviews/Essential-Supremum-Countable-Subfamily-Real.comparison.md",
+    "comparison_sha256": "4ff63ce6f06ca40a377dba7b89cc50e0b05225278df5018329a1425d70322ed5",
+    "reviewed_commit": "219df6f0bb2c39f053697bcf255a941937c2112c",
+    "date": "2026-12-03T03:49:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "96d81f06b7a7f3234ca9759c2bac1708a3de015c8fd73499b069de0a1d69a9f2",
+    "comparison": "reviews/Essential-Supremum-Countable-Subfamily-Real.comparison.md",
+    "comparison_sha256": "a733e2705a7cf285c471eea82fafc109b195106986062177b815b54d7a0bbcda",
+    "reviewed_commit": "d1c88d992349ca2ec7bd406a71e1f4a522f04aed",
+    "date": "2026-12-03T16:42:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "96d81f06b7a7f3234ca9759c2bac1708a3de015c8fd73499b069de0a1d69a9f2",
+    "comparison": "reviews/Essential-Supremum-Countable-Subfamily-Real.claude.comparison.md",
+    "comparison_sha256": "98fb5b8e8b1ca26ee1e27888f2a219d561e672f3988f7bc3124f02c580735be8",
+    "reviewed_commit": "eb659ccddb85aaa98f4cdf5b66d1cbfdc638c0ad",
+    "date": "2026-12-03T16:44:26+00:00"
+  }
+]

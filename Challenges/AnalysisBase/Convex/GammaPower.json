@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.GammaPower",
+  "solution_module": "AnalysisBase.Convex.GammaPower",
+  "theorem_names": [
+    "AnalysisBase.Convex.continuous_norm_rpow_smul",
+    "AnalysisBase.Convex.norm_norm_rpow_smul",
+    "AnalysisBase.Convex.inner_norm_rpow_smul_sub_nonneg",
+    "AnalysisBase.Convex.inner_norm_rpow_smul_sub_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

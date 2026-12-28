@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c208d611d9b788a082e53a8b43f16c579f93e4962de3502537ebdb955aecf9f8",
+    "comparison": "reviews/Periodic-Simplicial-Mesh.comparison.md",
+    "comparison_sha256": "df9f88cb3b5dfc29fd9d04cbb9975498cf2be346f96ab988e5a587c8aef04162",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c208d611d9b788a082e53a8b43f16c579f93e4962de3502537ebdb955aecf9f8",
+    "comparison": "reviews/Periodic-Simplicial-Mesh.claude.comparison.md",
+    "comparison_sha256": "6864aa1b3d9e70a74145d408adc52c5c2093722aa0aae7ef64f1797895dba565",
+    "reviewed_commit": "ed5e0ec776c06ffdccd6f4ddc60e8fb2ef9d621d",
+    "date": "2026-11-29T13:30:43+00:00"
+  }
+]

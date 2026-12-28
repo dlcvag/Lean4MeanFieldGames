@@ -1,0 +1,9 @@
+id = "TRAN-MAXIMAL-SUBSOLUTION-EXAMPLES"
+assigned_to = "claude"
+priority = 129
+tasks = ["TRAN-MAXIMAL-SUBSOLUTION-EXAMPLES"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/MaximalSubsolutionExamples.lean",
+  "docs/proposals/TRAN-MAXIMAL-SUBSOLUTION-EXAMPLES.md",
+  "delegated/TRAN-MAXIMAL-SUBSOLUTION-EXAMPLES/REPORT.md"
+]

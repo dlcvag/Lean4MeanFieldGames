@@ -1,0 +1,9 @@
+id = "LSC-CARATHEODORY-INTEGRAL"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["LSC-CARATHEODORY-INTEGRAL"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/WeakLowerSemicontinuityCaratheodory.lean",
+  "docs/proposals/LSC-CARATHEODORY-INTEGRAL.md",
+  "delegated/LSC-CARATHEODORY-INTEGRAL/REPORT.md"
+]

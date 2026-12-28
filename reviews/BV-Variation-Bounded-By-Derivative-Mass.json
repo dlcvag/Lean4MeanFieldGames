@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2bf09ec161e91e3a4da9d984d9daaac943952bf92b0f0180a04fa6f107c5ff04",
+    "comparison": "reviews/BV-Variation-Bounded-By-Derivative-Mass.comparison.md",
+    "reviewed_commit": "8b36cf413869263ee221d3368b17b09e22119a87",
+    "date": "2026-11-04T17:21:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "25ab41e232b7faa9388656158d4aed826ff97a9f8787f17c06f0abcb43ccd7cd",
+    "comparison": "reviews/BV-Variation-Bounded-By-Derivative-Mass.comparison.md",
+    "reviewed_commit": "d2fed38ed3caed624468b4abf81697f0b13d87d2",
+    "date": "2026-11-10T11:26:08+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "25ab41e232b7faa9388656158d4aed826ff97a9f8787f17c06f0abcb43ccd7cd",
+    "date": "2026-11-11T05:51:54+00:00"
+  }
+]

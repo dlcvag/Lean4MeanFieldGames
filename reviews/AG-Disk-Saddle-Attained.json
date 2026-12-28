@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "68852267fdb5d9eb46cec57aaf8d8934f975c2c37a3bb52feec13e9312bd7cdd",
+    "comparison": "reviews/AG-Disk-Saddle-Attained.codex.comparison.md",
+    "comparison_sha256": "b7f66450f6b83f2cb5cdf4f3127fef00cb4854fafcf7dbc922364f486eec03d9",
+    "reviewed_commit": "b2b3ce795b4754c66a253cddf9e7dcc872da04bf",
+    "date": "2026-12-21T07:09:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "68852267fdb5d9eb46cec57aaf8d8934f975c2c37a3bb52feec13e9312bd7cdd",
+    "comparison": "reviews/AG-Disk-Saddle-Attained.antigravity.comparison.md",
+    "comparison_sha256": "f976ae267052706d906fb87e01ec66bb228baa70ce90532eb3a32acba8243aa9",
+    "reviewed_commit": "a74a8afadd52192f5fa5a30a2e05f4969335fc4e",
+    "date": "2026-12-21T20:29:00+00:00"
+  }
+]

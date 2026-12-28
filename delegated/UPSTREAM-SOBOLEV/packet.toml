@@ -1,0 +1,16 @@
+id = "UPSTREAM-SOBOLEV"
+assigned_to = "antigravity"
+priority = 24
+tasks = ["UPSTREAM-SOBOLEV"]
+allowed_paths = [
+  "docs/proposals/upstream/AnalysisBase/Sobolev/Mathlib-Absolutely-Continuous-On-Interval.md",
+  "docs/proposals/upstream/AnalysisBase/Sobolev/Mathlib-ENNReal-Conj-Exponent.md",
+  "docs/proposals/upstream/AnalysisBase/Sobolev/Mathlib-Has-Deriv-At.md",
+  "docs/proposals/upstream/AnalysisBase/Sobolev/Mathlib-Convolution-Exists.md",
+  "docs/proposals/upstream/AnalysisBase/Sobolev/Mathlib-Lp-Comp-Measure-Preserving.md",
+  "docs/proposals/upstream/AnalysisBase/Sobolev/Mathlib-Measure-Preserving.md",
+  "docs/proposals/upstream/AnalysisBase/Sobolev/Mathlib-Measure-Preserving-Add-Right.md",
+  "docs/proposals/upstream/AnalysisBase/Sobolev/Mathlib-Deriv.md",
+  "docs/proposals/upstream/AnalysisBase/Sobolev/Mathlib-Interval-Integral.md",
+  "delegated/UPSTREAM-SOBOLEV/REPORT.md",
+]

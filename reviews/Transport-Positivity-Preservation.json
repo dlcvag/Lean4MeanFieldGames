@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2857361fdcca683154e028dda9e8a3b3c4b9a456418faab0d3271518246832c3",
+    "comparison": "reviews/Transport-Positivity-Preservation.comparison.md",
+    "comparison_sha256": "58b130d727b08cf4137c633b752d522c19ecf10f0f01abda41cd832f054ae5de",
+    "reviewed_commit": "4eb7b3749afb0dc91b0b78eb27ba21ea71fbae74",
+    "date": "2026-11-29T03:32:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2857361fdcca683154e028dda9e8a3b3c4b9a456418faab0d3271518246832c3",
+    "comparison": "reviews/Transport-Positivity-Preservation.claude.comparison.md",
+    "comparison_sha256": "d0ca35afff75dd7c36ec9dea231b4630c3eb0a55f8f762b7a42a10df6f633619",
+    "reviewed_commit": "eab44ded0458a16f4f4de4d557e6ec6a8a18a855",
+    "date": "2026-11-29T15:27:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2857361fdcca683154e028dda9e8a3b3c4b9a456418faab0d3271518246832c3",
+    "comparison": "reviews/Transport-Positivity-Preservation.codex.comparison.md",
+    "comparison_sha256": "b45633467cf1d0595b3cf8f46da5fcd778003d7bdbcdd723dfa1deb35cd9adb8",
+    "reviewed_commit": "d3715f19af1df4c10517db79390e653cf2d6a2bf",
+    "date": "2026-12-05T03:43:00+00:00"
+  }
+]

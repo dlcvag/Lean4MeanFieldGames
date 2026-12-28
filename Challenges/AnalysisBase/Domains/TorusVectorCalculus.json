@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.TorusVectorCalculus",
+  "solution_module": "AnalysisBase.Domains.TorusVectorCalculus",
+  "theorem_names": [
+    "AnalysisBase.Domains.integral_divVec_eq_zero",
+    "AnalysisBase.Domains.deriv_integral_cell_eq_matDeriv_add_div",
+    "AnalysisBase.Domains.deriv_integral_cell_mul_matDeriv",
+    "AnalysisBase.Domains.matDeriv_divVec",
+    "AnalysisBase.Domains.piola_identity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

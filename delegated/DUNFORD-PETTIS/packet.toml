@@ -1,0 +1,4 @@
+id = "DUNFORD-PETTIS"
+assigned_to = "codex"
+tasks = ["DUNFORD-PETTIS", "L1-WEAK-AE-STRONG"]
+allowed_paths = ["lean/AnalysisBase/Lp/DunfordPettis.lean", "delegated/DUNFORD-PETTIS/REPORT.md"]

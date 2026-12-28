@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.Torus",
+  "solution_module": "AnalysisBase.Sobolev.Torus",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.Torus.mem_weakGradientGraph_iff",
+    "AnalysisBase.Sobolev.Torus.weakGradientGraph_closed",
+    "AnalysisBase.Sobolev.Torus.instCompleteSpaceSubtypeAmbientMemSubmoduleRealW1p",
+    "AnalysisBase.Sobolev.Torus.hasWeakDeriv",
+    "AnalysisBase.Sobolev.Torus.value_injective",
+    "AnalysisBase.Sobolev.Torus.norm_value_le",
+    "AnalysisBase.Sobolev.Torus.norm_gradient_le",
+    "AnalysisBase.Sobolev.Torus.norm_eq",
+    "AnalysisBase.Sobolev.Torus.integral_gradient_eq_zero",
+    "AnalysisBase.Sobolev.Torus.reflexive",
+    "AnalysisBase.Sobolev.Torus.hasWeakDeriv_of_weak_limit",
+    "AnalysisBase.Sobolev.Torus.separableSpace",
+    "AnalysisBase.Sobolev.Torus.separableSpace_dual",
+    "AnalysisBase.Sobolev.Torus.exists_subseq_weakly_tendsto",
+    "AnalysisBase.Sobolev.Torus.hasWeakDeriv_of_integral_eq",
+    "AnalysisBase.Sobolev.Torus.hasWeakDeriv_translate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

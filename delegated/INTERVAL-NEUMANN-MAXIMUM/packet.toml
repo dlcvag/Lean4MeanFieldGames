@@ -1,0 +1,9 @@
+id = "INTERVAL-NEUMANN-MAXIMUM"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["INTERVAL-NEUMANN-MAXIMUM"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/IntervalMaximumPrinciple.lean",
+  "docs/proposals/INTERVAL-NEUMANN-MAXIMUM.md",
+  "delegated/INTERVAL-NEUMANN-MAXIMUM/REPORT.md",
+]

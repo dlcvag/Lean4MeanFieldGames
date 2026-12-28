@@ -1,0 +1,8 @@
+id = "BOX-REFLECTION"
+assigned_to = "antigravity"
+tasks = ["BOX-REFLECTION"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/BoxReflection.lean",
+  "docs/proposals/BOX-REFLECTION.md",
+  "delegated/BOX-REFLECTION/REPORT.md",
+]

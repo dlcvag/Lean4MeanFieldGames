@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "180f4aef79285f31e966181070b588f7f35466b07499b5ea020d44c7c8865e53",
+    "comparison": "reviews/Tanaka-Equation.codex.comparison.md",
+    "comparison_sha256": "e37c6ea7e8e3b652900a9b7ecc81d5c17381ba0bc19e931cc4aabb0a149b7f20",
+    "reviewed_commit": "503c1e099775558e7ce1a6365e7e1538515c6e71",
+    "date": "2026-12-19T07:17:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "180f4aef79285f31e966181070b588f7f35466b07499b5ea020d44c7c8865e53",
+    "comparison": "reviews/Tanaka-Equation.antigravity.comparison.md",
+    "comparison_sha256": "80d3efb0cd2851717d3e680340abc7127d59a6f336056b67f90b049a89aa0220",
+    "reviewed_commit": "2ef31cf7b1040b1a5cf1e03a88f63c7e26b2fdf9",
+    "date": "2026-12-19T08:26:28+00:00"
+  }
+]

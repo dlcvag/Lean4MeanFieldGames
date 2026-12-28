@@ -1,0 +1,12 @@
+id = "LP-MARCINKIEWICZ-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-MARCINKIEWICZ-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Lp-Subset-Weak-Lp.md",
+  "vault/AnalysisBase/Lp/Lp-Norm-Distribution-Function.md",
+  "vault/AnalysisBase/Lp/Marcinkiewicz-Interpolation.md",
+  "Challenges/AnalysisBase/Lp/Marcinkiewicz.lean",
+  "Challenges/AnalysisBase/Lp/Marcinkiewicz.json",
+  "delegated/LP-MARCINKIEWICZ-CONTRACT/REPORT.md",
+]

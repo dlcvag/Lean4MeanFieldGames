@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "244aa040d8bf9fd5b02aa599ea92fbf4cb00fca97c2aaa2a498053d1eb69f32c",
+    "comparison": "reviews/Interval-Dirichlet-Comparison.comparison.md",
+    "comparison_sha256": "fb6348a51dc0f664f1956e8b190aae89206640f392d3184a3475ecc8b7ef7bd9",
+    "reviewed_commit": "6ea004dfd73b0cf8cde6a6fa35bb894e897ac5cb",
+    "date": "2026-11-21T20:10:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "244aa040d8bf9fd5b02aa599ea92fbf4cb00fca97c2aaa2a498053d1eb69f32c",
+    "comparison": "reviews/Interval-Dirichlet-Comparison.claude.comparison.md",
+    "comparison_sha256": "33a10bf70371bf9b54e83382e9236149a82a641f84ca8058b17d886e8b919beb",
+    "reviewed_commit": "b7eb45ef63938ac40626af076ae3602d1b889b8b",
+    "date": "2026-11-27T10:36:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "244aa040d8bf9fd5b02aa599ea92fbf4cb00fca97c2aaa2a498053d1eb69f32c",
+    "comparison": "reviews/Interval-Dirichlet-Comparison.codex.comparison.md",
+    "comparison_sha256": "9c6f9b5879a9bd87148f15e04ab5c863b75c6e064c1848b95c7f3973e12b88d9",
+    "reviewed_commit": "d0f727cb1e31dc3f5faa8ac39340ca4e6cf35147",
+    "date": "2026-12-09T04:04:17+00:00"
+  }
+]

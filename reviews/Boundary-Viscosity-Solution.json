@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e2a0cd77fed74ff9db66edeb25518cba2d1e0cf92366e8a0fbe62741cd2ac809",
+    "comparison": "reviews/Boundary-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "9d1cd4f169aa46620d1c649b2efa83ed1005ba7024ef609d83c80842af9b369f",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e2a0cd77fed74ff9db66edeb25518cba2d1e0cf92366e8a0fbe62741cd2ac809",
+    "comparison": "reviews/Boundary-Viscosity-Solution.antigravity.comparison.md",
+    "comparison_sha256": "0aa83dc50209a0f8b7e1ec305d10c4a5847964c2f4b863de915c4f09decc4ea5",
+    "reviewed_commit": "35d13f93a1687bfeb558859f22dccfc0a2193ed9",
+    "date": "2026-12-11T13:55:17+00:00"
+  }
+]

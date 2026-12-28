@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6bf4da1d7ba74842bf2c522c9f200b59b0a0a5e1764da50739ed8d6a1f54c805",
+    "comparison": "reviews/Finite-State-Probability-Simplex.comparison.md",
+    "comparison_sha256": "c063048bc97f68bb99fcbecd8b17d8188196bdb4185d3929f53bc7a6f7da0eec",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6bf4da1d7ba74842bf2c522c9f200b59b0a0a5e1764da50739ed8d6a1f54c805",
+    "comparison": "reviews/Finite-State-Probability-Simplex.claude.comparison.md",
+    "comparison_sha256": "83d8e1c7e24cf573e54c774cbad202a94a5e45eb222836d1d7e7612659a4f103",
+    "reviewed_commit": "585fe071a98c18e32a1e169f4d98cb800b03d4b3",
+    "date": "2026-11-28T20:32:08+00:00"
+  }
+]

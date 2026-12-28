@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e8b38a292757436103fde395854099766d5e62064e36e262504c874ccf9cff9c",
+    "comparison": "reviews/Stationary-Fokker-Planck-Supersolution-Positivity.codex.comparison.md",
+    "comparison_sha256": "d7de83876e48403902d8c73d74f27b949a8e51c6cb833e16d63253ce4984d5c1",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  }
+]

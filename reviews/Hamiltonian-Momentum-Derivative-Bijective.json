@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "13609e65b3d793bd4e3b67fe7b7564c4b7d02083fced4ea0f5ccf6136bcf5056",
+    "comparison": "reviews/Hamiltonian-Momentum-Derivative-Bijective.codex.comparison.md",
+    "comparison_sha256": "6b6c2fb73eb94043f2a31995464cbe1902ae4f40fb83cc77498dde111f3029ac",
+    "reviewed_commit": "099c02e21e35d00aa915bb294e51e4edb1835939",
+    "date": "2026-12-11T19:40:28+00:00"
+  }
+]

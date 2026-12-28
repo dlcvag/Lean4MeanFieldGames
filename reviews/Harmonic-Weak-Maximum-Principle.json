@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0f260aa1f79b2ec4b708adcdf35681c2ea11f05a717828b14abdc1a8e527075e",
+    "comparison": "reviews/Harmonic-Weak-Maximum-Principle.comparison.md",
+    "comparison_sha256": "edbf52c7b2039599873190e1b3bba3586b50afb507f5630ed607043064be7e12",
+    "reviewed_commit": "8a9ee4f5fabb7a81f41751e3896f8fb75f53a36a",
+    "date": "2026-11-21T20:06:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0f260aa1f79b2ec4b708adcdf35681c2ea11f05a717828b14abdc1a8e527075e",
+    "comparison": "reviews/Harmonic-Weak-Maximum-Principle.claude.comparison.md",
+    "comparison_sha256": "5bad3aaace3c1c9f72d28bc71b92d0d1fe2591dd1cf69f4df04358870969d67a",
+    "reviewed_commit": "ca66156cad4433a26fdb9aa28a137ef93334f89c",
+    "date": "2026-11-27T07:52:03+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "04099a92ded3187253aef3caa61ce9b39477e9cb21c3b6ecb148ea130716cd38",
+    "comparison": "reviews/Periodic-Metric-Subsolution-Properties.codex.comparison.md",
+    "comparison_sha256": "d9e769ad9acfddf3d6a6cf7ae558dbc6687ec60c41d22125cb195067cee0ab37",
+    "reviewed_commit": "d7fc194e2d8c1b7ed08c9f40a044cc1c164fc1f4",
+    "date": "2026-12-13T04:55:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "04099a92ded3187253aef3caa61ce9b39477e9cb21c3b6ecb148ea130716cd38",
+    "comparison": "reviews/Periodic-Metric-Subsolution-Properties.antigravity.comparison.md",
+    "comparison_sha256": "6db617b93557df9adbf738a93b431d7e355b83d136470ab3de32cf09a01e4e95",
+    "reviewed_commit": "afadd23ea9f7a635b437760fbdaf814a4bd6e5e8",
+    "date": "2026-12-13T06:04:24+00:00"
+  }
+]

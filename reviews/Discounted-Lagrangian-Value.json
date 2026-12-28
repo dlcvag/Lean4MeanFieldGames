@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "006eaf90d6838eb7cbad526ed40515b981503c8b5a28984748d8bd79231e61d6",
+    "comparison": "reviews/Discounted-Lagrangian-Value.codex.comparison.md",
+    "comparison_sha256": "2a4a0d66921a9e75ce5ce04d10d7a154e8e20dd8e4a8d552f27572b4b5759e15",
+    "reviewed_commit": "14a111f31185246421a0cf7581a626a2002d1dd3",
+    "date": "2026-12-15T14:03:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "49c19072d02828c7a44c2f431fd85778ed2b7e45b88863e7d1b4d43a2c66bc14",
+    "comparison": "reviews/Discounted-Lagrangian-Value.codex.comparison.md",
+    "comparison_sha256": "4556ff4c31313296db255cfe841ee0763ff2dbe67edb02bc37d17e50e3130581",
+    "reviewed_commit": "00f7108e3064bab098154944d06e4f52e6fd6b4f",
+    "date": "2026-12-15T15:35:28+00:00"
+  }
+]

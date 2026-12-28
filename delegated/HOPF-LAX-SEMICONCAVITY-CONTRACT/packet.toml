@@ -1,0 +1,11 @@
+id = "HOPF-LAX-SEMICONCAVITY-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["HOPF-LAX-SEMICONCAVITY-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/HamiltonJacobi/Hopf-Lax-Semiconcavity-Initial-Data.md",
+  "vault/PDEBase/HamiltonJacobi/Hopf-Lax-Semiconcavity-Uniformly-Convex.md",
+  "Challenges/PDEBase/HamiltonJacobi/HopfLaxSemiconcavity.lean",
+  "Challenges/PDEBase/HamiltonJacobi/HopfLaxSemiconcavity.json",
+  "delegated/HOPF-LAX-SEMICONCAVITY-CONTRACT/REPORT.md",
+]

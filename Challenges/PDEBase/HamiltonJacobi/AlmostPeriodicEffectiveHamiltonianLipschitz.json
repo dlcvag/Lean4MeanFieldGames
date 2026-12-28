@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.AlmostPeriodicEffectiveHamiltonianLipschitz",
+  "solution_module": "PDEBase.HamiltonJacobi.AlmostPeriodicEffectiveHamiltonianLipschitz",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.IsAlmostPeriodicCoerciveHamiltonian.locallyLipschitz_almostPeriodicEffectiveHamiltonian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

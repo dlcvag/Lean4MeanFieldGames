@@ -1,0 +1,8 @@
+id = "FA-CLOSED-RANGE"
+assigned_to = "antigravity"
+tasks = ["FA-CLOSED-RANGE"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/ClosedRange.lean",
+  "docs/proposals/FA-CLOSED-RANGE.md",
+  "delegated/FA-CLOSED-RANGE/REPORT.md",
+]

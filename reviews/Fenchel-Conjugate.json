@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "47e5750e2be9d8fdf19e4694a6fdcf1ee05367d4431c74807b45e331933a7656",
+    "comparison": "reviews/Fenchel-Conjugate.comparison.md",
+    "reviewed_commit": "a0d384ec3caee3d5d96ab23ebdbda4a6b3a9b932",
+    "date": "2026-11-03T11:02:22+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "47e5750e2be9d8fdf19e4694a6fdcf1ee05367d4431c74807b45e331933a7656",
+    "date": "2026-11-03T12:32:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "47e5750e2be9d8fdf19e4694a6fdcf1ee05367d4431c74807b45e331933a7656",
+    "comparison": "reviews/Fenchel-Conjugate.comparison.md",
+    "reviewed_commit": "b0d4583b51e3e263814591b2c2087c7c06099f01",
+    "date": "2026-11-03T18:07:17+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "974dd39fbb7aac0c0907276428c36dc9069033c32267dd0528826439d7d844e2",
+    "comparison": "reviews/Fenchel-Conjugate.comparison.md",
+    "reviewed_commit": "7d25f66e19172eb2b4dbc5e711239e9f5ff4f2df",
+    "date": "2026-11-10T11:57:16+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "974dd39fbb7aac0c0907276428c36dc9069033c32267dd0528826439d7d844e2",
+    "date": "2026-11-19T15:46:21+00:00"
+  }
+]

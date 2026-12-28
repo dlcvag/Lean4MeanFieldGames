@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "23ee1b585af9213a1a11ca8a1a2c7a1634067813441c899bbf5ac3771430d9df",
+    "comparison": "reviews/Torus-Smooth-Convolution.comparison.md",
+    "reviewed_commit": "4a98d6918151267ad452f35727079bd0fa4eef97",
+    "date": "2026-11-04T15:53:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d12e5a046b67b578eede2f6908a62482558ac0a7db581f446373475bec040f0c",
+    "comparison": "reviews/Torus-Smooth-Convolution.comparison.md",
+    "comparison_sha256": "9af571988a287ab6bbe23df46f2f7f1e80b70f80e0826e2d962dc20e3ded099b",
+    "reviewed_commit": "728376abe4572c5d8d0ddf489817eede23bcee31",
+    "date": "2026-11-10T21:08:52+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "d12e5a046b67b578eede2f6908a62482558ac0a7db581f446373475bec040f0c",
+    "date": "2026-11-19T16:03:40+00:00"
+  }
+]

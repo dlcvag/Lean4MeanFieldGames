@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.ConvexGradientBound",
+  "solution_module": "AnalysisBase.Convex.ConvexGradientBound",
+  "theorem_names": [
+    "AnalysisBase.Convex.exists_const_lipschitzOnWith_average_of_convexOn",
+    "AnalysisBase.Convex.exists_const_norm_fderiv_le_average_of_convexOn",
+    "AnalysisBase.Convex.sndFDeriv_symm_and_nonneg_of_convexOn"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

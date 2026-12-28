@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "be2afea2a241cedee99b7b27805feeed6bbb2cd66f7756c4af363e2f0d525b22",
+    "comparison": "reviews/Volume-Perspective-Geodesic-Convexity.codex.comparison.md",
+    "comparison_sha256": "cfd514a7cb9e824ca451f921012a555993efd4ca427bce33b649fe9b41aa4796",
+    "reviewed_commit": "35e318820ea3fb4802ade96e3cb4a116170f93b3",
+    "date": "2026-12-16T19:02:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "be2afea2a241cedee99b7b27805feeed6bbb2cd66f7756c4af363e2f0d525b22",
+    "comparison": "reviews/Volume-Perspective-Geodesic-Convexity.antigravity.comparison.md",
+    "comparison_sha256": "1813ad47559d2b031551a546adbf79ac4e0ba2db07b3cbf483717e6770867480",
+    "reviewed_commit": "d475065e4ab7a5720d4dfe3dce900e28377c2b19",
+    "date": "2026-12-17T04:16:45+00:00"
+  }
+]

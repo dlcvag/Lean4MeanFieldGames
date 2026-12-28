@@ -1,0 +1,4 @@
+id = "CLARKSON-SECOND"
+assigned_to = "antigravity"
+tasks = ["CLARKSON-SECOND", "LP-UNIFORMLY-CONVEX"]
+allowed_paths = ["lean/AnalysisBase/Lp/ClarksonSecond.lean", "delegated/CLARKSON-SECOND/REPORT.md"]

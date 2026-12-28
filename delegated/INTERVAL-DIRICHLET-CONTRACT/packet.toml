@@ -1,0 +1,13 @@
+id = "INTERVAL-DIRICHLET-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["INTERVAL-DIRICHLET-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/Interval-Dirichlet-Weak-Solution.md",
+  "vault/PDEBase/Elliptic/Interval-Dirichlet-Classical-Regularity.md",
+  "vault/PDEBase/Elliptic/Interval-Dirichlet-Maximum-Principle.md",
+  "vault/PDEBase/Elliptic/Interval-Dirichlet-Comparison.md",
+  "Challenges/PDEBase/Elliptic/IntervalDirichlet.lean",
+  "Challenges/PDEBase/Elliptic/IntervalDirichlet.json",
+  "delegated/INTERVAL-DIRICHLET-CONTRACT/REPORT.md",
+]

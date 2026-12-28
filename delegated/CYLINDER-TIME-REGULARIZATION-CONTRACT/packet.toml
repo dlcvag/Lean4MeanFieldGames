@@ -1,0 +1,22 @@
+id = "CYLINDER-TIME-REGULARIZATION-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["CYLINDER-TIME-REGULARIZATION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/TimeSpaces/One-Sided-Time-Kernel.md",
+  "vault/AnalysisBase/TimeSpaces/One-Sided-Time-Mollifier-Defs.md",
+  "vault/AnalysisBase/TimeSpaces/One-Sided-Time-Mollifier-Smoothness.md",
+  "vault/AnalysisBase/TimeSpaces/One-Sided-Time-Mollifier-Adjoint.md",
+  "vault/AnalysisBase/TimeSpaces/One-Sided-Time-Mollifier-Support.md",
+  "vault/AnalysisBase/TimeSpaces/One-Sided-Time-Mollifier-Lp-Bounds.md",
+  "vault/AnalysisBase/TimeSpaces/One-Sided-Time-Mollifier-Lp-Convergence.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Time-Reversal.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Terminal-Trace.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Terminal-Trace-Continuous.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Time-Integration-By-Parts.md",
+  "Challenges/AnalysisBase/TimeSpaces/OneSidedMollifier.lean",
+  "Challenges/AnalysisBase/TimeSpaces/OneSidedMollifier.json",
+  "Challenges/AnalysisBase/Sobolev/CylinderTerminalTrace.lean",
+  "Challenges/AnalysisBase/Sobolev/CylinderTerminalTrace.json",
+  "delegated/CYLINDER-TIME-REGULARIZATION-CONTRACT/REPORT.md",
+]

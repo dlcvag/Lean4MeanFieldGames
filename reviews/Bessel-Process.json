@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d56b3dd27d2b3aaf109fce93072c7628b6cc6b5a146c860f699f43de57476904",
+    "comparison": "reviews/Bessel-Process.codex.comparison.md",
+    "comparison_sha256": "7f8a3468d9a450956340763a23d8da83e00ab4d6ddb5ab1c9a67c728c5fc556e",
+    "reviewed_commit": "b515b618f32f68d09b2d359b67fcb3ffd97f2b55",
+    "date": "2026-12-19T06:32:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d56b3dd27d2b3aaf109fce93072c7628b6cc6b5a146c860f699f43de57476904",
+    "comparison": "reviews/Bessel-Process.antigravity.comparison.md",
+    "comparison_sha256": "58aaf72a6063f7d90ab734b40c596f02d30196bb897d26d93308a862c13bdaf4",
+    "reviewed_commit": "89bdb6b7ddaa16217029511d63c2ded81ec821ea",
+    "date": "2026-12-19T08:15:37+00:00"
+  }
+]

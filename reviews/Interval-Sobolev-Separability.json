@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ef211d8533ba9b9151ce354cb7eb97e229043858f2e67035602553d3bfea22ef",
+    "comparison": "reviews/Interval-Sobolev-Separability.comparison.md",
+    "comparison_sha256": "4b3780b42531442dafa238bf7524aac8b6e24c5f4f817d2857aed8cfbed86671",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a93f558602f435d593a3d122857d3064b46bb893b147adb3a2128fecc55394e3",
+    "comparison": "reviews/Interval-Sobolev-Separability.comparison.md",
+    "comparison_sha256": "bcb59bf9e03a6921b2b01742c54a960b1e375ca2e7737ac9b7b42aa6eefb810c",
+    "reviewed_commit": "64108a316d259faf0465d590470504110377e991",
+    "date": "2026-12-03T03:39:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a93f558602f435d593a3d122857d3064b46bb893b147adb3a2128fecc55394e3",
+    "comparison": "reviews/Interval-Sobolev-Separability.comparison.md",
+    "comparison_sha256": "7e4348fcd2ca0e0627610b47daf73eee523e457ea4f3b50fb4e43044c51614d5",
+    "reviewed_commit": "f229504905f09c486553f9e47ffae8bd9b8d8511",
+    "date": "2026-12-03T09:54:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a93f558602f435d593a3d122857d3064b46bb893b147adb3a2128fecc55394e3",
+    "comparison": "reviews/Interval-Sobolev-Separability.comparison.md",
+    "comparison_sha256": "0a7fce36b3c6079d53ed0248bcb68f44c262351793784af7a24def81f0f4d1bb",
+    "reviewed_commit": "42c320824a2a2fbf3293f724dbe01f8bef91fdfd",
+    "date": "2026-12-03T16:42:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a93f558602f435d593a3d122857d3064b46bb893b147adb3a2128fecc55394e3",
+    "comparison": "reviews/Interval-Sobolev-Separability.claude.comparison.md",
+    "comparison_sha256": "cd3016b8c632f13abc5f8bb4cad44c8caedfa2fb14f651d7f8f3dfc9ccfa00b0",
+    "reviewed_commit": "48398f4572251466f16634519aace48974f46142",
+    "date": "2026-12-03T16:48:36+00:00"
+  }
+]

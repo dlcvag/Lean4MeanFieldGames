@@ -1,0 +1,21 @@
+-- Not compiled. A seeded fixture for testing auditors.
+
+/-- Periodic with period 1 in each coordinate. -/
+def IsPeriodic {d : ℕ} (f : (Fin d → ℝ) → ℝ) : Prop :=
+  ∀ x (i : Fin d), f (Function.update x i (x i + 1)) = f x
+
+/-- The congestion Hamiltonian `|p|² / (2m) - V x`. -/
+noncomputable def congestionH {d : ℕ} (V : (Fin d → ℝ) → ℝ) (x p : Fin d → ℝ) (m : ℝ) : ℝ :=
+  (∑ i, p i ^ 2) / (2 * m) - V x
+
+/-- The partial derivatives of `u` at `x`, as a vector. -/
+noncomputable def grad {d : ℕ} (u : (Fin d → ℝ) → ℝ) (x : Fin d → ℝ) : Fin d → ℝ :=
+  fun i => fderiv ℝ u x (Pi.single i 1)
+
+theorem exists_classical_solution (d : ℕ) (V : (Fin d → ℝ) → ℝ) (hV : Continuous V)
+    (hper : IsPeriodic V) (hpos : ∀ x, 0 < V x) :
+    ∃ m u : (Fin d → ℝ) → ℝ, ContDiff ℝ 2 m ∧ ContDiff ℝ 2 u ∧ IsPeriodic m ∧ IsPeriodic u ∧
+      (∀ x, 0 ≤ m x) ∧
+      (∀ x, -u x + congestionH V x (grad u x) (m x) = 0) ∧
+      (∀ x, m x - ∑ i, fderiv ℝ (fun y => grad u y i) x (Pi.single i 1) = 1) := by
+  sorry

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.CylinderGreen",
+  "solution_module": "AnalysisBase.Sobolev.CylinderGreen",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.CylinderGreen.green",
+    "AnalysisBase.Sobolev.CylinderGreen.green_holder",
+    "AnalysisBase.Sobolev.CylinderGreen.green_c1",
+    "AnalysisBase.Sobolev.CylinderGreen.integral_partialDeriv_eq_zero_c1",
+    "AnalysisBase.Sobolev.CylinderGreen.periodic_cell_integration_by_parts_c1",
+    "AnalysisBase.Sobolev.CylinderGreen.spatial_green_c1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

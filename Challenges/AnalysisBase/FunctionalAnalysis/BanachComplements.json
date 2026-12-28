@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.BanachComplements",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.BanachComplements",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_dual_apply_eq_one_norm_eq_inv_infDist",
+    "AnalysisBase.FunctionalAnalysis.isBounded_of_forall_dual_isBounded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

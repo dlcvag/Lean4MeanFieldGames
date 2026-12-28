@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-cylinder",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c17c1bc3ceac398233ea55e7927cb3c869e98c40718fc89112f430afeb37bf2e",
+    "comparison": "reviews/Cylinder-Fundamental-Lemma.comparison.md",
+    "reviewed_commit": "d4847e101959e0d1e0b5f2f23383082b41a5c885",
+    "date": "2026-11-04T14:51:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7c0209f612239bbe02e08735a83ac0e8e35fe75f17f23b7bac19b599702ee49a",
+    "comparison": "reviews/Cylinder-Fundamental-Lemma.comparison.md",
+    "comparison_sha256": "c29f35a2927cef57b08e6b895c9979a5aac5e92caab4266a144463287458b758",
+    "reviewed_commit": "9a62d498859316df549dad8e064a13cdf11f9ee6",
+    "date": "2026-11-10T20:07:28+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "7c0209f612239bbe02e08735a83ac0e8e35fe75f17f23b7bac19b599702ee49a",
+    "date": "2026-11-19T10:18:50+00:00"
+  }
+]

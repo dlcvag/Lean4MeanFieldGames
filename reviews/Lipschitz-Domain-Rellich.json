@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c8e118c821a14d80a532769186a286a3430cb830195335de71bcfbd82e771680",
+    "comparison": "reviews/Lipschitz-Domain-Rellich.comparison.md",
+    "comparison_sha256": "7fa127a5ab65fc9a5fca0c3456d9e89b3194ff676780faca30101f9126ee3b57",
+    "reviewed_commit": "3745e351e57c4f5946b00f9afeef1d24e0db44e0",
+    "date": "2026-11-25T11:19:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ad97d5f89e0a2e5885144f70058a2cb63fa63eff3221f92ff7085c02a01afbf1",
+    "comparison": "reviews/Lipschitz-Domain-Rellich.antigravity.comparison.md",
+    "comparison_sha256": "7910fbab0d44894f4c1f57ab79f8df62e1c8a7666c6f7a36b117507f686d1c8f",
+    "reviewed_commit": "f1921b833e606daf848a61d08f645b844b69aae5",
+    "date": "2026-12-03T05:04:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ad97d5f89e0a2e5885144f70058a2cb63fa63eff3221f92ff7085c02a01afbf1",
+    "comparison": "reviews/Lipschitz-Domain-Rellich.comparison.md",
+    "comparison_sha256": "f83a521aae98c52a59bcc9541c6d386d258c8d627b72d22fbfb3a2e3a3621022",
+    "reviewed_commit": "c54a78a8a2ad1719e908b7c20eb42e9f91200227",
+    "date": "2026-12-03T12:19:56+00:00"
+  }
+]

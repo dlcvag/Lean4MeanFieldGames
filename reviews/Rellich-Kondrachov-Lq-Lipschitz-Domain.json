@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b9737f6a580a7e69cf5ff212bb75438944e6a6a0db48de6e17bae2f06ceaed94",
+    "comparison": "reviews/Rellich-Kondrachov-Lq-Lipschitz-Domain.codex.comparison.md",
+    "comparison_sha256": "a844b6ec20fd7c0d26b0fec48f329175321c770f5f208726479ae9247113d0d1",
+    "reviewed_commit": "5f7382751d6d5088a67642d34c8140f33795a246",
+    "date": "2026-12-17T03:21:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b9737f6a580a7e69cf5ff212bb75438944e6a6a0db48de6e17bae2f06ceaed94",
+    "comparison": "reviews/Rellich-Kondrachov-Lq-Lipschitz-Domain.antigravity.comparison.md",
+    "comparison_sha256": "e1c64235c3b9408b01c53453bfa30bde75f48198c69f34f79d03b50df979fcc3",
+    "reviewed_commit": "392b8cfab6654251708a1a542315dab9632f0f94",
+    "date": "2026-12-17T03:57:29+00:00"
+  }
+]

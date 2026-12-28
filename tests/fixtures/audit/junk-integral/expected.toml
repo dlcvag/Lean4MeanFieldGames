@@ -1,0 +1,12 @@
+verdict = "FAIL"
+fault = "junk integral, with the conclusion's regularity lost"
+explanation = """
+The conclusion only says 0 ≤ ∫ ..., and Lean's integral is 0 wherever the integrand isn't integrable,
+so on any such test pair the inequality holds as 0 ≤ 0 and says nothing. The source makes
+integrability part of the definition, and Lean has no lemma or hypothesis giving it. Worse, nothing
+says that u is in L² or H¹, or that Du is its weak gradient: u and Du are free functions, so the
+witness may take them non-integrable precisely to turn the inequality into junk. The source's
+conclusion (m,u) ∈ L² × H¹ is lost, and the statement is weaker than the theorem, and possibly
+trivial.
+"""
+catching_row = "The integral in the conclusion: junk where not integrable. Missing from the conclusion: u ∈ H¹, with Du its weak gradient"

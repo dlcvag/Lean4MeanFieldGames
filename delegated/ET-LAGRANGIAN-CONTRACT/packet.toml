@@ -1,0 +1,14 @@
+id = "ET-LAGRANGIAN-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-LAGRANGIAN-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Duality-Normal-Solvable-Iff-Stable.md",
+  "vault/AnalysisBase/Convex/Lagrangian-Concave-And-Upper-Semicontinuous.md",
+  "vault/AnalysisBase/Convex/Lagrangian-Convex-First.md",
+  "vault/AnalysisBase/Convex/Lagrangian-Saddle-Point-Iff-Primal-Dual-Optimal.md",
+  "vault/AnalysisBase/Convex/Lagrangian-Primal-Optimal-Iff-Saddle-Point.md",
+  "Challenges/AnalysisBase/Convex/Lagrangian.lean",
+  "Challenges/AnalysisBase/Convex/Lagrangian.json",
+  "delegated/ET-LAGRANGIAN-CONTRACT/REPORT.md",
+]

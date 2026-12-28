@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-composition",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b2d3cc5834ec7da2d16c80de89a9c7ff65e3b93cdf18833e3a34cee931ce4ae6",
+    "comparison": "reviews/Integrable-Mfg-Segment-Majorant.comparison.md",
+    "reviewed_commit": "8740559d4f95afa41f8243276ab5ecc5475d06ea",
+    "date": "2026-11-04T05:32:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "dd6e073eb23fd91b4bd1103b6c82dcf3694e5ab4be7bd3d3d9be26680906fcf0",
+    "comparison": "reviews/Integrable-Mfg-Segment-Majorant.comparison.md",
+    "comparison_sha256": "7721289ef2998c26a952e10124b3b5d893552d2f45b58640e43f62f1d66cba91",
+    "reviewed_commit": "8681bb43702dcdc857183027fe3882b9126714e6",
+    "date": "2026-11-10T18:00:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "dd6e073eb23fd91b4bd1103b6c82dcf3694e5ab4be7bd3d3d9be26680906fcf0",
+    "comparison": "reviews/Integrable-Mfg-Segment-Majorant.claude.comparison.md",
+    "comparison_sha256": "18c2d782191a16d6ed1011f003232414592ab04d902f245c660ef5ed728fcbab",
+    "reviewed_commit": "ce10fdeffddca0d36c4c0735436612b697715f0a",
+    "date": "2026-11-27T08:07:08+00:00"
+  }
+]

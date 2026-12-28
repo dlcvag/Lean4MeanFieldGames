@@ -1,0 +1,10 @@
+id = "MFG-SECOND-ORDER-ENERGY"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["MFG-SECOND-ORDER-ENERGY"]
+allowed_paths = [
+  "lean/MFG/TimeDependentExistence/SecondOrderEnergy.lean",
+  "lean/MFG/Potential/EnergyConservation.lean",
+  "docs/proposals/MFG-SECOND-ORDER-ENERGY.md",
+  "delegated/MFG-SECOND-ORDER-ENERGY/REPORT.md"
+]

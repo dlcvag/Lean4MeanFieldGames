@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "885e1ae8ac8f7a8812ff71e3b9c046740db70b83818d5eea06f02caa94491e85",
+    "comparison": "reviews/Mass-Jacobian-Time-Invariance.codex.comparison.md",
+    "comparison_sha256": "f7ebd27c38284ea1539cd04af2c9a0358d6b70d17b0a61246b854ee3bd4c9713",
+    "reviewed_commit": "35e318820ea3fb4802ade96e3cb4a116170f93b3",
+    "date": "2026-12-16T19:02:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "885e1ae8ac8f7a8812ff71e3b9c046740db70b83818d5eea06f02caa94491e85",
+    "comparison": "reviews/Mass-Jacobian-Time-Invariance.antigravity.comparison.md",
+    "comparison_sha256": "69ffa9617cdd25b13c84b08410cf3aacd873892a7222b6cd400a852eeb4750cf",
+    "reviewed_commit": "872c414081034a427e67f5da0cc5249ff873250c",
+    "date": "2026-12-17T04:13:31+00:00"
+  }
+]

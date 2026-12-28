@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "716f40efd791e93326dbd9707a07c579b696bbced366cb0e5d25b1f946a3d90d",
+    "comparison": "reviews/Hardy-Littlewood-Weak-Type.comparison.md",
+    "comparison_sha256": "ee7a712ac2fead10dcd6aac36fbf3b299adf3b7061b4ad199f069e3ca10f8ab8",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "716f40efd791e93326dbd9707a07c579b696bbced366cb0e5d25b1f946a3d90d",
+    "comparison": "reviews/Hardy-Littlewood-Weak-Type.comparison.md",
+    "comparison_sha256": "2a2926e4e230f996200f8cfc97ac9693eddc64551de1c68a95394e4611c1712f",
+    "reviewed_commit": "73fef51465a78514cbc698b20e2bcfd0537b6fdb",
+    "date": "2026-12-02T05:46:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "716f40efd791e93326dbd9707a07c579b696bbced366cb0e5d25b1f946a3d90d",
+    "comparison": "reviews/Hardy-Littlewood-Weak-Type.claude.comparison.md",
+    "comparison_sha256": "900e231f8c944b81b1aa3bcc025c2e0401bacfc028d552744937a5df19dfd8e9",
+    "reviewed_commit": "28a00ffc49a5fe9166977ce3e16303d82bb3897f",
+    "date": "2026-12-04T13:29:23+00:00"
+  }
+]

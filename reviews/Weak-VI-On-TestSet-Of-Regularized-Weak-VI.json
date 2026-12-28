@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "098e2fb0c4ce5f7e8e44578ae9d44d8a1571bea065da3399ea8fcb24d0f52ddd",
+    "comparison": "reviews/Weak-VI-On-TestSet-Of-Regularized-Weak-VI.comparison.md",
+    "comparison_sha256": "971ac7fb52d8cd760e1c56412a67913c8d65b2877fb8ecfdda98e13279ed7895",
+    "reviewed_commit": "f240c15cd413cbb29c2342880c9c239eff6a7705",
+    "date": "2026-11-29T03:54:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "098e2fb0c4ce5f7e8e44578ae9d44d8a1571bea065da3399ea8fcb24d0f52ddd",
+    "comparison": "reviews/Weak-VI-On-TestSet-Of-Regularized-Weak-VI.claude.comparison.md",
+    "comparison_sha256": "309bbc3cbe69a5cf42f8b975b00e3c6cf81a3925b074aaacaab5749518fa00b8",
+    "reviewed_commit": "28f79ff02635c8b86880f60f2594199a29a09564",
+    "date": "2026-11-29T17:28:45+00:00"
+  }
+]

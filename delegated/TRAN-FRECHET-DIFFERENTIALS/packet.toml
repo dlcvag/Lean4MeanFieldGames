@@ -1,0 +1,9 @@
+id = "TRAN-FRECHET-DIFFERENTIALS"
+assigned_to = "antigravity"
+priority = 80
+tasks = ["TRAN-FRECHET-DIFFERENTIALS"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/FrechetDifferentials.lean",
+  "docs/proposals/TRAN-FRECHET-DIFFERENTIALS.md",
+  "delegated/TRAN-FRECHET-DIFFERENTIALS/REPORT.md"
+]

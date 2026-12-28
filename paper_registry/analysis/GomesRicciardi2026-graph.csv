@@ -1,0 +1,704 @@
+from,to,kind,where,note
+standing:domain,problem_mfg,and,final_version.tex:376–379,Problem data and measure conventions.
+standing:data,problem_mfg,and,final_version.tex:376–379,Problem data and measure conventions.
+problem_mfg,mfg,and,final_version.tex:382–390,"System schema, not a proof of existence."
+standing:exponents,hp,and,final_version.tex:604–619,Basic exponent convention.
+item1,hp,and,final_version.tex:604–619,Components of the basic assumption.
+item2,hp,and,final_version.tex:604–619,Components of the basic assumption.
+item3,hp,and,final_version.tex:604–619,Components of the basic assumption.
+item5,hp2,and,final_version.tex:695–710,Components of the smooth-domain assumption.
+item6,hp2,and,final_version.tex:695–710,Components of the smooth-domain assumption.
+item6.5,hp2,and,final_version.tex:695–710,Components of the smooth-domain assumption.
+item7,hp2,and,final_version.tex:695–710,Components of the smooth-domain assumption.
+Hh,item6,and,final_version.tex:699–702,Radiality formula schema.
+item8,hp3,and,final_version.tex:742–748,Uniform positivity assumption.
+item9,hp4,and,final_version.tex:757–762,Additional exponent assumption.
+item10,hprect,and,final_version.tex:2339–2348,Rectangular replacement assumption.
+item11,hprect,and,final_version.tex:2339–2348,Rectangular replacement assumption.
+standing:domain,eq:Iset,and,final_version.tex:463–468,Terminal trace and smooth admissible class.
+item1,eq:Iset,and,final_version.tex:463–468,Terminal trace and smooth admissible class.
+item3,def:F,and,final_version.tex:444–450,Primitive with nonnegative density domain.
+def:F,legtransF,and,final_version.tex:451–454,"Conjugation definition, with explicit extended-value conventions."
+u:conjugacy,legtransF,and,final_version.tex:451–454,"Conjugation definition, with explicit extended-value conventions."
+item2,legtransH,and,final_version.tex:456–460,Hamiltonian conjugate and signed Lagrangian.
+u:conjugacy,legtransH,and,final_version.tex:456–460,Hamiltonian conjugate and signed Lagrangian.
+item2,standing:normalization,and,final_version.tex:645–646,Common lower-bound shift.
+item3,standing:normalization,and,final_version.tex:645–646,Common lower-bound shift.
+standing:domain,eq:fp,and,final_version.tex:478–487,Prescribed inflow transport equation.
+item1,eq:fp,and,final_version.tex:478–487,Prescribed inflow transport equation.
+eq:fp,either,and,final_version.tex:489–492,Weak test-function formulation.
+legtransH,u:perspective,and,final_version.tex:499–506,"Specify the vacuum extension, not real division by zero."
+def:F,def:M,and,final_version.tex:494–506,Definition of the extended action.
+u:perspective,def:M,and,final_version.tex:494–506,Definition of the extended action.
+item1,def:M,and,final_version.tex:494–506,Definition of the extended action.
+either,var2,and,final_version.tex:478–506,Dual admissibility and objective.
+def:M,var2,and,final_version.tex:478–506,Dual admissibility and objective.
+eq:Iset,var1,and,final_version.tex:463–473,Primal admissibility and objective.
+legtransF,var1,and,final_version.tex:463–473,Primal admissibility and objective.
+item1,var1,and,final_version.tex:463–473,Primal admissibility and objective.
+M.convex,u:conjugacy,and,final_version.tex:546–566,"Generic conjugacy toolkit, subject to the domain qualifications."
+gap:conjugate-domains,u:conjugacy,and,final_version.tex:546–566,"Generic conjugacy toolkit, subject to the domain qualifications."
+C.Ekeland,u:conjugacy,and,final_version.tex:546–566,"Generic conjugacy toolkit, subject to the domain qualifications."
+u:conjugacy,hp:CC,and,final_version.tex:564–566,Displayed inverse-gradient identities are the claims under review.
+u:conjugacy,lem:strictHstar,and,final_version.tex:588–599,Strictness requires a precise effective-domain formulation.
+gap:conjugate-domains,lem:strictHstar,and,final_version.tex:588–599,Strictness requires a precise effective-domain formulation.
+item2,u:Hstar,and,final_version.tex:631–638,Use the full-space coercive H specialization only.
+lem:strictHstar,u:Hstar,and,final_version.tex:631–638,Use the full-space coercive H specialization only.
+gap:conjugate-growth,u:Hstar,and,final_version.tex:631–638,Use the full-space coercive H specialization only.
+item3,hp:FFstar,and,final_version.tex:639–641,Primitive and conjugate power bounds.
+def:F,hp:FFstar,and,final_version.tex:639–641,Primitive and conjugate power bounds.
+legtransF,hp:FFstar,and,final_version.tex:639–641,Primitive and conjugate power bounds.
+gap:conjugate-growth,hp:FFstar,and,final_version.tex:639–641,Primitive and conjugate power bounds.
+item3,u:Fstar,and,final_version.tex:631–660,Convexity and continuity plus threshold behavior; no global strict convexity is used.
+standing:normalization,u:Fstar,and,final_version.tex:631–660,Convexity and continuity plus threshold behavior; no global strict convexity is used.
+def:F,u:Fstar,and,final_version.tex:631–660,Convexity and continuity plus threshold behavior; no global strict convexity is used.
+legtransF,u:Fstar,and,final_version.tex:631–660,Convexity and continuity plus threshold behavior; no global strict convexity is used.
+gap:conjugate-growth,u:Fstar,and,final_version.tex:631–660,Convexity and continuity plus threshold behavior; no global strict convexity is used.
+u:Hstar,rem21,and,final_version.tex:631–641,Collect source claims; the separate global-strictness sentence is flagged below.
+u:Fstar,rem21,and,final_version.tex:631–641,Collect source claims; the separate global-strictness sentence is flagged below.
+hp:FFstar,rem21,and,final_version.tex:631–641,Collect source claims; the separate global-strictness sentence is flagged below.
+u:Fstar,vanish_Fstar,and,final_version.tex:648–660,The maximizer is zero below the vacuum threshold.
+u:Fstar,rem23,and,final_version.tex:648–660,Monotonicity and normalization facts.
+vanish_Fstar,rem23,and,final_version.tex:648–660,Monotonicity and normalization facts.
+standing:domain,u:signed-distance,and,final_version.tex:666–672,Signed distance definition.
+u:signed-distance,def:tubular,and,final_version.tex:674–676,Parallel sets.
+def:tubular,tubular,and,final_version.tex:678–680,Boundary band.
+u:signed-distance,projection,and,final_version.tex:681–691,Uniform smooth nearest-point projection in the C2 application.
+gap:tubular,projection,and,final_version.tex:681–691,Uniform smooth nearest-point projection in the C2 application.
+item5,projection,and,final_version.tex:681–691,Uniform smooth nearest-point projection in the C2 application.
+item2,eq:daconvex,and,final_version.tex:726–729,Differentiable convex support inequality.
+M.convex,eq:daconvex,and,final_version.tex:726–729,Differentiable convex support inequality.
+Hh,Hhp,and,final_version.tex:730–733,Chain rule in the radial region.
+item2,Hhp,and,final_version.tex:730–733,Chain rule in the radial region.
+eq:daconvex,u:radial-monotonicity,and,final_version.tex:734–738,Enlarge the momentum threshold to make the radial derivative positive.
+Hhp,u:radial-monotonicity,and,final_version.tex:734–738,Enlarge the momentum threshold to make the radial derivative positive.
+item2,u:radial-monotonicity,and,final_version.tex:734–738,Enlarge the momentum threshold to make the radial derivative positive.
+gap:BV,solitem1,and,final_version.tex:782–795,HJ inequality and exact terminal trace are definition requirements.
+gap:BV-trace,solitem1,and,final_version.tex:782–795,HJ inequality and exact terminal trace are definition requirements.
+mfg,solitem1,and,final_version.tex:782–795,HJ inequality and exact terminal trace are definition requirements.
+gap:BV,solitem2,and,final_version.tex:796–800,Absolutely continuous derivative schema.
+M.measure,solitem2,and,final_version.tex:796–800,Absolutely continuous derivative schema.
+either,solitem3,and,final_version.tex:801–809,Transport part of the definition.
+standing:exponents,solitem4,and,final_version.tex:810,Weighted gradient-integrability requirement.
+u:perspective,dual_eq,and,final_version.tex:811–816,Energy equality schema; not derived from existence.
+gap:BV-trace,dual_eq,and,final_version.tex:811–816,Energy equality schema; not derived from existence.
+dual_eq,solitem5,and,final_version.tex:811–816,Energy requirement.
+solitem1,defmfg,and,final_version.tex:779–818,Five components of weak solution.
+solitem2,defmfg,and,final_version.tex:779–818,Five components of weak solution.
+solitem3,defmfg,and,final_version.tex:779–818,Five components of weak solution.
+solitem4,defmfg,and,final_version.tex:779–818,Five components of weak solution.
+solitem5,defmfg,and,final_version.tex:779–818,Five components of weak solution.
+defmfg,u:classical-weak,and,final_version.tex:819–832,Classical solution satisfies the weak definition; no existence is asserted.
+generalformula,u:classical-weak,and,final_version.tex:819–832,Classical solution satisfies the weak definition; no existence is asserted.
+u:conjugacy,u:classical-weak,and,final_version.tex:819–832,Classical solution satisfies the weak definition; no existence is asserted.
+gap:gradient-growth,u:classical-weak,and,final_version.tex:819–832,Classical solution satisfies the weak definition; no existence is asserted.
+var1,weakexp,and,final_version.tex:856–870,First variation at a smooth minimizer.
+u:Fstar,weakexp,and,final_version.tex:856–870,First variation at a smooth minimizer.
+gap:first-variation,weakexp,and,final_version.tex:856–870,First variation at a smooth minimizer.
+u:Fstar,eq:m,and,final_version.tex:872–875,Define density by the conjugate derivative.
+var1,eq:m,and,final_version.tex:872–875,Define density by the conjugate derivative.
+weakexp,pro_1promfg,and,final_version.tex:876–897,Source claims HJ equality; the vacuum qualification is retained as a finding.
+eq:m,pro_1promfg,and,final_version.tex:876–897,Source claims HJ equality; the vacuum qualification is retained as a finding.
+hp,pro_1promfg,and,final_version.tex:876–897,Source claims HJ equality; the vacuum qualification is retained as a finding.
+hp:CC,pro_1promfg,and,final_version.tex:876–897,Source claims HJ equality; the vacuum qualification is retained as a finding.
+gap:first-variation,pro_1promfg,and,final_version.tex:876–897,Source claims HJ equality; the vacuum qualification is retained as a finding.
+either,stimamL1,and,final_version.tex:906–909,Test by T−t; finite data are required.
+generalformula,u:mass-balance,and,final_version.tex:1000–1064,"Test by a spatial constant, giving increasing total mass."
+var2,eq:M,and,final_version.tex:920–926,Finite action is an additional hypothesis of this estimate.
+eq:M,prop_regM,and,final_version.tex:928–961,"Young and Hölder control density and weighted flux, hence β-integrability."
+hp:FFstar,prop_regM,and,final_version.tex:928–961,"Young and Hölder control density and weighted flux, hence β-integrability."
+u:Hstar,prop_regM,and,final_version.tex:928–961,"Young and Hölder control density and weighted flux, hence β-integrability."
+stimamL1,prop_regM,and,final_version.tex:928–961,"Young and Hölder control density and weighted flux, hence β-integrability."
+M.lp,prop_regM,and,final_version.tex:928–961,"Young and Hölder control density and weighted flux, hence β-integrability."
+standing:domain,bold,and,final_version.tex:964–970,Space-time differential notation.
+bold,defmt,and,final_version.tex:980–995,Construct distributional density slices from the normal trace.
+eq:fp,defmt,and,final_version.tex:980–995,Construct distributional density slices from the normal trace.
+gap:normal-trace,defmt,and,final_version.tex:980–995,Construct distributional density slices from the normal trace.
+gap:slice-tests,defmt,and,final_version.tex:980–995,Construct distributional density slices from the normal trace.
+defmt,pro33,and,final_version.tex:974–996,Time-slice statement for Lθ fields.
+hp,pro33,and,final_version.tex:974–996,Time-slice statement for Lθ fields.
+either,eq:RHS,and,final_version.tex:1010–1043,Terminal-zero test formed by subtracting the value at t.
+eq:RHS,generalformula,and,final_version.tex:1045–1064,"Identify the slice pairing and subtract the [0,t] identity from [0,T]."
+pro33,generalformula,and,final_version.tex:1045–1064,"Identify the slice pairing and subtract the [0,t] identity from [0,T]."
+gap:slice-tests,generalformula,and,final_version.tex:1045–1064,"Identify the slice pairing and subtract the [0,t] identity from [0,T]."
+def:M,eq:seconda,and,final_version.tex:1072–1092,Use uT as a spatial test after finite-action integrability.
+prop_regM,eq:seconda,and,final_version.tex:1072–1092,Use uT as a spatial test after finite-action integrability.
+generalformula,eq:seconda,and,final_version.tex:1072–1092,Use uT as a spatial test after finite-action integrability.
+eq:seconda,remark35,and,final_version.tex:1071–1093,Equivalent action on the finite-action domain.
+eq:Iset,u:FR-setup,and,final_version.tex:1132–1184,Closed affine constraint and continuous integral at v=uT.
+var1,u:FR-setup,and,final_version.tex:1132–1184,Closed affine constraint and continuous integral at v=uT.
+bold,u:FR-setup,and,final_version.tex:1132–1184,Closed affine constraint and continuous integral at v=uT.
+gap:data-spaces,u:FR-setup,and,final_version.tex:1132–1184,Closed affine constraint and continuous integral at v=uT.
+u:Fstar,u:FR-setup,and,final_version.tex:1132–1184,Closed affine constraint and continuous integral at v=uT.
+u:FR-setup,P,and,final_version.tex:1154–1158,Reformulate the primal problem.
+P,Pstar,and,final_version.tex:1163–1188,Apply the qualified abstract duality theorem.
+gap:FR,Pstar,and,final_version.tex:1163–1188,Apply the qualified abstract duality theorem.
+Pstar,eq:rock,and,final_version.tex:1190–1208,Split the conjugate via the adjoint; identify scalar/vector measure duals.
+gap:RMK,eq:rock,and,final_version.tex:1190–1208,Split the conjugate via the adjoint; identify scalar/vector measure duals.
+eq:Iset,u:affine-conjugate,and,final_version.tex:1211–1254,Annihilator of terminal-zero smooth tests and boundary cost.
+either,u:affine-conjugate,and,final_version.tex:1211–1254,Annihilator of terminal-zero smooth tests and boundary cost.
+gap:affine-tests,u:affine-conjugate,and,final_version.tex:1211–1254,Annihilator of terminal-zero smooth tests and boundary cost.
+legtransF,u:integral-conjugate,and,final_version.tex:1255–1260,Integral perspective and exclusion of singular dual measures.
+legtransH,u:integral-conjugate,and,final_version.tex:1255–1260,Integral perspective and exclusion of singular dual measures.
+u:perspective,u:integral-conjugate,and,final_version.tex:1255–1260,Integral perspective and exclusion of singular dual measures.
+gap:integral-conjugate,u:integral-conjugate,and,final_version.tex:1255–1260,Integral perspective and exclusion of singular dual measures.
+gap:properness,u:finite-action,and,"final_version.tex:1119–1120,1183–1188",Finite attained dual value must be justified separately from an upper bound.
+u:FR-setup,u:finite-action,and,"final_version.tex:1119–1120,1183–1188",Finite attained dual value must be justified separately from an upper bound.
+eq:rock,dualityA,and,final_version.tex:1262–1264,Identify the abstract dual minimum with the finite-action continuity-equation problem.
+u:affine-conjugate,dualityA,and,final_version.tex:1262–1264,Identify the abstract dual minimum with the finite-action continuity-equation problem.
+u:integral-conjugate,dualityA,and,final_version.tex:1262–1264,Identify the abstract dual minimum with the finite-action continuity-equation problem.
+u:finite-action,dualityA,and,final_version.tex:1262–1264,Identify the abstract dual minimum with the finite-action continuity-equation problem.
+hp,dualityA,and,final_version.tex:1262–1264,Identify the abstract dual minimum with the finite-action continuity-equation problem.
+dualityA,eq:duality,and,"final_version.tex:1112–1114,1262–1264","Dual equality conclusion, including attainment."
+u:Hstar,u:combined-strictness,and,final_version.tex:1275–1286,"Strictness of F plus the perspective, including vacuum equality cases."
+def:F,u:combined-strictness,and,final_version.tex:1275–1286,"Strictness of F plus the perspective, including vacuum equality cases."
+item3,u:combined-strictness,and,final_version.tex:1275–1286,"Strictness of F plus the perspective, including vacuum equality cases."
+gap:perspective,u:combined-strictness,and,final_version.tex:1275–1286,"Strictness of F plus the perspective, including vacuum equality cases."
+u:combined-strictness,dualityB,and,final_version.tex:1270–1286,Uniqueness of finite-action optimizers under affine constraints.
+var2,dualityB,and,final_version.tex:1270–1286,Uniqueness of finite-action optimizers under affine constraints.
+hp,dualityB,and,final_version.tex:1270–1286,Uniqueness of finite-action optimizers under affine constraints.
+eq:duality,duality,and,final_version.tex:1117–1120,"Assemble equality, attainment, uniqueness and integrability."
+dualityB,duality,and,final_version.tex:1117–1120,"Assemble equality, attainment, uniqueness and integrability."
+prop_regM,duality,and,final_version.tex:1117–1120,"Assemble equality, attainment, uniqueness and integrability."
+gap:BV,eq:distribution,and,final_version.tex:1301–1313,Distributional inequality schema on a cylinder with terminal bound.
+gap:BV-trace,eq:distribution,and,final_version.tex:1301–1313,Distributional inequality schema on a cylinder with terminal bound.
+item2,eq:distribution,and,final_version.tex:1301–1313,Distributional inequality schema on a cylinder with terminal bound.
+eq:distribution,eq:fpgen,and,final_version.tex:1302–1313,Interpret the relaxed HJ and trace inequalities.
+eq:fpgen,var3,and,final_version.tex:1300–1318,Relaxed admissibility and action.
+legtransF,var3,and,final_version.tex:1300–1318,Relaxed admissibility and action.
+item1,var3,and,final_version.tex:1300–1318,Relaxed admissibility and action.
+eq:distribution,eq:local,and,final_version.tex:1324–1328,Localize in the spatial variable.
+gap:localization,eq:local,and,final_version.tex:1324–1328,Localize in the spatial variable.
+projection,u:smooth-extension,and,final_version.tex:1352–1395,Time shift and reflected extension with controlled spatial derivatives.
+tubular,u:smooth-extension,and,final_version.tex:1352–1395,Time shift and reflected extension with controlled spatial derivatives.
+hp2,u:smooth-extension,and,final_version.tex:1352–1395,Time shift and reflected extension with controlled spatial derivatives.
+var3,u:smooth-extension,and,final_version.tex:1352–1395,Time shift and reflected extension with controlled spatial derivatives.
+gap:BV-reflection,u:smooth-extension,and,final_version.tex:1352–1395,Time shift and reflected extension with controlled spatial derivatives.
+u:smooth-extension,extH,and,final_version.tex:1397–1408,Reflect H and uT spatially.
+u:smooth-extension,eq:L1234,and,final_version.tex:1421–1430,Four-region integral decomposition.
+extH,eq:L1234,and,final_version.tex:1421–1430,Four-region integral decomposition.
+eq:distribution,est_L1,and,final_version.tex:1433–1440,Shift time and use terminal subsolution inequality.
+u:smooth-extension,eq:last,and,final_version.tex:1443–1465,"Change variables through the reflection, with Jacobian-weighted tests."
+eq:local,eq:last,and,final_version.tex:1443–1465,"Change variables through the reflection, with Jacobian-weighted tests."
+gap:BV-reflection,eq:last,and,final_version.tex:1443–1465,"Change variables through the reflection, with Jacobian-weighted tests."
+eq:last,eq:zero,and,final_version.tex:1475–1483,Bound the low/intermediate momentum range separately.
+Hh,eq:zero,and,final_version.tex:1475–1483,Bound the low/intermediate momentum range separately.
+gap:radial-threshold,eq:zero,and,final_version.tex:1475–1483,Bound the low/intermediate momentum range separately.
+eq:zero,eq:uno,and,final_version.tex:1494–1503,Apply the convex radial support estimate in its valid momentum range.
+eq:daconvex,eq:uno,and,final_version.tex:1494–1503,Apply the convex radial support estimate in its valid momentum range.
+Hhp,eq:uno,and,final_version.tex:1494–1503,Apply the convex radial support estimate in its valid momentum range.
+projection,eq:due,and,final_version.tex:1505–1509,Expand the reflection/Hessian scalar product.
+gap:tubular,eq:due,and,final_version.tex:1505–1509,Expand the reflection/Hessian scalar product.
+eq:uno,eq:tre,and,final_version.tex:1511–1515,Signed-distance Hessian annihilates its normal gradient.
+eq:due,eq:tre,and,final_version.tex:1511–1515,Signed-distance Hessian annihilates its normal gradient.
+eq:tre,u:curvature,and,final_version.tex:1517–1526,Spectral estimate makes the large-gradient reflection error nonpositive.
+item5,u:curvature,and,final_version.tex:1517–1526,Spectral estimate makes the large-gradient reflection error nonpositive.
+gap:tubular,u:curvature,and,final_version.tex:1517–1526,Spectral estimate makes the large-gradient reflection error nonpositive.
+u:radial-monotonicity,u:curvature,and,final_version.tex:1517–1526,Spectral estimate makes the large-gradient reflection error nonpositive.
+eq:last,est_L2,and,final_version.tex:1528–1539,Absorb the bounded error in the exterior source.
+eq:zero,est_L2,and,final_version.tex:1528–1539,Absorb the bounded error in the exterior source.
+u:curvature,est_L2,and,final_version.tex:1528–1539,Absorb the bounded error in the exterior source.
+item1,lambdachoice,and,final_version.tex:1550–1552,Bound H on the terminal gradient.
+item2,lambdachoice,and,final_version.tex:1550–1552,Bound H on the terminal gradient.
+lambdachoice,est_L3,and,final_version.tex:1541–1552,Integrate the terminal extension by parts in time.
+extH,lambdachoice2,and,final_version.tex:1560–1563,Bound H on the reflected terminal gradient.
+item2,lambdachoice2,and,final_version.tex:1560–1563,Bound H on the reflected terminal gradient.
+lambdachoice2,est_L4,and,final_version.tex:1554–1563,Exterior terminal estimate.
+eq:L1234,eq:distrib,and,final_version.tex:1565–1574,Cancel matching terminal-interface terms.
+est_L1,eq:distrib,and,final_version.tex:1565–1574,Cancel matching terminal-interface terms.
+est_L2,eq:distrib,and,final_version.tex:1565–1574,Cancel matching terminal-interface terms.
+est_L3,eq:distrib,and,final_version.tex:1565–1574,Cancel matching terminal-interface terms.
+est_L4,eq:distrib,and,final_version.tex:1565–1574,Cancel matching terminal-interface terms.
+eq:distrib,eq:vbar,and,"final_version.tex:1411–1418,1574",Extended HJ inequality.
+M.mollifier,mollifier,and,final_version.tex:1576–1581,Normalized compactly supported radial kernel.
+eq:vbar,newestimate,and,final_version.tex:1583–1600,Convolve the measure inequality and apply normalized Jensen.
+mollifier,newestimate,and,final_version.tex:1583–1600,Convolve the measure inequality and apply normalized Jensen.
+M.convex,newestimate,and,final_version.tex:1583–1600,Convolve the measure inequality and apply normalized Jensen.
+item6.5,u:convolution-error,and,final_version.tex:1601–1617,Uniform extension norm and positive error exponent imply ω tends to zero.
+gap:extension-modulus,u:convolution-error,and,final_version.tex:1601–1617,Uniform extension norm and positive error exponent imply ω tends to zero.
+M.lp,u:convolution-error,and,final_version.tex:1601–1617,Uniform extension norm and positive error exponent imply ω tends to zero.
+newestimate,eq:tildeveps,and,final_version.tex:1614–1622,Classical approximate subsolution on the original cylinder.
+u:convolution-error,eq:tildeveps,and,final_version.tex:1614–1622,Classical approximate subsolution on the original cylinder.
+gap:mollification,eq:tildeveps,and,final_version.tex:1614–1622,Classical approximate subsolution on the original cylinder.
+u:smooth-extension,eq:stima,and,final_version.tex:1644–1652,Terminal support and Lipschitz extension give O(ε) error.
+item1,eq:stima,and,final_version.tex:1644–1652,Terminal support and Lipschitz extension give O(ε) error.
+mollifier,eq:stima,and,final_version.tex:1644–1652,Terminal support and Lipschitz extension give O(ε) error.
+eq:stima,C1def,and,final_version.tex:1653–1665,Bound the terminal cutoff derivative contribution.
+eq:tildeveps,u:terminal-patch,and,final_version.tex:1624–1667,Restore terminal data with controlled source correction.
+C1def,u:terminal-patch,and,final_version.tex:1624–1667,Restore terminal data with controlled source correction.
+gap:terminal-patch,u:terminal-patch,and,final_version.tex:1624–1667,Restore terminal data with controlled source correction.
+u:terminal-patch,lem:regularization,and,"final_version.tex:1345–1347,1640–1667",Recovery theorem includes strong bulk/source/gradient convergence; smooth-source issue stays open.
+gap:mollification,lem:regularization,and,"final_version.tex:1345–1347,1640–1667",Recovery theorem includes strong bulk/source/gradient convergence; smooth-source issue stays open.
+var1,lem:regularization,and,"final_version.tex:1345–1347,1640–1667",Recovery theorem includes strong bulk/source/gradient convergence; smooth-source issue stays open.
+var3,lem:regularization,and,"final_version.tex:1345–1347,1640–1667",Recovery theorem includes strong bulk/source/gradient convergence; smooth-source issue stays open.
+hp,lem:regularization,and,"final_version.tex:1345–1347,1640–1667",Recovery theorem includes strong bulk/source/gradient convergence; smooth-source issue stays open.
+hp2,lem:regularization,and,"final_version.tex:1345–1347,1640–1667",Recovery theorem includes strong bulk/source/gradient convergence; smooth-source issue stays open.
+u:Hstar,u:path-estimate,and,final_version.tex:1692–1726,"Path integration, Hölder, change of variables and matching exponents."
+item7,u:path-estimate,and,final_version.tex:1692–1726,"Path integration, Hölder, change of variables and matching exponents."
+M.lp,u:path-estimate,and,final_version.tex:1692–1726,"Path integration, Hölder, change of variables and matching exponents."
+u:path-estimate,eq:holder,and,"final_version.tex:1680–1685,1689–1726",Pass the smooth estimate to BV trace representatives.
+gap:holder,eq:holder,and,"final_version.tex:1680–1685,1689–1726",Pass the smooth estimate to BV trace representatives.
+eq:holder,lem:holder,and,final_version.tex:1676–1687,Partial temporal estimate; only the required exponent and coercivity components are used.
+var3,lem:holder,and,final_version.tex:1676–1687,Partial temporal estimate; only the required exponent and coercivity components are used.
+lem:regularization,eq:reverse,and,final_version.tex:1749–1755,Recovered smooth competitor bounds the primal infimum.
+var1,eq:reverse,and,final_version.tex:1749–1755,Recovered smooth competitor bounds the primal infimum.
+lem:regularization,eq:primaF,and,final_version.tex:1757–1763,Monotonicity followed by strong-Lq-prime integral convergence.
+u:Fstar,eq:primaF,and,final_version.tex:1757–1763,Monotonicity followed by strong-Lq-prime integral convergence.
+hp:FFstar,eq:primaF,and,final_version.tex:1757–1763,Monotonicity followed by strong-Lq-prime integral convergence.
+gap:integral-continuity,eq:primaF,and,final_version.tex:1757–1763,Monotonicity followed by strong-Lq-prime integral convergence.
+lem:regularization,liminf,and,final_version.tex:1765–1774,One-sided initial recovery bound against nonnegative bounded weights.
+lem:holder,liminf,and,final_version.tex:1765–1774,One-sided initial recovery bound against nonnegative bounded weights.
+gap:boundary-holder,liminf,and,final_version.tex:1765–1774,One-sided initial recovery bound against nonnegative bounded weights.
+gap:BV-trace,liminf,and,final_version.tex:1765–1774,One-sided initial recovery bound against nonnegative bounded weights.
+lem:regularization,eq:convJ,and,final_version.tex:1776–1783,"Strong spatial W1,1 convergence gives strong lateral trace convergence."
+gap:sobolev-trace,eq:convJ,and,final_version.tex:1776–1783,"Strong spatial W1,1 convergence gives strong lateral trace convergence."
+eq:reverse,u:recovery-action,and,final_version.tex:1737–1791,Both infimum inequalities; replace α by its positive part after normalization.
+eq:primaF,u:recovery-action,and,final_version.tex:1737–1791,Both infimum inequalities; replace α by its positive part after normalization.
+liminf,u:recovery-action,and,final_version.tex:1737–1791,Both infimum inequalities; replace α by its positive part after normalization.
+eq:convJ,u:recovery-action,and,final_version.tex:1737–1791,Both infimum inequalities; replace α by its positive part after normalization.
+var3,u:recovery-action,and,final_version.tex:1737–1791,Both infimum inequalities; replace α by its positive part after normalization.
+vanish_Fstar,u:recovery-action,and,final_version.tex:1737–1791,Both infimum inequalities; replace α by its positive part after normalization.
+u:recovery-action,FinalDuality,and,final_version.tex:1793,Relaxation and Fenchel–Rockafellar equality.
+eq:duality,FinalDuality,and,final_version.tex:1793,Relaxation and Fenchel–Rockafellar equality.
+FinalDuality,thm:duality,and,"final_version.tex:1334–1339,1793",Main relaxed-duality statement.
+hp,thm:duality,and,"final_version.tex:1334–1339,1793",Main relaxed-duality statement.
+hp2,thm:duality,and,"final_version.tex:1334–1339,1793",Main relaxed-duality statement.
+generalformula,eqL,and,final_version.tex:1809–1829,"Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+lem:regularization,eqL,and,final_version.tex:1809–1829,"Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+u:conjugacy,eqL,and,final_version.tex:1809–1829,"Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+liminf,eqL,and,final_version.tex:1809–1829,"Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+gap:dual-inequality-scope,eqL,and,final_version.tex:1809–1829,"Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+eqL,eq532,and,final_version.tex:1831–1834,Pass the source pairing using Hölder and lateral convergence.
+eq:convJ,eq532,and,final_version.tex:1831–1834,Pass the source pairing using Hölder and lateral convergence.
+M.lp,eq532,and,final_version.tex:1831–1834,Pass the source pairing using Hölder and lateral convergence.
+gap:dual-inequality-scope,eq532,and,final_version.tex:1831–1834,Pass the source pairing using Hölder and lateral convergence.
+eq532,dual_leq,and,final_version.tex:1836,Rearranged dual inequality.
+dual_leq,cor:dual,and,final_version.tex:1799–1807,General source statement; its broad admissibility is flagged.
+var2,cor:dual,and,final_version.tex:1799–1807,General source statement; its broad admissibility is flagged.
+var3,cor:dual,and,final_version.tex:1799–1807,General source statement; its broad admissibility is flagged.
+hp,cor:dual,and,final_version.tex:1799–1807,General source statement; its broad admissibility is flagged.
+hp2,cor:dual,and,final_version.tex:1799–1807,General source statement; its broad admissibility is flagged.
+thm:duality,upper_bound,and,final_version.tex:1854–1869,Smooth minimizing sequence with clipped nonnegative source and bounded action.
+vanish_Fstar,upper_bound,and,final_version.tex:1854–1869,Smooth minimizing sequence with clipped nonnegative source and bounded action.
+var3,upper_bound,and,final_version.tex:1854–1869,Smooth minimizing sequence with clipped nonnegative source and bounded action.
+upper_bound,camundongo,and,final_version.tex:1871–1874,Discard the nonnegative convex cost.
+u:Fstar,camundongo,and,final_version.tex:1871–1874,Discard the nonnegative convex cost.
+lem:holder,pos_est,and,final_version.tex:1886–1890,Control positive initial and lateral trace parts uniformly.
+gap:boundary-holder,pos_est,and,final_version.tex:1886–1890,Control positive initial and lateral trace parts uniformly.
+camundongo,boundary,and,final_version.tex:1892–1900,Strict positivity converts weighted control to L1 trace control.
+pos_est,boundary,and,final_version.tex:1892–1900,Strict positivity converts weighted control to L1 trace control.
+item8,boundary,and,final_version.tex:1892–1900,Strict positivity converts weighted control to L1 trace control.
+upper_bound,u:uniform-bounds,and,final_version.tex:1902–1934,"Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+boundary,u:uniform-bounds,and,final_version.tex:1902–1934,"Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+hp:FFstar,u:uniform-bounds,and,final_version.tex:1902–1934,"Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+item2,u:uniform-bounds,and,final_version.tex:1902–1934,"Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+eq:Iset,u:uniform-bounds,and,final_version.tex:1902–1934,"Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+M.lp,u:uniform-bounds,and,final_version.tex:1902–1934,"Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+u:uniform-bounds,u:compact-limit,and,final_version.tex:1935–1953,Extract and identify the BV/Lp limits and pass the HJ inequality.
+gap:BV-compactness,u:compact-limit,and,final_version.tex:1935–1953,Extract and identify the BV/Lp limits and pass the HJ inequality.
+P.lp,u:compact-limit,and,final_version.tex:1935–1953,Extract and identify the BV/Lp limits and pass the HJ inequality.
+P.reflexive,u:compact-limit,and,final_version.tex:1935–1953,Extract and identify the BV/Lp limits and pass the HJ inequality.
+gap:convex-lsc,u:compact-limit,and,final_version.tex:1935–1953,Extract and identify the BV/Lp limits and pass the HJ inequality.
+upper_bound,eq:infconv,and,final_version.tex:1955–1958,The sequence was selected to minimize the relaxed action.
+lem:holder,u:initial-lsc-estimate,and,"final_version.tex:1965–1977,2021–2026","Reusable estimate schema: uniform source bound and L1 convergence permit averaging near zero, followed by the one-sided BV trace limit."
+gap:boundary-holder,u:initial-lsc-estimate,and,"final_version.tex:1965–1977,2021–2026","Reusable estimate schema: uniform source bound and L1 convergence permit averaging near zero, followed by the one-sided BV trace limit."
+gap:BV-trace,u:initial-lsc-estimate,and,"final_version.tex:1965–1977,2021–2026","Reusable estimate schema: uniform source bound and L1 convergence permit averaging near zero, followed by the one-sided BV trace limit."
+u:compact-limit,limsup,and,final_version.tex:1965–1977,Apply the initial-cost estimate to the compactly extracted minimizing sequence.
+u:initial-lsc-estimate,limsup,and,final_version.tex:1965–1977,Apply the initial-cost estimate to the compactly extracted minimizing sequence.
+u:uniform-bounds,u:lateral-weak,and,final_version.tex:1979–1993,Weak continuity of the lateral linear functional.
+gap:bochner-sobolev,u:lateral-weak,and,final_version.tex:1979–1993,Weak continuity of the lateral linear functional.
+gap:sobolev-trace,u:lateral-weak,and,final_version.tex:1979–1993,Weak continuity of the lateral linear functional.
+u:compact-limit,pro:ex_relax,and,final_version.tex:1944–1998,"Direct method, including all three action terms."
+eq:infconv,pro:ex_relax,and,final_version.tex:1944–1998,"Direct method, including all three action terms."
+limsup,pro:ex_relax,and,final_version.tex:1944–1998,"Direct method, including all three action terms."
+u:lateral-weak,pro:ex_relax,and,final_version.tex:1944–1998,"Direct method, including all three action terms."
+gap:convex-lsc,pro:ex_relax,and,final_version.tex:1944–1998,"Direct method, including all three action terms."
+hp,pro:ex_relax,and,final_version.tex:1944–1998,"Direct method, including all three action terms."
+hp2,pro:ex_relax,and,final_version.tex:1944–1998,"Direct method, including all three action terms."
+hp3,pro:ex_relax,and,final_version.tex:1944–1998,"Direct method, including all three action terms."
+liminf,u:initial-weak,and,final_version.tex:2021–2026,"Apply both estimates to this explicit recovery sequence, whose sources converge strongly and are bounded; test nonnegative L∞ weights, then subtract signs."
+u:initial-lsc-estimate,u:initial-weak,and,final_version.tex:2021–2026,"Apply both estimates to this explicit recovery sequence, whose sources converge strongly and are bounded; test nonnegative L∞ weights, then subtract signs."
+lem:regularization,u:initial-weak,and,final_version.tex:2021–2026,"Apply both estimates to this explicit recovery sequence, whose sources converge strongly and are bounded; test nonnegative L∞ weights, then subtract signs."
+u:initial-weak,u:terminal-trace,and,final_version.tex:2028–2036,Terminal equality additionally requires control of escaping derivative mass.
+gap:BV-trace,u:terminal-trace,and,final_version.tex:2028–2036,Terminal equality additionally requires control of escaping derivative mass.
+gap:terminal-trace,u:terminal-trace,and,final_version.tex:2028–2036,Terminal equality additionally requires control of escaping derivative mass.
+lem:regularization,cor:strong_grad,and,final_version.tex:2010–2036,"Conditional on a given minimizer, not on the existence theorem."
+u:initial-weak,cor:strong_grad,and,final_version.tex:2010–2036,"Conditional on a given minimizer, not on the existence theorem."
+u:terminal-trace,cor:strong_grad,and,final_version.tex:2010–2036,"Conditional on a given minimizer, not on the existence theorem."
+hp,cor:strong_grad,and,final_version.tex:2010–2036,"Conditional on a given minimizer, not on the existence theorem."
+hp2,cor:strong_grad,and,final_version.tex:2010–2036,"Conditional on a given minimizer, not on the existence theorem."
+hp3,cor:strong_grad,and,final_version.tex:2010–2036,"Conditional on a given minimizer, not on the existence theorem."
+FinalDuality,u:fenchel-cost,and,final_version.tex:2053–2089,Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+remark35,u:fenchel-cost,and,final_version.tex:2053–2089,Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+dual_leq,u:fenchel-cost,and,final_version.tex:2053–2089,Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+u:conjugacy,u:fenchel-cost,and,final_version.tex:2053–2089,Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+vanish_Fstar,u:fenchel-cost,and,final_version.tex:2053–2089,Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+u:fenchel-cost,cost_true,and,final_version.tex:2082–2093,Identity applies to the normalized source.
+u:fenchel-cost,eq:lim_int,and,final_version.tex:2099–2105,Squeeze the pairing using zero duality gap and convergent endpoint/source terms.
+cor:strong_grad,eq:lim_int,and,final_version.tex:2099–2105,Squeeze the pairing using zero duality gap and convergent endpoint/source terms.
+eqL,eq:lim_int,and,final_version.tex:2099–2105,Squeeze the pairing using zero duality gap and convergent endpoint/source terms.
+gap:fenchel-defect,eq:lim_int,and,final_version.tex:2099–2105,Squeeze the pairing using zero duality gap and convergent endpoint/source terms.
+eq:lim_int,eq:lim_zero,and,final_version.tex:2107–2109,Rewrite as nonnegative weighted Fenchel defects.
+eq:lim_zero,drift_true,and,final_version.tex:2111–2134,Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+cor:strong_grad,drift_true,and,final_version.tex:2111–2134,Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+u:conjugacy,drift_true,and,final_version.tex:2111–2134,Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+u:perspective,drift_true,and,final_version.tex:2111–2134,Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+M.lp,drift_true,and,final_version.tex:2111–2134,Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+drift_true,u:weighted-gradient,and,final_version.tex:2136,Weighted gradient estimate follows from finite perspective action.
+gap:gradient-growth,u:weighted-gradient,and,final_version.tex:2136,Weighted gradient estimate follows from finite perspective action.
+u:Hstar,u:weighted-gradient,and,final_version.tex:2136,Weighted gradient estimate follows from finite perspective action.
+cost_true,u:HJ-contact,and,final_version.tex:2141–2159,Lower the ac HJ source and use strict increase on the active range only.
+u:Fstar,u:HJ-contact,and,final_version.tex:2141–2159,Lower the ac HJ source and use strict increase on the active range only.
+gap:measure-order,u:HJ-contact,and,final_version.tex:2141–2159,Lower the ac HJ source and use strict increase on the active range only.
+cost_true,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+drift_true,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+u:weighted-gradient,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+u:HJ-contact,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+u:fenchel-cost,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+cor:strong_grad,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+defmfg,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+hp,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+hp2,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+hp3,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+hp4,teo:ex_mfg,and,final_version.tex:2048–2159,Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+defmfg,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+FinalDuality,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+generalformula,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+u:conjugacy,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+gap:gradient-growth,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+prop_regM,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+remark35,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+dual_leq,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+hp,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+hp2,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+hp3,reverse,and,final_version.tex:2169–2219,"From a given solution, construct finite-action pairs and prove both variational comparisons."
+cor:strong_grad,u:localized-compactness,and,final_version.tex:2250–2260,Strong a.e.-time Lq-prime convergence pairs with density slices.
+gap:Simon,u:localized-compactness,and,final_version.tex:2250–2260,Strong a.e.-time Lq-prime convergence pairs with density slices.
+gap:slice-product,u:localized-compactness,and,final_version.tex:2250–2260,Strong a.e.-time Lq-prime convergence pairs with density slices.
+item9,u:localized-compactness,and,final_version.tex:2250–2260,Strong a.e.-time Lq-prime convergence pairs with density slices.
+reverse,leq,and,final_version.tex:2241–2262,"Apply recovery on [0,t] and pass all slice/boundary pairings."
+prop_regM,leq,and,final_version.tex:2241–2262,"Apply recovery on [0,t] and pass all slice/boundary pairings."
+cor:strong_grad,leq,and,final_version.tex:2241–2262,"Apply recovery on [0,t] and pass all slice/boundary pairings."
+generalformula,leq,and,final_version.tex:2241–2262,"Apply recovery on [0,t] and pass all slice/boundary pairings."
+cor:dual,leq,and,final_version.tex:2241–2262,"Apply recovery on [0,t] and pass all slice/boundary pairings."
+u:localized-compactness,leq,and,final_version.tex:2241–2262,"Apply recovery on [0,t] and pass all slice/boundary pairings."
+leq,gen_dual_eq,and,final_version.tex:2264–2272,"Use the analogous [t,T] inequality and the global energy equality."
+dual_eq,gen_dual_eq,and,final_version.tex:2264–2272,"Use the analogous [t,T] inequality and the global energy equality."
+gap:slice-product,gen_dual_eq,and,final_version.tex:2264–2272,"Use the analogous [t,T] inequality and the global energy equality."
+gen_dual_eq,lem81,and,"final_version.tex:2232–2236,2272",Localized energy for a.e. time.
+defmfg,lem81,and,"final_version.tex:2232–2236,2272",Localized energy for a.e. time.
+hp,lem81,and,"final_version.tex:2232–2236,2272",Localized energy for a.e. time.
+hp2,lem81,and,"final_version.tex:2232–2236,2272",Localized energy for a.e. time.
+hp3,lem81,and,"final_version.tex:2232–2236,2272",Localized energy for a.e. time.
+hp4,lem81,and,"final_version.tex:2232–2236,2272",Localized energy for a.e. time.
+duality,equality,and,final_version.tex:2280–2286,Equal actions for a common normalized source imply equal boundary costs.
+teo:ex_mfg,equality,and,final_version.tex:2280–2286,Equal actions for a common normalized source imply equal boundary costs.
+gap:common-source,equality,and,final_version.tex:2280–2286,Equal actions for a common normalized source imply equal boundary costs.
+lem81,prima,and,final_version.tex:2288–2291,First solution localized energy identity.
+lem81,seconda,and,final_version.tex:2292–2294,Second solution localized energy identity.
+equality,u:ordered-uniqueness,and,final_version.tex:2297–2307,Order passes to traces; nonnegative boundary contributions vanish.
+prima,u:ordered-uniqueness,and,final_version.tex:2297–2307,Order passes to traces; nonnegative boundary contributions vanish.
+seconda,u:ordered-uniqueness,and,final_version.tex:2297–2307,Order passes to traces; nonnegative boundary contributions vanish.
+item8,u:ordered-uniqueness,and,final_version.tex:2297–2307,Order passes to traces; nonnegative boundary contributions vanish.
+gap:BV-trace,u:ordered-uniqueness,and,final_version.tex:2297–2307,Order passes to traces; nonnegative boundary contributions vanish.
+lem:regularization,u:max-subsolution,and,final_version.tex:2310–2325,"Common source recovery, lattice calculus and nonlinear integral passage."
+gap:maximum,u:max-subsolution,and,final_version.tex:2310–2325,"Common source recovery, lattice calculus and nonlinear integral passage."
+gap:integral-continuity,u:max-subsolution,and,final_version.tex:2310–2325,"Common source recovery, lattice calculus and nonlinear integral passage."
+u:ordered-uniqueness,uniq_var3,and,final_version.tex:2276–2325,Remove ordering by maximum; global source uniqueness is separately flagged.
+u:max-subsolution,uniq_var3,and,final_version.tex:2276–2325,Remove ordering by maximum; global source uniqueness is separately flagged.
+gap:common-source,uniq_var3,and,final_version.tex:2276–2325,Remove ordering by maximum; global source uniqueness is separately flagged.
+hp,uniq_var3,and,final_version.tex:2276–2325,Remove ordering by maximum; global source uniqueness is separately flagged.
+hp2,uniq_var3,and,final_version.tex:2276–2325,Remove ordering by maximum; global source uniqueness is separately flagged.
+hp3,uniq_var3,and,final_version.tex:2276–2325,Remove ordering by maximum; global source uniqueness is separately flagged.
+hp4,uniq_var3,and,final_version.tex:2276–2325,Remove ordering by maximum; global source uniqueness is separately flagged.
+duality,thm:main,and,final_version.tex:2329–2332,"Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+pro:ex_relax,thm:main,and,final_version.tex:2329–2332,"Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+teo:ex_mfg,thm:main,and,final_version.tex:2329–2332,"Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+reverse,thm:main,and,final_version.tex:2329–2332,"Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+uniq_var3,thm:main,and,final_version.tex:2329–2332,"Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+hprect,u:rect-hypotheses,and,"final_version.tex:2354,2359,2412",Replace only the smooth/radial part of hp2.
+item6.5,u:rect-hypotheses,and,"final_version.tex:2354,2359,2412",Replace only the smooth/radial part of hp2.
+item7,u:rect-hypotheses,and,"final_version.tex:2354,2359,2412",Replace only the smooth/radial part of hp2.
+var3,u:rect-extension,and,final_version.tex:2366–2405,"Reflect on cells, glue across faces, use momentum evenness and the two time-piece estimates to prove the extended subsolution inequality."
+hprect,u:rect-extension,and,final_version.tex:2366–2405,"Reflect on cells, glue across faces, use momentum evenness and the two time-piece estimates to prove the extended subsolution inequality."
+gap:rectangular,u:rect-extension,and,final_version.tex:2366–2405,"Reflect on cells, glue across faces, use momentum evenness and the two time-piece estimates to prove the extended subsolution inequality."
+gap:BV-reflection,u:rect-extension,and,final_version.tex:2366–2405,"Reflect on cells, glue across faces, use momentum evenness and the two time-piece estimates to prove the extended subsolution inequality."
+est_L1,u:rect-extension,and,final_version.tex:2366–2405,"Reflect on cells, glue across faces, use momentum evenness and the two time-piece estimates to prove the extended subsolution inequality."
+est_L3,u:rect-extension,and,final_version.tex:2366–2405,"Reflect on cells, glue across faces, use momentum evenness and the two time-piece estimates to prove the extended subsolution inequality."
+u:rect-hypotheses,ultimoremark,and,final_version.tex:2353–2355,Announce the precise replacement of assumptions.
+gap:rect-transfer,u:rect-transfer,and,"final_version.tex:2002,2419–2420",Source asserts reuse of the remaining proof; instantiate explicitly below.
+hprect,u:bounded-perturbation,and,final_version.tex:2349–2351,Optional unproved extension; not part of the main closures.
+gap:bounded-perturbation,u:bounded-perturbation,and,final_version.tex:2349–2351,Optional unproved extension; not part of the main closures.
+M.lp,standing:exponents,and,final_version.tex:539–540,Conjugate exponent arithmetic and finite-measure conventions.
+gap:data-spaces,standing:data,and,"final_version.tex:379,607",Initial integrability and closure regularity need explicit interpretation.
+M.convex,gap:conjugate-domains,and,final_version.tex:546–595,Separation and affine-envelope ingredients do not yet give extended conjugacy.
+M.lp,gap:conjugate-growth,and,final_version.tex:629–640,Growth optimization and parametric integral/optimizer continuity.
+u:conjugacy,gap:conjugate-growth,and,final_version.tex:629–640,Growth optimization and parametric integral/optimizer continuity.
+gap:conjugate-domains,gap:first-variation,and,final_version.tex:866–889,Conjugate derivative must be valid at the active/vacuum interface.
+C.Sohr,gap:normal-trace,and,final_version.tex:980–991,External normal-trace theorem plus fractional boundary-space embeddings.
+gap:sobolev-trace,gap:normal-trace,and,final_version.tex:980–991,External normal-trace theorem plus fractional boundary-space embeddings.
+gap:normal-trace,gap:slice-tests,and,final_version.tex:986–1064,Extend the trace pairing and identify its time restrictions.
+C.Ekeland,gap:FR,and,final_version.tex:1184,"The cited theorem is an external boundary, not a locally checked proof."
+M.convex,gap:FR,and,final_version.tex:1184,"The cited theorem is an external boundary, not a locally checked proof."
+M.RMK,gap:RMK,and,final_version.tex:1196–1211,Assemble the signed/vector continuous-dual representation.
+M.measure,gap:RMK,and,final_version.tex:1196–1211,Assemble the signed/vector continuous-dual representation.
+gap:data-spaces,gap:affine-tests,and,final_version.tex:1219–1254,Fix smooth test class before using measure annihilators.
+C.Card1order,gap:integral-conjugate,and,final_version.tex:1255–1260,Adapt integral conjugation to the compact cylinder and its boundary-supported measures.
+gap:RMK,gap:integral-conjugate,and,final_version.tex:1255–1260,Adapt integral conjugation to the compact cylinder and its boundary-supported measures.
+gap:perspective,gap:integral-conjugate,and,final_version.tex:1255–1260,Adapt integral conjugation to the compact cylinder and its boundary-supported measures.
+gap:data-spaces,gap:properness,and,final_version.tex:1183–1188,Boundary data determine feasibility and lower bounds.
+u:conjugacy,gap:perspective,and,"final_version.tex:499–506,1275–1286",Extended convex perspective and strictness equality cases.
+M.measure,gap:BV,and,"final_version.tex:780–818,1301",Vector derivative-measure ingredients still need distributional BV construction.
+gap:BV,gap:BV-trace,and,"final_version.tex:1313,1977,2030",Cylinder BV trace and Green theorem.
+M.lp,gap:localization,and,final_version.tex:1324–1328,Cutoff approximation and convergence of integrals.
+C.delfour,gap:tubular,and,"final_version.tex:681–691,1517",Geometric theorem and Jacobian ingredients.
+M.geometry,gap:tubular,and,"final_version.tex:681–691,1517",Geometric theorem and Jacobian ingredients.
+gap:BV,gap:BV-reflection,and,"final_version.tex:1393–1395,1443–1458",Weak chain rule and trace gluing are additional to classical change of variables.
+gap:BV-trace,gap:BV-reflection,and,"final_version.tex:1393–1395,1443–1458",Weak chain rule and trace gluing are additional to classical change of variables.
+M.geometry,gap:BV-reflection,and,"final_version.tex:1393–1395,1443–1458",Weak chain rule and trace gluing are additional to classical change of variables.
+M.lp,gap:radial-threshold,and,final_version.tex:1475–1505,Uniform compact-momentum control after an invertible reflection.
+item6.5,gap:extension-modulus,and,final_version.tex:1601–1614,Carry spatial variation across the reflected boundary.
+M.mollifier,gap:mollification,and,final_version.tex:1576–1622,Native smoothing/Jensen ingredients plus derivative measures.
+M.lp,gap:mollification,and,final_version.tex:1576–1622,Native smoothing/Jensen ingredients plus derivative measures.
+M.convex,gap:mollification,and,final_version.tex:1576–1622,Native smoothing/Jensen ingredients plus derivative measures.
+gap:BV,gap:mollification,and,final_version.tex:1576–1622,Native smoothing/Jensen ingredients plus derivative measures.
+M.mollifier,gap:terminal-patch,and,final_version.tex:1624–1667,Smooth cutoffs can replace the discontinuous source correction.
+C.Card1order,gap:holder,and,final_version.tex:1689–1726,Cited interior estimate requires the BV trace adaptation.
+gap:BV-trace,gap:holder,and,final_version.tex:1689–1726,Cited interior estimate requires the BV trace adaptation.
+u:smooth-extension,gap:boundary-holder,and,"final_version.tex:1765–1774,1886–1890",A fixed collar is needed for a uniform boundary estimate.
+gap:holder,gap:boundary-holder,and,"final_version.tex:1765–1774,1886–1890",A fixed collar is needed for a uniform boundary estimate.
+M.lp,gap:integral-continuity,and,"final_version.tex:1758–1763,2320–2323",Vitali/uniform-integrability ingredients.
+standing:domain,gap:sobolev-trace,and,"final_version.tex:1776–1783,1986–1993","Bounded-domain Sobolev and bounded trace construction; no reflexivity is needed for the W1,1 trace theorem."
+M.lp,gap:dual-inequality-scope,and,final_version.tex:1809–1834,Hölder needs the missing Lq density hypothesis or an alternative argument.
+gap:slice-tests,gap:dual-inequality-scope,and,final_version.tex:1809–1834,Hölder needs the missing Lq density hypothesis or an alternative argument.
+gap:BV,gap:BV-compactness,and,final_version.tex:1935–1942,Separate compactness inputs and identify all derivative limits.
+M.weakdual,gap:BV-compactness,and,final_version.tex:1935–1942,Separate compactness inputs and identify all derivative limits.
+P.lp,gap:BV-compactness,and,final_version.tex:1935–1942,Separate compactness inputs and identify all derivative limits.
+P.reflexive,gap:BV-compactness,and,final_version.tex:1935–1942,Separate compactness inputs and identify all derivative limits.
+M.convex,gap:convex-lsc,and,final_version.tex:1948–1962,Convex integral lsc is not simply pointwise lsc.
+M.lp,gap:convex-lsc,and,final_version.tex:1948–1962,Convex integral lsc is not simply pointwise lsc.
+P.lp,gap:bochner-sobolev,and,final_version.tex:1980–1993,Construct the mixed derivative graph or prove Bochner reflexivity and embedding.
+P.reflexive,gap:bochner-sobolev,and,final_version.tex:1980–1993,Construct the mixed derivative graph or prove Bochner reflexivity and embedding.
+gap:sobolev-trace,gap:bochner-sobolev,and,final_version.tex:1980–1993,Construct the mixed derivative graph or prove Bochner reflexivity and embedding.
+gap:BV-trace,gap:terminal-trace,and,final_version.tex:2028–2036,An endpoint no-concentration premise is not supplied by interior weak-star convergence.
+M.lp,gap:fenchel-defect,and,final_version.tex:2103–2126,"Nonnegative integrals, Hölder and compatible a.e. subsequences."
+u:conjugacy,gap:fenchel-defect,and,final_version.tex:2103–2126,"Nonnegative integrals, Hölder and compatible a.e. subsequences."
+item2,gap:gradient-growth,and,"final_version.tex:819–825,2136",Convex power growth gives derivative and Legendre coercivity estimates.
+M.convex,gap:gradient-growth,and,"final_version.tex:819–825,2136",Convex power growth gives derivative and Legendre coercivity estimates.
+M.measure,gap:measure-order,and,final_version.tex:2141–2159,Signed Lebesgue decomposition needs an order/BV adapter.
+gap:BV,gap:measure-order,and,final_version.tex:2141–2159,Signed Lebesgue decomposition needs an order/BV adapter.
+u:Fstar,gap:measure-order,and,final_version.tex:2141–2159,Signed Lebesgue decomposition needs an order/BV adapter.
+C.Simon,gap:Simon,and,final_version.tex:2250–2258,External time compactness plus bounded-domain Rellich embedding.
+gap:bochner-sobolev,gap:Simon,and,final_version.tex:2250–2258,External time compactness plus bounded-domain Rellich embedding.
+M.lp,gap:slice-product,and,final_version.tex:2254–2260,Identify a.e. spatial slices before taking products.
+gap:slice-tests,gap:slice-product,and,final_version.tex:2254–2260,Identify a.e. spatial slices before taking products.
+u:Fstar,gap:common-source,and,"final_version.tex:2055,2277–2285",Flat conjugate leaves vacuum normalization open.
+gap:BV,gap:maximum,and,final_version.tex:2314–2325,BV lattice/trace calculus and common-source recovery need a theorem.
+gap:BV-trace,gap:maximum,and,final_version.tex:2314–2325,BV lattice/trace calculus and common-source recovery need a theorem.
+M.geometry,gap:rectangular,and,final_version.tex:2366–2405,Classical box integration does not supply weak reflection gluing.
+gap:BV-reflection,gap:rectangular,and,final_version.tex:2366–2405,Classical box integration does not supply weak reflection gluing.
+gap:sobolev-trace,gap:rect-transfer,and,final_version.tex:2419–2420,The nonsmooth box still needs the Lipschitz analytic toolkit.
+gap:BV-compactness,gap:rect-transfer,and,final_version.tex:2419–2420,The nonsmooth box still needs the Lipschitz analytic toolkit.
+u:rect-extension,R.newestimate,and,final_version.tex:2419–2420,Rectangular reuse of newestimate at final_version.tex:1583–1600; Convolve the measure inequality and apply normalized Jensen.
+mollifier,R.newestimate,and,final_version.tex:2419–2420,Rectangular reuse of newestimate at final_version.tex:1583–1600; Convolve the measure inequality and apply normalized Jensen.
+M.convex,R.newestimate,and,final_version.tex:2419–2420,Rectangular reuse of newestimate at final_version.tex:1583–1600; Convolve the measure inequality and apply normalized Jensen.
+R.newestimate,R.eq:tildeveps,and,final_version.tex:2419–2420,Rectangular reuse of eq:tildeveps at final_version.tex:1614–1622; Classical approximate subsolution on the original cylinder.
+u:convolution-error,R.eq:tildeveps,and,final_version.tex:2419–2420,Rectangular reuse of eq:tildeveps at final_version.tex:1614–1622; Classical approximate subsolution on the original cylinder.
+gap:mollification,R.eq:tildeveps,and,final_version.tex:2419–2420,Rectangular reuse of eq:tildeveps at final_version.tex:1614–1622; Classical approximate subsolution on the original cylinder.
+R.eq:tildeveps,R.u:terminal-patch,and,final_version.tex:2419–2420,Rectangular reuse of u:terminal-patch at final_version.tex:1624–1667; Restore terminal data with controlled source correction.
+u:rect-extension,R.eq:stima,and,final_version.tex:2419–2420,Rectangular reuse of eq:stima at final_version.tex:1644–1652; Terminal support and Lipschitz extension give O(ε) error.
+item1,R.eq:stima,and,final_version.tex:2419–2420,Rectangular reuse of eq:stima at final_version.tex:1644–1652; Terminal support and Lipschitz extension give O(ε) error.
+mollifier,R.eq:stima,and,final_version.tex:2419–2420,Rectangular reuse of eq:stima at final_version.tex:1644–1652; Terminal support and Lipschitz extension give O(ε) error.
+R.eq:stima,R.C1def,and,final_version.tex:2419–2420,Rectangular reuse of C1def at final_version.tex:1653–1665; Bound the terminal cutoff derivative contribution.
+R.C1def,R.u:terminal-patch,and,final_version.tex:2419–2420,Rectangular reuse of u:terminal-patch at final_version.tex:1624–1667; Restore terminal data with controlled source correction.
+gap:terminal-patch,R.u:terminal-patch,and,final_version.tex:2419–2420,Rectangular reuse of u:terminal-patch at final_version.tex:1624–1667; Restore terminal data with controlled source correction.
+u:rect-extension,lem:regularization2,and,final_version.tex:2363–2405,Replace only spatial reflection; use the same shifted and terminal time estimates.
+est_L1,lem:regularization2,and,final_version.tex:2363–2405,Replace only spatial reflection; use the same shifted and terminal time estimates.
+est_L3,lem:regularization2,and,final_version.tex:2363–2405,Replace only spatial reflection; use the same shifted and terminal time estimates.
+R.u:terminal-patch,lem:regularization2,and,"final_version.tex:2357–2359,2405","Retain convolution and terminal-patch arguments, including their open gaps."
+gap:mollification,lem:regularization2,and,"final_version.tex:2357–2359,2405","Retain convolution and terminal-patch arguments, including their open gaps."
+var1,lem:regularization2,and,"final_version.tex:2357–2359,2405","Retain convolution and terminal-patch arguments, including their open gaps."
+var3,lem:regularization2,and,"final_version.tex:2357–2359,2405","Retain convolution and terminal-patch arguments, including their open gaps."
+hp,lem:regularization2,and,"final_version.tex:2357–2359,2405","Retain convolution and terminal-patch arguments, including their open gaps."
+u:rect-hypotheses,lem:regularization2,and,"final_version.tex:2357–2359,2405","Retain convolution and terminal-patch arguments, including their open gaps."
+duality,R.thm:main,and,final_version.tex:2419–2420,"Rectangular reuse of thm:main at final_version.tex:2329–2332; Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+lem:regularization2,R.eq:reverse,and,final_version.tex:2419–2420,Rectangular reuse of eq:reverse at final_version.tex:1749–1755; Recovered smooth competitor bounds the primal infimum.
+var1,R.eq:reverse,and,final_version.tex:2419–2420,Rectangular reuse of eq:reverse at final_version.tex:1749–1755; Recovered smooth competitor bounds the primal infimum.
+R.eq:reverse,R.u:recovery-action,and,final_version.tex:2419–2420,Rectangular reuse of u:recovery-action at final_version.tex:1737–1791; Both infimum inequalities; replace α by its positive part after normalization.
+lem:regularization2,R.eq:primaF,and,final_version.tex:2419–2420,Rectangular reuse of eq:primaF at final_version.tex:1757–1763; Monotonicity followed by strong-Lq-prime integral convergence.
+u:Fstar,R.eq:primaF,and,final_version.tex:2419–2420,Rectangular reuse of eq:primaF at final_version.tex:1757–1763; Monotonicity followed by strong-Lq-prime integral convergence.
+hp:FFstar,R.eq:primaF,and,final_version.tex:2419–2420,Rectangular reuse of eq:primaF at final_version.tex:1757–1763; Monotonicity followed by strong-Lq-prime integral convergence.
+gap:integral-continuity,R.eq:primaF,and,final_version.tex:2419–2420,Rectangular reuse of eq:primaF at final_version.tex:1757–1763; Monotonicity followed by strong-Lq-prime integral convergence.
+R.eq:primaF,R.u:recovery-action,and,final_version.tex:2419–2420,Rectangular reuse of u:recovery-action at final_version.tex:1737–1791; Both infimum inequalities; replace α by its positive part after normalization.
+lem:regularization2,R.liminf,and,final_version.tex:2419–2420,Rectangular reuse of liminf at final_version.tex:1765–1774; One-sided initial recovery bound against nonnegative bounded weights.
+lem:holder,R.liminf,and,final_version.tex:2419–2420,Rectangular reuse of liminf at final_version.tex:1765–1774; One-sided initial recovery bound against nonnegative bounded weights.
+u:rect-extension,R.gap:boundary-holder,and,final_version.tex:2419–2420,"Rectangular reuse of gap:boundary-holder at final_version.tex:1765–1774,1886–1890; A fixed collar is needed for a uniform boundary estimate."
+gap:holder,R.gap:boundary-holder,and,final_version.tex:2419–2420,"Rectangular reuse of gap:boundary-holder at final_version.tex:1765–1774,1886–1890; A fixed collar is needed for a uniform boundary estimate."
+R.gap:boundary-holder,R.liminf,and,final_version.tex:2419–2420,Rectangular reuse of liminf at final_version.tex:1765–1774; One-sided initial recovery bound against nonnegative bounded weights.
+gap:BV-trace,R.liminf,and,final_version.tex:2419–2420,Rectangular reuse of liminf at final_version.tex:1765–1774; One-sided initial recovery bound against nonnegative bounded weights.
+R.liminf,R.u:recovery-action,and,final_version.tex:2419–2420,Rectangular reuse of u:recovery-action at final_version.tex:1737–1791; Both infimum inequalities; replace α by its positive part after normalization.
+lem:regularization2,R.eq:convJ,and,final_version.tex:2419–2420,"Rectangular reuse of eq:convJ at final_version.tex:1776–1783; Strong spatial W1,1 convergence gives strong lateral trace convergence."
+gap:sobolev-trace,R.eq:convJ,and,final_version.tex:2419–2420,"Rectangular reuse of eq:convJ at final_version.tex:1776–1783; Strong spatial W1,1 convergence gives strong lateral trace convergence."
+R.eq:convJ,R.u:recovery-action,and,final_version.tex:2419–2420,Rectangular reuse of u:recovery-action at final_version.tex:1737–1791; Both infimum inequalities; replace α by its positive part after normalization.
+var3,R.u:recovery-action,and,final_version.tex:2419–2420,Rectangular reuse of u:recovery-action at final_version.tex:1737–1791; Both infimum inequalities; replace α by its positive part after normalization.
+vanish_Fstar,R.u:recovery-action,and,final_version.tex:2419–2420,Rectangular reuse of u:recovery-action at final_version.tex:1737–1791; Both infimum inequalities; replace α by its positive part after normalization.
+R.u:recovery-action,R.FinalDuality,and,final_version.tex:2419–2420,Rectangular reuse of FinalDuality at final_version.tex:1793; Relaxation and Fenchel–Rockafellar equality.
+eq:duality,R.FinalDuality,and,final_version.tex:2419–2420,Rectangular reuse of FinalDuality at final_version.tex:1793; Relaxation and Fenchel–Rockafellar equality.
+R.FinalDuality,R.thm:duality,and,final_version.tex:2419–2420,"Rectangular reuse of thm:duality at final_version.tex:1334–1339,1793; Main relaxed-duality statement."
+hp,R.thm:duality,and,final_version.tex:2419–2420,"Rectangular reuse of thm:duality at final_version.tex:1334–1339,1793; Main relaxed-duality statement."
+u:rect-hypotheses,R.thm:duality,and,final_version.tex:2419–2420,"Rectangular reuse of thm:duality at final_version.tex:1334–1339,1793; Main relaxed-duality statement."
+R.thm:duality,R.upper_bound,and,final_version.tex:2419–2420,Rectangular reuse of upper_bound at final_version.tex:1854–1869; Smooth minimizing sequence with clipped nonnegative source and bounded action.
+vanish_Fstar,R.upper_bound,and,final_version.tex:2419–2420,Rectangular reuse of upper_bound at final_version.tex:1854–1869; Smooth minimizing sequence with clipped nonnegative source and bounded action.
+var3,R.upper_bound,and,final_version.tex:2419–2420,Rectangular reuse of upper_bound at final_version.tex:1854–1869; Smooth minimizing sequence with clipped nonnegative source and bounded action.
+R.upper_bound,R.u:uniform-bounds,and,final_version.tex:2419–2420,"Rectangular reuse of u:uniform-bounds at final_version.tex:1902–1934; Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+R.upper_bound,R.camundongo,and,final_version.tex:2419–2420,Rectangular reuse of camundongo at final_version.tex:1871–1874; Discard the nonnegative convex cost.
+u:Fstar,R.camundongo,and,final_version.tex:2419–2420,Rectangular reuse of camundongo at final_version.tex:1871–1874; Discard the nonnegative convex cost.
+R.camundongo,R.boundary,and,final_version.tex:2419–2420,Rectangular reuse of boundary at final_version.tex:1892–1900; Strict positivity converts weighted control to L1 trace control.
+lem:holder,R.pos_est,and,final_version.tex:2419–2420,Rectangular reuse of pos_est at final_version.tex:1886–1890; Control positive initial and lateral trace parts uniformly.
+R.gap:boundary-holder,R.pos_est,and,final_version.tex:2419–2420,Rectangular reuse of pos_est at final_version.tex:1886–1890; Control positive initial and lateral trace parts uniformly.
+R.pos_est,R.boundary,and,final_version.tex:2419–2420,Rectangular reuse of boundary at final_version.tex:1892–1900; Strict positivity converts weighted control to L1 trace control.
+item8,R.boundary,and,final_version.tex:2419–2420,Rectangular reuse of boundary at final_version.tex:1892–1900; Strict positivity converts weighted control to L1 trace control.
+R.boundary,R.u:uniform-bounds,and,final_version.tex:2419–2420,"Rectangular reuse of u:uniform-bounds at final_version.tex:1902–1934; Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+hp:FFstar,R.u:uniform-bounds,and,final_version.tex:2419–2420,"Rectangular reuse of u:uniform-bounds at final_version.tex:1902–1934; Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+item2,R.u:uniform-bounds,and,final_version.tex:2419–2420,"Rectangular reuse of u:uniform-bounds at final_version.tex:1902–1934; Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+eq:Iset,R.u:uniform-bounds,and,final_version.tex:2419–2420,"Rectangular reuse of u:uniform-bounds at final_version.tex:1902–1934; Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+M.lp,R.u:uniform-bounds,and,final_version.tex:2419–2420,"Rectangular reuse of u:uniform-bounds at final_version.tex:1902–1934; Source coercivity, gradient estimate, time variation and bulk L1 estimate."
+R.u:uniform-bounds,R.u:compact-limit,and,final_version.tex:2419–2420,Rectangular reuse of u:compact-limit at final_version.tex:1935–1953; Extract and identify the BV/Lp limits and pass the HJ inequality.
+gap:BV-compactness,R.u:compact-limit,and,final_version.tex:2419–2420,Rectangular reuse of u:compact-limit at final_version.tex:1935–1953; Extract and identify the BV/Lp limits and pass the HJ inequality.
+P.lp,R.u:compact-limit,and,final_version.tex:2419–2420,Rectangular reuse of u:compact-limit at final_version.tex:1935–1953; Extract and identify the BV/Lp limits and pass the HJ inequality.
+P.reflexive,R.u:compact-limit,and,final_version.tex:2419–2420,Rectangular reuse of u:compact-limit at final_version.tex:1935–1953; Extract and identify the BV/Lp limits and pass the HJ inequality.
+gap:convex-lsc,R.u:compact-limit,and,final_version.tex:2419–2420,Rectangular reuse of u:compact-limit at final_version.tex:1935–1953; Extract and identify the BV/Lp limits and pass the HJ inequality.
+R.u:compact-limit,R.pro:ex_relax,and,final_version.tex:2419–2420,"Rectangular reuse of pro:ex_relax at final_version.tex:1944–1998; Direct method, including all three action terms."
+R.upper_bound,R.eq:infconv,and,final_version.tex:2419–2420,Rectangular reuse of eq:infconv at final_version.tex:1955–1958; The sequence was selected to minimize the relaxed action.
+R.eq:infconv,R.pro:ex_relax,and,final_version.tex:2419–2420,"Rectangular reuse of pro:ex_relax at final_version.tex:1944–1998; Direct method, including all three action terms."
+R.u:compact-limit,R.limsup,and,final_version.tex:2419–2420,Rectangular reuse of limsup at final_version.tex:1965–1977; Apply the initial-cost estimate to the compactly extracted minimizing sequence.
+lem:holder,R.u:initial-lsc-estimate,and,final_version.tex:2419–2420,"Rectangular reuse of u:initial-lsc-estimate at final_version.tex:1965–1977,2021–2026; Reusable estimate schema: uniform source bound and L1 convergence permit averaging near zero, followed by the one-sided BV trace limit."
+R.gap:boundary-holder,R.u:initial-lsc-estimate,and,final_version.tex:2419–2420,"Rectangular reuse of u:initial-lsc-estimate at final_version.tex:1965–1977,2021–2026; Reusable estimate schema: uniform source bound and L1 convergence permit averaging near zero, followed by the one-sided BV trace limit."
+gap:BV-trace,R.u:initial-lsc-estimate,and,final_version.tex:2419–2420,"Rectangular reuse of u:initial-lsc-estimate at final_version.tex:1965–1977,2021–2026; Reusable estimate schema: uniform source bound and L1 convergence permit averaging near zero, followed by the one-sided BV trace limit."
+R.u:initial-lsc-estimate,R.limsup,and,final_version.tex:2419–2420,Rectangular reuse of limsup at final_version.tex:1965–1977; Apply the initial-cost estimate to the compactly extracted minimizing sequence.
+R.limsup,R.pro:ex_relax,and,final_version.tex:2419–2420,"Rectangular reuse of pro:ex_relax at final_version.tex:1944–1998; Direct method, including all three action terms."
+R.u:uniform-bounds,R.u:lateral-weak,and,final_version.tex:2419–2420,Rectangular reuse of u:lateral-weak at final_version.tex:1979–1993; Weak continuity of the lateral linear functional.
+gap:bochner-sobolev,R.u:lateral-weak,and,final_version.tex:2419–2420,Rectangular reuse of u:lateral-weak at final_version.tex:1979–1993; Weak continuity of the lateral linear functional.
+gap:sobolev-trace,R.u:lateral-weak,and,final_version.tex:2419–2420,Rectangular reuse of u:lateral-weak at final_version.tex:1979–1993; Weak continuity of the lateral linear functional.
+R.u:lateral-weak,R.pro:ex_relax,and,final_version.tex:2419–2420,"Rectangular reuse of pro:ex_relax at final_version.tex:1944–1998; Direct method, including all three action terms."
+gap:convex-lsc,R.pro:ex_relax,and,final_version.tex:2419–2420,"Rectangular reuse of pro:ex_relax at final_version.tex:1944–1998; Direct method, including all three action terms."
+hp,R.pro:ex_relax,and,final_version.tex:2419–2420,"Rectangular reuse of pro:ex_relax at final_version.tex:1944–1998; Direct method, including all three action terms."
+u:rect-hypotheses,R.pro:ex_relax,and,final_version.tex:2419–2420,"Rectangular reuse of pro:ex_relax at final_version.tex:1944–1998; Direct method, including all three action terms."
+hp3,R.pro:ex_relax,and,final_version.tex:2419–2420,"Rectangular reuse of pro:ex_relax at final_version.tex:1944–1998; Direct method, including all three action terms."
+R.pro:ex_relax,R.thm:main,and,final_version.tex:2419–2420,"Rectangular reuse of thm:main at final_version.tex:2329–2332; Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+R.FinalDuality,R.u:fenchel-cost,and,final_version.tex:2419–2420,Rectangular reuse of u:fenchel-cost at final_version.tex:2053–2089; Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+remark35,R.u:fenchel-cost,and,final_version.tex:2419–2420,Rectangular reuse of u:fenchel-cost at final_version.tex:2053–2089; Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+generalformula,R.eqL,and,final_version.tex:2419–2420,"Rectangular reuse of eqL at final_version.tex:1809–1829; Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+lem:regularization2,R.eqL,and,final_version.tex:2419–2420,"Rectangular reuse of eqL at final_version.tex:1809–1829; Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+u:conjugacy,R.eqL,and,final_version.tex:2419–2420,"Rectangular reuse of eqL at final_version.tex:1809–1829; Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+R.liminf,R.eqL,and,final_version.tex:2419–2420,"Rectangular reuse of eqL at final_version.tex:1809–1829; Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+gap:dual-inequality-scope,R.eqL,and,final_version.tex:2419–2420,"Rectangular reuse of eqL at final_version.tex:1809–1829; Fenchel lower bound and recovered initial trace, under justified finite-energy scope."
+R.eqL,R.eq532,and,final_version.tex:2419–2420,Rectangular reuse of eq532 at final_version.tex:1831–1834; Pass the source pairing using Hölder and lateral convergence.
+R.eq:convJ,R.eq532,and,final_version.tex:2419–2420,Rectangular reuse of eq532 at final_version.tex:1831–1834; Pass the source pairing using Hölder and lateral convergence.
+M.lp,R.eq532,and,final_version.tex:2419–2420,Rectangular reuse of eq532 at final_version.tex:1831–1834; Pass the source pairing using Hölder and lateral convergence.
+gap:dual-inequality-scope,R.eq532,and,final_version.tex:2419–2420,Rectangular reuse of eq532 at final_version.tex:1831–1834; Pass the source pairing using Hölder and lateral convergence.
+R.eq532,R.dual_leq,and,final_version.tex:2419–2420,Rectangular reuse of dual_leq at final_version.tex:1836; Rearranged dual inequality.
+R.dual_leq,R.u:fenchel-cost,and,final_version.tex:2419–2420,Rectangular reuse of u:fenchel-cost at final_version.tex:2053–2089; Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+u:conjugacy,R.u:fenchel-cost,and,final_version.tex:2419–2420,Rectangular reuse of u:fenchel-cost at final_version.tex:2053–2089; Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+vanish_Fstar,R.u:fenchel-cost,and,final_version.tex:2419–2420,Rectangular reuse of u:fenchel-cost at final_version.tex:2053–2089; Integrable nonnegative Fenchel defect has zero integral; normalize α at vacuum.
+R.u:fenchel-cost,R.cost_true,and,final_version.tex:2419–2420,Rectangular reuse of cost_true at final_version.tex:2082–2093; Identity applies to the normalized source.
+R.cost_true,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+R.u:fenchel-cost,R.eq:lim_int,and,final_version.tex:2419–2420,Rectangular reuse of eq:lim_int at final_version.tex:2099–2105; Squeeze the pairing using zero duality gap and convergent endpoint/source terms.
+lem:regularization2,R.cor:strong_grad,and,final_version.tex:2419–2420,"Rectangular reuse of cor:strong_grad at final_version.tex:2010–2036; Conditional on a given minimizer, not on the existence theorem."
+R.liminf,R.u:initial-weak,and,final_version.tex:2419–2420,"Rectangular reuse of u:initial-weak at final_version.tex:2021–2026; Apply both estimates to this explicit recovery sequence, whose sources converge strongly and are bounded; test nonnegative L∞ weights, then subtract signs."
+R.u:initial-lsc-estimate,R.u:initial-weak,and,final_version.tex:2419–2420,"Rectangular reuse of u:initial-weak at final_version.tex:2021–2026; Apply both estimates to this explicit recovery sequence, whose sources converge strongly and are bounded; test nonnegative L∞ weights, then subtract signs."
+lem:regularization2,R.u:initial-weak,and,final_version.tex:2419–2420,"Rectangular reuse of u:initial-weak at final_version.tex:2021–2026; Apply both estimates to this explicit recovery sequence, whose sources converge strongly and are bounded; test nonnegative L∞ weights, then subtract signs."
+R.u:initial-weak,R.cor:strong_grad,and,final_version.tex:2419–2420,"Rectangular reuse of cor:strong_grad at final_version.tex:2010–2036; Conditional on a given minimizer, not on the existence theorem."
+R.u:initial-weak,R.u:terminal-trace,and,final_version.tex:2419–2420,Rectangular reuse of u:terminal-trace at final_version.tex:2028–2036; Terminal equality additionally requires control of escaping derivative mass.
+gap:BV-trace,R.u:terminal-trace,and,final_version.tex:2419–2420,Rectangular reuse of u:terminal-trace at final_version.tex:2028–2036; Terminal equality additionally requires control of escaping derivative mass.
+gap:terminal-trace,R.u:terminal-trace,and,final_version.tex:2419–2420,Rectangular reuse of u:terminal-trace at final_version.tex:2028–2036; Terminal equality additionally requires control of escaping derivative mass.
+R.u:terminal-trace,R.cor:strong_grad,and,final_version.tex:2419–2420,"Rectangular reuse of cor:strong_grad at final_version.tex:2010–2036; Conditional on a given minimizer, not on the existence theorem."
+hp,R.cor:strong_grad,and,final_version.tex:2419–2420,"Rectangular reuse of cor:strong_grad at final_version.tex:2010–2036; Conditional on a given minimizer, not on the existence theorem."
+u:rect-hypotheses,R.cor:strong_grad,and,final_version.tex:2419–2420,"Rectangular reuse of cor:strong_grad at final_version.tex:2010–2036; Conditional on a given minimizer, not on the existence theorem."
+hp3,R.cor:strong_grad,and,final_version.tex:2419–2420,"Rectangular reuse of cor:strong_grad at final_version.tex:2010–2036; Conditional on a given minimizer, not on the existence theorem."
+R.cor:strong_grad,R.eq:lim_int,and,final_version.tex:2419–2420,Rectangular reuse of eq:lim_int at final_version.tex:2099–2105; Squeeze the pairing using zero duality gap and convergent endpoint/source terms.
+R.eqL,R.eq:lim_int,and,final_version.tex:2419–2420,Rectangular reuse of eq:lim_int at final_version.tex:2099–2105; Squeeze the pairing using zero duality gap and convergent endpoint/source terms.
+gap:fenchel-defect,R.eq:lim_int,and,final_version.tex:2419–2420,Rectangular reuse of eq:lim_int at final_version.tex:2099–2105; Squeeze the pairing using zero duality gap and convergent endpoint/source terms.
+R.eq:lim_int,R.eq:lim_zero,and,final_version.tex:2419–2420,Rectangular reuse of eq:lim_zero at final_version.tex:2107–2109; Rewrite as nonnegative weighted Fenchel defects.
+R.eq:lim_zero,R.drift_true,and,final_version.tex:2419–2420,Rectangular reuse of drift_true at final_version.tex:2111–2134; Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+R.cor:strong_grad,R.drift_true,and,final_version.tex:2419–2420,Rectangular reuse of drift_true at final_version.tex:2111–2134; Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+u:conjugacy,R.drift_true,and,final_version.tex:2419–2420,Rectangular reuse of drift_true at final_version.tex:2111–2134; Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+u:perspective,R.drift_true,and,final_version.tex:2419–2420,Rectangular reuse of drift_true at final_version.tex:2111–2134; Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+M.lp,R.drift_true,and,final_version.tex:2419–2420,Rectangular reuse of drift_true at final_version.tex:2111–2134; Choose a common a.e. subsequence; Fenchel equality at its limit and zero vacuum flux.
+R.drift_true,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+R.drift_true,R.u:weighted-gradient,and,final_version.tex:2419–2420,Rectangular reuse of u:weighted-gradient at final_version.tex:2136; Weighted gradient estimate follows from finite perspective action.
+gap:gradient-growth,R.u:weighted-gradient,and,final_version.tex:2419–2420,Rectangular reuse of u:weighted-gradient at final_version.tex:2136; Weighted gradient estimate follows from finite perspective action.
+u:Hstar,R.u:weighted-gradient,and,final_version.tex:2419–2420,Rectangular reuse of u:weighted-gradient at final_version.tex:2136; Weighted gradient estimate follows from finite perspective action.
+R.u:weighted-gradient,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+R.cost_true,R.u:HJ-contact,and,final_version.tex:2419–2420,Rectangular reuse of u:HJ-contact at final_version.tex:2141–2159; Lower the ac HJ source and use strict increase on the active range only.
+u:Fstar,R.u:HJ-contact,and,final_version.tex:2419–2420,Rectangular reuse of u:HJ-contact at final_version.tex:2141–2159; Lower the ac HJ source and use strict increase on the active range only.
+gap:measure-order,R.u:HJ-contact,and,final_version.tex:2419–2420,Rectangular reuse of u:HJ-contact at final_version.tex:2141–2159; Lower the ac HJ source and use strict increase on the active range only.
+R.u:HJ-contact,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+R.u:fenchel-cost,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+R.cor:strong_grad,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+defmfg,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+hp,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+u:rect-hypotheses,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+hp3,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+hp4,R.teo:ex_mfg,and,final_version.tex:2419–2420,Rectangular reuse of teo:ex_mfg at final_version.tex:2048–2159; Given minimizers yield all five weak-solution requirements; hp4 is stated but not visibly used here.
+R.teo:ex_mfg,R.thm:main,and,final_version.tex:2419–2420,"Rectangular reuse of thm:main at final_version.tex:2329–2332; Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+defmfg,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+R.FinalDuality,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+generalformula,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+u:conjugacy,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+gap:gradient-growth,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+prop_regM,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+remark35,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+R.dual_leq,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+hp,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+u:rect-hypotheses,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+hp3,R.reverse,and,final_version.tex:2419–2420,"Rectangular reuse of reverse at final_version.tex:2169–2219; From a given solution, construct finite-action pairs and prove both variational comparisons."
+R.reverse,R.thm:main,and,final_version.tex:2419–2420,"Rectangular reuse of thm:main at final_version.tex:2329–2332; Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+duality,R.equality,and,final_version.tex:2419–2420,Rectangular reuse of equality at final_version.tex:2280–2286; Equal actions for a common normalized source imply equal boundary costs.
+R.teo:ex_mfg,R.equality,and,final_version.tex:2419–2420,Rectangular reuse of equality at final_version.tex:2280–2286; Equal actions for a common normalized source imply equal boundary costs.
+gap:common-source,R.equality,and,final_version.tex:2419–2420,Rectangular reuse of equality at final_version.tex:2280–2286; Equal actions for a common normalized source imply equal boundary costs.
+R.equality,R.u:ordered-uniqueness,and,final_version.tex:2419–2420,Rectangular reuse of u:ordered-uniqueness at final_version.tex:2297–2307; Order passes to traces; nonnegative boundary contributions vanish.
+R.reverse,R.leq,and,final_version.tex:2419–2420,"Rectangular reuse of leq at final_version.tex:2241–2262; Apply recovery on [0,t] and pass all slice/boundary pairings."
+prop_regM,R.leq,and,final_version.tex:2419–2420,"Rectangular reuse of leq at final_version.tex:2241–2262; Apply recovery on [0,t] and pass all slice/boundary pairings."
+R.cor:strong_grad,R.leq,and,final_version.tex:2419–2420,"Rectangular reuse of leq at final_version.tex:2241–2262; Apply recovery on [0,t] and pass all slice/boundary pairings."
+generalformula,R.leq,and,final_version.tex:2419–2420,"Rectangular reuse of leq at final_version.tex:2241–2262; Apply recovery on [0,t] and pass all slice/boundary pairings."
+R.dual_leq,R.cor:dual,and,final_version.tex:2419–2420,Rectangular reuse of cor:dual at final_version.tex:1799–1807; General source statement; its broad admissibility is flagged.
+var2,R.cor:dual,and,final_version.tex:2419–2420,Rectangular reuse of cor:dual at final_version.tex:1799–1807; General source statement; its broad admissibility is flagged.
+var3,R.cor:dual,and,final_version.tex:2419–2420,Rectangular reuse of cor:dual at final_version.tex:1799–1807; General source statement; its broad admissibility is flagged.
+hp,R.cor:dual,and,final_version.tex:2419–2420,Rectangular reuse of cor:dual at final_version.tex:1799–1807; General source statement; its broad admissibility is flagged.
+u:rect-hypotheses,R.cor:dual,and,final_version.tex:2419–2420,Rectangular reuse of cor:dual at final_version.tex:1799–1807; General source statement; its broad admissibility is flagged.
+R.cor:dual,R.leq,and,final_version.tex:2419–2420,"Rectangular reuse of leq at final_version.tex:2241–2262; Apply recovery on [0,t] and pass all slice/boundary pairings."
+R.cor:strong_grad,R.u:localized-compactness,and,final_version.tex:2419–2420,Rectangular reuse of u:localized-compactness at final_version.tex:2250–2260; Strong a.e.-time Lq-prime convergence pairs with density slices.
+gap:Simon,R.u:localized-compactness,and,final_version.tex:2419–2420,Rectangular reuse of u:localized-compactness at final_version.tex:2250–2260; Strong a.e.-time Lq-prime convergence pairs with density slices.
+gap:slice-product,R.u:localized-compactness,and,final_version.tex:2419–2420,Rectangular reuse of u:localized-compactness at final_version.tex:2250–2260; Strong a.e.-time Lq-prime convergence pairs with density slices.
+item9,R.u:localized-compactness,and,final_version.tex:2419–2420,Rectangular reuse of u:localized-compactness at final_version.tex:2250–2260; Strong a.e.-time Lq-prime convergence pairs with density slices.
+R.u:localized-compactness,R.leq,and,final_version.tex:2419–2420,"Rectangular reuse of leq at final_version.tex:2241–2262; Apply recovery on [0,t] and pass all slice/boundary pairings."
+R.leq,R.gen_dual_eq,and,final_version.tex:2419–2420,"Rectangular reuse of gen_dual_eq at final_version.tex:2264–2272; Use the analogous [t,T] inequality and the global energy equality."
+dual_eq,R.gen_dual_eq,and,final_version.tex:2419–2420,"Rectangular reuse of gen_dual_eq at final_version.tex:2264–2272; Use the analogous [t,T] inequality and the global energy equality."
+gap:slice-product,R.gen_dual_eq,and,final_version.tex:2419–2420,"Rectangular reuse of gen_dual_eq at final_version.tex:2264–2272; Use the analogous [t,T] inequality and the global energy equality."
+R.gen_dual_eq,R.lem81,and,final_version.tex:2419–2420,"Rectangular reuse of lem81 at final_version.tex:2232–2236,2272; Localized energy for a.e. time."
+defmfg,R.lem81,and,final_version.tex:2419–2420,"Rectangular reuse of lem81 at final_version.tex:2232–2236,2272; Localized energy for a.e. time."
+hp,R.lem81,and,final_version.tex:2419–2420,"Rectangular reuse of lem81 at final_version.tex:2232–2236,2272; Localized energy for a.e. time."
+u:rect-hypotheses,R.lem81,and,final_version.tex:2419–2420,"Rectangular reuse of lem81 at final_version.tex:2232–2236,2272; Localized energy for a.e. time."
+hp3,R.lem81,and,final_version.tex:2419–2420,"Rectangular reuse of lem81 at final_version.tex:2232–2236,2272; Localized energy for a.e. time."
+hp4,R.lem81,and,final_version.tex:2419–2420,"Rectangular reuse of lem81 at final_version.tex:2232–2236,2272; Localized energy for a.e. time."
+R.lem81,R.prima,and,final_version.tex:2419–2420,Rectangular reuse of prima at final_version.tex:2288–2291; First solution localized energy identity.
+R.prima,R.u:ordered-uniqueness,and,final_version.tex:2419–2420,Rectangular reuse of u:ordered-uniqueness at final_version.tex:2297–2307; Order passes to traces; nonnegative boundary contributions vanish.
+R.lem81,R.seconda,and,final_version.tex:2419–2420,Rectangular reuse of seconda at final_version.tex:2292–2294; Second solution localized energy identity.
+R.seconda,R.u:ordered-uniqueness,and,final_version.tex:2419–2420,Rectangular reuse of u:ordered-uniqueness at final_version.tex:2297–2307; Order passes to traces; nonnegative boundary contributions vanish.
+item8,R.u:ordered-uniqueness,and,final_version.tex:2419–2420,Rectangular reuse of u:ordered-uniqueness at final_version.tex:2297–2307; Order passes to traces; nonnegative boundary contributions vanish.
+gap:BV-trace,R.u:ordered-uniqueness,and,final_version.tex:2419–2420,Rectangular reuse of u:ordered-uniqueness at final_version.tex:2297–2307; Order passes to traces; nonnegative boundary contributions vanish.
+R.u:ordered-uniqueness,R.uniq_var3,and,final_version.tex:2419–2420,Rectangular reuse of uniq_var3 at final_version.tex:2276–2325; Remove ordering by maximum; global source uniqueness is separately flagged.
+lem:regularization2,R.u:max-subsolution,and,final_version.tex:2419–2420,"Rectangular reuse of u:max-subsolution at final_version.tex:2310–2325; Common source recovery, lattice calculus and nonlinear integral passage."
+gap:maximum,R.u:max-subsolution,and,final_version.tex:2419–2420,"Rectangular reuse of u:max-subsolution at final_version.tex:2310–2325; Common source recovery, lattice calculus and nonlinear integral passage."
+gap:integral-continuity,R.u:max-subsolution,and,final_version.tex:2419–2420,"Rectangular reuse of u:max-subsolution at final_version.tex:2310–2325; Common source recovery, lattice calculus and nonlinear integral passage."
+R.u:max-subsolution,R.uniq_var3,and,final_version.tex:2419–2420,Rectangular reuse of uniq_var3 at final_version.tex:2276–2325; Remove ordering by maximum; global source uniqueness is separately flagged.
+gap:common-source,R.uniq_var3,and,final_version.tex:2419–2420,Rectangular reuse of uniq_var3 at final_version.tex:2276–2325; Remove ordering by maximum; global source uniqueness is separately flagged.
+hp,R.uniq_var3,and,final_version.tex:2419–2420,Rectangular reuse of uniq_var3 at final_version.tex:2276–2325; Remove ordering by maximum; global source uniqueness is separately flagged.
+u:rect-hypotheses,R.uniq_var3,and,final_version.tex:2419–2420,Rectangular reuse of uniq_var3 at final_version.tex:2276–2325; Remove ordering by maximum; global source uniqueness is separately flagged.
+hp3,R.uniq_var3,and,final_version.tex:2419–2420,Rectangular reuse of uniq_var3 at final_version.tex:2276–2325; Remove ordering by maximum; global source uniqueness is separately flagged.
+hp4,R.uniq_var3,and,final_version.tex:2419–2420,Rectangular reuse of uniq_var3 at final_version.tex:2276–2325; Remove ordering by maximum; global source uniqueness is separately flagged.
+R.uniq_var3,R.thm:main,and,final_version.tex:2419–2420,"Rectangular reuse of thm:main at final_version.tex:2329–2332; Attainment plus optimizer-to-solution, then converse and both uniqueness results."
+R.thm:main,thm:mainalt,and,final_version.tex:2410–2420,The main proof after substituting rectangular regularization and the retained exponent assumptions.
+u:rect-transfer,thm:mainalt,and,final_version.tex:2410–2420,The main proof after substituting rectangular regularization and the retained exponent assumptions.
+u:rect-hypotheses,thm:mainalt,and,final_version.tex:2410–2420,The main proof after substituting rectangular regularization and the retained exponent assumptions.

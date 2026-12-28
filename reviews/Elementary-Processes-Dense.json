@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "26bb68ed9431eff9881924b5308ea213821ce4d0393edd619b4274e077889dc8",
+    "comparison": "reviews/Elementary-Processes-Dense.codex.comparison.md",
+    "comparison_sha256": "e0e3ef38a6227c59d01d0d3b5fa57aec6f811e9adb4db048fb4af2f7fbf2c78a",
+    "reviewed_commit": "dc5309a62b33725699e9362d5ccc4d9b75b93c0d",
+    "date": "2026-12-19T05:58:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "26bb68ed9431eff9881924b5308ea213821ce4d0393edd619b4274e077889dc8",
+    "comparison": "reviews/Elementary-Processes-Dense.antigravity.comparison.md",
+    "comparison_sha256": "022c0be7588dd5b79c3aaad691e84233625a38dc2217d64f0c50bdc0faf2ecad",
+    "reviewed_commit": "85af286c6af34bc1c3e6e9aa3c83e103572d7946",
+    "date": "2026-12-19T07:42:51+00:00"
+  }
+]

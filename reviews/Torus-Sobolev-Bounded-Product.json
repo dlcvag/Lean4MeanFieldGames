@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d04e5a2d37642f2223d43ec6e0b570c6fdb8b54db25ec692426e5ce5af33e62e",
+    "comparison": "reviews/Torus-Sobolev-Bounded-Product.comparison.md",
+    "comparison_sha256": "29970fa8c17d53731bc44d6e67eebcf839ff765ad4801fd324d161926d362255",
+    "reviewed_commit": "124fc8ef1d40e7d88c51cee96b109c76f4599a8e",
+    "date": "2026-11-28T06:48:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "825746840e544e22620a05772cd3fc03aefc812be26d10c7a326a6de9f808a6e",
+    "comparison": "reviews/Torus-Sobolev-Bounded-Product.comparison.md",
+    "comparison_sha256": "192730bf08b1555ab26d7699fa54510ce4756931aa722cd628fccac6fe63aab6",
+    "reviewed_commit": "5fa2a87d95cc56f5215e59d302081a2dcd824cab",
+    "date": "2026-12-03T16:46:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "825746840e544e22620a05772cd3fc03aefc812be26d10c7a326a6de9f808a6e",
+    "comparison": "reviews/Torus-Sobolev-Bounded-Product.claude.comparison.md",
+    "comparison_sha256": "d4fd4fe826cb663cfaced5815e7b73c4ae63c942c40749262c020ffc42b66708",
+    "reviewed_commit": "025560bb32bc802bb346845bb97da32b316e9e43",
+    "date": "2026-12-15T04:19:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "825746840e544e22620a05772cd3fc03aefc812be26d10c7a326a6de9f808a6e",
+    "comparison": "reviews/Torus-Sobolev-Bounded-Product.codex.comparison.md",
+    "comparison_sha256": "dcabc0e85d835789c2fd6ce85e5b374c48f7c9c3d66a08655d9b51eb9c69e016",
+    "reviewed_commit": "b25f05c8f5245987db6f7c2d139cdde30e588546",
+    "date": "2026-12-15T04:25:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "825746840e544e22620a05772cd3fc03aefc812be26d10c7a326a6de9f808a6e",
+    "comparison": "reviews/Torus-Sobolev-Bounded-Product.comparison.md",
+    "comparison_sha256": "b6747b3aedaf6e1cde14c5a6a49504f699e035ca4b439a4b6fe42f9da573262a",
+    "reviewed_commit": "d425941a2439f041608b3b3de21ded9934ca872c",
+    "date": "2026-12-15T06:44:34+00:00"
+  }
+]

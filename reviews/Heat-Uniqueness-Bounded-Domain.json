@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b1595dab43a280b2ba6a844d5dda6d5b74aee7f2e7e87dda3ff96ae00f74e0bb",
+    "comparison": "reviews/Heat-Uniqueness-Bounded-Domain.comparison.md",
+    "comparison_sha256": "59acd00c4c4a39f1c95d2d7b7e3a1d0801103a9ebb99cabcd044f310c416bbdf",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b1595dab43a280b2ba6a844d5dda6d5b74aee7f2e7e87dda3ff96ae00f74e0bb",
+    "comparison": "reviews/Heat-Uniqueness-Bounded-Domain.claude.comparison.md",
+    "comparison_sha256": "a7fe73d15dea1ed522966ccd12d3ce57eb673fd000466e1e6dfcb7fa7c6a7dff",
+    "reviewed_commit": "3d4b26ceeaf0cfe96ef0d2e1bf8049ca2c86c076",
+    "date": "2026-11-27T08:02:02+00:00"
+  }
+]

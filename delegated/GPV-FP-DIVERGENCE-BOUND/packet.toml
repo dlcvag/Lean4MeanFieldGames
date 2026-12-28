@@ -1,0 +1,9 @@
+id = "GPV-FP-DIVERGENCE-BOUND"
+assigned_to = "antigravity"
+priority = 102
+tasks = ["GPV-FP-DIVERGENCE-BOUND"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/DivergenceBound.lean",
+  "docs/proposals/GPV-FP-DIVERGENCE-BOUND.md",
+  "delegated/GPV-FP-DIVERGENCE-BOUND/REPORT.md"
+]

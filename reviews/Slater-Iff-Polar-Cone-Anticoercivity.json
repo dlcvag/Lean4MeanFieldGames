@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "594fe0f759f07738bde4c9ce41a245e76866c125514418a22a2f1f5fbc7aeb15",
+    "comparison": "reviews/Slater-Iff-Polar-Cone-Anticoercivity.comparison.md",
+    "comparison_sha256": "b7d3840e63e1209418ffa1c3de73d6f80f33bba687207a1bff0eb0973d506235",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "594fe0f759f07738bde4c9ce41a245e76866c125514418a22a2f1f5fbc7aeb15",
+    "comparison": "reviews/Slater-Iff-Polar-Cone-Anticoercivity.claude.comparison.md",
+    "comparison_sha256": "61297b15e7eb262bd1ed57ba9bdd5596504d662a21f372484a5e4c9dcf5acd71",
+    "reviewed_commit": "5b241ebb2b9cb1aaaf35509582941ea08a45adb9",
+    "date": "2026-11-28T22:22:46+00:00"
+  }
+]

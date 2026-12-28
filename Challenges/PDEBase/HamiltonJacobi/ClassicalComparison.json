@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ClassicalComparison",
+  "solution_module": "PDEBase.HamiltonJacobi.ClassicalComparison",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.viscous_hj_classical_comparison_timeDependent",
+    "PDEBase.HamiltonJacobi.viscous_hj_classical_comparison",
+    "PDEBase.HamiltonJacobi.viscous_hj_classical_uniqueness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,44 @@
+# Sections of the chapter "Functional analysis", in order. Each lists the Lean files whose notes it holds,
+# named from the chapter's folder; `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Hahn–Banach, open mapping and annihilators"
+files = ["HahnBanachBasics", "BanachComplements", "OpenMappingCorollaries", "Annihilators",
+  "FiniteCodimension", "SequenceDuals"]
+
+[[section]]
+title = "Adjoints and the closed range theorem"
+files = ["AdjointComplements", "ClosedRange", "MazurComplements", "Spec.UnboundedAdjoint",
+  "UnboundedAdjoint", "UnboundedAdjointReflexive"]
+
+[[section]]
+title = "Weak and weak-* topologies"
+files = ["WeakConvergence", "WeakTopologyBasics", "WeakNeighborhoods", "WeakClosure",
+  "KreinSmulian", "Separability"]
+
+[[section]]
+title = "Reflexivity and uniform convexity"
+files = ["Reflexive", "ReflexiveGeneral", "Kakutani", "EberleinSmulian",
+  "WeakSequentialCompleteness", "WeakProduct", "RadonRiesz", "Quotients"]
+
+[[section]]
+title = "Hilbert spaces and variational inequalities"
+files = ["HilbertProjection", "HilbertBasisCountable", "SeparableHilbert", "ComplexHilbert",
+  "ComplexStampacchia", "Spec.ComplexConjugate", "ComplexConvexDuality"]
+
+[[section]]
+title = "Compact operators and Fredholm theory"
+files = ["AscoliArzela", "CompactOperatorBasics", "CompactOperators", "CompactComplements"]
+
+[[section]]
+title = "Spectrum, numerical range and positive operators"
+files = ["SpectrumBasics", "Spec.NumericalRange", "NumericalRangeConvex", "PositiveOperators"]
+
+[[section]]
+title = "Spectral theory of compact operators"
+files = ["SpectralCompact", "CompactNormal", "Spec.HilbertSchmidtKernel", "HilbertSchmidtKernel",
+  "HilbertSchmidtExpansion"]
+
+[[section]]
+title = "Riesz representation of measures"
+files = ["SignedRieszMarkovKakutani", "SignedRiesz", "VectorRiesz", "VectorRieszOpen"]

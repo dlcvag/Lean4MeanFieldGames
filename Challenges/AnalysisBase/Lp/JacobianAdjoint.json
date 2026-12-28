@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.JacobianAdjoint",
+  "solution_module": "AnalysisBase.Lp.JacobianAdjoint",
+  "theorem_names": [
+    "AnalysisBase.Lp.abs_det_sq_eq_det_adjoint_comp",
+    "AnalysisBase.Lp.abs_det_sq_eq_det_comp_adjoint"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

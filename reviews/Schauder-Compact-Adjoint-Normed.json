@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "61efe6b5b48d45b1c531ba346f4815e5e771421264203a2aa00721d9e9b0f0eb",
+    "comparison": "reviews/Schauder-Compact-Adjoint-Normed.comparison.md",
+    "comparison_sha256": "20d19224a7b65b129f635af65c0c81d745d1e86775b352aaa7e700977b45c789",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "61efe6b5b48d45b1c531ba346f4815e5e771421264203a2aa00721d9e9b0f0eb",
+    "comparison": "reviews/Schauder-Compact-Adjoint-Normed.claude.comparison.md",
+    "comparison_sha256": "754002b555fe8c1645cc6b099c63a72533a797a388188f0c4a09f7ca0307149f",
+    "reviewed_commit": "f55b596887109f7fda621218b8f66a88ef3be1bc",
+    "date": "2026-11-28T20:17:30+00:00"
+  }
+]

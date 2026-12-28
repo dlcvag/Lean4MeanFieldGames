@@ -1,0 +1,9 @@
+id = "CONTROL-ACTION-VALUE-BASICS"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["CONTROL-ACTION-VALUE-BASICS"]
+allowed_paths = [
+  "lean/PDEBase/Control/ActionValueBasics.lean",
+  "docs/proposals/CONTROL-ACTION-VALUE-BASICS.md",
+  "delegated/CONTROL-ACTION-VALUE-BASICS/REPORT.md"
+]

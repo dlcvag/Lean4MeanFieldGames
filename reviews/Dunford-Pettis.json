@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d1bddec86f8200ebbaaaa2547eefd8f0c5c8c10c0f2591bc093826c14d6765e4",
+    "comparison": "reviews/Dunford-Pettis.comparison.md",
+    "reviewed_commit": "f96155d6f7c53ff107c458bf275862eeceacfb77",
+    "date": "2026-11-03T18:05:58+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "d1bddec86f8200ebbaaaa2547eefd8f0c5c8c10c0f2591bc093826c14d6765e4",
+    "date": "2026-11-03T18:21:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cb64ef8ad2f2c37d6d818d761e5a6cf2b327b191177b6fd42d5a1ec71b92c3b5",
+    "comparison": "reviews/Dunford-Pettis.comparison.md",
+    "comparison_sha256": "1f274d6e3eea8a0af37c935d1fe61f2eb6be45ce69679c92df18257133f86b14",
+    "reviewed_commit": "13f042b60b483031d5058e14c75e6390a5bdca5e",
+    "date": "2026-11-10T17:53:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cb64ef8ad2f2c37d6d818d761e5a6cf2b327b191177b6fd42d5a1ec71b92c3b5",
+    "comparison": "reviews/Dunford-Pettis.codex.comparison.md",
+    "comparison_sha256": "d60a0c82751a52012e69fe49c03b6137f8881a755055d245bcfdee01f3fde958",
+    "reviewed_commit": "4c52a5b07dfe0659a2019fc117c41df1072fce6e",
+    "date": "2026-11-27T11:22:01+00:00"
+  }
+]

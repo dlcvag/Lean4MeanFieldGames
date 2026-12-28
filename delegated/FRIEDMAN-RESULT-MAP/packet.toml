@@ -1,0 +1,8 @@
+id = "FRIEDMAN-RESULT-MAP"
+assigned_to = "codex"
+priority = 73
+tasks = ["FRIEDMAN-RESULT-MAP"]
+allowed_paths = [
+  "paper_registry/inventory/Friedman1982-map.csv",
+  "delegated/FRIEDMAN-RESULT-MAP/REPORT.md"
+]

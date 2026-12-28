@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianTwoWells",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianTwoWells",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_eq_max_min_of_radial_twoWells",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_neg_of_radial_twoWells"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

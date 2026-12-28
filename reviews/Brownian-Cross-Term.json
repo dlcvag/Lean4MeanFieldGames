@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ecae33ca3b75b575ecd5605d82465caec39f03dbd88b180166e7288d0e732870",
+    "comparison": "reviews/Brownian-Cross-Term.codex.comparison.md",
+    "comparison_sha256": "ce514ac7aa3ac987f1b9c259411c433fdec941e2c25fdd63fc220e45a7289db3",
+    "reviewed_commit": "66b94747cc53176599355a2507dafa3966b25ee0",
+    "date": "2026-12-19T06:22:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ecae33ca3b75b575ecd5605d82465caec39f03dbd88b180166e7288d0e732870",
+    "comparison": "reviews/Brownian-Cross-Term.antigravity.comparison.md",
+    "comparison_sha256": "9759bfffbbf6ecb4fe87b8e463802533506556dc77835022400c36533402a9f2",
+    "reviewed_commit": "541700d4696bac8a7e6c36da3a7c24257edfa97a",
+    "date": "2026-12-19T08:10:10+00:00"
+  }
+]

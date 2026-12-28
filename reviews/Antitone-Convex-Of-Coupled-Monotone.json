@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-hamiltonian",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "05e2875a8d935d00a43611466d330d4c2983ae45cf199afb0153bfb4407b262d",
+    "comparison": "reviews/Antitone-Convex-Of-Coupled-Monotone.comparison.md",
+    "reviewed_commit": "4fdaebca14fdf47ee5eab46685066260a9c7913d",
+    "date": "2026-11-04T05:27:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ce4cdf4dee010a43bf7fde381cc03b00bac7d021fbecdaba7ab6b04fd1e5d239",
+    "comparison": "reviews/Antitone-Convex-Of-Coupled-Monotone.comparison.md",
+    "comparison_sha256": "a8beab1f96a7798431a76cfc1c999d6a8bef4a697f5e2ae730bec9b050fccc55",
+    "reviewed_commit": "2f42610ec66792fa1e9534488f7e84639fa47eea",
+    "date": "2026-11-10T21:49:11+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "ce4cdf4dee010a43bf7fde381cc03b00bac7d021fbecdaba7ab6b04fd1e5d239",
+    "date": "2026-11-19T18:15:35+00:00"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "07af2a14d5585fbcdbd14c03b8d1f4dfca25090f963728b2e18bd326cc471807",
+    "comparison": "reviews/Prob-Simplex-Contraction-Fixed-Point-Exists-Unique.comparison.md",
+    "comparison_sha256": "24229764a2a870214e933b92820f4bebe6998699417e0096ca0b15a9d278bd12",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "07af2a14d5585fbcdbd14c03b8d1f4dfca25090f963728b2e18bd326cc471807",
+    "comparison": "reviews/Prob-Simplex-Contraction-Fixed-Point-Exists-Unique.codex.comparison.md",
+    "comparison_sha256": "a35628f4f86b2ad9fd4876a01de42175b4c4c03ceea6d8d40398e0304ac9b0fd",
+    "reviewed_commit": "2b77b2f213416f026b95b5384c6640c40d923d4b",
+    "date": "2026-12-05T09:50:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "07af2a14d5585fbcdbd14c03b8d1f4dfca25090f963728b2e18bd326cc471807",
+    "comparison": "reviews/Prob-Simplex-Contraction-Fixed-Point-Exists-Unique.codex.comparison.md",
+    "comparison_sha256": "fd88ee26d2d77fbe203c21f59f0ce091e3301d80169d247600736af2ccdab7cc",
+    "reviewed_commit": "a8f3aa3a686b3accfa7d66ee13da072ae944041e",
+    "date": "2026-12-20T16:24:54+00:00"
+  }
+]

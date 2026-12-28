@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c8730ad2e2206a6eeb444df9a8fb69111c8cf8add385b51688a8d0018b326ce5",
+    "comparison": "reviews/Perron-Static-Viscosity-Solution.comparison.md",
+    "comparison_sha256": "13408b18fcb26a415e1d3f01347c2796919cd6edd2fdd365a0a78b13cf14e885",
+    "reviewed_commit": "0e88a84613af51c0120d452de15330e0850dbba1",
+    "date": "2026-12-01T00:26:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c8730ad2e2206a6eeb444df9a8fb69111c8cf8add385b51688a8d0018b326ce5",
+    "comparison": "reviews/Perron-Static-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "5a031bbb7865e0d94e657c540b375de5d410a53fbf80b976c5c0c3d9baace5f1",
+    "reviewed_commit": "a944f026e2fa9fa54dbe8a62827ebb6b7759c117",
+    "date": "2026-12-04T13:17:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8f53e0a7e509a2f90e7116b8c7bc3e5aa4f6bcef5b1329920b119c69d9c3dceb",
+    "comparison": "reviews/Perron-Static-Viscosity-Solution.comparison.md",
+    "comparison_sha256": "cc168725df334d80b523b45805a6e304294cc84d17aff54ed51bdfd97e302cef",
+    "reviewed_commit": "9a37732f535ed17f9f86fb2412c86f82a993b5a8",
+    "date": "2026-12-07T11:32:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8f53e0a7e509a2f90e7116b8c7bc3e5aa4f6bcef5b1329920b119c69d9c3dceb",
+    "comparison": "reviews/Perron-Static-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "3c42320aa4bed6a1dddde488b5a7045b461c1ae226180bcbfe046f88466ec11c",
+    "reviewed_commit": "1c60346971ef830086f8269cc8f37e8820001266",
+    "date": "2026-12-07T11:40:19+00:00"
+  }
+]

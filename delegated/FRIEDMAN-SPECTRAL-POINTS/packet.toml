@@ -1,0 +1,9 @@
+id = "FRIEDMAN-SPECTRAL-POINTS"
+assigned_to = "antigravity"
+priority = 65
+tasks = ["FRIEDMAN-SPECTRAL-POINTS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/SpectralFamilySpectrum.lean",
+  "docs/proposals/FRIEDMAN-SPECTRAL-POINTS.md",
+  "delegated/FRIEDMAN-SPECTRAL-POINTS/REPORT.md"
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2a7ddc8c71a9e1aca84b4b82c1c0be5f20396c116b228e62c623658ece25db73",
+    "comparison": "reviews/Box-Even-Reflection.comparison.md",
+    "comparison_sha256": "a58717c93f43c0380c18c2d935e5b7010b6f8d965805aba77d3e655925930733",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2a7ddc8c71a9e1aca84b4b82c1c0be5f20396c116b228e62c623658ece25db73",
+    "comparison": "reviews/Box-Even-Reflection.antigravity.comparison.md",
+    "comparison_sha256": "058fea969af6ff298264441be4846eaaafc00e0407beaf7c3dc717ad6c00e410",
+    "reviewed_commit": "589c9ebaa36d343bd0a4adf18118799a8f78798b",
+    "date": "2026-11-25T03:14:04+00:00"
+  }
+]

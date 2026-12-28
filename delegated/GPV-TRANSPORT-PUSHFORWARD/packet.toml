@@ -1,0 +1,9 @@
+id = "GPV-TRANSPORT-PUSHFORWARD"
+assigned_to = "antigravity"
+priority = 106
+tasks = ["GPV-TRANSPORT-PUSHFORWARD"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/TransportPushforward.lean",
+  "docs/proposals/GPV-TRANSPORT-PUSHFORWARD.md",
+  "delegated/GPV-TRANSPORT-PUSHFORWARD/REPORT.md"
+]

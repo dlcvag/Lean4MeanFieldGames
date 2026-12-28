@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e04968bbda54ab061f5fa88cdde30a1b4286ea79c795ccf4d8cf99b82b0070b6",
+    "comparison": "reviews/Almost-Periodic-Coercive-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "0c7999386547917641b394c5531116d02118f638982f8281fce61e0f8c2652b3",
+    "reviewed_commit": "c3765ddc77917bc0bb5b4bee5aeb3b065ee48669",
+    "date": "2026-12-13T04:32:26+00:00"
+  }
+]

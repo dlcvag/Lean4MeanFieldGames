@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.Papers.GomesPimentelSanchezMorgado2015.ParameterLemma",
+  "solution_module": "Papers.GomesPimentelSanchezMorgado2015.ParameterLemma",
+  "theorem_names": [
+    "SubquadraticMFGParameters.Theorems.admissible_of_lt_threshold",
+    "SubquadraticMFGParameters.Theorems.two_div_lt_threshold"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

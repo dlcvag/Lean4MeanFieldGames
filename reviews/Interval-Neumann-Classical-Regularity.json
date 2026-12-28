@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "50ca859c5bceded79f1a64cc884daf6cf9778039111e7fef72c2d5c71606b565",
+    "comparison": "reviews/Interval-Neumann-Classical-Regularity.comparison.md",
+    "comparison_sha256": "95a4b85ee3dff762f9db50c7b294dab8e83b0fdc52233a04e96d1579afda21ea",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "50ca859c5bceded79f1a64cc884daf6cf9778039111e7fef72c2d5c71606b565",
+    "comparison": "reviews/Interval-Neumann-Classical-Regularity.claude.comparison.md",
+    "comparison_sha256": "64380a4d9b0e11ab50edc4b0d3c637853938a2f8d815e160713fbb8bef380fa3",
+    "reviewed_commit": "ca66156cad4433a26fdb9aa28a137ef93334f89c",
+    "date": "2026-11-27T07:52:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "50ca859c5bceded79f1a64cc884daf6cf9778039111e7fef72c2d5c71606b565",
+    "comparison": "reviews/Interval-Neumann-Classical-Regularity.codex.comparison.md",
+    "comparison_sha256": "16c376d1f012500b8468de8f1012612b180e4316bc2b8a4184f57eaec7a480c4",
+    "reviewed_commit": "d0f727cb1e31dc3f5faa8ac39340ca4e6cf35147",
+    "date": "2026-12-09T04:04:17+00:00"
+  }
+]

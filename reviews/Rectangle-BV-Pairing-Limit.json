@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cdabe514d255754f1d7f38ea82b0830e0c6ffa0b683b056dd547837778cdc4c0",
+    "comparison": "reviews/Rectangle-BV-Pairing-Limit.codex.comparison.md",
+    "comparison_sha256": "508051f4dd078861d5fd6e136241ab85fabb522c04b158d6b782c25ab330c6c8",
+    "reviewed_commit": "195cf9bb28286575830769cf992ad0b92840e775",
+    "date": "2026-12-11T19:43:43+00:00"
+  }
+]

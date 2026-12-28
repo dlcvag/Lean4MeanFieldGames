@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0d2d21c36be358d598c5a8048ecc4e16f7a45c20078d8eb9f323d132ba4d375b",
+    "comparison": "reviews/Box-Green-First-Identity.comparison.md",
+    "comparison_sha256": "fa6c67d824eef873ee2d1d7078d9c41581445e30e846662d9354f0ff724bf59e",
+    "reviewed_commit": "f70ba5121b464c84bb1ef87ec65a2a10534ba01d",
+    "date": "2026-11-28T01:00:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0d2d21c36be358d598c5a8048ecc4e16f7a45c20078d8eb9f323d132ba4d375b",
+    "comparison": "reviews/Box-Green-First-Identity.claude.comparison.md",
+    "comparison_sha256": "095b55c062a217112ab5f0810e149c319ffe3312481034673111e854211c07cc",
+    "reviewed_commit": "687dc2634e6110865183a69a5c8ebd6ef995e3da",
+    "date": "2026-11-28T19:54:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0d2d21c36be358d598c5a8048ecc4e16f7a45c20078d8eb9f323d132ba4d375b",
+    "comparison": "reviews/Box-Green-First-Identity.claude.comparison.md",
+    "comparison_sha256": "095b55c062a217112ab5f0810e149c319ffe3312481034673111e854211c07cc",
+    "reviewed_commit": "4215cf83dd6889ea08f918562f9539a6bd140c9f",
+    "date": "2026-11-28T22:40:41+00:00"
+  }
+]

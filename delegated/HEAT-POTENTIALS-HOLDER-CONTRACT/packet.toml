@@ -1,0 +1,24 @@
+id = "HEAT-POTENTIALS-HOLDER-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["HEAT-POTENTIALS-HOLDER-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Parabolic/Heat-Kernel-Derivative-Moment.md",
+  "vault/PDEBase/Parabolic/Heat-Kernel-Iterated-Derivative-Rescaling.md",
+  "vault/PDEBase/Parabolic/Heat-Kernel-Iterated-Derivative-Gaussian-Bound.md",
+  "vault/PDEBase/Parabolic/Heat-Kernel-Gradient-Moment-Bound.md",
+  "vault/PDEBase/Parabolic/Heat-Kernel-Hessian-Moment-Bound.md",
+  "vault/PDEBase/Parabolic/Heat-Cauchy-Iterated-Derivative-Bound.md",
+  "vault/PDEBase/Parabolic/Heat-Parabolic-Point.md",
+  "vault/PDEBase/Parabolic/Heat-Parabolic-Slab.md",
+  "vault/PDEBase/Parabolic/Heat-Holder-Forcing-Predicate.md",
+  "vault/PDEBase/Parabolic/Heat-Duhamel-Holder-Parabolic-Holder.md",
+  "vault/PDEBase/Parabolic/Heat-Duhamel-Gradient-Parabolic-Holder.md",
+  "vault/PDEBase/Parabolic/Heat-Duhamel-Holder-Classical-PDE.md",
+  "vault/PDEBase/Parabolic/Heat-Semigroup-Ext-Hessian-Slab-Holder.md",
+  "Challenges/PDEBase/Parabolic/HeatKernelDerivativeMoments.lean",
+  "Challenges/PDEBase/Parabolic/HeatKernelDerivativeMoments.json",
+  "Challenges/PDEBase/Parabolic/HeatPotentialsHolder.lean",
+  "Challenges/PDEBase/Parabolic/HeatPotentialsHolder.json",
+  "delegated/HEAT-POTENTIALS-HOLDER-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.AffineVariationalInequality",
+  "solution_module": "AnalysisBase.Monotone.AffineVariationalInequality",
+  "theorem_names": [
+    "AnalysisBase.Monotone.exists_strong_vi_affine",
+    "AnalysisBase.Monotone.isCoerciveOperator_of_rpow_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

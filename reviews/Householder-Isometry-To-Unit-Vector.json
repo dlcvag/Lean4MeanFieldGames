@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e90c882003fc222759b0a99d9774e9a642cb9cc4e37dadbe1358e4bfe6558805",
+    "comparison": "reviews/Householder-Isometry-To-Unit-Vector.codex.comparison.md",
+    "comparison_sha256": "c152cd18db9c0f7083cde4b18c4427c9652d6749f94ed410fb1314b1198fe8cf",
+    "reviewed_commit": "e0fb544ec749422e3a56563904c88de0ee314dfe",
+    "date": "2026-12-18T23:25:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e90c882003fc222759b0a99d9774e9a642cb9cc4e37dadbe1358e4bfe6558805",
+    "comparison": "reviews/Householder-Isometry-To-Unit-Vector.antigravity.comparison.md",
+    "comparison_sha256": "856e62fa1b9e932940e4427833d8b4a6118317d2a132abc4670e080f5a755f99",
+    "reviewed_commit": "74c99d8630da54ef69247f1c35660a823f00ac0e",
+    "date": "2026-12-19T09:30:27+00:00"
+  }
+]

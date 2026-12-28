@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.ValleePoussin",
+  "solution_module": "AnalysisBase.Lp.ValleePoussin",
+  "theorem_names": [
+    "AnalysisBase.Lp.uniformIntegrable_of_lintegral_superlinear_le",
+    "AnalysisBase.Lp.exists_superlinear_of_uniformIntegrable"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

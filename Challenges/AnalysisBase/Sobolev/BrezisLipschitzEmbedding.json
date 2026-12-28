@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BrezisLipschitzEmbedding",
+  "solution_module": "AnalysisBase.Sobolev.LipschitzPoincareEmbedding",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.exists_eLpNorm_value_le_enorm"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

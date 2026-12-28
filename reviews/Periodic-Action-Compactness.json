@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9fadf4897fa9e1bfb55480e83c46a3ec40c538566df4360de729fbc13d619aa6",
+    "comparison": "reviews/Periodic-Action-Compactness.codex.comparison.md",
+    "comparison_sha256": "e500ed04fd8b281f0ca4f35d852ba8cd0f57720a5f30866c39c50a2d905422cb",
+    "reviewed_commit": "26bd6c9a7dd6f7d53b2320b6cab6e61c15f5ddf5",
+    "date": "2026-12-11T09:59:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9fadf4897fa9e1bfb55480e83c46a3ec40c538566df4360de729fbc13d619aa6",
+    "comparison": "reviews/Periodic-Action-Compactness.antigravity.comparison.md",
+    "comparison_sha256": "f65517abf904f667d427a5cbb63100cbcd865a552e13fc1844b288d2638b305f",
+    "reviewed_commit": "09d363481410a369b16cef22841f4b6d1c275b55",
+    "date": "2026-12-11T13:26:40+00:00"
+  }
+]

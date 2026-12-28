@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "16448dda74e2deef9f26da065f1f84dfb5ea16c71bff39725251d14de587c19e",
+    "comparison": "reviews/BV-Local-Compactness.comparison.md",
+    "comparison_sha256": "05afd672b8beac16baabbfc839a9d56b66b634d379c9af6e61b9d75c4d334268",
+    "reviewed_commit": "dd19147c25a0911364aeea042e9c501edfd93c15",
+    "date": "2026-11-27T23:25:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "16448dda74e2deef9f26da065f1f84dfb5ea16c71bff39725251d14de587c19e",
+    "comparison": "reviews/BV-Local-Compactness.claude.comparison.md",
+    "comparison_sha256": "049150338434af14cbd1e6a40a469688ff361d6218ce5c01209009ec7a9145ba",
+    "reviewed_commit": "2e22a3ba99b6446cdf4f93fe2918ee4f3ecc2bbe",
+    "date": "2026-11-28T19:03:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "16448dda74e2deef9f26da065f1f84dfb5ea16c71bff39725251d14de587c19e",
+    "comparison": "reviews/BV-Local-Compactness.comparison.md",
+    "comparison_sha256": "e3901eb98babb489d4ac22a83ba7dc7b84f343df668aea01d65413820090a933",
+    "reviewed_commit": "fdf1e667e4b86c41cf1772f8fdd76d6aa1d9cdeb",
+    "date": "2026-12-09T17:26:13+00:00"
+  }
+]

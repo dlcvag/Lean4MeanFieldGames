@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1c7b97ae422fb06701c2e7a68adbe80b3f63ba6a1f2289a2bd48dbeb848f46ae",
+    "comparison": "reviews/Lipschitz-Graph-Theorem.codex.comparison.md",
+    "comparison_sha256": "a84c785117d05ea335757d9c586738bab05eee90bd1a62eaba2f5a879881e6cb",
+    "reviewed_commit": "ab8cb97bb933ae996ee4b6bef52e4f2e0b5e4c56",
+    "date": "2026-12-13T11:23:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1c7b97ae422fb06701c2e7a68adbe80b3f63ba6a1f2289a2bd48dbeb848f46ae",
+    "comparison": "reviews/Lipschitz-Graph-Theorem.antigravity.comparison.md",
+    "comparison_sha256": "79b892e8515d2242a44c65b2f598173b28da275ae27f7de1e4aad9ce8456b39e",
+    "reviewed_commit": "d53c56229bcd5696d8d908b8fee50b4edd174350",
+    "date": "2026-12-13T17:29:24+00:00"
+  }
+]

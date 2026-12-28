@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a26da5c089152af2da7ac9a077ea8924dc08641be3565ae8b709fda072066aff",
+    "comparison": "reviews/Finite-Speed-Of-Propagation.comparison.md",
+    "comparison_sha256": "9d951f06c8816c6f63e7e8e4f7312191ac79c81e23395fd0d2daf624584aabee",
+    "reviewed_commit": "3be4824749bdb9135cfd831be10bc2126fb93f34",
+    "date": "2026-11-30T13:25:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a5fa3b51906b33ac12b40f0a09bbb9a8a25dc46cc1ae595cf5c22ac81566e946",
+    "comparison": "reviews/Finite-Speed-Of-Propagation.comparison.md",
+    "comparison_sha256": "facf8cfefcd519edfd713d045a7c0d084fcf5dfbc2b94a2946dedf2b9b9e46d7",
+    "reviewed_commit": "9546b5c054bf758eeaa76ed11301757d516849e5",
+    "date": "2026-12-03T22:33:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a5fa3b51906b33ac12b40f0a09bbb9a8a25dc46cc1ae595cf5c22ac81566e946",
+    "comparison": "reviews/Finite-Speed-Of-Propagation.codex.comparison.md",
+    "comparison_sha256": "06389e099412bc8c44bd74b2bf427036f3e9b204583fa740d1157fdd9e6b8b9c",
+    "reviewed_commit": "f3e3666170c610d0ce6ef48797f7f6b9aa1b66d2",
+    "date": "2026-12-03T22:38:44+00:00"
+  }
+]

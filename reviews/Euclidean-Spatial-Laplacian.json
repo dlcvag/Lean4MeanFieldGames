@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cda25004eb3c3bb49b218a6ade0712f0beed2624be56c97f32f4ae8260753daf",
+    "comparison": "reviews/Euclidean-Spatial-Laplacian.comparison.md",
+    "comparison_sha256": "e065b28ab8bdb4e68dcd65a4d904afc30a52556d139df4745bc072df24ca71c5",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cda25004eb3c3bb49b218a6ade0712f0beed2624be56c97f32f4ae8260753daf",
+    "comparison": "reviews/Euclidean-Spatial-Laplacian.codex.comparison.md",
+    "comparison_sha256": "8ab044722c297d60443af6fdfefa1eea2d2a088806b0f69815538c060e37e371",
+    "reviewed_commit": "2b77b2f213416f026b95b5384c6640c40d923d4b",
+    "date": "2026-12-05T09:50:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "947fc9f74afb20c83c7ffd8ca932d3eaa9dc0463b2fe5ed0a4ae8a377a1bb693",
+    "comparison": "reviews/Euclidean-Spatial-Laplacian.codex.comparison.md",
+    "comparison_sha256": "b978eab8cb16f96e3536a5caeb8e5e487df83905c650463f5f97908899b4332d",
+    "reviewed_commit": "4a38730a7076f9566ee95d5f95805f4bec1dd886",
+    "date": "2026-12-05T23:02:18+00:00"
+  }
+]

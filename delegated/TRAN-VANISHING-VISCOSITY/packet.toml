@@ -1,0 +1,9 @@
+id = "TRAN-VANISHING-VISCOSITY"
+assigned_to = "antigravity"
+priority = 96
+tasks = ["TRAN-VANISHING-VISCOSITY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/VanishingViscosity.lean",
+  "docs/proposals/TRAN-VANISHING-VISCOSITY.md",
+  "delegated/TRAN-VANISHING-VISCOSITY/REPORT.md"
+]

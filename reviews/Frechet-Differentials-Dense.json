@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c4ba107393156747d3275a93097b184e0e9fbe111727d4b29c05012418facdd1",
+    "comparison": "reviews/Frechet-Differentials-Dense.comparison.md",
+    "comparison_sha256": "d41ebcf5589e413c00a7351e691a8d6d8b156701f05a5adf00a53fe7de86d515",
+    "reviewed_commit": "0015877fcb48004e8506097e2b3b282f8c2feaf2",
+    "date": "2026-11-30T07:44:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4ba107393156747d3275a93097b184e0e9fbe111727d4b29c05012418facdd1",
+    "comparison": "reviews/Frechet-Differentials-Dense.codex.comparison.md",
+    "comparison_sha256": "80b38c354bb47b3a3511bc14224840bf1bf21ea571ae466fc428ee77cd1a4884",
+    "reviewed_commit": "0608455ea5e2a2bb482f256124a02678f009ca78",
+    "date": "2026-12-04T13:26:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4ba107393156747d3275a93097b184e0e9fbe111727d4b29c05012418facdd1",
+    "comparison": "reviews/Frechet-Differentials-Dense.codex.comparison.md",
+    "comparison_sha256": "b63bd799c375406ef3e5a080b44a2d3c0628a230c807e992c1961d8d24e811fa",
+    "reviewed_commit": "3ed7101eb00a1ed89af9e10f6ae5a7823c087641",
+    "date": "2026-12-07T16:19:25+00:00"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c0306c539e359405e190e9945ec34cbcef6f3dcc74d1520d9ac3d7ec949b18d1",
+    "comparison": "reviews/Torus-Lipschitz-Chain-Rule.comparison.md",
+    "comparison_sha256": "e6876a4f9ef4e2399e83f0a0247bd2c06ae34aa9e0ce4a8f035b9d7822313951",
+    "reviewed_commit": "5bfc1ee6dad3da717f862cf1b16d97783a92e17c",
+    "date": "2026-11-28T05:58:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "50b064f0793cc21b2104027c64a1429a06476fa91c791aa4f28dc3d632668542",
+    "comparison": "reviews/Torus-Lipschitz-Chain-Rule.comparison.md",
+    "comparison_sha256": "76de8a3d1638145d12475051eaee9f42052003ec87212031057e9ff5dfab29da",
+    "reviewed_commit": "306934931f0e225bb690c4df8c7296026290fb3c",
+    "date": "2026-12-03T16:42:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "50b064f0793cc21b2104027c64a1429a06476fa91c791aa4f28dc3d632668542",
+    "comparison": "reviews/Torus-Lipschitz-Chain-Rule.claude.comparison.md",
+    "comparison_sha256": "4f412a404bc062d0657af7654eecff23e714b4ef817fb35a5c0a042d2354383a",
+    "reviewed_commit": "fe25ac48163658aa9a8feb6a9a244a30b603a149",
+    "date": "2026-12-15T04:17:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "50b064f0793cc21b2104027c64a1429a06476fa91c791aa4f28dc3d632668542",
+    "comparison": "reviews/Torus-Lipschitz-Chain-Rule.codex.comparison.md",
+    "comparison_sha256": "7e88ca08ec095d66908c24ba4b6be9ead0bdf0aab76c135d5727eeb91172dfeb",
+    "reviewed_commit": "b25f05c8f5245987db6f7c2d139cdde30e588546",
+    "date": "2026-12-15T04:25:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "50b064f0793cc21b2104027c64a1429a06476fa91c791aa4f28dc3d632668542",
+    "comparison": "reviews/Torus-Lipschitz-Chain-Rule.comparison.md",
+    "comparison_sha256": "e9ccd225bbb2f06360fb89fcc927c2d5a12216718326d6bd96b57a786885785a",
+    "reviewed_commit": "89aa1e51690c875d405356ed925e7b181aa2b091",
+    "date": "2026-12-15T06:43:12+00:00"
+  }
+]

@@ -1,0 +1,11 @@
+id = "ABGU-ADMISSIBLE-SET"
+assigned_to = "claude"
+priority = 5
+tasks = ["ABGU-ADMISSIBLE-SET"]
+public_contract = "exempt"
+public_contract_reason = "A step of one proof. The public contract is the paper's challenge and its notes, which the last packet, ABGU-EXISTENCE-MAIN, connects."
+allowed_paths = [
+  "examples/AlmadehBakaryanGomesUcer2026/lean/Papers/AlmadehBakaryanGomesUcer2026/Existence/AdmissibleSet.lean",
+  "delegated/ABGU-ADMISSIBLE-SET/PROPOSAL.md",
+  "delegated/ABGU-ADMISSIBLE-SET/REPORT.md",
+]

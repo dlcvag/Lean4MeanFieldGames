@@ -1,0 +1,12 @@
+id = "EG-EASY-2"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["EG-EASY-2"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/ApproximateContinuity.lean",
+  "lean/AnalysisBase/Lp/LipschitzLevelSets.lean",
+  "lean/AnalysisBase/Sobolev/BallPotentialEstimate.lean",
+  "lean/AnalysisBase/BoundedVariation/MeasureTheoreticBoundary.lean",
+  "docs/proposals/EG-EASY-2.md",
+  "delegated/EG-EASY-2/REPORT.md",
+]

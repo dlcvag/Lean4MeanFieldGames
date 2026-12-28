@@ -1,0 +1,475 @@
+label,chapter,book_page,marked_key,name
+1 Theorem 1,1,3,,"Basic subspace operations (zero, whole space, sum, intersection)"
+1 Theorem 2,1,3,,Characterization of linear span as smallest subspace and finite linear combinations
+1 Theorem 3,1,5,,Images and preimages of subspaces under linear maps
+1 Theorem 4,1,5,,Convex sets are closed under finite convex combinations
+1 Theorem 5,1,6,,"Basic properties of convex sets (empty, singletons, subspaces, intersections, sums)"
+1 Theorem 6,1,6,,Convex hull as smallest convex set and set of finite convex combinations
+1 Theorem 7,1,7,,Transitivity of extreme subsets
+1 Theorem 8,1,7,,Preimage of an extreme subset under a linear map is extreme
+1 Corollary 8',1,7,,Minimizers and maximizers of a linear functional on a convex set form extreme subsets
+2.1 Theorem 1,2,9,,"Nullspace, range, and invertibility of linear maps"
+2.1 Theorem 2,2,10,,Ascending kernels of powers of a linear map have nonincreasing quotient dimensions
+2.1 Theorem 2',2,10,,Stabilization of ascending kernel chain of powers of a linear map
+2.1 Theorem 3,2,10,,Induced linear map on quotient by an invariant subspace
+2.1 Theorem 4,2,12,,Cyclic subspaces and invariant subspaces of polynomials in a linear map
+2.2 Theorem 5,2,12,,Finite-rank (degenerate) linear maps form a two-sided ideal
+2.2 Theorem 6,2,12,,Perturbation of algebraic pseudoinverses by finite-rank maps
+2.2 Theorem 7,2,13,,Existence of algebraic pseudoinverse iff finite-dimensional kernel and finite-codimensional range
+2.2 Lemma 8,2,13,,Identity plus finite-rank map has finite-dimensional kernel and finite-codimensional range
+2.2 Lemma 9,2,14,,Every subspace of a vector space has an algebraic complementary subspace
+2.2 Theorem 10,2,15,,Product formula for the algebraic index of linear maps with pseudoinverses
+2.2 Lemma 11,2,15,,Euler-Poincare alternating sum of dimensions in a finite exact sequence
+2.2 Theorem 12,2,16,,Stability of algebraic index under finite-rank perturbations
+2.2 Lemma 13,2,16,,Index change under restriction to a finite-codimensional subspace
+3.1 Theorem 1,3,19,,Hahn-Banach extension theorem (analytic form)
+3.2 Theorem 2,3,21,,Sublinearity (positive homogeneity and subadditivity) of the Minkowski gauge
+3.2 Theorem 3,3,22,,Characterization of a convex set and its interior via the Minkowski gauge
+3.2 Theorem 4,3,22,,Sublevel set of a sublinear functional is convex and recovers the functional as its gauge
+3.2 Theorem 5,3,23,,Hyperplane separation theorem for an open convex set and a point
+3.2 Corollary 5',3,23,,Supporting hyperplane at boundary/exterior point of a convex set with interior
+3.2 Theorem 6,3,23,,Extended hyperplane separation theorem for two disjoint convex sets
+3.3 Theorem 7,3,24,,Agnew-Morse invariant Hahn-Banach extension for commuting linear maps
+3.3 Theorem 8,3,27,,Bohnenblust-Sobczyk-Soukhomlinov complex Hahn-Banach extension theorem
+4.1 Theorem 1,4,29,,Riesz-Krein extension of positive linear functionals dominating an order unit
+4.1 Lemma 2,4,30,,Sublinear envelope for extending positive linear functionals
+4.2 Theorem 3,4,32,,Existence of Banach limits on bounded sequences
+4.3 Theorem 4,4,33,,Existence of a rotation-invariant finitely additive measure on all subsets of S^1
+5.1 Theorem 1,5,37,,Quotient norm on X / Y for a closed subspace Y
+5.1 Theorem 2,5,38,,Closure of a linear subspace is a linear subspace
+5.1 Theorem 3,5,38,,Completion of a normed linear space is a Banach space
+5.1 Theorem 4,5,40,,"Norm axioms for standard spaces (C, B, L^p, Sobolev, etc.)"
+5.1 Theorem 5,5,41,,Dual characterization of the l^p norm via Holder's inequality
+5.2 Theorem 6,5,43,,Noncompactness of the closed unit ball in an infinite-dimensional normed space (Riesz)
+5.2 Lemma 7,5,43,,Riesz's lemma on almost-orthogonal unit vectors outside a closed proper subspace
+5.2 Theorem 8,5,45,,Existence and uniqueness of closest point in a closed convex subset of a uniformly convex Banach space
+5.3 Theorem 9,5,47,,Isometries of a strictly convex normed space fixing 0 are linear
+5.3 Theorem 10,5,48,,"Characterization of linear isometries of C([0,1]) / weighted function spaces"
+5.3 Lemma 11,5,49,,Supporting hyperplane lemma for Mazur-Ulam theorem
+5.3 Theorem 12,5,49,,Mazur-Ulam theorem: surjective isometries fixing 0 are linear
+6.1 Theorem 1,6,52,,Cauchy-Schwarz inequality in an inner product space
+6.1 Corollary 1',6,53,,Dual characterization of the Hilbert space norm via unit vectors
+6.2 Theorem 2,6,54,,Closest point projection onto a nonempty closed convex subset of a Hilbert space
+6.2 Theorem 3,6,55,,Orthogonal complement and orthogonal decomposition for a closed subspace of a Hilbert space
+6.3 Theorem 4,6,56,,Riesz-Frechet representation theorem for bounded linear functionals on a Hilbert space
+6.3 Lemma 5,6,57,,Nullspace of a nonzero linear functional has codimension 1 and determines it up to a scalar
+6.3 Theorem 6,6,57,,Lax-Milgram theorem for bounded coercive sesquilinear/bilinear forms
+6.4 Theorem 7,6,59,,Closed linear span equals double orthogonal complement in a Hilbert space
+6.4 Lemma 8,6,60,,Fourier expansion in the closed linear span of an orthonormal set
+6.4 Theorem 9,6,60,,Existence of an orthonormal basis in every Hilbert space
+6.4 Theorem 9',6,61,,Gram-Schmidt orthonormalization of a spanning sequence in a separable Hilbert space
+6.4 Theorem 10,6,61,,Unitary equivalence / Parseval relation between two orthonormal bases
+7.2 Lemma 1,7,65,,Poincare inequality on a bounded domain for C_0^1 functions
+7.2 Lemma 2,7,65,,Weak first derivatives of functions in H_0^1(D)
+7.2 Lemma 3,7,67,,Boundary trace vanishing of H_0^1 functions on a C^1 domain in R^2
+7.2 Lemma 4,7,70,,Boundary continuity of the Dirichlet problem solution on a C^2 domain
+7.2 Lemma 5,7,71,,Interior C^2 regularity and Poisson equation satisfaction for the Dirichlet solution
+8.1 Theorem 1,8,72,,Continuity of a linear functional is equivalent to boundedness
+8.1 Theorem 2,8,73,,Nullspace of a bounded linear functional is closed (codimension 1 if nontrivial)
+8.1 Theorem 3,8,73,,Completeness of the strong dual X' of any normed linear space
+8.2 Theorem 4,8,74,,Norm-preserving Hahn-Banach extension of bounded linear functionals
+8.2 Theorem 5,8,74,,Existence of a bounded linear functional with prescribed values on finitely many linearly independent vectors
+8.2 Corollary 4',8,75,,Every finite-dimensional subspace of a normed space has a closed complement
+8.2 Theorem 6,8,75,,Dual characterization of the norm (complex/real)
+8.2 Corollary 5',8,75,,Dual characterization of the norm in a real normed space
+8.2 Theorem 7,8,75,,Dual characterization of distance from a subspace via annihilating unit functionals
+8.2 Theorem 7',8,76,,Dual norm of a functional restricted to a subspace equals distance to the annihilator
+8.2 Theorem 8,8,77,,Characterization of closed linear span via annihilating functionals
+8.3 Theorem 9,8,78,,Every Hilbert space is reflexive
+8.3 Theorem 10,8,78,,Milman-Pettis theorem: every uniformly convex Banach space is reflexive
+8.3 Theorem 11,8,79,,Dual of L^p is L^q for 1 < p < infinity
+8.3 Theorem 12,8,80,,"C([-1, 1]) is not reflexive"
+8.3 Theorem 13,8,80,,Separability of the dual Z' implies separability of Z
+8.3 Theorem 14,8,82,,Riesz representation of the dual of C(Q) by signed Radon measures on compact Hausdorff Q
+8.3 Theorem 15,8,82,,Every closed linear subspace of a reflexive Banach space is reflexive
+8.4 Theorem 16,8,84,,"Basic properties of support functions of sets (subadditivity, positive homogeneity)"
+8.4 Theorem 17,8,84,,Characterization of the closed convex hull of a bounded set via its support function
+8.4 Theorem 18,8,85,,Dual formula for the distance from a point to a closed convex set via the support function
+9.1 Theorem 1,9,87,,Completeness of weighted polynomials t^n w(t) in C_0(R)
+9.2 Theorem 2,9,89,,"Muntz-Szasz approximation theorem in C([0, 1])"
+9.3 Theorem 3,9,91,,Runge's theorem on uniform polynomial approximation of analytic functions
+9.4 Theorem 4,9,91,,Dual extremal problem for bounded analytic functions on a C^1 domain
+9.5 Lemma 5,9,96,,Harmonicity and exterior vanishing of the dual-constructed Green's function
+9.5 Lemma 6,9,96,,Boundary continuity of the constructed Green's function
+10.1 Theorem 1,10,101,,Criterion for weak convergence via uniform norm bound and convergence on a total set
+10.1 Theorem 2,10,102,,Uniform boundedness principle for sublinear continuous functionals on a Banach space
+10.1 Theorem 3,10,102,,Principle of uniform boundedness (Banach-Steinhaus) for bounded linear functionals
+10.1 Theorem 4,10,102,,Weakly bounded subsets of a normed space are norm-bounded
+10.1 Theorem 4',10,103,,Weakly convergent sequences are uniformly bounded in norm
+10.1 Theorem 5,10,103,,Weak lower semicontinuity of the norm
+10.1 Theorem 6,10,103,,Mazur's theorem: strongly closed convex sets are weakly sequentially closed
+10.2 Theorem 7,10,104,,Weak sequential compactness of the closed unit ball in a reflexive Banach space
+10.2 Theorem 8,10,105,,Converse Eberlein-Smulian: weak sequential compactness of the unit ball implies reflexivity
+10.2 Theorem 9,10,105,,Weak sequential compactness of bounded closed convex sets in a reflexive Banach space
+10.2 Theorem 10,10,105,,Existence of a closest point in a closed convex subset of a reflexive Banach space
+10.3 Theorem 11,10,106,,Weak* convergent sequences in a dual Banach space are uniformly bounded
+10.3 Theorem 12,10,107,,Helly's theorem: weak* sequential compactness of the unit ball in the dual of a separable Banach space
+11.1 Theorem 1,11,108,,Toeplitz theorem on approximation of the delta functional by continuous kernels
+11.1 Corollary 1',11,109,,Existence of a continuous function with unbounded kernel integrals when L^1 norms diverge
+11.2 Theorem 2,11,109,,Existence of a continuous periodic function whose Fourier series diverges at a point
+11.3 Theorem 3,11,111,,Convergence criterion for approximate quadrature formulas
+11.4 Theorem 4,11,112,,Weakly analytic vector-valued functions are strongly analytic
+11.5 Theorem 5,11,113,,Existence of periodic weak solutions for first-order symmetric positive PDE systems (Galerkin)
+11.6 Theorem 6,11,116,,Herglotz-Riesz representation of analytic functions with positive real part in the unit disk
+12 Theorem 1,12,118,,Weak sequential closure is contained in weak closure (strictly in infinite-dimensional Banach spaces)
+12 Theorem 2,12,119,,Strongly closed convex sets in a Banach space are weakly closed
+12 Theorem 3,12,120,,Banach-Alaoglu theorem: weak* compactness of the closed unit ball in X'
+12 Theorem 3',12,121,,Weak* closed subsets of X' are weak* compact iff norm-bounded
+12 Theorem 4,12,121,,Kakutani's theorem: closed unit ball is weakly compact iff the Banach space is reflexive
+13 Theorem 1,13,123,,"Basic properties of locally convex topologies (translation invariance, continuity of addition and scalar multiplication)"
+13.1 Theorem 2,13,123,,Continuous linear functionals separate points in a locally convex topological vector space
+13.1 Theorem 2',13,124,,Strict separation of a closed convex set and a point in a locally convex space
+13.2 Theorem 3,13,125,,Krein-Milman theorem: compact convex set is the closed convex hull of its extreme points
+13.3 Theorem 4,13,126,,Stone-Weierstrass theorem for real continuous functions on a compact Hausdorff space
+13.4 Theorem 5,13,128,,Integral representation over the closure of extreme points in a compact convex set
+13.4 Theorem 6,13,130,,Choquet's theorem for metrizable compact convex sets
+13.4 Theorem 7,13,130,,Milman's partial converse to Krein-Milman: extreme points of closed convex hull of compact S lie in S
+13.4 Lemma 8,13,130,,Convex hull of the union of two compact convex sets in a locally convex space is compact
+14.1 Theorem 1,14,133,,Extreme points of normalized positive functionals on C(Q) are point evaluations
+14.2 Theorem 2,14,136,,"Extreme points of normalized nonnegative convex functions on [0, 1]"
+14.3 Theorem 3,14,138,,Bernstein's theorem on Laplace-Stieltjes representation of completely monotone functions
+14.3 Lemma 4,14,138,,Elementary closure and difference properties of completely monotone functions
+14.3 Lemma 5,14,139,,Extreme points of normalized completely monotone functions are exponentials
+14.3 Theorem 6,14,141,,"Smoothness, uniqueness of measure, and extremality of exponentials for completely monotone functions"
+14.4 Theorem 7,14,142,,Caratheodory-Herglotz representation of positive-definite sequences
+14.4 Theorem 8,14,144,,Bochner's theorem for continuous positive-definite functions on R
+14.4 Theorem 8',14,147,,Bochner-Schwartz theorem for positive-definite tempered distributions
+14.5 Theorem 9,14,148,,Krein's integral representation of evenly positive-definite functions
+14.5 Theorem 9',14,148,,Extreme points of normalized evenly positive-definite functions
+14.7 Theorem 10,14,150,,"Hamburger moment problem representation (stated, proved in Ch. 33)"
+14.8 Theorem 11,14,153,,Birkhoff-von Neumann theorem for finite doubly substochastic and stochastic matrices
+14.8 Theorem 12,14,155,,Extreme points and closure of doubly stochastic infinite matrices
+14.9 Theorem 13,14,156,,De Finetti's theorem on exchangeable probability measures
+14.10 Theorem 14,14,157,,Extreme points of invariant probability measures are ergodic measures
+15.1 Theorem 1,15,160,,Continuity of a linear map between Banach spaces is equivalent to boundedness
+15.1 Theorem 2,15,161,,Properties of the operator norm on bounded linear maps
+15.1 Theorem 3,15,161,,"Completeness of L(X, U) for a Banach space U"
+15.1 Theorem 4,15,162,,Nullspace of a bounded linear map is a closed linear subspace
+15.1 Theorem 5,15,163,,Transpose (adjoint) of a bounded linear map: norm equality and kernel-annihilator identity
+15.2 Theorem 6,15,166,,Strong limit of uniformly bounded operators converging on a dense subset is bounded
+15.3 Theorem 7,15,167,,Principle of uniform boundedness (Banach-Steinhaus) for weakly pointwise bounded operator families
+15.4 Theorem 8,15,168,,Submultiplicativity of operator norm under composition
+15.5 Theorem 9,15,168,,Open mapping theorem (ball containment form)
+15.5 Theorem 10,15,170,,Open mapping theorem (surjective bounded linear map is open)
+15.5 Theorem 11,15,170,,Bounded inverse theorem (Banach isomorphism theorem)
+15.5 Theorem 12,15,170,,Closed graph theorem
+15.5 Theorem 13,15,171,,Equivalence of two compatible complete norms
+15.5 Theorem 14,15,171,,Finite-codimensional range of a bounded linear map between Banach spaces is closed
+15.5 Theorem 15,15,171,,Projections onto closed complementary subspaces of a Banach space are bounded
+15.5 Theorem 16,15,172,,Bounded linear map whose range is of second category is surjective
+16.1 Theorem 1,16,173,,Schur/L^1-L^infty and L^1-L^1 / L^infty-L^infty bounds for integral operators
+16.1 Corollary 1',16,175,,Exact operator norm of a nonnegative-kernel integral operator on L^1 and L^infty
+16.1 Theorem 2,16,176,,Hilbert-Schmidt L^2 boundedness of integral operators with square-integrable kernel
+16.1 Theorem 3,16,176,,Holmgren/Schur L^2 bound for integral operators
+16.2 Theorem 4,16,177,,Riesz-Thorin convexity interpolation theorem
+16.2 Lemma 5,16,179,,Three-lines / duality lemma in Thorin's proof of Riesz-Thorin
+16.3 Theorem 6,16,180,,Hausdorff-Young inequality for the Fourier transform on L^p (1 <= p <= 2)
+16.3 Theorem 7,16,181,,L^2 isometry of the Hilbert transform on R
+16.3 Theorem 8,16,182,,M. Riesz theorem: L^p boundedness of the Hilbert transform (1 < p < infinity)
+16.3 Theorem 9,16,183,,L^2(R_+) boundedness and norm sqrt(pi) of the Laplace transform
+16.3 Theorem 10,16,185,,Norm of the square of a bounded symmetric Hilbert-space operator equals square of norm
+16.3 Theorem 11,16,185,,Hilbert-Hankel integral operator 1/(t+r) on L^2(R_+) has norm pi
+16.4 Theorem 12,16,186,,Energy L^2 bound for periodic solutions of first-order symmetric hyperbolic systems
+16.5 Theorem 13,16,188,,"Maximum principle, L^1 contraction, and L^p contraction for the heat equation"
+17.1 Theorem 1,17,193,,Algebraic properties of invertible elements in a Banach algebra
+17.1 Theorem 2,17,193,,Neumann series and openness of the group of invertible elements in a Banach algebra
+17.1 Theorem 3,17,195,,Openness of the resolvent set and analyticity / resolvent identity of the resolvent
+17.1 Corollary 3',17,195,,Lower bound on the norm of the resolvent by reciprocal distance to the spectrum
+17.1 Theorem 4,17,195,,Gelfand's theorem: spectrum is nonempty compact and spectral radius equals lim ||M^n||^(1/n)
+17.2 Theorem 5,17,198,,Holomorphic functional calculus homomorphism and spectral mapping theorem
+17.2 Theorem 6,17,200,,Riesz spectral projections associated with clopen spectral components
+18 Theorem 1,18,202,,Every character (homomorphism to C) of a unital commutative Banach algebra has norm <= 1
+18 Lemma 2,18,203,,Characters do not vanish on invertible elements
+18 Theorem 3,18,203,,Invertibility in a unital commutative Banach algebra iff no character vanishes on the element
+18 Lemma 4,18,204,,Kernel of a surjective algebra homomorphism is a proper ideal
+18 Lemma 4',18,204,,Preimage of an ideal under an algebra homomorphism is an ideal
+18 Lemma 5,18,204,,Every noninvertible element belongs to a proper ideal
+18 Lemma 6,18,205,,Krull's theorem: every proper ideal is contained in a maximal ideal
+18 Lemma 7,18,205,,Every noninvertible element belongs to a maximal ideal
+18 Lemma 8,18,205,,Quotient of a commutative unital algebra by a maximal ideal is a field
+18 Lemma 9,18,205,,Closure of a proper ideal in a unital Banach algebra is a proper ideal
+18 Lemma 10,18,205,,Every maximal ideal in a unital commutative Banach algebra is closed
+18 Lemma 11,18,205,,Quotient of a Banach algebra by a closed ideal is a Banach algebra
+18 Theorem 12,18,206,,Gelfand-Mazur theorem: every complex Banach division algebra is isomorphic to C
+18 Theorem 13,18,206,,Bijection between maximal ideals and characters of a unital commutative Banach algebra
+18 Theorem 14,18,207,,Spectrum equals the range of the Gelfand transform on the character space
+18 Theorem 15,18,208,,Gelfand representation is a contractive algebra homomorphism into C(J)
+18 Theorem 16,18,208,,Compactness of the maximal ideal / character space in the Gelfand (weak*) topology
+19.1 Theorem 1,19,210,,Maximal ideals of C(S) for compact Hausdorff S are point-vanishing ideals
+19.2 Theorem 2,19,211,,Gelfand / Stone-Cech compactification via maximal ideals of C_b(S)
+19.3 Theorem 3,19,212,,Characters of the Wiener algebra of absolutely convergent Fourier series on S^1
+19.3 Theorem 4,19,213,,Wiener's 1/f theorem for nowhere-vanishing absolutely convergent Fourier series
+19.4 Theorem 5,19,213,,Characters of the disk algebra A(D) are point evaluations on the closed disk
+19.4 Theorem 6,19,214,,Nullstellensatz / corona-free ideal generation in the disk algebra A(D)
+19.5 Theorem 7,19,215,,Carleson's corona theorem (density of point evaluations in the maximal ideal space of H^infty)
+19.5 Theorem 7',19,215,,Corona theorem equivalent formulation in H^infty(D)
+19.6 Lemma 8,19,216,,Submultiplicativity of L^1 convolution (Young's inequality for L^1 * L^1)
+19.6 Lemma 9,19,217,,Continuity of translation in L^1(R)
+19.6 Theorem 10,19,218,,Characters of the convolution algebra L^1(R) are Fourier evaluations
+19.6 Theorem 11,19,218,,Wiener's Tauberian theorem (span of translates in L^1(R))
+19.6 Lemma 12,19,219,,Factorization of L^1 functions with compactly supported Fourier transform
+19.6 Theorem 13,19,220,,Wiener's Tauberian theorem for bounded functions via convolution limits
+19.7 Theorem 14,19,222,,C*-identity ||A*A|| = ||A||^2 and ||A*|| = ||A|| for bounded Hilbert-space operators
+19.7 Theorem 15,19,222,,Reality of spectrum for self-adjoint elements and purely imaginary spectrum for skew-adjoint elements in a commutative C*-algebra
+19.7 Theorem 16,19,223,,Characters of a commutative C*-algebra are *-homomorphisms
+19.7 Theorem 17,19,223,,Gelfand-Naimark isometry ||T|| = r(T) in a commutative C*-algebra
+20.1 Theorem 1,20,226,,Openness of surjective bounded linear operators
+20.1 Theorem 2,20,227,,Boundary points of the spectrum belong to the approximate point spectrum (non-surjectivity of lambda - M)
+20.1 Theorem 3,20,228,,Equality of the spectrum of a bounded operator and its transpose
+20.1 Corollary 1,20,229,,Spectrum of the Hilbert-space adjoint is the complex conjugate of the spectrum
+20.2 Theorem 4,20,229,,Spectrum of the unilateral right and left shift operators is the closed unit disk
+20.3 Theorem 5,20,230,,"Volterra integral operator on C([0, 1]) is quasinilpotent (spectrum {0})"
+21.1 Theorem 1,21,233,,"Compact operators form a closed two-sided ideal in L(X, U)"
+21.1 Theorem 2,21,234,,Restriction and quotient maps induced by a compact operator are compact
+21.1 Lemma 3,21,234,,Riesz's lemma (restated for compact operator theory)
+21.1 Theorem 4,21,235,,"Finite-dimensional kernel, finite ascent, closed range, and finite codimension for I - C (C compact)"
+21.1 Theorem 5,21,236,,Fredholm index of I - C is 0 for a compact operator C
+21.2 Theorem 6,21,238,,Riesz-Schauder spectral theorem for compact operators on a Banach space
+21.2 Theorem 4',21,241,,"Finite-dimensional kernel, ascent, and closed finite-codimensional range for I - B with B^k compact"
+21.2 Theorem 5',21,241,,Index of I - B is 0 when a power of B is compact
+21.2 Theorem 6',21,241,,Riesz-Schauder spectral theorem for operators with a compact power
+21.2 Theorem 7,21,243,,Schauder's theorem: an operator is compact iff its transpose is compact
+21.2 Theorem 8,21,243,,Fredholm alternative (range orthogonality and solvability for I - C)
+21.2 Theorem 9,21,244,,Compact operators map weakly convergent sequences to strongly convergent sequences
+22.1 Theorem 1,22,245,,Arzela-Ascoli compactness criterion in C(S)
+22.1 Theorem 2,22,246,,Rellich compactness theorem for H^1(Q) -> L^2(Q) on a bounded smooth domain
+22.2 Theorem 3,22,246,,Compactness of continuous-kernel integral operator L^1 -> C
+22.2 Theorem 3',22,247,,Compactness of L^1-continuous-kernel integral operator C -> C
+22.2 Theorem 4,22,247,,Compactness of Hilbert-Schmidt integral operators on L^2
+22.3 Theorem 5,22,249,,Compactness of the inverse of a second-order elliptic operator on L^2(Q)
+22.4 Theorem 6,22,250,,Compactness of the heat/parabolic solution operator S(T) on L^2(Q) for T > 0
+22.5 Theorem 7,22,251,,Paley-Wiener / Bari stability of orthonormal bases under small L^2 perturbation
+23.1 Theorem 1,23,253,,Krein-Rutman / Jentzsch theorem for strictly positive compact operators on C(Q)
+23.2 Theorem 2,23,256,,Existence and uniqueness of a strictly positive invariant probability density for positive stochastic kernels
+23.3 Theorem 3,23,258,,Strict positivity and compactness of the inverse of a periodic second-order elliptic operator
+23.3 Theorem 4,23,259,,Principal positive eigenvalue of a periodic second-order elliptic operator (Krein-Rutman)
+24.1 Lemma 1,24,262,,Convergence of the Fredholm determinant and resolvent series
+24.1 Theorem 2,24,264,,Invertibility of I + K via the Fredholm resolvent when D != 0
+24.1 Theorem 3,24,265,,Nontrivial nullspace of I + K when the Fredholm determinant D = 0
+24.1 Lemma 4,24,265,,"Entireness of the Fredholm determinant D(lambda) and numerator R(x, y; lambda)"
+24.1 Lemma 5,24,266,,"Order of vanishing of R(x, x; lambda) at a zero of D(lambda)"
+24.1 Theorem 6,24,266,,Eigenvalues of K correspond to reciprocal zeros of the Fredholm determinant
+24.1 Theorem 7,24,267,,Algebraic multiplicity of an eigenvalue equals order of zero of D(lambda)
+24.1 Theorem 8,24,267,,Trace formula for integral operators with Holder-continuous kernel
+24.1 Theorem 9,24,267,,Hadamard factorization for entire functions of order < 1
+24.1 Lemma 10,24,268,,Growth order < 1 of the Fredholm determinant for Holder-continuous kernels
+24.2 Theorem 11,24,268,,Multiplicative property of the Fredholm determinant D_L = D_H D_K
+24.3 Theorem 12,24,273,,Dyson's logarithmic derivative formula for the Gelfand-Levitan-Marchenko equation
+25.1 Theorem 1,25,276,,von Neumann-Aronszajn-Smith theorem: every compact operator on a complex Banach space (dim > 1) has a nontrivial closed invariant subspace
+25.2 Theorem 2,25,278,,Existence and structure of a maximal invariant nest for a compact operator
+25.2 Theorem 2',25,278,,Ringrose's theorem on the diagonal of a compact operator along a maximal invariant nest
+25.2 Theorem 3,25,280,,"Brodsky-Donoghue theorem: closed invariant subspaces of the Volterra operator are L^2([a, 1])"
+25.2 Lemma 4,25,281,,"Span of iterates of the Volterra operator on a function in L^2([0, 1])"
+26.2 Theorem 1,26,286,,Abstract Phragmen-Lindelof exponential decay for translation-invariant interior-compact spaces on R_+
+26.2 Proposition A,26,287,,Nonzero boundary points of the spectrum of the shift T in the unit disk are finite-multiplicity eigenvalues
+26.2 Lemma 1,26,287,,Compactness of bounded approximate-eigenfunction sequences in interior-compact spaces
+26.2 Lemma 2,26,289,,Boundary points of the spectrum of a bounded operator are approximate eigenvalues
+26.2 Lemma 3,26,290,,Stabilization of quotient dimensions of generalized eigenspaces
+26.2 Lemma 4,26,290,,Bijectivity and bounded inverse of T - lambda on N / N_i
+26.2 Lemma 5,26,291,,Spectral removal on the quotient K / N
+26.2 Lemma 6,26,292,,Spectral removal on the quotient K / N_{i-1}
+26.2 Proposition B,26,292,,Discreteness of the spectrum of T accumulating only at 0
+26.2 Lemma 7,26,292,,Spectral points on the unit circle yield bounded eigenfunctions
+26.2 Lemma 8,26,294,,Exclusion of -1 from the spectrum of T(t) for small t
+26.2 Lemma 9,26,294,,Discreteness of the spectrum of T(t) in 0 < |lambda| < 1
+26.2 Lemma 10,26,294,,Spectral shift of T under exponential weighting K(p)
+26.2 Lemma 11,26,295,,Monotonicity of shifted spectra across exponentially weighted spaces K(p)
+26.2 Lemma 12,26,295,,Pairwise disjoint spectral projections for the shift T
+26.3 Lemma 13,26,297,,Exponential-polynomial basis of eigenfunctions of T(1)
+26.3 Theorem 2,26,297,,Asymptotic exponential expansion of integrable functions in an interior-compact space on R_+
+26.3 Theorem 3,26,299,,Discrete spectrum and asymptotic expansion for elliptic equations in a half-cylinder
+27 Theorem A,27,300,,Algebraic characterization of finite index via pseudoinverses (recap of 2.2 Thm 7)
+27 Theorem B,27,300,,Algebraic product formula for the index (recap of 2.2 Thm 10)
+27 Theorem C,27,300,,Algebraic stability of index under degenerate perturbations (recap of 2.2 Thm 12)
+27.1 Theorem D,27,301,,Index of I + K is 0 for compact K (recap of 21.1 Thm 5)
+27.1 Theorem 1,27,301,,Atkinson's theorem: bounded operator has finite index iff it has a bounded pseudoinverse modulo compact maps
+27.1 Theorem 2,27,301,,Product formula for the Fredholm (Noether) index: ind(RT) = ind(R) + ind(T)
+27.1 Theorem 2',27,302,,Index of a pseudoinverse is the negative of the index
+27.1 Theorem 3,27,302,,Stability of the Fredholm index under compact perturbations
+27.1 Theorem 4,27,302,,Fredholm index of the transpose equals minus the index
+27.1 Theorem 5,27,303,,Stability of the Fredholm index under small norm perturbations
+27.1 Theorem 5',27,304,,Norm-limit stability of Fredholmness and index
+27.1 Theorem 5'',27,304,,Homotopy invariance of the Fredholm index along a norm-continuous path
+27.1 Theorem 6,27,304,,Hormander's index stability theorem under strong convergence with compact remainders
+27.1 Theorem 6',27,305,,Hormander's homotopy invariance of the index under strong continuity
+27.2 Theorem 7,27,307,,"Boundedness, norm, and multiplicative-modulo-compactness of Toeplitz operators"
+27.2 Lemma 8,27,307,,Compactness of the Hankel commutator P_+ s - s on H_+ for continuous symbol s
+27.2 Lemma 9,27,308,,Homotopy classification of nowhere-zero continuous functions on S^1 by winding number
+27.2 Theorem 10,27,309,,Gohberg-Krein index theorem for scalar Toeplitz operators: ind(T_s) = -wind(s)
+27.2 Theorem 11,27,311,,Index theorem for matrix-valued Toeplitz operators via winding number of det(S)
+27.2 Lemma 12,27,312,,Homotopy of invertible continuous matrix functions on S^1
+28 Theorem 1,28,315,,Reality of quadratic form and norm-supremum characterization for bounded symmetric operators
+28 Theorem 2,28,316,,Compact symmetric operator maps weakly convergent sequences to strongly convergent ones
+28 Theorem 3,28,316,,Spectral theorem for compact symmetric (self-adjoint) operators on a Hilbert space
+28 Theorem 4,28,318,,Courant-Fischer minimax variational principle for eigenvalues of a compact symmetric operator
+28 Theorem 5,28,319,,Weyl monotonicity of eigenvalues for ordered compact symmetric operators A <= B
+28 Theorem 6,28,320,,Functional calculus for compact symmetric operators via spectral expansion
+28 Corollary 1,28,320,,Existence of a positive symmetric square root of a positive compact symmetric operator
+28 Theorem 7,28,321,,Simultaneous diagonalization of commuting symmetric operators when one is compact
+28 Corollary 2,28,322,,Spectral theorem for compact normal operators on a complex Hilbert space
+29.1 Theorem 1,29,323,,Convolution operators commute with translations and with each other
+29.1 Theorem 2,29,323,,Young's L^2 boundedness and compactness of periodic convolution operators
+29.2 Theorem 3,29,326,,"Inverse of a Sturm-Liouville / symmetric ODE boundary-value operator is bounded, compact, symmetric, and positive"
+30.1 Theorem 1,30,330,,Polar decomposition T = U A of a compact operator on a Hilbert space
+30.2 Theorem 2,30,331,,Ideal properties and adjoint invariance of the trace class norm
+30.2 Theorem 3,30,333,,Basis-independence and absolute convergence of the trace of a trace class operator
+30.2 Theorem 4,30,333,,"Trace inequality |tr(T)| <= ||T||_tr, linearity, and cyclicity tr(BT) = tr(TB)"
+30.3 Theorem 5,30,334,,Lidskii's trace formula: tr(T) = sum of eigenvalues
+30.3 Lemma 6,30,335,,Invariant subspace decomposition separating root vectors and quasinilpotent part
+30.3 Lemma 7,30,336,,Weyl's multiplicative inequality between eigenvalues and singular values
+30.3 Lemma 8,30,337,,Weyl's majorization lemma for decreasing sequences and convex/exponential functions
+30.3 Lemma 9,30,338,,Finite-rank approximation of quasinilpotent trace class operators
+30.3 Lemma 10,30,339,,Convergence of finite-rank Fredholm determinants to exp(-lambda tr T) for quasinilpotent T
+30.5 Theorem 11,30,343,,Mercer's theorem for continuous symmetric positive-definite kernels
+30.5 Corollary 11A,30,344,,Mercer-type integral operators are trace class
+30.5 Corollary 11B,30,344,,Trace of a Mercer integral operator equals the diagonal integral of its kernel
+30.5 Theorem 12,30,344,,Trace of any trace-class continuous-kernel integral operator equals the diagonal integral
+30.5 Theorem 13,30,345,,Smooth-kernel integral operators are trace class
+30.5 Theorem 14,30,347,,Vanishing of tr(K^n) for all n >= 1 implies K has no nonzero eigenvalues
+30.7 Theorem 15,30,349,,Calderon-Fedosov index formula: ind(F) = tr(I - GF) - tr(I - FG) for trace-class remainders
+30.7 Corollary 15',30,351,,Higher-power trace formula for the Fredholm index: ind(F) = tr(T^n) - tr(S^n)
+31 Theorem 1,31,355,,Bijection between bounded symmetric operators and bounded Hermitian sesquilinear forms
+31.1 Theorem 2,31,356,,Spectrum of a bounded symmetric (self-adjoint) operator on a Hilbert space is real
+31.1 Theorem 3,31,356,,Spectral radius of a bounded symmetric operator equals its operator norm
+31.1 Theorem 4,31,357,,"Spectrum of a bounded symmetric operator lies in [inf <x,Mx>, sup <x,Mx>] with endpoints in spectrum"
+31.1 Theorem 5,31,358,,Hausdorff distance between spectra of two bounded symmetric operators is at most ||M - N||
+31.2 Theorem 6,31,359,,Continuous functional calculus for bounded symmetric operators (isometric *-isomorphism)
+31.2 Theorem 7,31,360,,"A bounded symmetric operator is positive iff its spectrum lies in [0, infinity)"
+31.3 Theorem 8,31,361,,"Spectral measures m_{x,y} on sigma(M) via Riesz-Markov representation"
+31.3 Theorem 9,31,362,,Properties of the spectral projection family E(S) of a bounded symmetric operator
+31.3 Theorem 9',31,363,,Spectral theorem for bounded symmetric operators via a unique projection-valued measure
+31.5 Theorem 10,31,364,,"Isometry ||f(M)x||^2 = integral |f(lambda)|^2 dm_{x,x} of the functional calculus"
+31.5 Theorem 11,31,366,,Orthogonal cyclic subspace decomposition and multiplication-operator spectral representation
+31.5 Lemma 12,31,366,,Unitary equivalence of two spectral representations with absolutely continuous spectrum
+31.5 Theorem 13,31,367,,Spectral multiplicity invariant for bounded symmetric operators with absolutely continuous spectrum
+31.5 Theorem 14,31,370,,Classification of absolutely continuous bounded symmetric operators up to unitary equivalence by multiplicity
+31.6 Theorem 15,31,370,,Spectral theorem for bounded normal operators via projection-valued measures
+31.6 Lemma 16,31,371,,Spectral mapping for polynomials in N and N* for a normal operator N
+31.7 Theorem 17,31,373,,Spectral resolution of unitary operators via Herglotz-Riesz measures on S^1
+32.1 Theorem 1,32,378,,Spectral theorem for unbounded self-adjoint operators via projection-valued measures
+32.1 Theorem 2,32,379,,Herglotz-Nevanlinna representation of analytic functions with positive imaginary part on the upper half-plane
+32.1 Theorem 3,32,379,,Nevanlinna theorem for Herglotz functions with O(1/Im z) growth
+32.1 Lemma 4,32,381,,Injectivity of the Cauchy (Stieltjes) transform on finite complex measures
+32.1 Theorem 5,32,381,,Resolvent set of an unbounded self-adjoint operator contains all nonreal complex numbers with ||R(z)|| <= 1/|Im z|
+32.1 Corollary 1,32,382,,Analyticity of the resolvent R(z) of a self-adjoint operator on its resolvent set
+32.1 Lemma 6,32,383,,"Herglotz-Nevanlinna properties of <R(z)u, u> in the upper half-plane"
+32.1 Lemma 7,32,385,,"Sesquilinearity and symmetry of the polarized spectral measures n_{u,v}"
+32.2 Theorem 8,32,389,,Cayley transform U = (A - iI)(A + iI)^{-1} of a self-adjoint operator is unitary
+32.3 Lemma 9,32,390,,Bounded invertibility and domain mapping properties of (A^2 + I)^{-n} for self-adjoint A
+32.3 Lemma 10,32,391,,Spectral mapping for rational functions q(A)(A^2 + I)^{-n} of a self-adjoint operator
+33.1 Theorem 1,33,395,,"Closure of a densely defined symmetric operator is closed, symmetric, and has closed range of B - zI for Im z != 0"
+33.1 Corollary 1,33,396,,Every self-adjoint operator is closed
+33.1 Corollary 1',33,396,,Every self-adjoint extension of a symmetric operator extends its closure
+33.1 Theorem 2,33,396,,Basic criterion for self-adjointness: symmetric operator is self-adjoint iff C \ R is in its resolvent set
+33.2 Theorem 3,33,400,,von Neumann's theorem on self-adjoint extensions and deficiency indices
+33.3 Theorem 4,33,404,,Friedrichs extension of a densely defined semibounded symmetric operator is self-adjoint
+33.4 Theorem 5,33,406,,Kato-Rellich perturbation theorem for self-adjoint operators
+33.4 Corollary 2,33,407,,Kato-Rellich perturbation theorem for essentially self-adjoint operators
+33.5 Theorem 6,33,410,,Hamburger moment problem existence theorem
+33.5 Theorem 7,33,412,,Stieltjes moment problem existence theorem
+33.5 Theorem 8,33,414,,Uniqueness of the Hamburger moment problem iff the Jacobi/shift operator is essentially self-adjoint
+34 Theorem 1,34,416,,Uniformly continuous semigroups are precisely operator exponentials e^{tG} for bounded G
+34.1 Theorem 2,34,418,,"Exponential growth bound ||Z(t)|| <= b e^{kt} and strong continuity on [0, infinity) of a C_0 semigroup"
+34.1 Theorem 3,34,420,,Reflexive-space criterion for weak/strong continuity and closedness of resolvent-nonempty generators
+34.1 Theorem 4,34,421,,"Fundamental properties of a C_0 semigroup generator (commutation, differentiability, density, closedness, Laplace transform of resolvent)"
+34.1 Theorem 5,34,424,,Weakly continuous semigroups at t = 0 are strongly continuous
+34.2 Theorem 6,34,424,,Uniqueness of a C_0 semigroup with a given infinitesimal generator
+34.2 Theorem 7,34,424,,Hille-Yosida theorem characterizing generators of contraction C_0 semigroups
+34.3 Theorem 8,34,427,,Lax equivalence theorem: stability + consistency implies convergence of discrete semigroup approximations
+34.3 Theorem 9,34,431,,Trotter-Kato / splitting weak-limit solution for semigroups
+34.4 Lemma 10,34,432,,Lumer-Phillips dissipativity lemma on a Hilbert space
+34.4 Theorem 11,34,433,,Trotter-Rellich perturbation theorem for contraction semigroup generators on a Hilbert space
+34.5 Theorem 12,34,435,,Spectral inclusion theorem exp(t sigma(G)) subset sigma(Z(t)) for C_0 semigroups
+34.5 Theorem 12',34,437,,Spectral mapping theorem for eventually norm-continuous / compact semigroups
+34.5 Theorem 13,34,437,,Eventually compact semigroups have purely discrete spectrum
+34.5 Theorem 14,34,438,,Adjoint (transpose) semigroup on a reflexive Banach space is strongly continuous with generator G'
+35.1 Theorem 1,35,440,,Stone's theorem: bijection between self-adjoint operators and strongly continuous unitary groups
+35.1 Lemma 2,35,442,,"Positive definiteness of t -> <U(t)u, u> for a unitary group"
+35.1 Lemma 3,35,442,,Polarization of Bochner measures for a unitary group
+35.2 Theorem 4,35,443,,von Neumann's mean ergodic theorem for unitary groups
+35.2 Lemma 5,35,443,,Kernel of U - I is the orthogonal complement of the range of U - I for unitary U
+35.5 Theorem 6,35,449,,Spectral representation of a unitary group as multiplication by e^{i lambda t}
+35.5 Theorem 7,35,450,,Sinai's translation representation theorem for a unitary group with an incoming subspace
+35.5 Theorem 8,35,450,,Sz.-Nagy-Foias / Lax-Phillips unitary dilation of a contraction semigroup with Z(t) -> 0
+35.5 Lemma 9,35,452,,Compressed semigroup on the orthogonal complement of incoming/outgoing subspaces
+35.6 Theorem 10,35,456,,"Heisenberg uncertainty principle for self-adjoint operators satisfying [A, B] = -iI"
+35.6 Theorem 11,35,458,,Stone-von Neumann uniqueness theorem for the Weyl canonical commutation relations
+36.2 Theorem 1,36,462,,"Poisson-ball elliptic semigroup on C(S^m): contraction, strong continuity, and compactness"
+36.2 Theorem 1',36,463,,"Poisson-ball elliptic semigroup on L^2(S^m): contraction, strong continuity, compactness, and symmetry"
+36.2 Theorem 2,36,465,,Spectrum of the Dirichlet-to-Neumann generator of the Poisson semigroup on L^2(S^m)
+36.3 Theorem 3,36,466,,Superexponential decay impossibility / unique continuation for semigroups with resolvent bounds on vertical lines
+36.3 Lemma 4,36,466,,Fourier-Laplace energy estimate along vertical lines of bounded resolvent
+36.3 Theorem 3',36,467,,Unique continuation / decay bound for self-adjoint operators with infinitely many spectral gaps
+36.3 Lemma 5,36,467,,Monotonicity of spherical L^2 norm for solutions of (Delta - c)w = 0
+36.3 Theorem 6,36,470,,Strong unique continuation: solutions of Delta w + c w = 0 cannot vanish to infinite order
+36.4 Theorem 7,36,471,,Properties of the Lax-Phillips semigroup Z(t) = P_+ V(t) P_-
+36.5 Lemma 8,36,474,,Orthogonality of incoming and outgoing subspaces for the exterior wave equation
+36.5 Theorem 9,36,474,,Compactness of (kI - G)^{-1} Z(2R) for the exterior wave equation
+36.5 Corollary 9',36,474,,Pure point spectrum accumulating only at infinity for the Lax-Phillips generator G
+36.5 Theorem 10,36,475,,Trapping vs non-trapping obstacle criterion for eventual compactness of Z(t)
+37.1 Theorem 1,37,477,,Analytic perturbation of a simple isolated eigenvalue of a self-adjoint operator
+37.1 Lemma 2,37,477,,Two orthogonal projections with ||P - Q|| < 1 have unitarily equivalent ranges
+37.1 Theorem 3,37,479,,Weyl's theorem on invariance of the essential spectrum under compact perturbations
+37.2 Theorem 4,37,481,,"Unitary equivalence of A and B when both wave operators W_+(B, A) and W_+(A, B) exist"
+37.3 Theorem 5,37,482,,Cook's criterion for the existence of wave operators
+37.3 Lemma 6,37,482,,Duhamel derivative identity for e^{itB} e^{-itA} under bounded perturbation
+37.3 Theorem 7,37,483,,Kato-Rosenblum theorem: existence of wave operators under trace-class perturbations
+37.4 Theorem 8,37,490,,Birman-Kato invariance principle for wave operators
+37.5 Theorem 9,37,490,,Existence of wave operators for Schrodinger potential scattering -Delta + q
+37.7 Theorem 10,37,493,,Properties of the Lax-Phillips scattering operator S in the translation representation
+37.7 Theorem 10',37,494,,Fourier-transformed properties of the Lax-Phillips scattering operator
+37.7 Theorem 11,37,494,,Vector-valued L^2 Paley-Wiener theorem on the halfline
+37.7 Theorem 12,37,495,,Realization of the scattering operator as multiplication by the inner scattering matrix M(lambda)
+37.8 Theorem 13,37,499,,Poles/zeros of the scattering matrix correspond to point spectrum of the Lax-Phillips generator
+37.8 Theorem 13',37,500,,Resolvent set of the Lax-Phillips generator characterized by invertibility of S(i gamma)
+37.9 Theorem 14,37,502,,Spectrum of the automorphic Laplacian on the modular surface
+37.9 Lemma 15,37,508,,Energy and translation-representation invariance of the Eisenstein/automorphic wave map
+38.1 Theorem 1,38,514,,Hardy space H^2 and bounded analytic functions B = H^infty boundary-value characterization
+38.2 Theorem 2,38,515,,Beurling's theorem characterizing shift-invariant closed subspaces of H^2 via inner functions
+38.2 Theorem 3,38,517,,Inner-outer factorization of bounded analytic functions in H^infty
+38.2 Theorem 4,38,517,,Divisibility by an outer function in H^infty
+38.2 Theorem 5,38,518,,Divisibility by an inner function in H^infty via H^2 subspace inclusion
+38.2 Theorem 6,38,518,,Greatest common divisor of inner factors in H^infty
+38.2 Theorem 7,38,519,,Euclid's lemma for relatively prime functions in H^infty
+38.2 Theorem 8,38,519,,Blaschke factors are prime inner functions in H^infty
+38.2 Theorem 9,38,520,,Singular inner function e^{iw} has only exponential inner divisors
+38.3 Theorem 10,38,523,,Titchmarsh convolution theorem: inf supp(A * B) = inf supp(A) + inf supp(B) on R_+
+38.3 Theorem 11,38,524,,"Paley-Wiener characterization of L^1(R_+) functions vanishing on [0, l]"
+A.1 Theorem 1,A,530,,Lipschitz composition extends continuously to the Daniell/L^1 completion L of C(Q)
+A.1 Theorem 2,A,532,,Monotone convergence theorem in the Daniell completion L
+A.1 Theorem 3,A,532,,Truncation convergence of elements in L
+A.2 Theorem 4,A,533,,"Properties of open-set volume (empty zero, monotonicity, countable subadditivity)"
+A.2 Theorem 5,A,534,,Chebyshev / Markov volume bound for superlevel sets of continuous nonnegative functions
+A.3 Theorem 6,A,535,,Almost-everywhere convergence of rapidly converging Cauchy sequences in C(Q)
+A.3 Theorem 7,A,536,,Pointwise a.e. compatibility of realizations with Lipschitz compositions and lattice operations
+A.3 Theorem 8,A,538,,Positivity in L from a.e. positivity of the realization
+A.4 Theorem 9,A,538,,Every open set is measurable and its measure equals its volume
+A.4 Theorem 10,A,539,,Measurable sets form a sigma-algebra and define a countably additive measure
+A.4 Theorem 11,A,539,,Realization of every element in L is a measurable function
+A.5 Theorem 12,A,541,,Every measurable integrable function on Q belongs to L (completeness of Riesz-Kakutani representation)
+B.1 Theorem 1,B,544,,Seminorm characterization of continuity of distributions on C_0^infty
+B.2 Theorem 2,B,545,,Extension of continuous linear operators on C_0^infty to distributions via transpose
+B.3 Lemma 3,B,547,,Localization / gluing of vanishing distributions on unions of open sets
+B.3 Theorem 4,B,548,,Pairing of a distribution and a test function with disjoint supports vanishes
+B.3 Theorem 5,B,549,,Structure of distributions supported at a single point (finite linear combination of derivatives of delta)
+B.3 Lemma 6,B,549,,Vanishing of a point-supported distribution on test functions vanishing to order N
+B.3 Theorem 7,B,550,,Structure of compactly supported distributions as finite sums of derivatives of continuous functions
+B.3 Theorem 8,B,551,,Distribution with zero gradient on a connected open set is constant
+B.3 Lemma 9,B,551,,Mollifier convolution approximation of test functions
+B.3 Lemma 10,B,552,,Support of convolution of a distribution with a smooth compactly supported kernel
+B.3 Theorem 11,B,552,,Continuous function with continuous distributional derivative is classically C^1
+B.3 Lemma 12,B,553,,Local L^infty bound for positive distributions on compact sets
+B.3 Theorem 13,B,553,,Every positive distribution is represented by a nonnegative Radon measure
+B.4 Theorem 14,B,555,,Weyl's lemma: distributional solutions of Laplace's equation are C^infty harmonic
+B.4 Lemma 15,B,555,,Radial test-function integral identity for Weyl's lemma
+B.5 Theorem 16,B,559,,Fourier transform maps the Schwartz space S(R^n) into itself continuously
+B.5 Theorem 17,B,560,,"Fourier transform intertwines translation, modulation, and differentiation on S(R^n)"
+B.5 Theorem 17',B,561,,Fourier transform intertwining properties for tempered distributions S'(R^n)
+B.5 Theorem 18,B,562,,Fourier transform of the constant distribution 1 is (2 pi)^{n/2} delta
+B.5 Lemma 19,B,562,,Identity for x^beta D^alpha delta in tempered distributions
+B.5 Theorem 20,B,563,,Fourier inversion theorem on Schwartz space S(R^n) and tempered distributions S'(R^n)
+B.5 Theorem 21,B,564,,Parseval / Plancherel formula on L^2(R^n)
+B.5 Theorem 22,B,564,,One-dimensional Poisson summation formula for the Dirac comb
+B.5 Lemma 23,B,567,,Lattice representation L = A Z^n and dual lattice characterization
+B.5 Theorem 24,B,568,,Multidimensional Poisson summation formula for a lattice Dirac comb
+B.6 Theorem 25,B,569,,Elliptic regularity for constant-coefficient homogeneous elliptic PDEs on tempered distributions

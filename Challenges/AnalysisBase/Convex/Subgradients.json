@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Subgradients",
+  "solution_module": "AnalysisBase.Convex.Subgradients",
+  "theorem_names": [
+    "AnalysisBase.Convex.local_lipschitz_of_upper_bound",
+    "AnalysisBase.Convex.interior_locally_lipschitz",
+    "AnalysisBase.Convex.directional_derivative_exists",
+    "AnalysisBase.Convex.subdifferential_nonempty_of_upper_bound",
+    "AnalysisBase.Convex.subdifferential_nonempty_interior",
+    "AnalysisBase.Convex.subdifferential_eq_singleton_of_hasFDerivAt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

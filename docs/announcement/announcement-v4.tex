@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,booktabs,tabularx,array,xcolor}
+\usepackage[margin=1.85cm,top=1.45cm,bottom=1.45cm]{geometry}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\definecolor{accent}{RGB}{31,78,121}
+\newcommand{\head}[1]{\par\addvspace{7pt}{\large\bfseries\color{accent}#1}\par\nobreak}
+\begin{document}
+{\color{accent}\LARGE\bfseries Lean4MFG}\par
+{\large A machine-checked library for the mathematics of mean-field games}\par
+{\small Diogo Gomes \textperiodcentered{} 26 November 2026 \textperiodcentered{} Version 4 \textperiodcentered{} Apache 2.0}
+
+\head{Project goals}
+Lean4MFG aims to give researchers a reusable Lean~4 library for proving existence, uniqueness, regularity and convergence results in mean-field games. It also produces a book that can be read without Lean. For each catalogued theorem, a reader can find the mathematical statement, its hypotheses, the definitions it uses, and the status of its formal proof. The library builds on Mathlib and TauCeti.
+
+\head{How the mathematics is organized}
+Part~I develops tools that can be used independently of mean-field games. Part~II combines them to study coupled systems. Part~III gives each research paper its own package, so that the formal statements can follow the paper's assumptions and notation while the proofs reuse the common library.
+
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{0.29\linewidth}X@{}}
+\toprule
+Part & Mathematical scope and examples\\
+\midrule
+IA\quad Analysis & $L^p$ and Sobolev spaces, weak compactness, convex duality, functions of bounded variation, and monotone operators.\\[3pt]
+IB\quad PDE & Elliptic and parabolic equations, Hamilton--Jacobi equations, transport, Fokker--Planck equations, and optimal control.\\[3pt]
+IC\quad Numerical analysis & A new part brings together finite-element meshes, piecewise affine spaces, and interpolation. Planned chapters cover Galerkin methods and monotone finite-difference schemes.\\[3pt]
+II\quad Mean-field games & Stationary and time-dependent systems. Existing implementations include Lasry--Lions uniqueness, energy estimates, linear-quadratic models, and finite-state games.\\[3pt]
+III\quad Research papers & Six packages on the main branch cover stationary and time-dependent existence, finite elements, ranking games, and the subquadratic and superquadratic regularity problems.\\
+\bottomrule
+\end{tabularx}
+
+\head{What has been checked}
+As of 26~November, the ledger contains \textbf{986 entries}: \textbf{625 theorems} whose proofs have passed an independent statement check, \textbf{183 definitions}, \textbf{29 further theorem statements} awaiting a passing check, and \textbf{149 catalogued theorems} whose formal statements are still to be written. The 625 checked theorems comprise 546 in analysis, 52 in PDE, 23 in mean-field games, one in numerical analysis, and three parameter or threshold results in the research papers.
+
+For example, the stationary existence proofs of Ferreira, Gomes and \"U\c{c}er for power growth and congestion are implemented on the main branch. Their independent statement checks are still pending. For each check, the project compares the proved declaration with a separately stated target. A fidelity review then examines whether the formal statement expresses the intended mathematics, including the hypotheses and conventions used in the source. The \emph{status edition} tracks these stages. The \emph{book of results} currently contains \textbf{260 entries} with the required reviews: 243 theorems and 17 definitions.
+
+\head{Tentative coverage}
+The first priority is existence theory for first-order games, from stationary monotonicity methods to time-dependent weak solutions and boundary-value problems. A second line develops periodic Fokker--Planck theory and adjoint estimates for regularity in second-order games. On the numerical side, the finite-element paper provides a concrete test: can the same library carry a proof from discrete existence and mesh-independent estimates to convergence?
+
+An early estimate put the selected PDE-based paper program and its foundations at roughly 700--950 public theorems and definitions. The broader chapter map also makes room for stochastic analysis and the $N$-player limit. Their scope and the size of the new numerical analysis program remain open.
+
+\vfill
+{\footnotesize\color{accent}Project snapshot \texttt{304ee0d0} \textperiodcentered{} Result-by-result record: \texttt{docs/ledger.csv}}
+\end{document}

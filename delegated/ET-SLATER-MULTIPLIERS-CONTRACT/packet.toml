@@ -1,0 +1,12 @@
+id = "ET-SLATER-MULTIPLIERS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-SLATER-MULTIPLIERS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Cone-Program-Lagrangian-And-Saddle-Point.md",
+  "vault/AnalysisBase/Convex/Cone-Strong-Duality-Of-Slater.md",
+  "vault/AnalysisBase/Convex/Cone-Program-Multiplier-Theorem.md",
+  "Challenges/AnalysisBase/Convex/SlaterMultipliers.lean",
+  "Challenges/AnalysisBase/Convex/SlaterMultipliers.json",
+  "delegated/ET-SLATER-MULTIPLIERS-CONTRACT/REPORT.md",
+]

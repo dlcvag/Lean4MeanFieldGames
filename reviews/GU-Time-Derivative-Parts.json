@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "652e356e3591296ba95df6e56ed213f72dda7421b3ef49059ae46efe7730b840",
+    "comparison": "reviews/GU-Time-Derivative-Parts.comparison.md",
+    "comparison_sha256": "6c63165c19b19d95da509c3fdeb33fe6fad9bea585ccbf19fc2a43ec6334f90c",
+    "reviewed_commit": "d943d8af83bd898eb459d5a2cebd46ff65a1f0ad",
+    "date": "2026-11-28T18:32:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "652e356e3591296ba95df6e56ed213f72dda7421b3ef49059ae46efe7730b840",
+    "comparison": "reviews/GU-Time-Derivative-Parts.antigravity.comparison.md",
+    "comparison_sha256": "4645beaa570b7f5ad6bf2c8f4c36263291a7d2081a6a63bc9233b943411a4f8e",
+    "reviewed_commit": "c3d8afa7eb4452eb1038a08f33dcf61c2f63eec9",
+    "date": "2026-11-29T02:34:57+00:00"
+  }
+]

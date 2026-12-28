@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.ControlHamiltonian",
+  "solution_module": "PDEBase.Control.ControlHamiltonian",
+  "theorem_names": [
+    "PDEBase.Control.convexOn_controlHamiltonian",
+    "PDEBase.Control.continuous_controlHamiltonian",
+    "PDEBase.Control.abs_controlHamiltonian_sub_momentum_le",
+    "PDEBase.Control.abs_controlHamiltonian_sub_space_le",
+    "PDEBase.Control.abs_controlHamiltonian_sub_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

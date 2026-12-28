@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6454f779d9a7525a7703903188bcaca507b98e29a72d06b5d8f3c38573d30c9c",
+    "comparison": "reviews/Periodic-Integral-Mean-Bound.codex.comparison.md",
+    "comparison_sha256": "1fe2a17a83a9fc1657a2b86b3e577b727e50a865d4ca98b9eca9c41e8d4d9e53",
+    "reviewed_commit": "b97b78a39e800ecf0eb0f1a7abd18d48ff01bf9d",
+    "date": "2026-12-11T09:25:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6454f779d9a7525a7703903188bcaca507b98e29a72d06b5d8f3c38573d30c9c",
+    "comparison": "reviews/Periodic-Integral-Mean-Bound.antigravity.comparison.md",
+    "comparison_sha256": "43e62802671c0a12448291d5b333b23f29d6a5928182f55d32a4225f5f8c8f98",
+    "reviewed_commit": "29c928cb5d19b375919e856744882e47aad1f657",
+    "date": "2026-12-11T12:24:12+00:00"
+  }
+]

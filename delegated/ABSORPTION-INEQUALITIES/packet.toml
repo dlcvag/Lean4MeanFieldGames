@@ -1,0 +1,9 @@
+id = "ABSORPTION-INEQUALITIES"
+assigned_to = "antigravity"
+priority = 95
+tasks = ["ABSORPTION-INEQUALITIES"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/Absorption.lean",
+  "docs/proposals/ABSORPTION-INEQUALITIES.md",
+  "delegated/ABSORPTION-INEQUALITIES/REPORT.md"
+]

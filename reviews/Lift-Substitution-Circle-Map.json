@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "063afeefc31fc017ead3d985952780ab0d922b3a7d00dd0dfd08833d9f1b5840",
+    "comparison": "reviews/Lift-Substitution-Circle-Map.codex.comparison.md",
+    "comparison_sha256": "8fa5e293431877a38c42e5fa6d4c4a698763e182c18360917f0446aacad2aff3",
+    "reviewed_commit": "3197c0890ff53b747f9a5bcd9971a15b797083a8",
+    "date": "2026-12-16T19:11:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "063afeefc31fc017ead3d985952780ab0d922b3a7d00dd0dfd08833d9f1b5840",
+    "comparison": "reviews/Lift-Substitution-Circle-Map.antigravity.comparison.md",
+    "comparison_sha256": "a8b606dee3bad172aa0a7977d380749878b6b0b9bb13c8b8e791e55d99f6c2c9",
+    "reviewed_commit": "9f297b705f65c48bbcc68347272804a3002bb918",
+    "date": "2026-12-17T14:21:23+00:00"
+  }
+]

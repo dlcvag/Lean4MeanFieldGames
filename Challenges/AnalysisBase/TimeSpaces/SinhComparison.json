@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.TimeSpaces.SinhComparison",
+  "solution_module": "AnalysisBase.TimeSpaces.SinhComparison",
+  "theorem_names": [
+    "AnalysisBase.TimeSpaces.max_principle_ode",
+    "AnalysisBase.TimeSpaces.sinh_turnpike_bound",
+    "AnalysisBase.TimeSpaces.sinh_ratio_le_exp_left",
+    "AnalysisBase.TimeSpaces.sinh_ratio_le_exp_right",
+    "AnalysisBase.TimeSpaces.sqrt_sinh_turnpike_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

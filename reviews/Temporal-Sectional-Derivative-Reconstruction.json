@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "01f9bb2fe7266d0beaaee05819d2b884b3206ed754e39bdfe87f7eb4d0fdeedc",
+    "comparison": "reviews/Temporal-Sectional-Derivative-Reconstruction.comparison.md",
+    "reviewed_commit": "7a1b3c95ce64bb9de5476dc879798e135eae277e",
+    "date": "2026-11-04T17:24:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cb8ce4430a3320052510650a55e7d7a475896b0e27e00188939e0c627e20ede9",
+    "comparison": "reviews/Temporal-Sectional-Derivative-Reconstruction.comparison.md",
+    "reviewed_commit": "d02fae75389f7d9b4b168ecee90cd6c5614641c9",
+    "date": "2026-11-10T11:53:48+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "cb8ce4430a3320052510650a55e7d7a475896b0e27e00188939e0c627e20ede9",
+    "date": "2026-11-11T05:53:09+00:00"
+  }
+]

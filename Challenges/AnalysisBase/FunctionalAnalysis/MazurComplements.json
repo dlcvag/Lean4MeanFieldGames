@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.MazurComplements",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.MazurComplements",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_tendsto_convexHull_of_weakly_tendsto",
+    "AnalysisBase.FunctionalAnalysis.exists_decomposition_norm_le_of_isClosed_add"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

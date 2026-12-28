@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f68f484a890671cdf7123c452dd603f630a79bf8c9bafba542e489be54b4ce5b",
+    "comparison": "reviews/Mazur-Tail.comparison.md",
+    "reviewed_commit": "229c1f85e8d6fb17ee30d6a3051fb707c48fb037",
+    "date": "2026-11-03T18:05:39+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "f68f484a890671cdf7123c452dd603f630a79bf8c9bafba542e489be54b4ce5b",
+    "date": "2026-11-03T18:18:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5b8ad1fc9e44057d609eae4d423d0492baa37b8e8b43d83ae4137205b9ceb636",
+    "comparison": "reviews/Mazur-Tail.comparison.md",
+    "comparison_sha256": "1e66b020ea9f2be92b470348d35f508823668b0b759d404d7d209fc5482dad4c",
+    "reviewed_commit": "7fb7fcf9916b2a6554d5ebf74dd9c0bcec65b9ca",
+    "date": "2026-11-10T16:30:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5b8ad1fc9e44057d609eae4d423d0492baa37b8e8b43d83ae4137205b9ceb636",
+    "comparison": "reviews/Mazur-Tail.codex.comparison.md",
+    "comparison_sha256": "f0e82b2985c27a539ea79748eab2a253094912e025107b7d104acdbea9340942",
+    "reviewed_commit": "62690a79078cadf2eaa3db57ff9d48b0162b263d",
+    "date": "2026-11-27T10:51:30+00:00"
+  }
+]

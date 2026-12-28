@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CellProblem",
+  "solution_module": "PDEBase.HamiltonJacobi.CellProblem",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isCellConstant_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

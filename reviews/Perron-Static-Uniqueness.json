@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "55b01890f8b4fcc3752ecd8b2625cf324b1495dec87a612c55489e15db785946",
+    "comparison": "reviews/Perron-Static-Uniqueness.comparison.md",
+    "comparison_sha256": "3dce252b24738ead29465df1a4b081e49ff37d4aa3dc9ef9fd152fb475fcea94",
+    "reviewed_commit": "a612f0701321da45661cc2d0564ab07e3b9436f6",
+    "date": "2026-11-30T23:46:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "55b01890f8b4fcc3752ecd8b2625cf324b1495dec87a612c55489e15db785946",
+    "comparison": "reviews/Perron-Static-Uniqueness.codex.comparison.md",
+    "comparison_sha256": "969fb13cd315ec9c67177e2ad53143f95c2942308481ce8c91f713285db481f2",
+    "reviewed_commit": "a944f026e2fa9fa54dbe8a62827ebb6b7759c117",
+    "date": "2026-12-04T13:17:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b435dde5fb85102daf75d2197ea6f5380ec96bf46a1feb2fe6bb9ad2703bd233",
+    "comparison": "reviews/Perron-Static-Uniqueness.comparison.md",
+    "comparison_sha256": "22b59cb8a27958a095035ab77a68f5b06f0120343daccf20ae63d45c4969252b",
+    "reviewed_commit": "d590dadea000ce957e3ebb4dbb360f110aa3d1f4",
+    "date": "2026-12-07T16:51:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8f7d33c3d61d4e49d6f3d2305238ab3cbc83c2c69a150d4384b9f2cb803f5434",
+    "comparison": "reviews/Perron-Static-Uniqueness.codex.comparison.md",
+    "comparison_sha256": "ed5cec0d64c13d309e4b268f404cfe2d05ffc3f8fc42a21b9b6dd369d96a9f9f",
+    "reviewed_commit": "151c074db5d89cefec1c289745209e64e00d9810",
+    "date": "2026-12-07T18:56:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8f7d33c3d61d4e49d6f3d2305238ab3cbc83c2c69a150d4384b9f2cb803f5434",
+    "comparison": "reviews/Perron-Static-Uniqueness.comparison.md",
+    "comparison_sha256": "dce5c7761c5276a9dab04cd0c2199ba5ae8a56b5c9d94c1501059048fcafa16d",
+    "reviewed_commit": "1be552f4de6aca26a3c974525fc1c0594c9654c9",
+    "date": "2026-12-08T03:57:05+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianFormulas",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianFormulas",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.isLeast_effectiveHamiltonian",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.isGreatest_effectiveHamiltonian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

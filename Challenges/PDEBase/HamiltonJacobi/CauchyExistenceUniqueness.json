@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CauchyExistenceUniqueness",
+  "solution_module": "PDEBase.HamiltonJacobi.CauchyExistenceUniqueness",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.cauchy_existence_uniqueness_lipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

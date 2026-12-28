@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoProcessTime",
+  "solution_module": "AnalysisBase.Stochastic.ItoProcessTime",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isItoProcess_time_mul_brownian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

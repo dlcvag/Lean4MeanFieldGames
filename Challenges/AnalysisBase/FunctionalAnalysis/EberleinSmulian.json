@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.EberleinSmulian",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.EberleinSmulian",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.reflexive_of_forall_bounded_exists_subseq_weakly_tendsto"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

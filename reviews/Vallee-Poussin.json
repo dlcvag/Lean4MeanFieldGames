@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cbf93a9d5d5eff9273c7bd784ebdb73df4fb2507e472168eb1e2bddc796685fe",
+    "comparison": "reviews/Vallee-Poussin.comparison.md",
+    "reviewed_commit": "805d254881af0b61e0af70ffcf4f1e5211c352f4",
+    "date": "2026-11-03T18:06:02+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "cbf93a9d5d5eff9273c7bd784ebdb73df4fb2507e472168eb1e2bddc796685fe",
+    "date": "2026-11-03T18:21:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3b517e464f604daf040d2297c186596afff60abfde2b4a3438c44279142c83ea",
+    "comparison": "reviews/Vallee-Poussin.comparison.md",
+    "comparison_sha256": "cbe766db593b8cfb2c108d6629347535a914bdc97e4ad1d807b4ce776cf1763a",
+    "reviewed_commit": "b1fba0a3aa779986f113d57ce715eefae90b978e",
+    "date": "2026-11-10T18:58:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3b517e464f604daf040d2297c186596afff60abfde2b4a3438c44279142c83ea",
+    "comparison": "reviews/Vallee-Poussin.codex.comparison.md",
+    "comparison_sha256": "f5b724fcf0dddbe2e2a0b47765641d1512592d3b96600bc97c9c4aba21888413",
+    "reviewed_commit": "9282af691b9311e6062e3cc070cbc09c52afd59b",
+    "date": "2026-11-27T13:03:35+00:00"
+  }
+]

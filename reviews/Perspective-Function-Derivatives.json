@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2584d225c2a7a01792d9b33a866e21120541a9fce121c331429cdaebbfd20890",
+    "comparison": "reviews/Perspective-Function-Derivatives.codex.comparison.md",
+    "comparison_sha256": "f617b2c2a32aea57a4463d3e76b0da278c6ee26743a238c860ec5af981e9add1",
+    "reviewed_commit": "099c02e21e35d00aa915bb294e51e4edb1835939",
+    "date": "2026-12-11T19:40:28+00:00"
+  }
+]

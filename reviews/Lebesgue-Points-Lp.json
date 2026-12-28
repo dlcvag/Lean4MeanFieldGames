@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a6e56be17f8b92d86fbaab64d9ce585fa39b980c6bb26008c5f83d8a54485a77",
+    "comparison": "reviews/Lebesgue-Points-Lp.comparison.md",
+    "comparison_sha256": "beca712e4f1bf27938c6c90d79ecd3f0b922e787b49d43cee24ecb12438f6403",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a6e56be17f8b92d86fbaab64d9ce585fa39b980c6bb26008c5f83d8a54485a77",
+    "comparison": "reviews/Lebesgue-Points-Lp.codex.comparison.md",
+    "comparison_sha256": "509e6c2201d3709216b24851d63e106e6e86a8685302b63a887dd4e2f2f15a15",
+    "reviewed_commit": "1dcd1df4b168c32c2120165a56c9fbf31d68138c",
+    "date": "2026-11-23T04:30:15+00:00"
+  }
+]

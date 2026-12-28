@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ViscositySupremum",
+  "solution_module": "PDEBase.HamiltonJacobi.ViscositySupremum",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isViscositySubsolution_iSup",
+    "PDEBase.HamiltonJacobi.isViscositySubsolution_sSup"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

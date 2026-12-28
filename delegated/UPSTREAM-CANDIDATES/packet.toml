@@ -1,0 +1,7 @@
+id = "UPSTREAM-CANDIDATES"
+assigned_to = "antigravity"
+tasks = ["UPSTREAM-CANDIDATES"]
+allowed_paths = [
+  "docs/UPSTREAM_CANDIDATES.md",
+  "delegated/UPSTREAM-CANDIDATES/REPORT.md",
+]

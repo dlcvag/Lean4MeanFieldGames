@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.MFG.Weak.CrossEstimates",
+  "solution_module": "MFG.Weak.CrossEstimates",
+  "theorem_names": [
+    "MFG.Weak.porretta_cross_identity",
+    "MFG.Weak.porretta_reorganized_cross_identity",
+    "MFG.Weak.porretta_polynomial_cross_estimate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

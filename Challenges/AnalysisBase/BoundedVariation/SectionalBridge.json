@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.SectionalBridge",
+  "solution_module": "AnalysisBase.BoundedVariation.SectionalBridge",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.interval_derivative_iff_normalized",
+    "AnalysisBase.BoundedVariation.temporal_sectional_reconstruction",
+    "AnalysisBase.BoundedVariation.sectional_variation_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

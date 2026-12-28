@@ -1,0 +1,11 @@
+id = "HARDY-INEQUALITY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["HARDY-INEQUALITY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Hardy-Inequality-Compact-Support.md",
+  "vault/AnalysisBase/Sobolev/Hardy-Inequality-Closed-Ball.md",
+  "Challenges/AnalysisBase/Sobolev/HardyInequality.lean",
+  "Challenges/AnalysisBase/Sobolev/HardyInequality.json",
+  "delegated/HARDY-INEQUALITY-CONTRACT/REPORT.md",
+]

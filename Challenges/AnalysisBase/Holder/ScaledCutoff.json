@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Holder.ScaledCutoff",
+  "solution_module": "AnalysisBase.Holder.ParabolicSmoothMul",
+  "theorem_names": [
+    "AnalysisBase.Holder.exists_contDiff_cutoff_bounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

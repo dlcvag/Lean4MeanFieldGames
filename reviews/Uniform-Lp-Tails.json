@@ -1,0 +1,76 @@
+[
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "d3c251a255cb948ffd362a5ce4fed14880acec24b689aad02c4ca33cdb529fc5",
+    "date": "2026-10-31T17:47:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "03d36058823c35acce750ec8a0e4ded7bea957622008049d622bde9cfabb7be1",
+    "comparison": "reviews/Uniform-Lp-Tails.comparison.md",
+    "date": "2026-10-31T18:03:54+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "03d36058823c35acce750ec8a0e4ded7bea957622008049d622bde9cfabb7be1",
+    "date": "2026-10-31T18:07:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bc0ad738787ab7e7937afc22778905930cabdfe24cdb0221e3e14681174c3eb8",
+    "comparison": "reviews/Uniform-Lp-Tails.comparison.md",
+    "date": "2026-10-31T18:35:29+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "bc0ad738787ab7e7937afc22778905930cabdfe24cdb0221e3e14681174c3eb8",
+    "date": "2026-10-31T18:51:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b1f510f5272096bfa3e6f0b1720186b76333d2d2392dd1f643e2bd0734c09bff",
+    "comparison": "reviews/Uniform-Lp-Tails.comparison.md",
+    "reviewed_commit": "4e3a38c786e03a50efa4af8b668be56b442898bf",
+    "date": "2026-11-01T05:06:47+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "b1f510f5272096bfa3e6f0b1720186b76333d2d2392dd1f643e2bd0734c09bff",
+    "date": "2026-11-01T06:01:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6d28448032360c594fc2c6ab45a014baa379498f9a143472965d5cf2e07dee49",
+    "comparison": "reviews/Uniform-Lp-Tails.comparison.md",
+    "comparison_sha256": "6775fb203bffae7a48a938bddc00009632fc97356edbd487f15a84fb7f700c8a",
+    "reviewed_commit": "a17ee36492f00687fa5368ae635d83fe0d34a0a5",
+    "date": "2026-11-10T17:23:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6d28448032360c594fc2c6ab45a014baa379498f9a143472965d5cf2e07dee49",
+    "comparison": "reviews/Uniform-Lp-Tails.codex.comparison.md",
+    "comparison_sha256": "aea5ed299ed2e2685e25f0ca31a90e1d80fd564f9ae3021c828358eb2d27bd57",
+    "reviewed_commit": "9282af691b9311e6062e3cc070cbc09c52afd59b",
+    "date": "2026-11-27T13:03:35+00:00"
+  }
+]

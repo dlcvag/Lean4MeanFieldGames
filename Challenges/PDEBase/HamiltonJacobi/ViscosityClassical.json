@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ViscosityClassical",
+  "solution_module": "PDEBase.HamiltonJacobi.ViscosityBasics",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isViscositySubsolution_of_classical",
+    "PDEBase.HamiltonJacobi.isViscositySupersolution_of_classical",
+    "PDEBase.HamiltonJacobi.isViscositySolution_of_classical"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

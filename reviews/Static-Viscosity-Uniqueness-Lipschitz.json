@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a18adaccc637bd153c6de9461b9c340b408626cc2d0e0cc7cba83a937edfe9d5",
+    "comparison": "reviews/Static-Viscosity-Uniqueness-Lipschitz.comparison.md",
+    "comparison_sha256": "d8e3468f56cb1559f17752242eb616bcdf4497f3f42f980faa2dd9773858c441",
+    "reviewed_commit": "a2f683b1d812869ae0bf9fc8e9c6627224618492",
+    "date": "2026-12-01T07:26:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a18adaccc637bd153c6de9461b9c340b408626cc2d0e0cc7cba83a937edfe9d5",
+    "comparison": "reviews/Static-Viscosity-Uniqueness-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "a3b09653d0651d656bda2918771c52a2d22895959256892b3cc0e436f9343ff6",
+    "reviewed_commit": "a944f026e2fa9fa54dbe8a62827ebb6b7759c117",
+    "date": "2026-12-04T13:17:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d6fe08989981d67c4cff814bb7a04449a468a2d83074b873785d836bbb483376",
+    "comparison": "reviews/Static-Viscosity-Uniqueness-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "5ebd2a19c0041592b0884e56f1f4e95815f4f188f11198a87dee57aa473d3add",
+    "reviewed_commit": "1c60346971ef830086f8269cc8f37e8820001266",
+    "date": "2026-12-07T11:40:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d6fe08989981d67c4cff814bb7a04449a468a2d83074b873785d836bbb483376",
+    "comparison": "reviews/Static-Viscosity-Uniqueness-Lipschitz.comparison.md",
+    "comparison_sha256": "260b617e2dab5bcab4431220a9a964ceed0dbe8e606786d6351308824b648bbd",
+    "reviewed_commit": "e1856a16f5972679773dc6ca1f97eac5ca61ac93",
+    "date": "2026-12-07T11:41:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d6fe08989981d67c4cff814bb7a04449a468a2d83074b873785d836bbb483376",
+    "comparison": "reviews/Static-Viscosity-Uniqueness-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "059bbbd6f671b7da4ce1e255f55dbb96e2e77f05e002e576b2f32421a690e821",
+    "reviewed_commit": "20ea2495b3665fb8717579142284b3b44f1f8d59",
+    "date": "2026-12-10T11:46:17+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d6fe08989981d67c4cff814bb7a04449a468a2d83074b873785d836bbb483376",
+    "comparison": "reviews/Static-Viscosity-Uniqueness-Lipschitz.comparison.md",
+    "comparison_sha256": "f7536bbbb445eed1fbe5bf9aba611ad3cff377c57c31a337e0c51022b23784c2",
+    "reviewed_commit": "1158dfc528ec0bef68046dc1733a6abd35dd177c",
+    "date": "2026-12-10T16:07:01+00:00"
+  }
+]

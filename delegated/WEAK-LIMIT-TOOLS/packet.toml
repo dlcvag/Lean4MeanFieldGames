@@ -1,0 +1,10 @@
+id = "WEAK-LIMIT-TOOLS"
+assigned_to = "antigravity"
+priority = 2
+tasks = ["WEAK-LIMIT-TOOLS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/WeakProduct.lean",
+  "lean/AnalysisBase/Lp/NonnegCone.lean",
+  "docs/proposals/WEAK-LIMIT-TOOLS.md",
+  "delegated/WEAK-LIMIT-TOOLS/REPORT.md",
+]

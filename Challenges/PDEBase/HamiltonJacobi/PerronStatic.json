@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.PerronStatic",
+  "solution_module": "PDEBase.HamiltonJacobi.PerronStatic",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.perronStaticSupremum_isStaticViscositySolution",
+    "PDEBase.HamiltonJacobi.exists_lipschitz_staticViscositySolution_perron"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

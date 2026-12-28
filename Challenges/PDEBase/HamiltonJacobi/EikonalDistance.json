@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EikonalDistance",
+  "solution_module": "PDEBase.HamiltonJacobi.EikonalDistance",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.infDist_frontier_isStaticViscositySolution_eikonal",
+    "PDEBase.HamiltonJacobi.infDist_frontier_isStaticViscositySolution_eikonal_of_isBounded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

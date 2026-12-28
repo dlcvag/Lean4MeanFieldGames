@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BoxPoincare",
+  "solution_module": "AnalysisBase.Sobolev.BoxPoincare",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.interval_c1_poincare",
+    "AnalysisBase.Sobolev.box_c1_poincare_face",
+    "AnalysisBase.Sobolev.box_c1_poincare_wirtinger",
+    "AnalysisBase.Sobolev.box_c1_poincare_face_top",
+    "AnalysisBase.Sobolev.interval_c1_poincare_top",
+    "AnalysisBase.Sobolev.box_c1_poincare_wirtinger_top"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,10 @@
+id = "CHARACTERISTICS-ODE"
+assigned_to = "antigravity"
+priority = 47
+tasks = ["CHARACTERISTICS-ODE"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/CharacteristicODE.lean",
+  "lean/PDEBase/HamiltonJacobi/Envelopes.lean",
+  "docs/proposals/CHARACTERISTICS-ODE.md",
+  "delegated/CHARACTERISTICS-ODE/REPORT.md"
+]

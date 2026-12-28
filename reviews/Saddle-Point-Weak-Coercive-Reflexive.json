@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0e7ab091eb4e30e471da7201b97efc0edea67e4b80cee85d941ff024b9016ed4",
+    "comparison": "reviews/Saddle-Point-Weak-Coercive-Reflexive.comparison.md",
+    "comparison_sha256": "face3e824c2c489edfe9364b7254cc45e6442557321534a5282bb4a215f97040",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0e7ab091eb4e30e471da7201b97efc0edea67e4b80cee85d941ff024b9016ed4",
+    "comparison": "reviews/Saddle-Point-Weak-Coercive-Reflexive.claude.comparison.md",
+    "comparison_sha256": "041f37de9258be775e7bf5d3d839557f48f0e95ddbe98b9d1a64ede3c2cabdaf",
+    "reviewed_commit": "0ceb5f8456c09223f7fca7e751561a6cfdeed264",
+    "date": "2026-11-29T14:20:08+00:00"
+  }
+]

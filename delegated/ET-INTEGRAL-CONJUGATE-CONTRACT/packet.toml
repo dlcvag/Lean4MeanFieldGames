@@ -1,0 +1,11 @@
+id = "ET-INTEGRAL-CONJUGATE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-INTEGRAL-CONJUGATE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Conjugate-Integral.md",
+  "vault/AnalysisBase/Convex/Conjugate-Extended-Integral.md",
+  "Challenges/AnalysisBase/Convex/IntegralConjugate.lean",
+  "Challenges/AnalysisBase/Convex/IntegralConjugate.json",
+  "delegated/ET-INTEGRAL-CONJUGATE-CONTRACT/REPORT.md",
+]

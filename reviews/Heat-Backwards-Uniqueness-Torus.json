@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e2b650ca4cdce37b89df767fb3f78775d055ab8f7ce4dd687945b4aaf28bfaa5",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Torus.comparison.md",
+    "comparison_sha256": "fcae382fa796908632e104959a1ffdbb617916fdaae7a97531e2d9d5d8d30662",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e2b650ca4cdce37b89df767fb3f78775d055ab8f7ce4dd687945b4aaf28bfaa5",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Torus.comparison.md",
+    "comparison_sha256": "db9f374643963d0acd038f057aa0ca01015c9241988d60cc8b4b686f3f7aa65e",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2596b25e3fab16475fb691f0bed8f2d8af1b73564256e67c2e7dff4ecaacbbb8",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Torus.comparison.md",
+    "comparison_sha256": "ec07c9b8bdafe00e4761d3b5ed1d695f53bd471a592f9bab65a2e5326281c78b",
+    "reviewed_commit": "727ba0772defdd2f581bcdf4c549a5d4942245fd",
+    "date": "2026-12-01T08:22:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "01d3205aa434ce0338e1e368518ca633ab4c92713f01477d3fd212d1cba7054f",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Torus.comparison.md",
+    "comparison_sha256": "1942236028accafa58de3afb79bf8590399a8d19ce17eae14ca24541b6c2bee8",
+    "reviewed_commit": "b7cf2a17d22d3962f9d7310f0ef768dd5835e9d4",
+    "date": "2026-12-03T22:04:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "01d3205aa434ce0338e1e368518ca633ab4c92713f01477d3fd212d1cba7054f",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Torus.claude.comparison.md",
+    "comparison_sha256": "e0c660e18363b2a9019d48f05fe80c974f35494fbd07766c3a6bd2a60e2f568d",
+    "reviewed_commit": "025560bb32bc802bb346845bb97da32b316e9e43",
+    "date": "2026-12-15T04:19:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "01d3205aa434ce0338e1e368518ca633ab4c92713f01477d3fd212d1cba7054f",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Torus.codex.comparison.md",
+    "comparison_sha256": "e2084589f4dcfcd83b60192ce5842c3b423d51eb396b1282a42cf4df1e4352dc",
+    "reviewed_commit": "b25f05c8f5245987db6f7c2d139cdde30e588546",
+    "date": "2026-12-15T04:25:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "01d3205aa434ce0338e1e368518ca633ab4c92713f01477d3fd212d1cba7054f",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Torus.antigravity.comparison.md",
+    "comparison_sha256": "e9d3923e89ac27934fe474c94879872c4c60794d6c2a0eb6a6be9c8335173879",
+    "reviewed_commit": "e72fcb0833dd07de53391522cdd364c7582690fe",
+    "date": "2026-12-15T06:53:45+00:00"
+  }
+]

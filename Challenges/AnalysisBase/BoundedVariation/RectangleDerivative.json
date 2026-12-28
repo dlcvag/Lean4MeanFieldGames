@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.RectangleDerivative",
+  "solution_module": "AnalysisBase.BoundedVariation.RectangleDerivative",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.exists_rectangle_bv_derivatives",
+    "AnalysisBase.BoundedVariation.rectangle_bv_derivatives_unique",
+    "AnalysisBase.BoundedVariation.rectangle_bv_derivatives_tendsto",
+    "AnalysisBase.BoundedVariation.rectangle_bv_deriv_x_add_density_nonneg_of_tendsto",
+    "AnalysisBase.BoundedVariation.rectangle_bv_derivatives_of_weakDeriv"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

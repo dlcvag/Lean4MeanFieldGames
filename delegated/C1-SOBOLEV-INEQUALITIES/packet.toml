@@ -1,0 +1,9 @@
+id = "C1-SOBOLEV-INEQUALITIES"
+assigned_to = "antigravity"
+priority = 90
+tasks = ["C1-SOBOLEV-INEQUALITIES"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/SobolevInequalitiesC1.lean",
+  "docs/proposals/C1-SOBOLEV-INEQUALITIES.md",
+  "delegated/C1-SOBOLEV-INEQUALITIES/REPORT.md",
+]

@@ -1,0 +1,9 @@
+id = "FRIEDMAN-BANACH"
+assigned_to = "antigravity"
+priority = 63
+tasks = ["FRIEDMAN-BANACH"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/BanachComplements.lean",
+  "docs/proposals/FRIEDMAN-BANACH.md",
+  "delegated/FRIEDMAN-BANACH/REPORT.md"
+]

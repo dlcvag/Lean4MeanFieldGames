@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "38a3f785e7b3005ec6c4285e6b621a14e130b0da091f2eee4a0ef888fc723966",
+    "comparison": "reviews/Flow-Invariant-Measure.codex.comparison.md",
+    "comparison_sha256": "d2b4d007f570189109848ffe67d0bfdc5898e5e99297309dc8ea28f084ea10e7",
+    "reviewed_commit": "ab8cb97bb933ae996ee4b6bef52e4f2e0b5e4c56",
+    "date": "2026-12-13T11:23:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "38a3f785e7b3005ec6c4285e6b621a14e130b0da091f2eee4a0ef888fc723966",
+    "comparison": "reviews/Flow-Invariant-Measure.antigravity.comparison.md",
+    "comparison_sha256": "ed1913c2cc3ec26f90ab497e6dee6972674a85762023aa917d663a86d827ff3e",
+    "reviewed_commit": "ab2f40582a6e84004ec71960e6eaafd12d7e1445",
+    "date": "2026-12-13T17:27:40+00:00"
+  }
+]

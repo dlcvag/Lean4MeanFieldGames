@@ -1,0 +1,17 @@
+id = "UPSTREAM-CONVEX"
+assigned_to = "antigravity"
+priority = 26
+tasks = ["UPSTREAM-CONVEX"]
+allowed_paths = [
+  "docs/proposals/upstream/AnalysisBase/Convex/Mathlib-Convex.md",
+  "docs/proposals/upstream/AnalysisBase/Convex/Mathlib-Differentiable.md",
+  "docs/proposals/upstream/AnalysisBase/Convex/Mathlib-Has-Deriv-Within-At.md",
+  "docs/proposals/upstream/AnalysisBase/Convex/Mathlib-Has-FDeriv-At.md",
+  "docs/proposals/upstream/AnalysisBase/Convex/Mathlib-Interval-Integrable.md",
+  "docs/proposals/upstream/AnalysisBase/Convex/Mathlib-Lipschitz-On-With.md",
+  "docs/proposals/upstream/AnalysisBase/Convex/Mathlib-Strict-Convex-On.md",
+  "docs/proposals/upstream/AnalysisBase/Convex/Mathlib-Weak-Dual.md",
+  "docs/proposals/upstream/AnalysisBase/Convex/Mathlib-Weak-Dual-To-Strong-Dual.md",
+  "docs/proposals/upstream/AnalysisBase/Monotone/Mathlib-Is-Coercive.md",
+  "delegated/UPSTREAM-CONVEX/REPORT.md",
+]

@@ -1,0 +1,9 @@
+id = "TRAN-DISCOUNTED-UNIQUE"
+assigned_to = "claude"
+priority = 30
+tasks = ["TRAN-DISCOUNTED-UNIQUE"]
+allowed_paths = [
+  "lean/PDEBase/Control/DiscountedValueUnique.lean",
+  "docs/proposals/TRAN-DISCOUNTED-UNIQUE.md",
+  "delegated/TRAN-DISCOUNTED-UNIQUE/REPORT.md",
+]

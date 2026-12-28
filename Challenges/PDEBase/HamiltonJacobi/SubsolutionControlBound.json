@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.SubsolutionControlBound",
+  "solution_module": "PDEBase.HamiltonJacobi.SubsolutionControlBound",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.gpv_prop_3_12_printed_false",
+    "PDEBase.HamiltonJacobi.subsolution_control_bound",
+    "PDEBase.HamiltonJacobi.subsolution_control_bound_top"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

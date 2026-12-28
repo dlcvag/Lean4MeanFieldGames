@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d981a5afbbe558a34f252a07ba668d2b0b445b480efb7fd015938c5796b55beb",
+    "comparison": "reviews/AG-Dense-Duality.codex.comparison.md",
+    "comparison_sha256": "cb3ef675bb5cf9ca2b50a10a8d155c616f8257fb322cba4c63da4d8a78d5ac7b",
+    "reviewed_commit": "d738e54c32030ac2bdc42692eaba3f8c9fea7fad",
+    "date": "2026-12-10T18:26:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d981a5afbbe558a34f252a07ba668d2b0b445b480efb7fd015938c5796b55beb",
+    "comparison": "reviews/AG-Dense-Duality.antigravity.comparison.md",
+    "comparison_sha256": "5d3d1056836c7754efb81afdfeedd33345c3f356b280e9b09fda27ef6c688b22",
+    "reviewed_commit": "f6c1f8bba3be0e73ebe6267964001d28dd000731",
+    "date": "2026-12-11T04:31:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fb611879bc60532c095bb0cbc7cd613ad73adeeec715454560c05ccd85bb3476",
+    "comparison": "reviews/AG-Dense-Duality.codex.comparison.md",
+    "comparison_sha256": "2f0b4cfc23a382832c49ed3974ed6d3b0a473fd03ce7712c58280f91f58422d3",
+    "reviewed_commit": "9762d87efb53c3f91f290daecce08308eb14a7ce",
+    "date": "2026-12-11T14:43:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fb611879bc60532c095bb0cbc7cd613ad73adeeec715454560c05ccd85bb3476",
+    "comparison": "reviews/AG-Dense-Duality.antigravity.comparison.md",
+    "comparison_sha256": "1bf24b4e35ebfe0c51e904844c1b8537bcacb033b181c1094c62f2e6177caee5",
+    "reviewed_commit": "9ef059e82599ce89c68b7a0437be377867f1d499",
+    "date": "2026-12-11T14:53:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fc6d07d406e6db4aaa00f607d97d6df026cecc37bcfac68eddfe18d09862af33",
+    "comparison": "reviews/AG-Dense-Duality.codex.comparison.md",
+    "comparison_sha256": "f51c6ecf4e3d125c628e58fa64df79b62c6af60742dc408dd8082c42be5b26d9",
+    "reviewed_commit": "9fbddbbc0ecd255738272446e42e3b8e56dc488b",
+    "date": "2026-12-21T17:43:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fc6d07d406e6db4aaa00f607d97d6df026cecc37bcfac68eddfe18d09862af33",
+    "comparison": "reviews/AG-Dense-Duality.antigravity.comparison.md",
+    "comparison_sha256": "02505bdd1b3c21d8f67d78cb43924b0939370980511f44518b966724957b7f22",
+    "reviewed_commit": "235c4bfe7e99453b4a84c361cd58bc598f428c58",
+    "date": "2026-12-21T20:24:14+00:00"
+  }
+]

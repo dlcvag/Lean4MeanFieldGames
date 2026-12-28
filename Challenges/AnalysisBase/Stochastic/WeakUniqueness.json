@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.WeakUniqueness",
+  "solution_module": "AnalysisBase.Stochastic.WeakUniqueness",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.map_eq_map_of_isSDESolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

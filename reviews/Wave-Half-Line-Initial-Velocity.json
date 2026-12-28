@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b4a3e80c6c2277ebb7605ac65d0f9750876f51ddb2b028196197029f8b263569",
+    "comparison": "reviews/Wave-Half-Line-Initial-Velocity.comparison.md",
+    "comparison_sha256": "67e5feb3c04860b20681ba3b44c1ec26d6243c9dc2be28a7483f77967f27c820",
+    "reviewed_commit": "8a28306ac5f9ffd1cb69efce0329946fa443bd18",
+    "date": "2026-11-28T14:49:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b4a3e80c6c2277ebb7605ac65d0f9750876f51ddb2b028196197029f8b263569",
+    "comparison": "reviews/Wave-Half-Line-Initial-Velocity.claude.comparison.md",
+    "comparison_sha256": "799c23c58316beb26fdb2e1d35fc5acf2a5f5e3913d0803d7d23a6509ae2026f",
+    "reviewed_commit": "ccb56b7db49e7fe53901fb21bdd21139f49c3880",
+    "date": "2026-11-28T23:05:42+00:00"
+  }
+]

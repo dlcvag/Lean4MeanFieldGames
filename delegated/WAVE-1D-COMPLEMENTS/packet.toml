@@ -1,0 +1,10 @@
+id = "WAVE-1D-COMPLEMENTS"
+assigned_to = "antigravity"
+priority = 45
+tasks = ["WAVE-1D-COMPLEMENTS"]
+allowed_paths = [
+  "lean/PDEBase/Hyperbolic/WaveHalfLine.lean",
+  "lean/PDEBase/Hyperbolic/WaveDuhamel.lean",
+  "docs/proposals/WAVE-1D-COMPLEMENTS.md",
+  "delegated/WAVE-1D-COMPLEMENTS/REPORT.md"
+]

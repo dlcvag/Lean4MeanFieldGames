@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.IsaacsHamiltonians",
+  "solution_module": "PDEBase.HamiltonJacobi.IsaacsHamiltonians",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isaacsHamiltonians_lipschitz_and_le",
+    "PDEBase.HamiltonJacobi.lipschitz_hamiltonian_eq_max_min"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

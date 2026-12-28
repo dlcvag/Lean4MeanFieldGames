@@ -1,0 +1,9 @@
+id = "TRAN-GAME-REPRESENTATION"
+assigned_to = "claude"
+priority = 139
+tasks = ["TRAN-GAME-REPRESENTATION"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/GameRepresentation.lean",
+  "docs/proposals/TRAN-GAME-REPRESENTATION.md",
+  "delegated/TRAN-GAME-REPRESENTATION/REPORT.md"
+]

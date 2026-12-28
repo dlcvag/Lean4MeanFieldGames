@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "55a9e7df5f5ad6e5328022bece78715c676c44ba060c5f16fd0b4ee7e012b701",
+    "comparison": "reviews/Rectangle-Integration-By-Parts.codex.comparison.md",
+    "comparison_sha256": "c832d02538112ae9de463c4bcbbe7de6f4cb1314213d0d40962e917a4a50df3a",
+    "reviewed_commit": "195cf9bb28286575830769cf992ad0b92840e775",
+    "date": "2026-12-11T19:43:43+00:00"
+  }
+]

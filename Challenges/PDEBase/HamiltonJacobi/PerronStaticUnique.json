@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.PerronStaticUnique",
+  "solution_module": "PDEBase.HamiltonJacobi.PerronStaticUnique",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.perronStatic_unique_lipschitz",
+    "PDEBase.HamiltonJacobi.perronStatic_unique_bounded_continuous"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

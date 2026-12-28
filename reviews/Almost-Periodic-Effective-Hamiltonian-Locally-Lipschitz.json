@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "188bd0af93fface51b88f39be20c1bec4ec224a7eb06fef13faa00f03ba1a893",
+    "comparison": "reviews/Almost-Periodic-Effective-Hamiltonian-Locally-Lipschitz.antigravity.comparison.md",
+    "comparison_sha256": "6fc902dde8e9794f9ba8c2a728308f3ed5e98cdf555545252899d41c8652c163",
+    "reviewed_commit": "2fd33c49b33475ce0c5fe1fbea3773c61ce7590f",
+    "date": "2026-12-15T17:36:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "188bd0af93fface51b88f39be20c1bec4ec224a7eb06fef13faa00f03ba1a893",
+    "comparison": "reviews/Almost-Periodic-Effective-Hamiltonian-Locally-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "319e6ec9d1aca624e591e5e3cbd1a022b2088b9140cc6c9de50fdf5312ccae85",
+    "reviewed_commit": "2461869dff502ace42ad9e4379c8b26047b97b7c",
+    "date": "2026-12-15T17:38:57+00:00"
+  }
+]

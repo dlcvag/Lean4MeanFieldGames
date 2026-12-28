@@ -1,0 +1,9 @@
+id = "FRIEDMAN-DUAL-OF-CONTINUOUS"
+assigned_to = "antigravity"
+priority = 110
+tasks = ["FRIEDMAN-DUAL-OF-CONTINUOUS"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/DualOfContinuous.lean",
+  "docs/proposals/FRIEDMAN-DUAL-OF-CONTINUOUS.md",
+  "delegated/FRIEDMAN-DUAL-OF-CONTINUOUS/REPORT.md"
+]

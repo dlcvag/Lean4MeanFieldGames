@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cc489d498ca61b556891c56b89ca83c0e9f3571ea8ac4cc50352cac05cc0cb05",
+    "comparison": "reviews/Hopf-Formula.codex.comparison.md",
+    "comparison_sha256": "c36f63c0be37202bd0fd40a34a3f635e81af56c3c511112be427cc8a86ee5fb0",
+    "reviewed_commit": "2461869dff502ace42ad9e4379c8b26047b97b7c",
+    "date": "2026-12-15T17:38:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cc489d498ca61b556891c56b89ca83c0e9f3571ea8ac4cc50352cac05cc0cb05",
+    "comparison": "reviews/Hopf-Formula.antigravity.comparison.md",
+    "comparison_sha256": "057977e0bb197b88b4e28e2b90d83f126b70064eba65f49b7e449f0058799ed7",
+    "reviewed_commit": "aed5cc1162201ab1e3e01934d4105a351bf9d991",
+    "date": "2026-12-15T17:40:10+00:00"
+  }
+]

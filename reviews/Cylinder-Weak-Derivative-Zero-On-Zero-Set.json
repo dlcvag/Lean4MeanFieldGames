@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5fc7cf85da881a896f17e132fb393fffd60edff586a33d593e3f0749393d4459",
+    "comparison": "reviews/Cylinder-Weak-Derivative-Zero-On-Zero-Set.comparison.md",
+    "comparison_sha256": "e1fd8f7427e61733994b81ed28ca787c84ad65267f7274684ea4648a117c18b0",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5fc7cf85da881a896f17e132fb393fffd60edff586a33d593e3f0749393d4459",
+    "comparison": "reviews/Cylinder-Weak-Derivative-Zero-On-Zero-Set.claude.comparison.md",
+    "comparison_sha256": "a21669c9182715f590f2f0bcd6ccdcfedaf37f566bda5ef5ffa454fb461c6837",
+    "reviewed_commit": "b7eb45ef63938ac40626af076ae3602d1b889b8b",
+    "date": "2026-11-27T10:36:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5fc7cf85da881a896f17e132fb393fffd60edff586a33d593e3f0749393d4459",
+    "comparison": "reviews/Cylinder-Weak-Derivative-Zero-On-Zero-Set.codex.comparison.md",
+    "comparison_sha256": "ad54af00bce0b80f465482831a228a5491ff09aaa3fc7db80d1c68ddc99bbf8b",
+    "reviewed_commit": "319fb1ed1ee264e3889be2ebcb9c90b79effe201",
+    "date": "2026-12-09T11:07:49+00:00"
+  }
+]

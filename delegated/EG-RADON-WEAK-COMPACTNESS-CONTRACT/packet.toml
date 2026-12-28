@@ -1,0 +1,13 @@
+id = "EG-RADON-WEAK-COMPACTNESS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["EG-RADON-WEAK-COMPACTNESS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Radon-Weak-Convergence-TFAE.md",
+  "vault/AnalysisBase/Lp/Radon-Weak-Compactness.md",
+  "Challenges/AnalysisBase/Lp/RadonWeakConvergence.lean",
+  "Challenges/AnalysisBase/Lp/RadonWeakConvergence.json",
+  "Challenges/AnalysisBase/Lp/RadonWeakCompactness.lean",
+  "Challenges/AnalysisBase/Lp/RadonWeakCompactness.json",
+  "delegated/EG-RADON-WEAK-COMPACTNESS-CONTRACT/REPORT.md",
+]

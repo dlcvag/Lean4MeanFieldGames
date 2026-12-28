@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.FiniteCodimension",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.FiniteCodimension",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.finiteDimensional_dual_iff",
+    "AnalysisBase.FunctionalAnalysis.finiteDimensional_subspace_complemented",
+    "AnalysisBase.FunctionalAnalysis.finite_codimensional_closed_complemented",
+    "AnalysisBase.FunctionalAnalysis.finite_defect_complement_criterion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

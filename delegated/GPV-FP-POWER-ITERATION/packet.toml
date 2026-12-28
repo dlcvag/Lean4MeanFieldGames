@@ -1,0 +1,9 @@
+id = "GPV-FP-POWER-ITERATION"
+assigned_to = "antigravity"
+priority = 101
+tasks = ["GPV-FP-POWER-ITERATION"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/PowerIteration.lean",
+  "docs/proposals/GPV-FP-POWER-ITERATION.md",
+  "delegated/GPV-FP-POWER-ITERATION/REPORT.md"
+]

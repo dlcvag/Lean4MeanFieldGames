@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0581d60763dbef13c16f49bba1c27d2ec9b639c37539ef4d262d285665c4f514",
+    "comparison": "reviews/Effective-Hamiltonian-Two-Wells.codex.comparison.md",
+    "comparison_sha256": "1d244dd6d01a44df9e26436d676f29f0d713fb2863b91650bc4bf3c3bdba3f53",
+    "reviewed_commit": "624ecb296f3e20e5cce1d943a02d25da1c026bd4",
+    "date": "2026-12-13T04:48:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0581d60763dbef13c16f49bba1c27d2ec9b639c37539ef4d262d285665c4f514",
+    "comparison": "reviews/Effective-Hamiltonian-Two-Wells.antigravity.comparison.md",
+    "comparison_sha256": "05fd86985305149d781e60349bc1aea874a2893573f524c2eb1255016471d0c9",
+    "reviewed_commit": "f05996914054c7c10d2328fb71250bb25b9666d9",
+    "date": "2026-12-13T05:39:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0581d60763dbef13c16f49bba1c27d2ec9b639c37539ef4d262d285665c4f514",
+    "comparison": "reviews/Effective-Hamiltonian-Two-Wells.codex.comparison.md",
+    "comparison_sha256": "a41c3ccb542e440a9180252715461cb0ef1fc8b31286af7483450021f7dab7d4",
+    "reviewed_commit": "5c690d4fcb48021f30f7c4ad7b477c3524be49b3",
+    "date": "2026-12-13T09:03:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0581d60763dbef13c16f49bba1c27d2ec9b639c37539ef4d262d285665c4f514",
+    "comparison": "reviews/Effective-Hamiltonian-Two-Wells.antigravity.comparison.md",
+    "comparison_sha256": "ac6872bb8d85afc8665794571aa4ead4034c0ae32750fc6cea7495956c7c9374",
+    "reviewed_commit": "7ccc9c4a0dfdc37c19529eb52a73a6b5e82a3014",
+    "date": "2026-12-13T12:12:55+00:00"
+  }
+]

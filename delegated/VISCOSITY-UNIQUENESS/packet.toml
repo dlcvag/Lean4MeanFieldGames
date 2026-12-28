@@ -1,0 +1,10 @@
+id = "VISCOSITY-UNIQUENESS"
+assigned_to = "antigravity"
+priority = 92
+tasks = ["VISCOSITY-UNIQUENESS"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/ViscosityTerminal.lean",
+  "lean/PDEBase/HamiltonJacobi/ViscosityUniqueness.lean",
+  "docs/proposals/VISCOSITY-UNIQUENESS.md",
+  "delegated/VISCOSITY-UNIQUENESS/REPORT.md"
+]

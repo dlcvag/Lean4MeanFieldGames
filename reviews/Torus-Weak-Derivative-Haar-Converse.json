@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "7b6c830fe22d2bbbebbc83d0cfe1bd4f7ac026aaecdbd0a45c71c09ad47ecaf3",
+    "comparison": "reviews/Torus-Weak-Derivative-Haar-Converse.comparison.md",
+    "reviewed_commit": "c0728fde3fe8501e7e90ec0378323dfdbeeb6d38",
+    "date": "2026-11-04T16:02:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fab3885650d538e0ca47a71f2a3129117f447bac96a4aa97d5affd40148fb9ea",
+    "comparison": "reviews/Torus-Weak-Derivative-Haar-Converse.comparison.md",
+    "comparison_sha256": "050e2fc9ac52cb883a7d3c9ef3467bf9f3ef6dd2d56cd423e08a90ee31dbac73",
+    "reviewed_commit": "79614111f5576a16b10db71fa4f3b4b131ec02a5",
+    "date": "2026-11-10T21:39:13+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "fab3885650d538e0ca47a71f2a3129117f447bac96a4aa97d5affd40148fb9ea",
+    "date": "2026-11-19T18:15:06+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1ccdf32cfcc64960702c442611837f52990504ba519b6f9404dcfda7ec3ec30d",
+    "comparison": "reviews/Perspective-Linear-Support-Bound.codex.comparison.md",
+    "comparison_sha256": "a82c1d79d0eb13653ba080db8d1d04adca92784139777fcc6f564f5da04a601a",
+    "reviewed_commit": "099c02e21e35d00aa915bb294e51e4edb1835939",
+    "date": "2026-12-11T19:40:28+00:00"
+  }
+]

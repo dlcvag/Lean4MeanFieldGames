@@ -1,0 +1,8 @@
+id = "BOX-INTEGRATION-BY-PARTS"
+assigned_to = "antigravity"
+tasks = ["BOX-INTEGRATION-BY-PARTS"]
+allowed_paths = [
+  "lean/AnalysisBase/Domains/BoxIntegrationByParts.lean",
+  "docs/proposals/BOX-INTEGRATION-BY-PARTS.md",
+  "delegated/BOX-INTEGRATION-BY-PARTS/REPORT.md",
+]

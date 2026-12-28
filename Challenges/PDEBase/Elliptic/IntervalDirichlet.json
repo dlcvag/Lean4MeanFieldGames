@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.Elliptic.IntervalDirichlet",
+  "solution_module": "PDEBase.Elliptic.IntervalDirichlet",
+  "theorem_names": [
+    "PDEBase.Elliptic.interval_dirichlet_weak_solution",
+    "PDEBase.Elliptic.interval_dirichlet_classical_regularity",
+    "PDEBase.Elliptic.interval_dirichlet_maximum_principle",
+    "PDEBase.Elliptic.interval_dirichlet_comparison"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

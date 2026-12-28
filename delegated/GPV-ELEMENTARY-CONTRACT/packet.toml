@@ -1,0 +1,15 @@
+id = "GPV-ELEMENTARY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GPV-ELEMENTARY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Log-Density-Lp-Split-Bound.md",
+  "vault/AnalysisBase/Lp/ConcaveOn-Log-Rpow.md",
+  "vault/AnalysisBase/Lp/Log-Inverse-Density-Sublevel-Lp-Bound.md",
+  "vault/AnalysisBase/Lp/Density-Power-Lq-Holder-Interpolation.md",
+  "vault/AnalysisBase/Lp/Density-Power-Iterated-Holder-Interpolation.md",
+  "vault/AnalysisBase/Lp/Weighted-Ratio-Density-Lp-Bound.md",
+  "Challenges/AnalysisBase/Lp/RegularityInequalities.lean",
+  "Challenges/AnalysisBase/Lp/RegularityInequalities.json",
+  "delegated/GPV-ELEMENTARY-CONTRACT/REPORT.md",
+]

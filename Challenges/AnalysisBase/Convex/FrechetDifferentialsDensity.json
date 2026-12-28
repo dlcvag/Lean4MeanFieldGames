@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.FrechetDifferentialsDensity",
+  "solution_module": "AnalysisBase.Convex.FrechetDifferentialsDensity",
+  "theorem_names": [
+    "AnalysisBase.Convex.subset_closure_frechetSuperdiff_nonempty",
+    "AnalysisBase.Convex.subset_closure_frechetSubdiff_nonempty",
+    "AnalysisBase.Convex.nonempty_frechetSuperdiff_nonempty",
+    "AnalysisBase.Convex.nonempty_frechetSubdiff_nonempty"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da5a887af9e440902d298948cf066ca0c1874335f591bfa15fb0203f15ade064",
+    "comparison": "reviews/Box-Lebesgue-Criterion-Riemann-Integrability.comparison.md",
+    "comparison_sha256": "03eb43bc4ebab71d622342fdb34ed17675c175e874ab0972d27391450e037321",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "da5a887af9e440902d298948cf066ca0c1874335f591bfa15fb0203f15ade064",
+    "comparison": "reviews/Box-Lebesgue-Criterion-Riemann-Integrability.antigravity.comparison.md",
+    "comparison_sha256": "527518eea0d6464b6a04c637ddd436123944ef0da48dd9502125860fde5eb75c",
+    "reviewed_commit": "2b47732e0eb372ca77734fac0b9232ed72b08fc6",
+    "date": "2026-11-25T00:11:35+00:00"
+  }
+]

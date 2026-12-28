@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.AreaFormulaMultiplicity",
+  "solution_module": "AnalysisBase.GeometricMeasure.AreaFormulaMultiplicity",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.area_formula_with_multiplicity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

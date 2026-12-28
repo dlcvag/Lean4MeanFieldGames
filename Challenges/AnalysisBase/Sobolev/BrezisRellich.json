@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BrezisRellich",
+  "solution_module": "AnalysisBase.Sobolev.BrezisRellich",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.exists_isCompactOperator_value_lp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

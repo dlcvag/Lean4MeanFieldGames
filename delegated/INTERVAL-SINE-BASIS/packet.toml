@@ -1,0 +1,10 @@
+id = "INTERVAL-SINE-BASIS"
+assigned_to = "antigravity"
+priority = 97
+tasks = ["INTERVAL-SINE-BASIS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/SineBasis.lean",
+  "lean/AnalysisBase/FunctionalAnalysis/IntervalDirichletEigenvalues.lean",
+  "docs/proposals/INTERVAL-SINE-BASIS.md",
+  "delegated/INTERVAL-SINE-BASIS/REPORT.md"
+]

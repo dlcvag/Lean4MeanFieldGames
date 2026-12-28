@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d38fb737bdf805f18fbabd759e40fda02c50076211cb74cbcceacf9bb629a94c",
+    "comparison": "reviews/Fokker-Planck-Power-Differential-Inequality.codex.comparison.md",
+    "comparison_sha256": "d2eeee9fcd1d8c9b24326c7583893b7c1b5e7a161f25a29fe73ad3f5bc87c81e",
+    "reviewed_commit": "b87c66faa58766b964a9a1aef85d2ddcfb6d6418",
+    "date": "2026-12-11T19:53:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "330248209e7c0238b895da1e5d13a281fe24f4e811278100d1cbf70020020c79",
+    "comparison": "reviews/Fokker-Planck-Power-Differential-Inequality.codex.comparison.md",
+    "comparison_sha256": "1f52cc7f30c9e5cc8a4b8c9bef6aabd5c6bcdadc7e82753ecfd7de5725c35d8d",
+    "reviewed_commit": "86b5f9f4bc7cd41b91748de4e6a6c403bf719901",
+    "date": "2026-12-12T05:35:33+00:00"
+  }
+]

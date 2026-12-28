@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ad8fb371abadceae23e99b27e450f093a2372d1adc3a8f56877d3f087dfe5bfc",
+    "comparison": "reviews/FGU-Congestion-Growth-Assumption.comparison.md",
+    "reviewed_commit": "013a6722cbbe89412cd6733e311775e534415826",
+    "date": "2026-11-04T03:51:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "70142629b7df0f8ed52d28d2631d559bbece1b248d9388237c6659b07bc10581",
+    "comparison": "reviews/FGU-Congestion-Growth-Assumption.comparison.md",
+    "comparison_sha256": "955a8b5f7572ce0fa85b1333abccd00715583bd5485b1238682b347ebd308ae3",
+    "reviewed_commit": "7d53280d9346b6f070c772be3a26d328ffdb501e",
+    "date": "2026-11-10T21:58:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "899b31a6f4ac762972c224ec0443138d947157c4f262dbafee7949ec0ec0d413",
+    "comparison": "reviews/FGU-Congestion-Growth-Assumption.antigravity.comparison.md",
+    "comparison_sha256": "5e6c0f7df4e3a3e51aed3f92c2ffaf16e5f31c38cece9a8f776b6e7c61a6c497",
+    "reviewed_commit": "778f273dea5eafe9f07ccbf3ec980c53aa54fc67",
+    "date": "2026-11-28T08:39:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "899b31a6f4ac762972c224ec0443138d947157c4f262dbafee7949ec0ec0d413",
+    "comparison": "reviews/FGU-Congestion-Growth-Assumption.codex.comparison.md",
+    "comparison_sha256": "cbc007aa31a0acbbe3b20607ddf6366212b988c264f5fbfce3bd156e08edc5c7",
+    "reviewed_commit": "87c6dd052a630254591c7a921c14904cc5e58120",
+    "date": "2026-11-28T15:38:44+00:00"
+  }
+]

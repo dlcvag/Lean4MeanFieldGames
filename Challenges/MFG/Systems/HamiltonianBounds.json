@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.MFG.Systems.HamiltonianBounds",
+  "solution_module": "MFG.Systems.HamiltonianBounds",
+  "theorem_names": [
+    "MFG.Systems.antitone_convex_of_coupled_monotone",
+    "MFG.Systems.upper_bound_of_gradient_growth",
+    "MFG.Systems.lagrangian_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

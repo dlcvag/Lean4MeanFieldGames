@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f1dad3ab16c65a3c04adab264c0f66df1bde51a7c552f9d01b78a7d66e547022",
+    "comparison": "reviews/Nemytskii-Linfty.comparison.md",
+    "comparison_sha256": "dd9f2634d76821933adbd9b05c81ce05695ab450c014af63acb714afcbd15aca",
+    "reviewed_commit": "6cc46513046e9793d33a9165f63fc970494804c1",
+    "date": "2026-11-28T02:42:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f1dad3ab16c65a3c04adab264c0f66df1bde51a7c552f9d01b78a7d66e547022",
+    "comparison": "reviews/Nemytskii-Linfty.claude.comparison.md",
+    "comparison_sha256": "3b4e082ae0cfe915762a379084b2fdf59235b0116dcb9a130ca22c20a5970d55",
+    "reviewed_commit": "f0b52e30fbc183200c7134e42ff8190975fbad03",
+    "date": "2026-11-29T01:13:57+00:00"
+  }
+]

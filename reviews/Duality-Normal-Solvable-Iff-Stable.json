@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da2e01d9c5e43bb7dc9c1200444ef5fe90d39482b1f631394a813af13500b1ce",
+    "comparison": "reviews/Duality-Normal-Solvable-Iff-Stable.comparison.md",
+    "comparison_sha256": "423951642dd03d2f8f8f5052877448ee7e02dccd97220311b5d841bdfadafa38",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "da2e01d9c5e43bb7dc9c1200444ef5fe90d39482b1f631394a813af13500b1ce",
+    "comparison": "reviews/Duality-Normal-Solvable-Iff-Stable.claude.comparison.md",
+    "comparison_sha256": "9de17d9f253766050f1a15692b8c69aa9ef179d444a1325126f16d5060fef988",
+    "reviewed_commit": "586e89b00cca6cda997666ad0212104089048cf6",
+    "date": "2026-11-27T08:13:03+00:00"
+  }
+]

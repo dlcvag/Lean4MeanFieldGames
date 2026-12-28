@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "380b96018853ab9b769e09d104c8f1cabfdaa989ab7b14f52c42090cef0f6e43",
+    "comparison": "reviews/Periodic-Cost-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "a07f8b247e1dfbc70a81d8a7057ac1eef9db9250d42ef6f84e3a46ec7ffb9452",
+    "reviewed_commit": "1bfe86131f35cd36d3a0b623c6de0f5c50490a68",
+    "date": "2026-12-11T09:27:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "380b96018853ab9b769e09d104c8f1cabfdaa989ab7b14f52c42090cef0f6e43",
+    "comparison": "reviews/Periodic-Cost-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "44b065458964e31bbb0e123a36f6767ad3b9d35a4de3031d5108cac8c3ec724e",
+    "reviewed_commit": "b888cb21580b61b60a4ebd81de4b2fe97bbef858",
+    "date": "2026-12-11T12:44:27+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3c5777818c32882043fa3cbd6922250a44bf57d1b7f63c9898ba59516ae75db5",
+    "comparison": "reviews/Periodic-Cost-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "5f83d3c1a65e0b6aba50418abc635e54cf691441345fa2121697aab7886897f3",
+    "reviewed_commit": "58bf37ec6a4ebef9d0bd40b40b98d2ddf253e95d",
+    "date": "2026-12-11T15:03:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3c5777818c32882043fa3cbd6922250a44bf57d1b7f63c9898ba59516ae75db5",
+    "comparison": "reviews/Periodic-Cost-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "fa38900fbb2871b0e5d511a6ba45adf84d2234570ec820ec7c624476a0cd3264",
+    "reviewed_commit": "abf0499c53232fa2ea6b9135546cfd2db41ef0ab",
+    "date": "2026-12-11T17:39:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "eccce48690f7587ff212941265ba8a5767c0a74548a6bf56a9a5eac04d8e1927",
+    "comparison": "reviews/Periodic-Cost-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "8301af90c4f7f8752e1463d3f357d4309abe341375ab77d11edb101f1ec570ce",
+    "reviewed_commit": "f8c2a824d9b156aea0b6db29a11abe0102fa3aa3",
+    "date": "2026-12-11T19:31:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "eccce48690f7587ff212941265ba8a5767c0a74548a6bf56a9a5eac04d8e1927",
+    "comparison": "reviews/Periodic-Cost-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "2037294090655ee290114914cc484523c10a67a5805175a21b2a101f18072e06",
+    "reviewed_commit": "289a06328140eca4cc16e00df0ca9a72536f9fa6",
+    "date": "2026-12-12T12:44:52+00:00"
+  }
+]

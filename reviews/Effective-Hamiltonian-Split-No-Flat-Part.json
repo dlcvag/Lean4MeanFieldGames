@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "108fc6cfc9d1284184bd0de6c89b1cba671dcfe38881ff3723ed3c57814bb33c",
+    "comparison": "reviews/Effective-Hamiltonian-Split-No-Flat-Part.codex.comparison.md",
+    "comparison_sha256": "14b51f7a602bb07d008256efe2101ce1219cd23a88bee76909b24c69695299e7",
+    "reviewed_commit": "624ecb296f3e20e5cce1d943a02d25da1c026bd4",
+    "date": "2026-12-13T04:48:49+00:00"
+  }
+]

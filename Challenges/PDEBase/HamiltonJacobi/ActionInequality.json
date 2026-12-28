@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ActionInequality",
+  "solution_module": "PDEBase.HamiltonJacobi.ActionInequality",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.intervalIntegrable_lagrangian_comp_lipschitz",
+    "PDEBase.HamiltonJacobi.action_inequality_of_isStaticViscositySubsolution",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_tfae_action_inequality"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

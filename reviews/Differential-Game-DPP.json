@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "79aff544cf8fa5f212013b4f5b9890758eaa5d9bead669f801f13db592674f23",
+    "comparison": "reviews/Differential-Game-DPP.codex.comparison.md",
+    "comparison_sha256": "1d9f114c379fdb2fc6e33ba8c1a287d7abade1341353a0311814b2c1d047d4da",
+    "reviewed_commit": "9125365ddf1d4615947d8818f86a966099601490",
+    "date": "2026-12-11T04:13:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "79aff544cf8fa5f212013b4f5b9890758eaa5d9bead669f801f13db592674f23",
+    "comparison": "reviews/Differential-Game-DPP.antigravity.comparison.md",
+    "comparison_sha256": "4afeddffdbadd4cb2990abeeeb895760054bdf41893194a4f725da0aa24d828f",
+    "reviewed_commit": "49b5fefa61c2c834b9a38be788c82e42cd47efcd",
+    "date": "2026-12-11T04:55:49+00:00"
+  }
+]

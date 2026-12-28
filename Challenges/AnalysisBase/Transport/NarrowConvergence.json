@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Transport.NarrowConvergence",
+  "solution_module": "AnalysisBase.Transport.NarrowConvergence",
+  "theorem_names": [
+    "AnalysisBase.Transport.isCompact_closure_iff_isTightMeasureSet",
+    "AnalysisBase.Transport.compactSpace_probabilityMeasure",
+    "AnalysisBase.Transport.lowerSemicontinuous_integral_narrow"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

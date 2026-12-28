@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.MaximalSubsolutionFormulas",
+  "solution_module": "PDEBase.HamiltonJacobi.MaximalSubsolutionFormulas",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.maximalSubsolution_isGLB_pathActionSet",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_norm_sub_isGLB_pathActionSet",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_front_isGLB_minimalTimeSet",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_front_isGLB_unitSpeed",
+    "PDEBase.HamiltonJacobi.maximalSubsolutionOn_isStaticViscositySolution",
+    "PDEBase.HamiltonJacobi.maximalSubsolutionOn_isGLB_pathActionSet",
+    "PDEBase.HamiltonJacobi.maximalSubsolutionOn_front_isGLB_minimalTimeSet"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

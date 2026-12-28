@@ -1,0 +1,10 @@
+id = "GPV-FIRST-ORDER-COMPLEMENTS"
+assigned_to = "antigravity"
+priority = 61
+tasks = ["GPV-FIRST-ORDER-COMPLEMENTS"]
+allowed_paths = [
+  "lean/MFG/TimeDependentExistence/FirstOrderComplements.lean",
+  "lean/MFG/TimeDependentExistence/SecondOrderComplements.lean",
+  "docs/proposals/GPV-FIRST-ORDER-COMPLEMENTS.md",
+  "delegated/GPV-FIRST-ORDER-COMPLEMENTS/REPORT.md"
+]

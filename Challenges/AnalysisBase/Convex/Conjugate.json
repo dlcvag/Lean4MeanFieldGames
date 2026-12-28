@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Conjugate",
+  "solution_module": "AnalysisBase.Convex.Conjugate",
+  "theorem_names": [
+    "AnalysisBase.Convex.zero_mem_subdifferential_iff",
+    "AnalysisBase.Convex.subdifferential_monotone",
+    "AnalysisBase.Convex.conjugate_ne_bot",
+    "AnalysisBase.Convex.fenchel_young",
+    "AnalysisBase.Convex.fenchel_equality",
+    "AnalysisBase.Convex.conjugate_convex",
+    "AnalysisBase.Convex.conjugate_lowerSemicontinuous",
+    "AnalysisBase.Convex.conjugate_antitone",
+    "AnalysisBase.Convex.affine_minorant_iff_conjugate_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "447aa0ba51fb6aa93e1111fc00d7c0f5e9372be466394fad269fc494b7781dd8",
+    "comparison": "reviews/Periodic-Metric-Subsolution-Differentiable-On-Aubry.codex.comparison.md",
+    "comparison_sha256": "e4ebab66e956fdb332652d08f985ebfacf7f3d1fcc038ea86c3d6e66a3a2d2b2",
+    "reviewed_commit": "5eb39f1c27ac95052297eeebcc6cd6653dee8de2",
+    "date": "2026-12-13T05:03:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "447aa0ba51fb6aa93e1111fc00d7c0f5e9372be466394fad269fc494b7781dd8",
+    "comparison": "reviews/Periodic-Metric-Subsolution-Differentiable-On-Aubry.antigravity.comparison.md",
+    "comparison_sha256": "ea1930384ed725a6c0d104f337059bbfeb27e61a9382811da01e0dc25861e509",
+    "reviewed_commit": "9e0b6a7a36711879b96d11f01b8136ed61e76ca1",
+    "date": "2026-12-13T06:33:23+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4ee9c1f47686808cb91801399679e3fe126cf03d41adce4da8aa2be7eae6a502",
+    "comparison": "reviews/Heat-Cauchy-Maximum-Principle.comparison.md",
+    "comparison_sha256": "6f688835707ae780697e49f72eb1b4078e753acef8cc0b5968b1a94fd9713562",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "4ee9c1f47686808cb91801399679e3fe126cf03d41adce4da8aa2be7eae6a502",
+    "comparison": "reviews/Heat-Cauchy-Maximum-Principle.claude.comparison.md",
+    "comparison_sha256": "57cb9cf624f16cc802688387a1563eb8509ea211736db9f7294735413a83ebeb",
+    "reviewed_commit": "3d4b26ceeaf0cfe96ef0d2e1bf8049ca2c86c076",
+    "date": "2026-11-27T08:02:02+00:00"
+  }
+]

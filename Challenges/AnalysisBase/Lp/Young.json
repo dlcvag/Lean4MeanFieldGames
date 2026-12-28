@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Young",
+  "solution_module": "AnalysisBase.Lp.Young",
+  "theorem_names": ["AnalysisBase.Lp.young_convolution", "AnalysisBase.Lp.young_convolution_euclidean"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.HopfLaxEnvelope",
+  "solution_module": "PDEBase.HamiltonJacobi.HopfLaxEnvelope",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.hopfLax_quadratic_isLeast",
+    "PDEBase.HamiltonJacobi.hopfLax_quadratic_eq_iInf",
+    "PDEBase.HamiltonJacobi.hopfLax_compact_isLeast",
+    "PDEBase.HamiltonJacobi.hopfLax_compact_eq_iInf_withTop"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

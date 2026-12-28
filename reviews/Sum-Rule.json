@@ -1,0 +1,71 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fb9511f95603dde733350349b0c8720dd05c7f1e7a60609b40b0b63809474fd8",
+    "comparison": "reviews/Sum-Rule.comparison.md",
+    "reviewed_commit": "224d291928ac518df25416e70763c7fbf8d6feb2",
+    "date": "2026-11-03T11:58:54+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "fb9511f95603dde733350349b0c8720dd05c7f1e7a60609b40b0b63809474fd8",
+    "date": "2026-11-03T17:56:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fb9511f95603dde733350349b0c8720dd05c7f1e7a60609b40b0b63809474fd8",
+    "comparison": "reviews/Sum-Rule.comparison.md",
+    "reviewed_commit": "fd85f986f0b0e288343cc57cd15cd979fb60b3be",
+    "date": "2026-11-03T18:06:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f9f2dbf3bfbbc38953cb3ecc7f235700d8df5e496349e4dc414a0aadeb5be179",
+    "comparison": "reviews/Sum-Rule.comparison.md",
+    "reviewed_commit": "ce8ebde336488e11cf90d086878b42ed36d1cab5",
+    "date": "2026-11-10T15:36:32+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f9f2dbf3bfbbc38953cb3ecc7f235700d8df5e496349e4dc414a0aadeb5be179",
+    "comparison": "reviews/Sum-Rule.codex.comparison.md",
+    "comparison_sha256": "db748aa3de5017df17c4d3bcbc8f34d3d702444cb4ec3058d02ef26d0e603fdd",
+    "reviewed_commit": "62690a79078cadf2eaa3db57ff9d48b0162b263d",
+    "date": "2026-11-27T10:51:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2483f7e2a611da8cf332b65fd5e799b16a92c452917069e1fd620f8a316f7859",
+    "comparison": "reviews/Sum-Rule.codex.comparison.md",
+    "comparison_sha256": "1e678a374b143993916492e09f879f3549fd4863906f38c3616f5bef47cd80a1",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2483f7e2a611da8cf332b65fd5e799b16a92c452917069e1fd620f8a316f7859",
+    "comparison": "reviews/Sum-Rule.antigravity.comparison.md",
+    "comparison_sha256": "a27b4419ecb93f4162d8c16a024c86a128a5f00c76f64d6724046a09e529907f",
+    "reviewed_commit": "f0a81b847ad95f62d8dce52af741364943f12d4b",
+    "date": "2026-11-27T20:13:41+00:00"
+  }
+]

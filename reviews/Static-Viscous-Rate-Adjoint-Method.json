@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bf67602e8b6ac5934143d300bc8e136e16e6da6810d4b4742ded1fa7ba0f7fb0",
+    "comparison": "reviews/Static-Viscous-Rate-Adjoint-Method.codex.comparison.md",
+    "comparison_sha256": "736c4cf1113fccabf8ca823aaa860aacf6574afdee27be8187d6a312c6907a38",
+    "reviewed_commit": "2461869dff502ace42ad9e4379c8b26047b97b7c",
+    "date": "2026-12-15T17:38:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bf67602e8b6ac5934143d300bc8e136e16e6da6810d4b4742ded1fa7ba0f7fb0",
+    "comparison": "reviews/Static-Viscous-Rate-Adjoint-Method.antigravity.comparison.md",
+    "comparison_sha256": "cc6b40642fdce746b985234dc51a1fd7f0a618b1f6ab62d35d1696996c98692e",
+    "reviewed_commit": "998a7a2923a45d9daf2725fd399ac77ea4081c03",
+    "date": "2026-12-15T17:41:09+00:00"
+  }
+]

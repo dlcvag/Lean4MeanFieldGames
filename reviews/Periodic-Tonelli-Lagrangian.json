@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e9d96192a59eb197f666d8fc91ad2b1f1c9b2f11114f3f3360c2946ef047dfc4",
+    "comparison": "reviews/Periodic-Tonelli-Lagrangian.codex.comparison.md",
+    "comparison_sha256": "1a40a6436ae0f2c3da59425e9535d26705c0d9431b0d100aec1b8da63ffb95e7",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e9d96192a59eb197f666d8fc91ad2b1f1c9b2f11114f3f3360c2946ef047dfc4",
+    "comparison": "reviews/Periodic-Tonelli-Lagrangian.antigravity.comparison.md",
+    "comparison_sha256": "4d8ceac5dc768db94e932d890c1a1d711afa670585e47ee1525085ef506e6fde",
+    "reviewed_commit": "5f07e8f2629a94786551e3cc344e0d735df0cd06",
+    "date": "2026-12-11T14:19:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a7128ef39f50e2704424ea97b565e2a6a5497b163f2268a44bf6a906ef8324f4",
+    "comparison": "reviews/Periodic-Tonelli-Lagrangian.codex.comparison.md",
+    "comparison_sha256": "350a538336036325f0f9e097b404deb6879ccf7985686ef4f350e87faf0ac44c",
+    "reviewed_commit": "9794938242d7dd89d096cc330fbc26f0c219d865",
+    "date": "2026-12-12T05:21:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a7128ef39f50e2704424ea97b565e2a6a5497b163f2268a44bf6a906ef8324f4",
+    "comparison": "reviews/Periodic-Tonelli-Lagrangian.antigravity.comparison.md",
+    "comparison_sha256": "4e04115b137e08158525e741708fd40b9cb2fb6857b6e5fc2b1e4ae39e7cdc01",
+    "reviewed_commit": "9fea9d21adf6de3e2a378a28857bf6f4c5bb1642",
+    "date": "2026-12-12T13:28:51+00:00"
+  }
+]

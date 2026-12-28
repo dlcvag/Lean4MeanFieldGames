@@ -1,0 +1,12 @@
+id = "INTERVAL-SOBOLEV-CALCULUS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["INTERVAL-SOBOLEV-CALCULUS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Product-Rule.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Chain-Rule.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Zero-Boundary.md",
+  "Challenges/AnalysisBase/Sobolev/IntervalCalculus.lean",
+  "Challenges/AnalysisBase/Sobolev/IntervalCalculus.json",
+  "delegated/INTERVAL-SOBOLEV-CALCULUS-CONTRACT/REPORT.md",
+]

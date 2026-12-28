@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5c69803f058a5f314ed55a6ab63bec2b573791c4f5bdaf88754086718f58f2c3",
+    "comparison": "reviews/Prob-Simplex-Variational-Equilibrium-Exists-Unique-Strict-Mono.codex.comparison.md",
+    "comparison_sha256": "cc867ccc6eb49a02a9ec2901124c49ee4dc0b9a1ec4e65d3d3f32ddf71fa99a6",
+    "reviewed_commit": "d34ba4f3c8c0328440c72cb49f1a8db994a5ce4f",
+    "date": "2026-12-05T09:38:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5c69803f058a5f314ed55a6ab63bec2b573791c4f5bdaf88754086718f58f2c3",
+    "comparison": "reviews/Prob-Simplex-Variational-Equilibrium-Exists-Unique-Strict-Mono.codex.comparison.md",
+    "comparison_sha256": "8a6feba7d82438b1e013b9871b3361866dcfc867c77ae7d7a4d40e54d98e767a",
+    "reviewed_commit": "a8f3aa3a686b3accfa7d66ee13da072ae944041e",
+    "date": "2026-12-20T16:24:54+00:00"
+  }
+]

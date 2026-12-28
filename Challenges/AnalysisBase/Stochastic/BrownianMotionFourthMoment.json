@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianMotionFourthMoment",
+  "solution_module": "AnalysisBase.Stochastic.BrownianMotionFourthMoment",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.integrable_norm_sub_pow_four",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.integral_norm_sub_pow_four",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.isKolmogorovProcess"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

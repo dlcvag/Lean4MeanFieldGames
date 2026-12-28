@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "80f5e8a3fd0d63a3bead0173bfcd0a788bb1a80487613aa05c01df8a1ad7dd3c",
+    "comparison": "reviews/Lipschitz-Derivative-Zero-Set-Unrestricted.comparison.md",
+    "comparison_sha256": "e015adf9475b982c8e33f8ec0c5c239870666e62fac95375fbc2834a6f0eb5a4",
+    "reviewed_commit": "53b3e5bd6c2bd0c448b0849a44d9f2264a722325",
+    "date": "2026-11-28T02:29:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "80f5e8a3fd0d63a3bead0173bfcd0a788bb1a80487613aa05c01df8a1ad7dd3c",
+    "comparison": "reviews/Lipschitz-Derivative-Zero-Set-Unrestricted.codex.comparison.md",
+    "comparison_sha256": "b812048f165b67d948a14387fe3d68d6be370557b906787d432e58b042d30055",
+    "reviewed_commit": "0cf9b5f0abe38de87d2d838ee977df2ddfbe45b2",
+    "date": "2026-11-30T04:59:22+00:00"
+  }
+]

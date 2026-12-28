@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoIntegralW",
+  "solution_module": "AnalysisBase.Stochastic.ItoIntegralW",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.mem_itoClassW_of_memLp",
+    "AnalysisBase.Stochastic.tendstoInMeasure_itoIntegralW",
+    "AnalysisBase.Stochastic.itoIntegralW_ae_eq_itoIntegral"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

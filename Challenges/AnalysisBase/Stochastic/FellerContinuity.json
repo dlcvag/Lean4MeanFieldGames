@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.FellerContinuity",
+  "solution_module": "AnalysisBase.Stochastic.FellerContinuity",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.lowerSemicontinuous_lintegral_comp_of_isItoDiffusion",
+    "AnalysisBase.Stochastic.continuous_integral_comp_apply_of_isItoDiffusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

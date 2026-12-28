@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f58b4d7c71ea10881f518f3cb2f46823d5947c76f8d53853db2adbb2b683b6e9",
+    "comparison": "reviews/Hedlund-Polytope-Effective-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "4498ef12d4724227b281de0d61019087dedec7184ce6c511ae85d57844b9a47c",
+    "reviewed_commit": "2461869dff502ace42ad9e4379c8b26047b97b7c",
+    "date": "2026-12-15T17:38:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f58b4d7c71ea10881f518f3cb2f46823d5947c76f8d53853db2adbb2b683b6e9",
+    "comparison": "reviews/Hedlund-Polytope-Effective-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "9584d813077c78ad465ad62f593edc9e1581ea1b17b07ae1097411bccd804eb3",
+    "reviewed_commit": "8d7ff5ac1236e374357f48ee480f0b07159d5544",
+    "date": "2026-12-15T17:39:11+00:00"
+  }
+]

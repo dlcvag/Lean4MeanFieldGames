@@ -1,0 +1,8 @@
+id = "LP-CONVERGENCE-THEOREMS"
+assigned_to = "antigravity"
+tasks = ["LP-CONVERGENCE-THEOREMS"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/ConvergenceTheorems.lean",
+  "docs/proposals/LP-CONVERGENCE-THEOREMS.md",
+  "delegated/LP-CONVERGENCE-THEOREMS/REPORT.md",
+]

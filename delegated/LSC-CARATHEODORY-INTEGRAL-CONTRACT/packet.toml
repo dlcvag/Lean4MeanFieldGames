@@ -1,0 +1,12 @@
+id = "LSC-CARATHEODORY-INTEGRAL-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LSC-CARATHEODORY-INTEGRAL-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Caratheodory-Lintegral-Weak-Lsc.md",
+  "vault/AnalysisBase/Convex/Caratheodory-Integral-Weak-Lsc.md",
+  "vault/AnalysisBase/Convex/Curve-Integral-Weak-Lsc.md",
+  "Challenges/AnalysisBase/Convex/WeakLowerSemicontinuityCaratheodory.lean",
+  "Challenges/AnalysisBase/Convex/WeakLowerSemicontinuityCaratheodory.json",
+  "delegated/LSC-CARATHEODORY-INTEGRAL-CONTRACT/REPORT.md",
+]

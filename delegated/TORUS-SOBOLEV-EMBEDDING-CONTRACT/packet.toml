@@ -1,0 +1,25 @@
+id = "TORUS-SOBOLEV-EMBEDDING-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["TORUS-SOBOLEV-EMBEDDING-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Lp-Intermediate-Convergence-Sub.md",
+  "vault/AnalysisBase/Lp/Lp-Intermediate-Convergence-Sub.md",
+  "vault/AnalysisBase/Sobolev/Lp-Intermediate-Convergence.md",
+  "vault/AnalysisBase/Lp/Lp-Intermediate-Convergence.md",
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Exponent-Monotonicity.md",
+  "vault/AnalysisBase/Lp/Torus-Sobolev-Exponent-Monotonicity.md",
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Embedding-Subcritical.md",
+  "vault/AnalysisBase/Lp/Torus-Sobolev-Embedding-Subcritical.md",
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Embedding-Subcritical-Le.md",
+  "vault/AnalysisBase/Lp/Torus-Sobolev-Embedding-Subcritical-Le.md",
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Embedding-Critical-Supercritical.md",
+  "vault/AnalysisBase/Lp/Torus-Sobolev-Embedding-Critical-Supercritical.md",
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Embedding-One-Dimensional.md",
+  "vault/AnalysisBase/Lp/Torus-Sobolev-Embedding-One-Dimensional.md",
+  "Challenges/AnalysisBase/Sobolev/TorusSobolevEmbedding.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusSobolevEmbedding.json",
+  "Challenges/AnalysisBase/Lp/IntermediateConvergence.lean",
+  "Challenges/AnalysisBase/Lp/IntermediateConvergence.json",
+  "delegated/TORUS-SOBOLEV-EMBEDDING-CONTRACT/REPORT.md",
+]

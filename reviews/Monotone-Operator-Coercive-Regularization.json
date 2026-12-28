@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1a950453dad60310242fba44185a53e06de51cccf003cda4467b60559464d9c9",
+    "comparison": "reviews/Monotone-Operator-Coercive-Regularization.comparison.md",
+    "comparison_sha256": "d735b06c1e1e8e9faa5ef11000f42ea04d03acc605a0b17846900b4b67768a4d",
+    "reviewed_commit": "2a2f23fb89c11d1a6a5d5b42f5e5d34279c58791",
+    "date": "2026-11-24T08:35:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1a950453dad60310242fba44185a53e06de51cccf003cda4467b60559464d9c9",
+    "comparison": "reviews/Monotone-Operator-Coercive-Regularization.codex.comparison.md",
+    "comparison_sha256": "f238341a73b59c30858694e5071eb378df02d34b3f1a141fe99d273e78932bcc",
+    "reviewed_commit": "82805f4cf3060fd6b414cabb452ade9c6ffdde7d",
+    "date": "2026-12-05T09:42:32+00:00"
+  }
+]

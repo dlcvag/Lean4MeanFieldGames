@@ -1,0 +1,10 @@
+id = "PHO-HOLDER-JET-PRODUCT"
+assigned_to = "antigravity"
+priority = 153
+tasks = ["PHO-HOLDER-JET-PRODUCT"]
+allowed_paths = [
+  "lean/AnalysisBase/Holder/JetBounds.lean",
+  "docs/proposals/PHO-HOLDER-JET-PRODUCT.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-HOLDER-JET-PRODUCT/REPORT.md"
+]

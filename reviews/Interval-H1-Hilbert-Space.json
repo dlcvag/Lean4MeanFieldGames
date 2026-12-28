@@ -1,0 +1,101 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3e56ef2e86fddbfcab98d499a5f77970687701f6e32b841943b8490b619462c3",
+    "comparison": "reviews/Interval-H1-Hilbert-Space.comparison.md",
+    "comparison_sha256": "1920d227f7a60f789e56ecf8e35b5b14960b197fc245c749f9de9bcc3d4c67c9",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1b032b2b3e74e0cb0231a1be5e456412e95d0af23f342f007a9bb4c8976d65d1",
+    "comparison": "reviews/Interval-H1-Hilbert-Space.comparison.md",
+    "comparison_sha256": "695f4b93ca267d76e46316a0fd654f2f8496b7ce26e5b76f08ab7d1cd791f657",
+    "reviewed_commit": "64108a316d259faf0465d590470504110377e991",
+    "date": "2026-12-03T03:39:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1b032b2b3e74e0cb0231a1be5e456412e95d0af23f342f007a9bb4c8976d65d1",
+    "comparison": "reviews/Interval-H1-Hilbert-Space.comparison.md",
+    "comparison_sha256": "9e32722cd043216de4e0ddbb57d3d9a9b6ffc801dd699e7193f95d1dc1daafe0",
+    "reviewed_commit": "f229504905f09c486553f9e47ffae8bd9b8d8511",
+    "date": "2026-12-03T09:54:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1b032b2b3e74e0cb0231a1be5e456412e95d0af23f342f007a9bb4c8976d65d1",
+    "comparison": "reviews/Interval-H1-Hilbert-Space.comparison.md",
+    "comparison_sha256": "39e4b8890670de83afe4361b7f796a4ce9737cfca77a2383e075be377dd8198d",
+    "reviewed_commit": "42c320824a2a2fbf3293f724dbe01f8bef91fdfd",
+    "date": "2026-12-03T16:42:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1b032b2b3e74e0cb0231a1be5e456412e95d0af23f342f007a9bb4c8976d65d1",
+    "comparison": "reviews/Interval-H1-Hilbert-Space.claude.comparison.md",
+    "comparison_sha256": "a456ed1720598e862c54f536c3bd7a0709166a6b71d85dd1ae3005d70c9e9c82",
+    "reviewed_commit": "d85d24613de5be1feb2cf08b0a431fd6beb278b7",
+    "date": "2026-12-03T16:47:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-m1m2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "7e12241aab5e741b2db905627f3ccb30b4805f999d58008e7e4a6fc10b600677",
+    "comparison": "reviews/Interval-H1-Hilbert-Space.claude.comparison.md",
+    "comparison_sha256": "edb18ec3069d751c484b2481b3a677e3e1dce90ed18cd0f8930bde2564509e3d",
+    "reviewed_commit": "421189f68a13edef7d5fcf21c62e7361130e2a51",
+    "date": "2026-12-05T08:48:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-sonnet",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2932880410430805ab8c9f02ff1f40f6e4d346f9875f74f332d7a11b31a663e4",
+    "comparison": "reviews/Interval-H1-Hilbert-Space.claude.comparison.md",
+    "comparison_sha256": "058700b9cbe074c740294b2bdd9bb214c3484f8cd8e163fbdd7449bb6fe052bd",
+    "reviewed_commit": "3ee9b79c96c501c57020d35ea89c5ff0f30e875a",
+    "date": "2026-12-05T11:55:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2932880410430805ab8c9f02ff1f40f6e4d346f9875f74f332d7a11b31a663e4",
+    "comparison": "reviews/Interval-H1-Hilbert-Space.codex.comparison.md",
+    "comparison_sha256": "6eeb76cb8c04705566046d2d840b26dad67234c97edf8c9d5576b4a894960e6b",
+    "reviewed_commit": "be1497d9db414bb32333b031d36c788413d39099",
+    "date": "2026-12-05T12:56:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2932880410430805ab8c9f02ff1f40f6e4d346f9875f74f332d7a11b31a663e4",
+    "comparison": "reviews/Interval-H1-Hilbert-Space.claude.comparison.md",
+    "comparison_sha256": "a170b249dd9d973c4cbcd05837cfbebd2654868c514e69688c499b5d68552b9e",
+    "reviewed_commit": "ce5eb35a7f3578204d7a91784f0de4edc7ab670d",
+    "date": "2026-12-07T10:34:36+00:00"
+  }
+]

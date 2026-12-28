@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3bb3b007a208fe3492ce050a8121d86606f1c729d1812ba78cc471a5a46dc475",
+    "comparison": "reviews/Relative-Entropy-Lq-Bound.codex.comparison.md",
+    "comparison_sha256": "c4033dda14e501e7f9423d6a77ed8c05fcc853f7f48d1c9e7b8a9d476d0773b2",
+    "reviewed_commit": "b87c66faa58766b964a9a1aef85d2ddcfb6d6418",
+    "date": "2026-12-11T19:53:18+00:00"
+  }
+]

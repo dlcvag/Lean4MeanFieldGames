@@ -1,0 +1,9 @@
+id = "TRAN-FRONT-BALL"
+assigned_to = "antigravity"
+priority = 117
+tasks = ["TRAN-FRONT-BALL"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/FrontPropagation.lean",
+  "docs/proposals/TRAN-FRONT-BALL.md",
+  "delegated/TRAN-FRONT-BALL/REPORT.md"
+]

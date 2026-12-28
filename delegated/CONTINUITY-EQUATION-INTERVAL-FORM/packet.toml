@@ -1,0 +1,9 @@
+id = "CONTINUITY-EQUATION-INTERVAL-FORM"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["CONTINUITY-EQUATION-INTERVAL-FORM"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/ContinuityEquationIntervalForm.lean",
+  "docs/proposals/CONTINUITY-EQUATION-INTERVAL-FORM.md",
+  "delegated/CONTINUITY-EQUATION-INTERVAL-FORM/REPORT.md"
+]

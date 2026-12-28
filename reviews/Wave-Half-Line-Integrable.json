@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2448d345cd3ae8d1d39ef26d12aca2935412bb366d42acc22ebed0c4e8c24e70",
+    "comparison": "reviews/Wave-Half-Line-Integrable.comparison.md",
+    "comparison_sha256": "848f7873322d3e181133996083befd4bf349821930fe056365e2ad8327e0c450",
+    "reviewed_commit": "8a28306ac5f9ffd1cb69efce0329946fa443bd18",
+    "date": "2026-11-28T14:49:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2448d345cd3ae8d1d39ef26d12aca2935412bb366d42acc22ebed0c4e8c24e70",
+    "comparison": "reviews/Wave-Half-Line-Integrable.claude.comparison.md",
+    "comparison_sha256": "d9246d4243f69b42694d67ea42032d38b2ead7155e2a7500bb377b0b63e345cb",
+    "reviewed_commit": "f0ef847ab1adc105f801225bebfb3adabf5f5455",
+    "date": "2026-11-28T21:07:59+00:00"
+  }
+]

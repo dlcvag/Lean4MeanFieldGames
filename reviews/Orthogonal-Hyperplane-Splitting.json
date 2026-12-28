@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bea4352c2632fdff41bf49a817dae4de829a090a1f60be905b9e49e734d8043d",
+    "comparison": "reviews/Orthogonal-Hyperplane-Splitting.codex.comparison.md",
+    "comparison_sha256": "e3e86f48c45e22c57b1f5be5051a25d70145b09de564bffb69c6501a275fddcd",
+    "reviewed_commit": "e0fb544ec749422e3a56563904c88de0ee314dfe",
+    "date": "2026-12-18T23:25:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bea4352c2632fdff41bf49a817dae4de829a090a1f60be905b9e49e734d8043d",
+    "comparison": "reviews/Orthogonal-Hyperplane-Splitting.antigravity.comparison.md",
+    "comparison_sha256": "3928582aa50c628e90387b40630c659f12dbdce62fd0ed3f1ed88dc3d1dec79a",
+    "reviewed_commit": "533d2d1b15e059a220930cf37fad47321d8347b9",
+    "date": "2026-12-19T09:32:28+00:00"
+  }
+]

@@ -1,0 +1,9 @@
+id = "TRAN-EVALUATION-CONES"
+assigned_to = "antigravity"
+priority = 134
+tasks = ["TRAN-EVALUATION-CONES"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EvaluationCones.lean",
+  "docs/proposals/TRAN-EVALUATION-CONES.md",
+  "delegated/TRAN-EVALUATION-CONES/REPORT.md"
+]

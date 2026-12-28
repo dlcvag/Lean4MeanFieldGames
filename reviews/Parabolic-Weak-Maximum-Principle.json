@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3a7a5b6454a9bed5c66feb38bcd2f2f0a152f0196720ac035234e5f69febe292",
+    "comparison": "reviews/Parabolic-Weak-Maximum-Principle.comparison.md",
+    "comparison_sha256": "96304ac55ec2b060909da1fef30a662a769ab3fa43cad317ed3cc659685cdcee",
+    "reviewed_commit": "7ab0e910f73b7e114bd474c7b63e18df9a40f037",
+    "date": "2026-11-28T23:16:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3a7a5b6454a9bed5c66feb38bcd2f2f0a152f0196720ac035234e5f69febe292",
+    "comparison": "reviews/Parabolic-Weak-Maximum-Principle.claude.comparison.md",
+    "comparison_sha256": "4628cf9b0a059a2fc2d4bf2ce06bef90373541f2af3b8bbd201d5960e0658be8",
+    "reviewed_commit": "57fea0c84707520300a38e50b367837f0f57fd69",
+    "date": "2026-11-29T14:56:43+00:00"
+  }
+]

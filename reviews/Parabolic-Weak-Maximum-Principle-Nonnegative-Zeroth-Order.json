@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "34f2e861183a3244ff76b02d9d2d9655c7542db2b4e44cd778ef6e169dce9201",
+    "comparison": "reviews/Parabolic-Weak-Maximum-Principle-Nonnegative-Zeroth-Order.comparison.md",
+    "comparison_sha256": "94b172af06b92875a99bdce238d1afbee576456569405712facbe1e09fe80721",
+    "reviewed_commit": "7ab0e910f73b7e114bd474c7b63e18df9a40f037",
+    "date": "2026-11-28T23:16:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "34f2e861183a3244ff76b02d9d2d9655c7542db2b4e44cd778ef6e169dce9201",
+    "comparison": "reviews/Parabolic-Weak-Maximum-Principle-Nonnegative-Zeroth-Order.claude.comparison.md",
+    "comparison_sha256": "44c85301d1e5a357d8673a2a2c9341e8ab16eb923a83cdfb56699a55442d4ecf",
+    "reviewed_commit": "f5f02788d40120bbb97ae9cea0bd58bc0d8318b2",
+    "date": "2026-11-29T14:14:19+00:00"
+  }
+]

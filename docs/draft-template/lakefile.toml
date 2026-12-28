@@ -1,0 +1,28 @@
+# The package of one draft. Copy this folder to `<Slug>/`, replace `Slug` throughout, and copy
+# `lean-toolchain` and `lake-manifest.json` from `../../Lean4MFG` (see docs/DRAFT_PAPERS.md in the library).
+name = "Slug"
+version = "0.1.0"
+packagesDir = "../../Lean4MFG/.lake/packages"
+defaultTargets = ["Slug"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+autoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "Lean4MFG"
+path = "../../Lean4MFG"
+
+# The draft's own definitions and proofs. Every module is built, imported or not.
+[[lean_lib]]
+name = "Slug"
+srcDir = "lean"
+globs = ["Drafts.Slug.+"]
+
+# Target statements. Not a default target: these contain `sorry` by design.
+[[lean_lib]]
+name = "SlugChallenges"
+globs = ["Challenges.Drafts.Slug.+"]

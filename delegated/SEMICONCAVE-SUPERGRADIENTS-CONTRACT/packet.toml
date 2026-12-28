@@ -1,0 +1,15 @@
+id = "SEMICONCAVE-SUPERGRADIENTS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["SEMICONCAVE-SUPERGRADIENTS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Semiconcave-With.md",
+  "vault/AnalysisBase/Convex/Semiconcave-Supergradient-Quadratic-Bound.md",
+  "vault/AnalysisBase/Convex/Semiconcave-Supergradient-Monotonicity.md",
+  "vault/AnalysisBase/Convex/Supergradient-Equals-Gradient.md",
+  "vault/AnalysisBase/Convex/Semiconcave-Uniform-Limit-Supergradient.md",
+  "vault/AnalysisBase/Convex/Semiconcave-Second-Difference-Criterion.md",
+  "Challenges/AnalysisBase/Convex/SemiconcaveSupergradients.lean",
+  "Challenges/AnalysisBase/Convex/SemiconcaveSupergradients.json",
+  "delegated/SEMICONCAVE-SUPERGRADIENTS-CONTRACT/REPORT.md",
+]

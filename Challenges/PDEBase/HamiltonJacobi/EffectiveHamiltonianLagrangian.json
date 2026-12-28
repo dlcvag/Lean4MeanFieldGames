@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianLagrangian",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianLagrangian",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_shift",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.uniform_superlinear_of_superlinear",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.tendstoUniformly_neg_cauchyValue_div",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.tendstoUniformly_sSup_lagrangian_average"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "df31c171f2e3199331872d0dfb338106dc584a55b8e55f052ec4efcf17d5525f",
+    "comparison": "reviews/Controlled-Trajectory.codex.comparison.md",
+    "comparison_sha256": "2278bf9afdeb232a346cbc3f55dc943878128f0efaceb92ed3ad5d2ec42ce342",
+    "reviewed_commit": "f6471125cae115158940b3cff2b3da7c2370dd9a",
+    "date": "2026-12-10T16:22:12+00:00"
+  }
+]

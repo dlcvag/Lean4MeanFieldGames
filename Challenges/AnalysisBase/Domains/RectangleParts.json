@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.RectangleParts",
+  "solution_module": "AnalysisBase.Domains.RectangleParts",
+  "theorem_names": [
+    "AnalysisBase.Domains.rect_frontier_eq",
+    "AnalysisBase.Domains.rect_ibp_weak_fst",
+    "AnalysisBase.Domains.rect_ibp_weak_snd",
+    "AnalysisBase.Domains.rect_ibp_fst",
+    "AnalysisBase.Domains.rect_ibp_snd",
+    "AnalysisBase.Domains.rect_ibp_weak_zero_boundary_fst",
+    "AnalysisBase.Domains.rect_ibp_weak_zero_boundary_snd",
+    "AnalysisBase.Domains.rect_ibp_zero_boundary_fst",
+    "AnalysisBase.Domains.rect_ibp_zero_boundary_snd",
+    "AnalysisBase.Domains.rect_ibp_self_fst",
+    "AnalysisBase.Domains.rect_ibp_self_snd",
+    "AnalysisBase.Domains.rect_eq_zero_of_integral_eq_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

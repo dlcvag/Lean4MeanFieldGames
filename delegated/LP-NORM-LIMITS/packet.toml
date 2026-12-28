@@ -1,0 +1,10 @@
+id = "LP-NORM-LIMITS"
+assigned_to = "antigravity"
+priority = 113
+tasks = ["LP-NORM-LIMITS"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/NormLimit.lean",
+  "lean/AnalysisBase/Lp/Scheffe.lean",
+  "docs/proposals/LP-NORM-LIMITS.md",
+  "delegated/LP-NORM-LIMITS/REPORT.md"
+]

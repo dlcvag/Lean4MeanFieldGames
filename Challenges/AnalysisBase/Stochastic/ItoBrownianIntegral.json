@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoBrownianIntegral",
+  "solution_module": "AnalysisBase.Stochastic.ItoBrownianIntegral",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.itoIntegral_brownian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

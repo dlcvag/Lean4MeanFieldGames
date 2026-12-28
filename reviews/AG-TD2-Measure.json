@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5d1896e4118e90bd546c94f38279ad1ef97d23edcc1ab923489cbb8d85fbd5c0",
+    "comparison": "reviews/AG-TD2-Measure.codex.comparison.md",
+    "comparison_sha256": "4ed0e9d69e2d35e377f808fb99335a0c9de424141c45e8916f8b0172ce6b885c",
+    "reviewed_commit": "480a39cdfc44f051426ae4f9ad3cab319a1f21aa",
+    "date": "2026-12-10T18:26:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5d1896e4118e90bd546c94f38279ad1ef97d23edcc1ab923489cbb8d85fbd5c0",
+    "comparison": "reviews/AG-TD2-Measure.antigravity.comparison.md",
+    "comparison_sha256": "7a3d03dafdc5dda40d7d4ea1cda99d3f5d7d1d9f90337a365249b72d86947773",
+    "reviewed_commit": "ddd0d3fcfdde63831ff0f7c17fb4657843699acb",
+    "date": "2026-12-11T03:34:41+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2f96d511f9bd0ed98ddc64f5d975cba1ebd4677e7544f7af145376c8921602d6",
+    "comparison": "reviews/AG-TD2-Measure.codex.comparison.md",
+    "comparison_sha256": "0b854521eeeec30b49cb0d951172c7c42a8844f9b09ffc4751897a0f8689e0e7",
+    "reviewed_commit": "d59c62659f3b999ad7a273f6b4729a624de399d9",
+    "date": "2026-12-11T08:06:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2f96d511f9bd0ed98ddc64f5d975cba1ebd4677e7544f7af145376c8921602d6",
+    "comparison": "reviews/AG-TD2-Measure.antigravity.comparison.md",
+    "comparison_sha256": "5d3e38341d93874da72d85319f0a5a2a637d034d6ba4f547333e3b8d6c3d4fa2",
+    "reviewed_commit": "3d351c35e040fde55c1e5c3686e2fd07ea17b99b",
+    "date": "2026-12-11T11:19:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1e955de5314fe60512d0393039d23d376fae9c448b7f4e32aa46436680cee6b5",
+    "comparison": "reviews/AG-TD2-Measure.codex.comparison.md",
+    "comparison_sha256": "680b76eb3bff8007da8a1531432ed8fbfa5fc10776676f6b99e193b864b60355",
+    "reviewed_commit": "4345e0a29c9dd48df512fbc99d419bdc88710775",
+    "date": "2026-12-11T19:36:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1e955de5314fe60512d0393039d23d376fae9c448b7f4e32aa46436680cee6b5",
+    "comparison": "reviews/AG-TD2-Measure.antigravity.comparison.md",
+    "comparison_sha256": "7a7d0c59365c2db11663ab01a09e3165f295ab50b1556c6b0d263e4992c869a9",
+    "reviewed_commit": "26bab699db5e80d36bf3afb9bfaec8d597d05164",
+    "date": "2026-12-12T12:52:59+00:00"
+  }
+]

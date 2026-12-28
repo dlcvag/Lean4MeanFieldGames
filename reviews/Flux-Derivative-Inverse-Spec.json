@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7f5f393586f88f8db114a4964cacce34bd68feb1057a2f1ae6b44f097460289c",
+    "comparison": "reviews/Flux-Derivative-Inverse-Spec.comparison.md",
+    "comparison_sha256": "53e9c6837aa2f518015a0c113b243fbb8e0d651c9e5dea69b9e742087c3b85e2",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "7f5f393586f88f8db114a4964cacce34bd68feb1057a2f1ae6b44f097460289c",
+    "comparison": "reviews/Flux-Derivative-Inverse-Spec.claude.comparison.md",
+    "comparison_sha256": "4484cee43a039e2b871a249569487501e95d67fcd3d502fa80b9b28042bf2eac",
+    "reviewed_commit": "03879c71bdf428a93c3322ecae5cd2f46fc671f0",
+    "date": "2026-11-27T08:31:48+00:00"
+  }
+]

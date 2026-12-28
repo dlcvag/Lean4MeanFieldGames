@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenges.NumericsBase.Schemes.SchemeExamples",
+  "solution_module": "NumericsBase.Schemes.SchemeExamples",
+  "theorem_names": [
+    "NumericsBase.Schemes.upwind_eq_zero_iff",
+    "NumericsBase.Schemes.upwindUpdate_convex_weights",
+    "NumericsBase.Schemes.upwindUpdate_mono",
+    "NumericsBase.Schemes.upwind_eq_centered_sub_viscosity",
+    "NumericsBase.Schemes.upwindOperator_isMonotoneScheme",
+    "NumericsBase.Schemes.laxFriedrichs1D_eq_zero_iff",
+    "NumericsBase.Schemes.laxFriedrichs1DUpdate_mono",
+    "NumericsBase.Schemes.laxFriedrichs1DOperator_isMonotoneScheme",
+    "NumericsBase.Schemes.laxFriedrichs2D_eq_zero_iff",
+    "NumericsBase.Schemes.laxFriedrichs2DUpdate_mono",
+    "NumericsBase.Schemes.laxFriedrichs2DOperator_isMonotoneScheme"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

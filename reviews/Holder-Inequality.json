@@ -1,0 +1,41 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "11fd37106905dc55aa22f9b0d862b0716a007eda4cbc5877953e648ff495b20c",
+    "comparison": "reviews/Holder-Inequality.comparison.md",
+    "date": "2026-10-31T18:03:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "03cb0bada94ce11c8b27658976c19e370bd36a56407d8a4b6c047f817746cc0e",
+    "comparison": "reviews/Holder-Inequality.comparison.md",
+    "date": "2026-10-31T18:35:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f0ab0efa990ede859ed4c7097ca0abab8a33454d3504990e18be143a5372cda0",
+    "comparison": "reviews/Holder-Inequality.comparison.md",
+    "reviewed_commit": "33c8c074b32ec093c8c65bd749455e58724f5723",
+    "date": "2026-11-01T06:16:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "01ab53392c8d3e269c50fca0c79ebedfff57b39a2f7eab49e0a406e7a01531cb",
+    "comparison": "reviews/Holder-Inequality.comparison.md",
+    "comparison_sha256": "373cc077be38adedbcdf902d40045ba1547b75b75d1654e3cd6d15f2d658d4b5",
+    "reviewed_commit": "8d84abad99c38802db15a12d83cf2fe5054a1347",
+    "date": "2026-11-10T22:56:59+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1312fd7e656c266a804cfdfd87ec456d162561c22481ccac73917da7aae0e377",
+    "comparison": "reviews/Density-Power-Lq-Holder-Interpolation.comparison.md",
+    "comparison_sha256": "9e902be0fc3e6931ad4afaa3ec15583623c36220d03757763ee241f8ecf5bf3b",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1312fd7e656c266a804cfdfd87ec456d162561c22481ccac73917da7aae0e377",
+    "comparison": "reviews/Density-Power-Lq-Holder-Interpolation.claude.comparison.md",
+    "comparison_sha256": "7050ce074d89df6af4958f48802e17ce6397a0b4cbba7c542aa9b836c100f392",
+    "reviewed_commit": "ce10fdeffddca0d36c4c0735436612b697715f0a",
+    "date": "2026-11-27T08:07:08+00:00"
+  }
+]

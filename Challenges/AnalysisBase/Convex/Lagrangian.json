@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Lagrangian",
+  "solution_module": "AnalysisBase.Convex.Lagrangian",
+  "theorem_names": [
+    "AnalysisBase.Convex.normal_solvable_iff_stable"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

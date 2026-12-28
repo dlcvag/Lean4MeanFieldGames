@@ -1,0 +1,7 @@
+id = "WEAK-SOLUTIONS-PLAN"
+assigned_to = "antigravity"
+tasks = ["WEAK-SOLUTIONS-PLAN"]
+allowed_paths = [
+  "docs/WEAK_MFG_PLAN.md",
+  "delegated/WEAK-SOLUTIONS-PLAN/REPORT.md",
+]

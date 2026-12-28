@@ -1,0 +1,9 @@
+id = "LEGENDRE-HAMILTONIAN-IDENTITY"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["LEGENDRE-HAMILTONIAN-IDENTITY"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/LegendreGradient.lean",
+  "docs/proposals/LEGENDRE-HAMILTONIAN-IDENTITY.md",
+  "delegated/LEGENDRE-HAMILTONIAN-IDENTITY/REPORT.md",
+]

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.Verification",
+  "solution_module": "PDEBase.Control.Verification",
+  "theorem_names": [
+    "PDEBase.Control.legendre_maximizer_eq_neg_gradient",
+    "PDEBase.Control.verification_subsolution_action_le",
+    "PDEBase.Control.verification_theorem"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

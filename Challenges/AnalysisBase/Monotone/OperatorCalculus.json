@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.OperatorCalculus",
+  "solution_module": "AnalysisBase.Monotone.OperatorCalculus",
+  "theorem_names": [
+    "AnalysisBase.Monotone.IsMonotoneOperator.mono",
+    "AnalysisBase.Monotone.IsMonotoneOperator.add",
+    "AnalysisBase.Monotone.IsMonotoneOperator.smul",
+    "AnalysisBase.Monotone.IsHemicontinuousOperator.mono",
+    "AnalysisBase.Monotone.IsHemicontinuousOperator.add",
+    "AnalysisBase.Monotone.IsHemicontinuousOperator.smul",
+    "AnalysisBase.Monotone.isHemicontinuousOperator_of_continuousOn",
+    "AnalysisBase.Monotone.IsCoerciveOperator.add_monotone",
+    "AnalysisBase.Monotone.IsCoerciveOperator.smul",
+    "AnalysisBase.Monotone.isCoerciveOperator_of_isBounded",
+    "AnalysisBase.Monotone.IsMonotoneOperator.add_smul_coercive",
+    "AnalysisBase.Monotone.exists_strong_vi_regularized"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

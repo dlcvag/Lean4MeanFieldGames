@@ -1,0 +1,8 @@
+id = "PHO-CLEANROOM-COMPARISON"
+assigned_to = "claude"
+priority = 170
+tasks = ["PHO-CLEANROOM-COMPARISON"]
+allowed_paths = [
+  "docs/comparisons/PHIGHERORDER.md",
+  "delegated/PHO-CLEANROOM-COMPARISON/REPORT.md"
+]

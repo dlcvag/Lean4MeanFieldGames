@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.AreaChangeOfVariables",
+  "solution_module": "AnalysisBase.GeometricMeasure.AreaChangeOfVariables",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.lintegral_mul_normDet_eq_lintegral_tsum_preimage_singleton",
+    "AnalysisBase.GeometricMeasure.integrable_and_integral_mul_normDet_eq_integral_tsum_preimage_singleton"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

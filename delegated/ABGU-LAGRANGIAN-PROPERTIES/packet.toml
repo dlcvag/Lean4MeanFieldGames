@@ -1,0 +1,12 @@
+id = "ABGU-LAGRANGIAN-PROPERTIES"
+assigned_to = "antigravity"
+priority = 2
+tasks = ["ABGU-LAGRANGIAN-PROPERTIES"]
+public_contract = "exempt"
+public_contract_reason = "A step of one proof. The public contract is the paper's challenge and its notes, which the last packet, ABGU-EXISTENCE-MAIN, connects."
+allowed_paths = [
+  "examples/AlmadehBakaryanGomesUcer2026/lean/Papers/AlmadehBakaryanGomesUcer2026/Lagrangian.lean",
+  "examples/AlmadehBakaryanGomesUcer2026/lean/Papers/AlmadehBakaryanGomesUcer2026/Perspective.lean",
+  "delegated/ABGU-LAGRANGIAN-PROPERTIES/PROPOSAL.md",
+  "delegated/ABGU-LAGRANGIAN-PROPERTIES/REPORT.md",
+]

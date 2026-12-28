@@ -1,0 +1,13 @@
+id = "LP-MULTILINEAR-HOLDER-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-MULTILINEAR-HOLDER-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Multilinear-Holder-Inequality.md",
+  "vault/AnalysisBase/Lp/Power-Mean-Inequality.md",
+  "Challenges/AnalysisBase/Lp/MultilinearHolder.lean",
+  "Challenges/AnalysisBase/Lp/MultilinearHolder.json",
+  "Challenges/AnalysisBase/Lp/PowerMean.lean",
+  "Challenges/AnalysisBase/Lp/PowerMean.json",
+  "delegated/LP-MULTILINEAR-HOLDER-CONTRACT/REPORT.md",
+]

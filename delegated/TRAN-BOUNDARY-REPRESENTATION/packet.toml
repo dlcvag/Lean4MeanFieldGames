@@ -1,0 +1,15 @@
+id = "TRAN-BOUNDARY-REPRESENTATION"
+assigned_to = "codex"
+priority = 148
+tasks = ["TRAN-BOUNDARY-REPRESENTATION", "TRAN-THM-E-3-STATE-CONSTRAINT-FORMULA", "TRAN-THM-E-5-DIRICHLET-FORMULA"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/BoundaryRepresentation.lean",
+  "lean/PDEBase/HamiltonJacobi/BoundaryDomain.lean",
+  "lean/PDEBase/HamiltonJacobi/BoundaryValueFunction.lean",
+  "lean/PDEBase/HamiltonJacobi/BoundaryDynamicProgramming.lean",
+  "lean/PDEBase/HamiltonJacobi/BoundarySubsolution.lean",
+  "lean/PDEBase/HamiltonJacobi/BoundarySupersolution.lean",
+  "lean/PDEBase/HamiltonJacobi/BoundaryComparison.lean",
+  "lean/PDEBase/HamiltonJacobi/BoundaryDirichletExit.lean",
+  "delegated/TRAN-BOUNDARY-REPRESENTATION/REPORT.md"
+]

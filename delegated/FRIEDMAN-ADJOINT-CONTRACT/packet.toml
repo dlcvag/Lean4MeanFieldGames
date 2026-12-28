@@ -1,0 +1,11 @@
+id = "FRIEDMAN-ADJOINT-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-ADJOINT-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Second-Adjoint-Extends-Operator.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Bounded-Inverse-Iff-Adjoint-Bounded-Inverse.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/AdjointComplements.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/AdjointComplements.json",
+  "delegated/FRIEDMAN-ADJOINT-CONTRACT/REPORT.md",
+]

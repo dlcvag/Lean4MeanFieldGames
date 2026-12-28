@@ -1,0 +1,9 @@
+id = "TRAN-CONTROL-HAMILTONIAN"
+assigned_to = "antigravity"
+priority = 87
+tasks = ["TRAN-CONTROL-HAMILTONIAN"]
+allowed_paths = [
+  "lean/PDEBase/Control/ControlHamiltonian.lean",
+  "docs/proposals/TRAN-CONTROL-HAMILTONIAN.md",
+  "delegated/TRAN-CONTROL-HAMILTONIAN/REPORT.md"
+]

@@ -1,0 +1,11 @@
+id = "HOPF-LAX-VALUE-FUNCTION-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["HOPF-LAX-VALUE-FUNCTION-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/HamiltonJacobi/Hopf-Lax-Minimizer-Exists.md",
+  "vault/PDEBase/HamiltonJacobi/Hopf-Lax-Value-Function.md",
+  "Challenges/PDEBase/HamiltonJacobi/HopfLaxValue.lean",
+  "Challenges/PDEBase/HamiltonJacobi/HopfLaxValue.json",
+  "delegated/HOPF-LAX-VALUE-FUNCTION-CONTRACT/REPORT.md",
+]

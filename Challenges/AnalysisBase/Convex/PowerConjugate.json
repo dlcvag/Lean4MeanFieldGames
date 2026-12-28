@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.PowerConjugate",
+  "solution_module": "AnalysisBase.Convex.PowerConjugate",
+  "theorem_names": [
+    "AnalysisBase.Convex.conjugate_norm_rpow",
+    "AnalysisBase.Convex.conjugate_power_bounds",
+    "AnalysisBase.Convex.conjugate_halfLine_power_bounds",
+    "AnalysisBase.Convex.conjugate_halfLine_threshold"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

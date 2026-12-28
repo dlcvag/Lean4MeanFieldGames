@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.BVDifferentiabilityLine",
+  "solution_module": "AnalysisBase.BoundedVariation.BVDifferentiabilityLine",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.bv_ae_linfty_differentiable_dim_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

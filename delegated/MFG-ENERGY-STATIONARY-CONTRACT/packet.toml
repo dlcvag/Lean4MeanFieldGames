@@ -1,0 +1,12 @@
+id = "MFG-ENERGY-STATIONARY-CONTRACT"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["MFG-ENERGY-STATIONARY-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/StationaryExistence/Stationary-MFG-Ergodic-Constant-Upper-Bound.md",
+  "vault/MFG/StationaryExistence/Stationary-MFG-First-Order-Energy-Bound.md",
+  "vault/MFG/StationaryExistence/Stationary-MFG-Ergodic-Constant-Bound.md",
+  "Challenges/MFG/StationaryExistence/FirstOrderEnergy.lean",
+  "Challenges/MFG/StationaryExistence/FirstOrderEnergy.json",
+  "delegated/MFG-ENERGY-STATIONARY-CONTRACT/REPORT.md",
+]

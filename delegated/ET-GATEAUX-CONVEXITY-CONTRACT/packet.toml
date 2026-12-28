@@ -1,0 +1,13 @@
+id = "ET-GATEAUX-CONVEXITY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-GATEAUX-CONVEXITY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Gateaux-Convex-Iff-Tangent-Lower-Bound.md",
+  "vault/AnalysisBase/Convex/Gateaux-Strict-Convex-Iff-Strict-Tangent-Lower-Bound.md",
+  "vault/AnalysisBase/Convex/Gateaux-Convex-Iff-Monotone-Derivative.md",
+  "vault/AnalysisBase/Convex/Gateaux-Strict-Convex-Iff-Strictly-Monotone-Derivative.md",
+  "Challenges/AnalysisBase/Convex/GateauxConvexity.lean",
+  "Challenges/AnalysisBase/Convex/GateauxConvexity.json",
+  "delegated/ET-GATEAUX-CONVEXITY-CONTRACT/REPORT.md",
+]

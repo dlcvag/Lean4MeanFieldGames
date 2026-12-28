@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "80a1247b00a2e049d0af6f2706452aa2532373d3a716bec7c57b3a212e26d487",
+    "comparison": "reviews/Classical-Cylinder-Potential-MFG-Weak-Duality.comparison.md",
+    "comparison_sha256": "1484b0c88dd6a6a80f83f0ebf54bcca2bba1b1614dae882dd044f2346d134ba5",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "80a1247b00a2e049d0af6f2706452aa2532373d3a716bec7c57b3a212e26d487",
+    "comparison": "reviews/Classical-Cylinder-Potential-MFG-Weak-Duality.claude.comparison.md",
+    "comparison_sha256": "c3c10b487ca9acf8165ef0db9dd50f533645108c3c88c5a67a831bb70c3ce8d8",
+    "reviewed_commit": "03879c71bdf428a93c3322ecae5cd2f46fc671f0",
+    "date": "2026-11-27T08:31:48+00:00"
+  }
+]

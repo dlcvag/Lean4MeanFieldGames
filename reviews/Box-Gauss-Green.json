@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c95caf3c7643a5c3ce6832a891c4e29e76f07197fbeeb7f8f34a0c7130b1753b",
+    "comparison": "reviews/Box-Gauss-Green.comparison.md",
+    "comparison_sha256": "44164d51175dd357cb01bb1aedeffcc2006d55aa5c1745e8c9c6e8c31c984430",
+    "reviewed_commit": "4a2c33e74bfd208f381b0e6ad9a1698f36a2482e",
+    "date": "2026-11-28T00:54:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c95caf3c7643a5c3ce6832a891c4e29e76f07197fbeeb7f8f34a0c7130b1753b",
+    "comparison": "reviews/Box-Gauss-Green.claude.comparison.md",
+    "comparison_sha256": "664ab87ab567baea83fd5f575700b08591cb15cc2aaac3cc6e1ecdd6766e529d",
+    "reviewed_commit": "10c52175f2a1a082a193963e16e5bc62840e0ee7",
+    "date": "2026-11-28T22:58:31+00:00"
+  }
+]

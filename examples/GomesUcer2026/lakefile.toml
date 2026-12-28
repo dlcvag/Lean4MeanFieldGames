@@ -1,0 +1,28 @@
+# The companion package of one paper (plan.md, section 2, "Paper packages"). It builds on its own,
+# against the Lean4MFG library in this repository, and shares the library's pinned dependencies.
+name = "GomesUcer2026"
+version = "0.1.0"
+packagesDir = "../../.lake/packages"
+defaultTargets = ["GomesUcer2026"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+autoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "Lean4MFG"
+path = "../.."
+
+# The paper's own definitions and proofs. Every module is built, imported or not.
+[[lean_lib]]
+name = "GomesUcer2026"
+srcDir = "lean"
+globs = ["Papers.GomesUcer2026.+"]
+
+# Target statements. Not a default target: these contain `sorry` by design.
+[[lean_lib]]
+name = "GomesUcer2026Challenges"
+globs = ["Challenges.Papers.GomesUcer2026.+"]

@@ -1,0 +1,266 @@
+label,chapter,book_page,marked_key,name
+2.2 Theorem 1,2,23,,Solving Poisson's equation
+2.2 Theorem 2,2,25,,Mean-value formulas for Laplace's equation
+2.2 Theorem 3,2,26,,Converse to mean-value property
+2.2 Theorem 4,2,27,,Strong maximum principle
+2.2 Theorem 5,2,28,,Uniqueness
+2.2 Theorem 6,2,28,,Smoothness
+2.2 Theorem 7,2,29,,Estimates on derivatives
+2.2 Theorem 8,2,30,,Liouville's Theorem
+2.2 Theorem 9,2,30,,Representation formula
+2.2 Theorem 10,2,31,,Analyticity
+2.2 Theorem 11,2,32,,Harnack's inequality
+2.2 Theorem 12,2,35,,Representation formula using Green's function
+2.2 Theorem 13,2,35,,Symmetry of Green's function
+2.2 Theorem 14,2,37,,Poisson's formula for half-space
+2.2 Theorem 15,2,41,,Poisson's formula for ball
+2.2 Theorem 16,2,42,,Uniqueness
+2.2 Theorem 17,2,42,,Dirichlet's principle
+2.3 Lemma,2,46,,Integral of fundamental solution
+2.3 Theorem 1,2,47,,Solution of initial-value problem
+2.3 Theorem 2,2,50,,Solution of nonhomogeneous problem
+2.3 Theorem 3,2,53,,A mean-value property for the heat equation
+2.3 Theorem 4,2,55,,Strong maximum principle for the heat equation
+2.3 Theorem 5,2,57,,Uniqueness on bounded domains
+2.3 Theorem 6,2,57,,Maximum principle for the Cauchy problem
+2.3 Theorem 7,2,59,,Uniqueness for Cauchy problem
+2.3 Theorem 8,2,59,,Smoothness
+2.3 Theorem 9,2,61,,Estimates on derivatives
+2.3 Theorem 10,2,63,,Uniqueness
+2.3 Theorem 11,2,64,,Backwards uniqueness
+2.4 Theorem 1,2,68,,"Solution of wave equation, n = 1"
+2.4 Lemma 1,2,70,,Euler-Poisson-Darboux equation
+2.4 Lemma 2,2,74,,Some useful identities
+2.4 Lemma 3,2,75,,U solves the one-dimensional wave equation
+2.4 Theorem 2,2,77,,Solution of wave equation in odd dimensions
+2.4 Theorem 3,2,80,,Solution of wave equation in even dimensions
+2.4 Theorem 4,2,81,,Solution of nonhomogeneous wave equation
+2.4 Theorem 5,2,82,,Uniqueness for wave equation
+2.4 Theorem 6,2,84,,Finite propagation speed
+3.1 Theorem 1,3,94,,Construction of new solutions
+3.2 Theorem 1,3,98,,Structure of characteristic ODE
+3.2 Lemma 1,3,104,,Noncharacteristic boundary conditions
+3.2 Lemma 2,3,105,,Local invertibility
+3.2 Theorem 2,3,106,,Local Existence Theorem
+3.3 Theorem 1,3,116,,Euler-Lagrange equations
+3.3 Theorem 2,3,119,,Derivation of Hamilton's ODE
+3.3 Theorem 3,3,121,,Convex duality of Hamiltonian and Lagrangian
+3.3 Theorem 4,3,123,,Hopf-Lax formula
+3.3 Lemma 1,3,124,,A functional identity
+3.3 Lemma 2,3,126,,Lipschitz continuity
+3.3 Theorem 5,3,127,,Solving the Hamilton-Jacobi equation
+3.3 Theorem 6,3,128,,Hopf-Lax formula as solution
+3.3 Lemma 3,3,129,,Semiconcavity
+3.3 Lemma 4,3,130,,Semiconcavity again
+3.3 Theorem 7,3,131,,Uniqueness of weak solutions
+3.3 Theorem 8,3,134,,Hopf-Lax formula as weak solution
+3.4 Theorem 1,3,145,,Lax-Oleinik formula
+3.4 Theorem 2,3,147,,Lax-Oleinik formula as integral solution
+3.4 Lemma,3,148,,A one-sided jump estimate
+3.4 Theorem 3,3,149,,Uniqueness of entropy solutions
+3.4 Theorem 4,3,153,,Solution of Riemann's problem
+3.4 Theorem 5,3,156,,Asymptotics in L^infty-norm
+3.4 Theorem 6,3,158,,Asymptotics in L^1-norm
+4.3 Theorem 1,4,187,,Plancherel's Theorem
+4.3 Theorem 2,4,189,,Properties of Fourier transform
+4.3 Theorem 3,4,197,,Properties of Radon transform
+4.3 Theorem 4,4,198,,Radon and Fourier transforms
+4.3 Theorem 5,4,199,,Inverting the Radon transform
+4.5 Lemma,4,217,,Asymptotics
+4.5 Lemma 1,4,221,,Asymptotics for linear terms
+4.5 Lemma 2,4,221,,Asymptotics for quadratic terms
+4.5 Lemma 3,4,223,,Changing coordinates
+4.6 Theorem 1,4,235,,Cauchy data and noncharacteristic surfaces
+4.6 Lemma,4,238,,Majorants
+4.6 Theorem 2,4,240,,Cauchy-Kovalevskaya Theorem
+5.1 Theorem 1,5,255,,Holder spaces as function spaces
+5.2 Lemma,5,257,,Uniqueness of weak derivatives
+5.2 Theorem 1,5,261,,Properties of weak derivatives
+5.2 Theorem 2,5,262,,Sobolev spaces as function spaces
+5.3 Theorem 1,5,264,,Local approximation by smooth functions
+5.3 Theorem 2,5,265,,Global approximation by smooth functions
+5.3 Theorem 3,5,266,,Global approximation by functions smooth up to the boundary
+5.4 Theorem 1,5,268,,Extension Theorem
+5.5 Theorem 1,5,272,,Trace Theorem
+5.5 Theorem 2,5,273,,"Trace-zero functions in W^{1,p}"
+5.6 Theorem 1,5,277,,Gagliardo-Nirenberg-Sobolev inequality
+5.6 Theorem 2,5,279,,"Estimates for W^{1,p}, 1 <= p < n"
+5.6 Theorem 3,5,279,,"Estimates for W_0^{1,p}, 1 <= p < n"
+5.6 Theorem 4,5,280,,Morrey's inequality
+5.6 Theorem 5,5,283,,"Estimates for W^{1,p}, n < p <= infty"
+5.6 Theorem 6,5,284,,General Sobolev inequalities
+5.7 Theorem 1,5,286,,Rellich-Kondrachov Compactness Theorem
+5.8 Theorem 1,5,290,,Poincare's inequality
+5.8 Theorem 2,5,291,,Poincare's inequality for a ball
+5.8 Theorem 3,5,292,,Difference quotients and weak derivatives
+5.8 Theorem 4,5,294,,"Characterization of W^{1,infty}"
+5.8 Theorem 5,5,295,,Differentiability almost everywhere
+5.8 Theorem 6,5,296,,Rademacher's Theorem
+5.8 Theorem 7,5,296,,Hardy's inequality
+5.8 Theorem 8,5,297,,Characterization of H^k by Fourier transform
+5.9 Theorem 1,5,299,,Characterization of H^{-1}
+5.9 Theorem 2,5,302,,Calculus in an abstract space
+5.9 Theorem 3,5,303,,More calculus
+5.9 Theorem 4,5,304,,Mappings into better spaces
+6.2 Theorem 1,6,315,,Lax-Milgram Theorem
+6.2 Theorem 2,6,318,,Energy estimates
+6.2 Theorem 3,6,319,,First Existence Theorem for weak solutions
+6.2 Theorem 4,6,321,,Second Existence Theorem for weak solutions
+6.2 Theorem 5,6,323,,Third Existence Theorem for weak solutions
+6.2 Theorem 6,6,324,,Boundedness of the inverse
+6.3 Theorem 1,6,327,,Interior H^2-regularity
+6.3 Theorem 2,6,332,,Higher interior regularity
+6.3 Theorem 3,6,334,,Infinite differentiability in the interior
+6.3 Theorem 4,6,334,,Boundary H^2-regularity
+6.3 Theorem 5,6,340,,Higher boundary regularity
+6.3 Theorem 6,6,343,,Infinite differentiability up to the boundary
+6.4 Theorem 1,6,344,,Weak maximum principle
+6.4 Theorem 2,6,346,,Weak maximum principle for c >= 0
+6.4 Lemma,6,347,,Hopf's Lemma
+6.4 Theorem 3,6,349,,Strong maximum principle
+6.4 Theorem 4,6,350,,Strong maximum principle with c >= 0
+6.4 Theorem 5,6,351,,Harnack's inequality
+6.5 Theorem 1,6,355,,Eigenvalues of symmetric elliptic operators
+6.5 Theorem 2,6,356,,Variational principle for the principal eigenvalue
+6.5 Theorem 3,6,361,,Principal eigenvalue for nonsymmetric elliptic operators
+7.1 Theorem 1,7,376,,Construction of approximate solutions
+7.1 Theorem 2,7,376,,Energy estimates
+7.1 Theorem 3,7,378,,Existence of weak solution
+7.1 Theorem 4,7,379,,Uniqueness of weak solutions
+7.1 Theorem 5,7,382,,Improved regularity
+7.1 Theorem 6,7,386,,Higher regularity
+7.1 Theorem 7,7,388,,Infinite differentiability
+7.1 Theorem 8,7,389,,Weak maximum principle
+7.1 Theorem 9,7,390,,Weak maximum principle for c >= 0
+7.1 Theorem 10,7,391,,Parabolic Harnack inequality
+7.1 Theorem 11,7,396,,Strong maximum principle
+7.1 Theorem 12,7,397,,Strong maximum principle for c >= 0
+7.2 Theorem 1,7,401,,Construction of approximate solutions
+7.2 Theorem 2,7,402,,Energy estimates
+7.2 Theorem 3,7,405,,Existence of weak solution
+7.2 Theorem 4,7,406,,Uniqueness of weak solution
+7.2 Theorem 5,7,410,,Improved regularity
+7.2 Theorem 6,7,412,,Higher regularity
+7.2 Theorem 7,7,414,,Infinite differentiability
+7.2 Theorem 8,7,416,,Finite propagation speed
+7.3 Theorem 1,7,425,,Existence of approximate solutions
+7.3 Theorem 2,7,426,,Energy estimates
+7.3 Theorem 3,7,428,,Existence of weak solution
+7.3 Theorem 4,7,429,,Uniqueness of weak solution
+7.3 Theorem 5,7,430,,Existence of solution
+7.4 Theorem 1,7,435,,Differential properties of semigroups
+7.4 Theorem 2,7,436,,Properties of generators
+7.4 Theorem 3,7,438,,Properties of resolvent operators
+7.4 Theorem 4,7,439,,Hille-Yosida Theorem
+7.4 Theorem 5,7,442,,Second-order parabolic PDE as semigroups
+7.4 Theorem 6,7,444,,Second-order hyperbolic PDE as semigroups
+8.1 Theorem 1,8,461,,Null Lagrangians and boundary conditions
+8.1 Lemma,8,462,,Divergence-free rows
+8.1 Theorem 2,8,463,,Determinants as null Lagrangians
+8.1 Theorem 3,8,463,,Brouwer's Fixed Point Theorem
+8.2 Theorem 1,8,468,,Weak lower semicontinuity
+8.2 Theorem 2,8,470,,Existence of minimizer
+8.2 Theorem 3,8,471,,Uniqueness of minimizer
+8.2 Theorem 4,8,473,,Solution of Euler-Lagrange equation
+8.2 Theorem 5,8,475,,Existence of minimizer
+8.2 Theorem 6,8,476,,Uniqueness of minimizer
+8.2 Theorem 7,8,476,,Solution of Euler-Lagrange system
+8.2 Lemma,8,476,,Weak continuity of determinants
+8.2 Theorem 8,8,478,,Lower semicontinuity of polyconvex functionals
+8.2 Theorem 9,8,479,,"Existence of minimizers, polyconvex functionals"
+8.2 Theorem 10,8,481,,Local minimizers
+8.3 Theorem 1,8,483,,Second derivatives for minimizers
+8.4 Theorem 1,8,488,,Existence of constrained minimizer
+8.4 Theorem 2,8,489,,Lagrange multiplier
+8.4 Theorem 3,8,492,,Existence of minimizer
+8.4 Theorem 4,8,493,,Variational characterization of minimizer
+8.4 Theorem 5,8,496,,Euler-Lagrange equation for harmonic maps
+8.4 Theorem 6,8,497,,Pressure as Lagrange multiplier
+8.4 Theorem 7,8,500,,Minimizers with determinant constraint
+8.5 Theorem 1,8,503,,Deformation Theorem
+8.5 Theorem 2,8,505,,Mountain Pass Theorem
+8.5 Theorem 3,8,507,,Existence
+8.6 Theorem 1,8,513,,Noether's Theorem
+9.1 Lemma,9,529,,Zeros of a vector field
+9.1 Theorem 1,9,530,,Construction of approximate solutions
+9.1 Theorem 2,9,530,,Energy estimates
+9.1 Theorem 3,9,531,,Existence of weak solution
+9.1 Theorem 4,9,533,,Uniqueness of weak solution
+9.2 Theorem 1,9,534,,Banach's Fixed Point Theorem
+9.2 Theorem 2,9,536,,Existence
+9.2 Theorem 3,9,538,,Schauder's Fixed Point Theorem
+9.2 Theorem 4,9,539,,Schaefer's Fixed Point Theorem
+9.2 Theorem 5,9,541,,Existence
+9.3 Theorem 1,9,544,,Existence of a solution between sub- and supersolutions
+9.4 Theorem 1,9,548,,Blow-up for large data
+9.4 Theorem 2,9,549,,Blow-up for small data
+9.4 Lemma,9,552,,Normals to a star-shaped region
+9.4 Theorem 3,9,552,,Nonexistence of nontrivial solution
+9.5 Theorem 1,9,555,,Star-shaped level sets
+9.5 Lemma 1,9,556,,A refinement of Hopf's Lemma
+9.5 Lemma 2,9,557,,Boundary estimates
+9.5 Theorem 2,9,558,,Radial symmetry
+9.6 Theorem 1,9,561,,Properties of subdifferentials
+9.6 Theorem 2,9,563,,"Properties of J_lambda, A_lambda"
+9.6 Theorem 3,9,566,,Solution of gradient flow
+9.6 Theorem 4,9,571,,Characterization of partial I
+10.1 Lemma,10,584,,Touching by a C^1 function
+10.1 Theorem 1,10,585,,Consistency of viscosity solutions
+10.2 Lemma,10,586,,Extrema at a terminal time
+10.2 Theorem 1,10,587,,Uniqueness of viscosity solution
+10.3 Theorem 1,10,592,,Optimality conditions
+10.3 Lemma,10,594,,Estimates for value function
+10.3 Theorem 2,10,596,,A PDE for the value function
+10.3 Theorem 3,10,601,,Hopf-Lax formula as viscosity solution
+11.1 Theorem 1,11,617,,Invariance of hyperbolicity under change of coordinates
+11.1 Theorem 2,11,618,,Dependence of eigenvalues and eigenvectors on parameters
+11.2 Theorem 1,11,624,,Existence of k-rarefaction waves
+11.2 Theorem 2,11,625,,Structure of the shock set
+11.2 Theorem 3,11,629,,Linear degeneracy
+11.2 Theorem 4,11,633,,Local solution of Riemann's problem
+11.3 Theorem 1,11,636,,Conservation laws and Riemann invariants
+11.3 Theorem 2,11,639,,Riemann invariants and blow-up
+11.4 Theorem 1,11,643,,Existence of traveling waves for genuinely nonlinear systems
+11.4 Theorem 2,11,647,,Entropy and vanishing viscosity
+11.4 Theorem 3,11,650,,Uniqueness of entropy solutions for a single conservation law
+12.1 Theorem 1,12,660,,Conservation of energy
+12.1 Theorem 2,12,661,,Flux estimate for semilinear wave equation
+12.1 Theorem 3,12,662,,Domain of dependence
+12.2 Theorem 1,12,663,,Existence and uniqueness
+12.2 Theorem 2,12,666,,Sobolev inequalities for H^k
+12.2 Theorem 3,12,667,,Short time existence
+12.3 Theorem 1,12,670,,Sign condition on f
+12.3 Theorem 2,12,674,,Short time existence and blow-up in L^infty
+12.3 Theorem 3,12,677,,Subcritical existence theorem
+12.4 Theorem 1,12,679,,Estimates for wave equation in three dimensions
+12.4 Theorem 2,12,680,,L^6-energy flux estimate
+12.4 Theorem 3,12,683,,Global existence for u^5 nonlinearity
+12.5 Theorem 1,12,687,,Nonexistence for negative energy
+12.5 Theorem 2,12,689,,Nonexistence for small data
+B.1 Theorem 1,B,705,,Supporting hyperplanes
+B.1 Theorem 2,B,705,,Jensen's inequality
+C.2 Theorem 1,C,711,,Gauss-Green Theorem
+C.2 Theorem 2,C,712,,Integration by parts formula
+C.2 Theorem 3,C,712,,Green's formulas
+C.3 Theorem 4,C,712,,Polar coordinates
+C.3 Theorem 5,C,713,,Coarea formula
+C.4 Theorem 6,C,713,,Differentiation formula for moving regions
+C.5 Theorem 7,C,714,,Properties of mollifiers
+C.6 Theorem 8,C,716,,Inverse Function Theorem
+C.7 Theorem 9,C,718,,Implicit Function Theorem
+D.3 Theorem 1,D,721,,Closed Graph Theorem
+D.3 Theorem 2,D,722,,Riesz Representation Theorem
+D.4 Theorem 3,D,723,,Weak compactness
+D.5 Theorem 4,D,724,,Compactness of adjoints
+D.5 Theorem 5,D,725,,Fredholm alternative
+D.6 Theorem 6,D,727,,Spectrum of a compact operator
+D.6 Lemma,D,728,,Bounds on spectrum
+D.6 Theorem 7,D,728,,"Eigenvectors of a compact, symmetric operator"
+E.1 Theorem 1,E,730,,Existence of Lebesgue measure and Lebesgue measurable sets
+E.2 Theorem 2,E,731,,Egoroff's Theorem
+E.3 Theorem 3,E,732,,Fatou's Lemma
+E.3 Theorem 4,E,732,,Monotone Convergence Theorem
+E.3 Theorem 5,E,732,,Dominated Convergence Theorem
+E.4 Theorem 6,E,732,,Lebesgue's Differentiation Theorem
+E.5 Theorem 7,E,733,,Pettis
+E.5 Theorem 8,E,734,,Bochner

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "19b75e660f322fed77547981419e90f522bf3b5d3424a359db1c680c3c6041af",
+    "comparison": "reviews/Scalar-Riccati-Variance-Third-Order.antigravity.comparison.md",
+    "comparison_sha256": "03296c4de99e6612f38ea13aed894685839de0b1eef82a0060d38b1885f2a490",
+    "reviewed_commit": "210e0a55827aff6ffe1b7feceef8d95e91bf1b70",
+    "date": "2026-12-15T17:15:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "19b75e660f322fed77547981419e90f522bf3b5d3424a359db1c680c3c6041af",
+    "comparison": "reviews/Scalar-Riccati-Variance-Third-Order.codex.comparison.md",
+    "comparison_sha256": "755e55d70075dc01d23d8878c68ac4b3fd9b3d0a813863a91038231882456379",
+    "reviewed_commit": "51547c37dc546c23aa2007922cd1af8c81a76669",
+    "date": "2026-12-15T17:19:36+00:00"
+  }
+]

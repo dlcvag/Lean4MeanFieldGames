@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.WeakConvergence",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.WeakConvergence",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.isBounded_range_of_weakly_tendsto",
+    "AnalysisBase.FunctionalAnalysis.norm_le_liminf_of_weakly_tendsto",
+    "AnalysisBase.FunctionalAnalysis.tendsto_apply_of_weakly_tendsto_of_tendsto",
+    "AnalysisBase.FunctionalAnalysis.isBounded_range_of_weakStar_tendsto",
+    "AnalysisBase.FunctionalAnalysis.norm_le_liminf_of_weakStar_tendsto",
+    "AnalysisBase.FunctionalAnalysis.tendsto_apply_of_weakStar_tendsto_of_tendsto"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

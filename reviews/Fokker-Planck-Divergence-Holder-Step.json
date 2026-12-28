@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cd6e66e22567d59108a2635bbe0cf28a8bd5314cd69438237eecdecf277d2230",
+    "comparison": "reviews/Fokker-Planck-Divergence-Holder-Step.codex.comparison.md",
+    "comparison_sha256": "682cdc34831e7224d10dea3c826d74bcd26fe5e435351506e991a7293349502f",
+    "reviewed_commit": "b87c66faa58766b964a9a1aef85d2ddcfb6d6418",
+    "date": "2026-12-11T19:53:18+00:00"
+  }
+]

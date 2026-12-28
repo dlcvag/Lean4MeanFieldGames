@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "105c169c73eb942ac43f794d4c6823f22e2d4cb88794220e43403edea9181761",
+    "comparison": "reviews/Game-Value-Under-Minimax-Condition.codex.comparison.md",
+    "comparison_sha256": "9b28dbff14898390e5407acdd3c1d01369686addb170578178201d08f5e07142",
+    "reviewed_commit": "d6a9928cd2b3e0d9fa8ac017804dec23da1a3b7d",
+    "date": "2026-12-11T04:14:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "105c169c73eb942ac43f794d4c6823f22e2d4cb88794220e43403edea9181761",
+    "comparison": "reviews/Game-Value-Under-Minimax-Condition.antigravity.comparison.md",
+    "comparison_sha256": "086ad56f0bac1f6cb023d56e2a072061c37b111eac153e116e6c731cf76f5064",
+    "reviewed_commit": "8007c65169663dbffecfe875ec795eeffc6cf47f",
+    "date": "2026-12-11T05:02:41+00:00"
+  }
+]

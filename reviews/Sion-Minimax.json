@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "838384fc73b44dbe31e6921d851f8f289a5cef3fd243d0c21c9830e86d3c7c84",
+    "comparison": "reviews/Sion-Minimax.comparison.md",
+    "comparison_sha256": "242a73e9998145cb9c965ab2dc7176abd9ff439a921de01b12bc6fed20388f93",
+    "reviewed_commit": "4a4897246acfb2c17dca14e0e81d22bb33badac7",
+    "date": "2026-11-28T00:42:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "838384fc73b44dbe31e6921d851f8f289a5cef3fd243d0c21c9830e86d3c7c84",
+    "comparison": "reviews/Sion-Minimax.claude.comparison.md",
+    "comparison_sha256": "d052ed16d62c45e4803ec1b41995dae442dd18b55af490e7c507ffabc6ff5aa6",
+    "reviewed_commit": "686dc2834ff279a4d159436c753d1e08b4c8acef",
+    "date": "2026-11-29T00:07:02+00:00"
+  }
+]

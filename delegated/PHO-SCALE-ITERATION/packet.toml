@@ -1,0 +1,14 @@
+id = "PHO-SCALE-ITERATION"
+assigned_to = "antigravity"
+priority = 156
+tasks = ["PHO-SCALE-ITERATION"]
+writes_interface = true
+writes_interface_reason = "Restates the Mathlib or TauCeti results this task needs in `lean/AnalysisBase/Interface/ScaleIteration.lean`, so that library statements can use them."
+allowed_paths = [
+  "lean/AnalysisBase/Holder/ScaleIteration.lean",
+  "lean/AnalysisBase/Interface/ScaleIteration.lean",
+  "docs/proposals/PHO-SCALE-ITERATION.md",
+  "bibliography/proposed.bib",
+  "docs/SPEC_CHANGES.md",
+  "delegated/PHO-SCALE-ITERATION/REPORT.md"
+]

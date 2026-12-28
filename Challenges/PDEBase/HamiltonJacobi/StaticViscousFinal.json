@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.StaticViscousFinal",
+  "solution_module": "PDEBase.HamiltonJacobi.StaticViscousFinal",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.tran_corollary_1_28",
+    "PDEBase.HamiltonJacobi.tran_theorem_1_42",
+    "PDEBase.HamiltonJacobi.tran_corollary_1_28_plain",
+    "PDEBase.HamiltonJacobi.tran_theorem_1_42_plain"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

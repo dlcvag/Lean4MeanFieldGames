@@ -1,0 +1,11 @@
+id = "EG-HAUSDORFF-DENSITY-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["EG-HAUSDORFF-DENSITY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/GeometricMeasure/Hausdorff-Density-Zero-Compl.md",
+  "vault/AnalysisBase/GeometricMeasure/Hausdorff-Upper-Density-Bounds.md",
+  "Challenges/AnalysisBase/GeometricMeasure/HausdorffDensity.lean",
+  "Challenges/AnalysisBase/GeometricMeasure/HausdorffDensity.json",
+  "delegated/EG-HAUSDORFF-DENSITY-CONTRACT/REPORT.md",
+]

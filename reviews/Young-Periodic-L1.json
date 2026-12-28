@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "92626e037faab58bea72d44b49e6d10142d048ee2e1cdb0334bd78ffdc2bb76a",
+    "comparison": "reviews/Young-Periodic-L1.comparison.md",
+    "reviewed_commit": "6093060dcf6c29ffb07024d41802b32ca5e1040a",
+    "date": "2026-11-02T18:15:57+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "92626e037faab58bea72d44b49e6d10142d048ee2e1cdb0334bd78ffdc2bb76a",
+    "date": "2026-11-03T17:56:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "90f1f141074e15f70f00b7f4ee510210e5fb57c33dfad3496ffbdad2add2881c",
+    "comparison": "reviews/Young-Periodic-L1.comparison.md",
+    "comparison_sha256": "49acd07189a51d04127960bd25916df792cf58af3e06052de16fd609fbc1dfef",
+    "reviewed_commit": "10af99eed4517497c88d682b3b296fd51d1cb3b5",
+    "date": "2026-11-10T16:02:09+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "90f1f141074e15f70f00b7f4ee510210e5fb57c33dfad3496ffbdad2add2881c",
+    "date": "2026-11-20T03:48:16+00:00"
+  }
+]

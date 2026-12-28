@@ -1,0 +1,4 @@
+id = "PORT-PILOT"
+assigned_to = "codex"
+tasks = ["PORT-PILOT"]
+allowed_paths = ["lean/Papers/FerreiraGomesUcer2025/PilotPort.lean", "lean/Papers/FerreiraGomesUcer2025/PilotReprove.lean", "docs/PORT_PILOT.md", "delegated/PORT-PILOT/REPORT.md"]

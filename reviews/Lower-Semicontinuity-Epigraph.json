@@ -1,0 +1,71 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a6923f83e9560405142cf5526a3c25b74c86f395f95181ab4964842d52085fdf",
+    "comparison": "reviews/Lower-Semicontinuity-Epigraph.comparison.md",
+    "reviewed_commit": "6d66076b7c3fe32057cd422e150a143c73e0c0f3",
+    "date": "2026-11-03T11:02:30+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "a6923f83e9560405142cf5526a3c25b74c86f395f95181ab4964842d52085fdf",
+    "date": "2026-11-03T13:40:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a6923f83e9560405142cf5526a3c25b74c86f395f95181ab4964842d52085fdf",
+    "comparison": "reviews/Lower-Semicontinuity-Epigraph.comparison.md",
+    "reviewed_commit": "2034b7a3d2950ab7006163419201858d9657b437",
+    "date": "2026-11-03T18:07:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ef635b5638555d4655597999cc27246cc4685b4ee1e4fff3aa71598cc9a5fb78",
+    "comparison": "reviews/Lower-Semicontinuity-Epigraph.comparison.md",
+    "reviewed_commit": "2d4c04f70f82652ff52bca54a18593c2ddcdcf87",
+    "date": "2026-11-10T14:43:44+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ef635b5638555d4655597999cc27246cc4685b4ee1e4fff3aa71598cc9a5fb78",
+    "comparison": "reviews/Lower-Semicontinuity-Epigraph.codex.comparison.md",
+    "comparison_sha256": "083177970510d8f77286aa7e9891979566309680e297ff7273887f616818742a",
+    "reviewed_commit": "754ca74f5174ef13140874cc7e2a40eb22fc60c9",
+    "date": "2026-11-27T07:44:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1fa9262e649c116e3b57a3a6a781a34ea1c8bc6a3a824b4c390812d90b4c8cbb",
+    "comparison": "reviews/Lower-Semicontinuity-Epigraph.codex.comparison.md",
+    "comparison_sha256": "31fb3b31932bf9a0b086ef90341b941142a2205cd0f6e692b3efd588565cfdf5",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1fa9262e649c116e3b57a3a6a781a34ea1c8bc6a3a824b4c390812d90b4c8cbb",
+    "comparison": "reviews/Lower-Semicontinuity-Epigraph.antigravity.comparison.md",
+    "comparison_sha256": "7bcf9ba38c7db3d202d29ae73584c0544a0fee2909e1a31b75dbb4afc61a4780",
+    "reviewed_commit": "97f8f84a0e017bba503a3fa985c803b22bc9b441",
+    "date": "2026-11-27T19:48:10+00:00"
+  }
+]

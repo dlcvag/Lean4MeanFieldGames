@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fefcd80e1c51147b57ae631a0e8d4cbd7bdb4e7e8d165d44135a6a798928386e",
+    "comparison": "reviews/AG-TD2-Pointwise.codex.comparison.md",
+    "comparison_sha256": "558a9d82e12392f6769890736bdfc45672e3ea56278c898d87a13c55aacc3943",
+    "reviewed_commit": "df251973ad463a2fea0b0ce2be8b1f2665954e6a",
+    "date": "2026-12-08T12:42:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fefcd80e1c51147b57ae631a0e8d4cbd7bdb4e7e8d165d44135a6a798928386e",
+    "comparison": "reviews/AG-TD2-Pointwise.antigravity.comparison.md",
+    "comparison_sha256": "c92a911b3c4ea317c393cb792449a54c76ebf4719fed82c7a98fb49a3bc4bfd8",
+    "reviewed_commit": "72957015c608b433b352dac23edf081eb6b3308a",
+    "date": "2026-12-08T13:20:28+00:00"
+  }
+]

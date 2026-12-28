@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.StrongMarkovProperty",
+  "solution_module": "AnalysisBase.Stochastic.StrongMarkovProperty",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.condExp_comp_ae_eq_of_isStoppingTime",
+    "AnalysisBase.Stochastic.condExp_prod_comp_ae_eq_of_isStoppingTime",
+    "AnalysisBase.Stochastic.measurable_integral_path_comp_of_isItoDiffusion",
+    "AnalysisBase.Stochastic.condExp_path_comp_ae_eq_of_isStoppingTime"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

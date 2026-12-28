@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e8556a3c25015a596913ddf4deedf797843615d50dd23f4dc0eb571f71abb45c",
+    "comparison": "reviews/Value-Function-Lower-Bound.claude.comparison.md",
+    "comparison_sha256": "37a6d2253ca1c418cdc9f16e8f6edfcfd03459bb1f74da459fbaadf0707b338c",
+    "reviewed_commit": "7366e6e2b6fd532d98c180d7c15ac360829d9e12",
+    "date": "2026-12-02T16:24:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e8556a3c25015a596913ddf4deedf797843615d50dd23f4dc0eb571f71abb45c",
+    "comparison": "reviews/Value-Function-Lower-Bound.comparison.md",
+    "comparison_sha256": "94b0affb01ca135488c7f57f1e50dcb4f6a054f65787e20054c0488eef9c6b40",
+    "reviewed_commit": "c731ea2e0084cb417c6cafbfb56ee55542a09664",
+    "date": "2026-12-02T16:31:48+00:00"
+  }
+]

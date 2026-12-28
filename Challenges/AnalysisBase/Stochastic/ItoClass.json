@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoClass",
+  "solution_module": "AnalysisBase.Stochastic.ItoClass",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isClosed_itoClass",
+    "AnalysisBase.Stochastic.elementaryClosure_le_itoClass"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

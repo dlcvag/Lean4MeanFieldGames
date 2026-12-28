@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.DeformationLipschitz",
+  "solution_module": "AnalysisBase.BoundedVariation.DeformationLipschitz",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.bd_compact_embedding",
+    "AnalysisBase.BoundedVariation.bd_poincare_korn",
+    "AnalysisBase.BoundedVariation.bd_trace_theorem"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

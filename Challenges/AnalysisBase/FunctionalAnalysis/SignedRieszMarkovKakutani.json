@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.SignedRieszMarkovKakutani",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.SignedRieszMarkovKakutani",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.signed_riesz_markov_kakutani",
+    "AnalysisBase.FunctionalAnalysis.signed_riesz_markov_kakutani_norm"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

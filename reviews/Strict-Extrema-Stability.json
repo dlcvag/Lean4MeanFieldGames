@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "da1cf7569b31fb00fa2f47f2cfdc59f66ec6657f95f217a165be6adbe0eed5e9",
+    "comparison": "reviews/Strict-Extrema-Stability.comparison.md",
+    "comparison_sha256": "e45d3bd2fcc8e47e45d9461eaffec5fcf23b07d47f5756f19d41ab309e2f133f",
+    "reviewed_commit": "7823486ef3df9b302481b40441ac717909bfabe8",
+    "date": "2026-12-01T07:52:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da1cf7569b31fb00fa2f47f2cfdc59f66ec6657f95f217a165be6adbe0eed5e9",
+    "comparison": "reviews/Strict-Extrema-Stability.codex.comparison.md",
+    "comparison_sha256": "4270d32f5e1beeca58b102a99909870238c47a7572afa20b518331e495b0e30b",
+    "reviewed_commit": "a12c95d4f446e79c0f9935a9427c7e26b4b2c53a",
+    "date": "2026-12-04T13:18:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da1cf7569b31fb00fa2f47f2cfdc59f66ec6657f95f217a165be6adbe0eed5e9",
+    "comparison": "reviews/Strict-Extrema-Stability.codex.comparison.md",
+    "comparison_sha256": "78e3a8e02245d363598c7c8838eb1975c9c6d90c3eb80a680c2cdc22d6827189",
+    "reviewed_commit": "994a7bedfb53c43d0f1117e0c701d47d75afa2fe",
+    "date": "2026-12-09T19:30:42+00:00"
+  }
+]

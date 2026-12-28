@@ -1,0 +1,12 @@
+id = "MEASURES-PROKHOROV-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["MEASURES-PROKHOROV-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Transport/Prokhorov-Theorem.md",
+  "vault/AnalysisBase/Transport/Probability-Measures-Compact.md",
+  "vault/AnalysisBase/Transport/Integral-Lsc-Narrow.md",
+  "Challenges/AnalysisBase/Transport/NarrowConvergence.lean",
+  "Challenges/AnalysisBase/Transport/NarrowConvergence.json",
+  "delegated/MEASURES-PROKHOROV-CONTRACT/REPORT.md",
+]

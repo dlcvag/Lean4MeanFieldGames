@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.AlmostPeriodicEffectiveHamiltonian",
+  "solution_module": "PDEBase.HamiltonJacobi.AlmostPeriodicEffectiveHamiltonian",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.IsAlmostPeriodicCoerciveHamiltonian.isGLB_almostPeriodicEffectiveHamiltonian",
+    "PDEBase.HamiltonJacobi.IsAlmostPeriodicCoerciveHamiltonian.isLUB_almostPeriodicEffectiveHamiltonian",
+    "PDEBase.HamiltonJacobi.IsAlmostPeriodicCoerciveHamiltonian.isGLB_almostPeriodicEffectiveHamiltonian_lipschitz",
+    "PDEBase.HamiltonJacobi.IsAlmostPeriodicCoerciveHamiltonian.almostPeriodicEffectiveHamiltonian_rough_bounds",
+    "PDEBase.HamiltonJacobi.IsAlmostPeriodicCoerciveHamiltonian.almostPeriodicEffectiveHamiltonian_coercive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

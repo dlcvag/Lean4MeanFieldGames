@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c7c6abb3e49408068ff810fb3596eb2a4f02e35ecf55beb634b828d4e55c45d3",
+    "comparison": "reviews/Hahn-Banach-Distance-To-Subspace.comparison.md",
+    "comparison_sha256": "3026e121270a9c1180cca7f4a94b899bc8d5219117992a8a4cc3fe92ff6832dd",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c7c6abb3e49408068ff810fb3596eb2a4f02e35ecf55beb634b828d4e55c45d3",
+    "comparison": "reviews/Hahn-Banach-Distance-To-Subspace.claude.comparison.md",
+    "comparison_sha256": "e5e111a1bfafe53e240d466868e0b93f378e7089dc4999ec4f59589ba5e20a19",
+    "reviewed_commit": "14667366af8e16ffc092b3be5072adf692b4d07c",
+    "date": "2026-11-27T07:24:00+00:00"
+  }
+]

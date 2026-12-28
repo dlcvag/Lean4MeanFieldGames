@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BesselProcess",
+  "solution_module": "AnalysisBase.Stochastic.BesselProcess",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isItoProcessMultidim_bessel"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b17fd26712c332a0d634a00544610d360eab30707e34bb610214aca0a99ad3da",
+    "comparison": "reviews/Torus-Poincare-Wirtinger.comparison.md",
+    "reviewed_commit": "2130310c53fab4410b56605f0ed6c3ab5c5e291c",
+    "date": "2026-11-04T15:49:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d6035db3397afdb27dc903d2f0f78a46adea8262c6de904019ed14beca6b01be",
+    "comparison": "reviews/Torus-Poincare-Wirtinger.comparison.md",
+    "comparison_sha256": "a034ceb9f2a4f6fe4908855aa16dae35769b0e6f2813c0cf2b9467612508c166",
+    "reviewed_commit": "1c4b8a860bda8007f377c5008d87d7634a9ada56",
+    "date": "2026-11-10T20:52:00+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "d6035db3397afdb27dc903d2f0f78a46adea8262c6de904019ed14beca6b01be",
+    "date": "2026-11-19T10:40:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "910ac3823a2294671d0a2c86945acd94ff04c37ca836bc1db282673e40baeeab",
+    "comparison": "reviews/Torus-Poincare-Wirtinger.antigravity.comparison.md",
+    "comparison_sha256": "f6bfb3cb99a7230460f35ffde0e1867f1b20ebca53fe546308abf4645937e7e7",
+    "reviewed_commit": "1046f49bb5dc2f446826290affed8b441282c7c5",
+    "date": "2026-12-02T20:29:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f56d950a6522ebd6f85bc5ffdb9f99efe2d031dbf34cf72a911cae251c494a63",
+    "comparison": "reviews/Torus-Poincare-Wirtinger.antigravity.comparison.md",
+    "comparison_sha256": "c7b31f97610052f16b70c5d63b5bf52eae0e45551622eba4fda29910ac33da00",
+    "reviewed_commit": "1be7dd9a2e7047109d75460f96c3a408df45bce5",
+    "date": "2026-12-03T09:47:36+00:00"
+  }
+]

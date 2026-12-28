@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.TouchingOpen",
+  "solution_module": "PDEBase.HamiltonJacobi.TouchingOpen",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.exists_contDiff_one_touching_above_of_isOpen",
+    "PDEBase.HamiltonJacobi.exists_contDiff_one_touching_strict_of_isOpen"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

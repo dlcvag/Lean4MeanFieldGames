@@ -1,0 +1,27 @@
+# Report: STOCHASTIC-PLAN
+
+## What Was Done
+
+1. **Verified repository and branch guardrails:**
+   - Confirmed `git branch --show-current` is `work/STOCHASTIC-PLAN` inside `~/WorkLocal/lean4mfg/delegated/STOCHASTIC-PLAN` and read `AGENTS.md`, `delegated/STOCHASTIC-PLAN/TASK.md`, `plan.md` §14, `book/structure.toml`, `book.md`, `paper_registry/ROADMAP.md`, and adjacent plans (`docs/CONTROL_PLAN.md`, `PARABOLIC-PLAN/docs/PARABOLIC_PLAN.md`).
+2. **Audited all registered MFG papers and `.tex` sources (`literature/papers/`, `paper_registry/`):**
+   - Inspected all six registered MFG papers (`FerreiraGomesUcer2025`, `GomesUcer2026`, `GomesRicciardi2026`, `FerreiraGomesTada2021`, `GomesPimentelSanchezMorgado2015`, `GomesPimentelSanchezMorgado2016`) plus `Evans2010Adjoint`.
+   - Established with exact line citations that **none** of the registered papers requires Brownian motion, Itô's formula, or an SDE solver in its proofs: GPS 2015 (`cpde_final.tex:609–669, 2336–2418`) and GPS 2016 (`super-April2015.tex:535–555, 980–1010`) use stochastic optimal control only as motivation, proving `plb` and `7z` by deterministic PDE integration by parts and `imphc0` / `imphk` by periodic heat-kernel bounds.
+3. **Catalogued exact declarations in pinned Mathlib (`56a005855ea1`), `lean/`, and cleared siblings:**
+   - Searched `.lake/packages/mathlib/Mathlib` for `brownian` (103 hits, 2 files), `martingale` (430 hits, 7 files), `stoppingTime` (207 hits, 6 files), and `ito` (0 hits), plus Gaussian measures, processes, Kolmogorov condition, and Ionescu–Tulcea.
+   - Confirmed `lean/` (on `STOCHASTIC-PLAN` and `main`) and all seven cleared read-only siblings have 0 stochastic declarations, while `ODE-PICARD` (`gronwall_integral_le`), `PARABOLIC-PLAN`, and `CONTROL-PLAN` provide complementary deterministic foundations.
+4. **Compiled 9 proposed Lean 4 statements with `sorry` against pinned Mathlib:**
+   - Compiled all 5 statements of **Group S1** (`AnalysisBase.Stochastic`: `euclidean_brownian_continuous_and_zero`, `euclidean_brownian_hasLaw_sub`, `euclidean_brownian_moments_sub`, `euclidean_brownian_shift`, `euclidean_brownian_martingale_and_quadratic`) and all 4 statements of **Group S2** (`PDEBase.Parabolic`: `brownian_gaussian_convolution_eq`, `brownian_heat_semigroup_euclidean`, `dynkin_drifted_brownian`, `brownian_deterministic_drift_lax_hopf`) in `~/.gemini/antigravity/brain/0ae2f498-b6e6-4cff-95ae-7ec0c03cf204/scratch/StochasticPlanScratch.lean` via `lake env lean` with **0 errors** and **0 new `Spec/` definitions**.
+5. **Designed 7 deliverable groups (3–5 results each) and recorded source imprecisions:**
+   - Wrote `docs/STOCHASTIC_PLAN.md` mapping Groups S1–S7 to `Stochastic` (`AnalysisBase`), `Parabolic` / `FokkerPlanck` / `Control` (`PDEBase`), and `NPlayer` (`MFG`), flagging `AnalysisBase.Stochastic.itoIntegral` (Group S4) as the single unavoidable new `Spec/` definition requiring owner approval, and documenting source notation issues neutrally in Section 5.
+
+## What Surprised Us
+
+- **How much Brownian and Gaussian process machinery Mathlib `v4.35.0` already has—paired with one very specific missing link:** `Probability/BrownianMotion/Basic.lean` and `Multivariate.lean` already provide `IsPreBrownianReal`, `IsBrownianReal`, `stdGaussian`, `multivariateGaussian`, `IsPreBrownianReal.indepFun_shift`, and uncountable-index process independence (`iIndepFun_process₀`), while `exists_isBrownianReal` is not yet in Mathlib because uncountable Kolmogorov extension and Kolmogorov–Chentsov are still upstream TODOs (`GaussianProjectiveFamily.lean:25–26`, `Basic.lean:72–74`). However, countable Ionescu–Tulcea (`Probability/Kernel/IonescuTulcea/Traj.lean`) *is* in Mathlib, giving a clean constructive Lévy–Ciesielski bypass (Group S3).
+- **`open scoped ContDiff` shadows `ω`:** Under `import Mathlib`, `open scoped ContDiff` binds the identifier `ω` to analytic regularity `(⊤ : ContDiff.ℕ∞ω)`, causing sample-point binders `fun ω => ...` and `∀ᵐ ω ∂P, ...` to fail with a mysterious `ℕ∞ω` type mismatch. Omitting `ContDiff` from `open scoped` resolved all errors immediately and is documented in `docs/STOCHASTIC_PLAN.md` §3.1.
+
+## Uncertainties and Open Owner Choices
+
+- **Upstream Mathlib velocity:** Because `Mathlib/Probability/BrownianMotion/` and `Process/Kolmogorov.lean` were added in 2025–2026 by Rémy Degenne and Etienne Marion, upstream Mathlib may add Kolmogorov–Chentsov and `exists_isBrownianReal` before a future Mathlib-upgrade pass; Group S3 is isolated so it can be dropped or replaced effortlessly if upstream lands it first.
+- **Optional readability bundle `IsEuclideanBrownian` vs. explicit Mathlib hypotheses:** Groups S1–S2 compile cleanly with zero new `Spec/` definitions using `(∀ i : Fin d, IsBrownianReal (fun t ω => B t ω i) P)` and `iIndepFun (fun (i : Fin d) ω (t : ℝ≥0) => B t ω i) P`. Whether to keep those two explicit Mathlib hypotheses or approve a 2-field `Spec/` bundle `IsEuclideanBrownian` is left for the owner.
+- **Integrand representation in Group S4 (`itoIntegral`):** Matrix-valued (`Matrix (Fin n) (Fin d) ℝ` with Frobenius norm) vs. continuous-linear-map-valued (`EuclideanSpace ℝ (Fin d) →L[ℝ] EuclideanSpace ℝ (Fin n)` with Hilbert–Schmidt norm) integrands are isomorphic in finite dimensions; `Matrix (Fin n) (Fin d) ℝ` aligns slightly more directly with Mathlib's `multivariateGaussian` (`Matrix (Fin d) (Fin d) ℝ`) and PDE trace formulas $\operatorname{tr}(\sigma\sigma^\top D^2 u)$.

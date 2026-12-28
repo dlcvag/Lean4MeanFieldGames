@@ -1,0 +1,19 @@
+id = "LP-WEAK-LORENTZ-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-WEAK-LORENTZ-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Weak-Lp-Quasinorm.md",
+  "vault/AnalysisBase/Lp/Mem-Weak-Lp.md",
+  "vault/AnalysisBase/Lp/Weak-Lp-Le-Lp.md",
+  "vault/AnalysisBase/Lp/Weak-Lp-Quasi-Triangle.md",
+  "vault/AnalysisBase/Lp/Lorentz-Quasinorm.md",
+  "vault/AnalysisBase/Lp/Mem-Lorentz.md",
+  "vault/AnalysisBase/Lp/Lorentz-Top-Eq-Weak-Lp.md",
+  "vault/AnalysisBase/Lp/Lorentz-Self-Eq-Lp.md",
+  "Challenges/AnalysisBase/Lp/WeakLp.lean",
+  "Challenges/AnalysisBase/Lp/WeakLp.json",
+  "Challenges/AnalysisBase/Lp/Lorentz.lean",
+  "Challenges/AnalysisBase/Lp/Lorentz.json",
+  "delegated/LP-WEAK-LORENTZ-CONTRACT/REPORT.md",
+]

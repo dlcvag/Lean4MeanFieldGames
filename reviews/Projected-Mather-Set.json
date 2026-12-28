@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "940e1b9d1cb5b9c4b4751451caca186d83e35db6e8ce2edf36558f413a85e2ba",
+    "comparison": "reviews/Projected-Mather-Set.codex.comparison.md",
+    "comparison_sha256": "ee17502f39fec1795d5158c401053bab7a32f286211e18a80f51e1a015dc510a",
+    "reviewed_commit": "ab8cb97bb933ae996ee4b6bef52e4f2e0b5e4c56",
+    "date": "2026-12-13T11:23:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "940e1b9d1cb5b9c4b4751451caca186d83e35db6e8ce2edf36558f413a85e2ba",
+    "comparison": "reviews/Projected-Mather-Set.antigravity.comparison.md",
+    "comparison_sha256": "7afdcb6f8803f3425a5b6703c173ce80d9d4e6d4b777f3013c6ebf549b161b01",
+    "reviewed_commit": "0045b01761f8e56db8fba7f31042d8fc05212923",
+    "date": "2026-12-13T17:42:54+00:00"
+  }
+]

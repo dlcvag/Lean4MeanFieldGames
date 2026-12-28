@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3b692792472f44102cb091d5d5c4aa022d85965a8cc4a540ff77cf65f0267b5b",
+    "comparison": "reviews/Cube-Test-To-Smooth-Periodic.comparison.md",
+    "comparison_sha256": "d1c3d7ad2c73eac9dbf50dd52affcddcc0eaafa41900facbc43953892cd60e91",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3b692792472f44102cb091d5d5c4aa022d85965a8cc4a540ff77cf65f0267b5b",
+    "comparison": "reviews/Cube-Test-To-Smooth-Periodic.codex.comparison.md",
+    "comparison_sha256": "d3aa1fe9fa27aa97385e52e5380019f4fc1e62079818fbbc334d2c58bc76d2e2",
+    "reviewed_commit": "8b2c411958c9361d31ec49d7e5b72d1a350ae574",
+    "date": "2026-12-05T09:37:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3b692792472f44102cb091d5d5c4aa022d85965a8cc4a540ff77cf65f0267b5b",
+    "comparison": "reviews/Cube-Test-To-Smooth-Periodic.claude.comparison.md",
+    "comparison_sha256": "b0b8fc2e4f896c8b7f61e84a52350470f328471417fdbb7fba9c3d5fa04329e7",
+    "reviewed_commit": "ed01806eb2fe6585ab5b725b99b065b80e2b5733",
+    "date": "2026-12-13T02:19:36+00:00"
+  }
+]

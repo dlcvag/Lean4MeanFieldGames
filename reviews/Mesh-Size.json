@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "34803f86441664f1468d9577bb2898c836ad797cf123b431044803518b5ad1c5",
+    "comparison": "reviews/Mesh-Size.comparison.md",
+    "comparison_sha256": "1371b0c1744f191472c74370f0053428878d9bfb0b5d820b95d56761a0fef468",
+    "reviewed_commit": "7ab0e910f73b7e114bd474c7b63e18df9a40f037",
+    "date": "2026-11-28T23:16:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "34803f86441664f1468d9577bb2898c836ad797cf123b431044803518b5ad1c5",
+    "comparison": "reviews/Mesh-Size.claude.comparison.md",
+    "comparison_sha256": "1fed6ad5064a79f32a76e8f87b21c46240e57d52b61206a9cd2cd3a7eb42a04d",
+    "reviewed_commit": "321e9b53fbfc080756a985a4980ba40b9c5aecdb",
+    "date": "2026-11-29T13:07:03+00:00"
+  }
+]

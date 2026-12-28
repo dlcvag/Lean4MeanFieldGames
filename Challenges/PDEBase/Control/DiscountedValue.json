@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.DiscountedValue",
+  "solution_module": "PDEBase.Control.DiscountedValue",
+  "theorem_names": [
+    "PDEBase.Control.discountedValue_dpp",
+    "PDEBase.Control.discountedValue_dpp_of_compact"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

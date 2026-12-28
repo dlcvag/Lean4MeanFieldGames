@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.TimeSpaces.CauchyLipschitz",
+  "solution_module": "AnalysisBase.TimeSpaces.CauchyLipschitz",
+  "theorem_names": [
+    "AnalysisBase.TimeSpaces.gronwall_integral_le",
+    "AnalysisBase.TimeSpaces.lipschitz_flow_stability",
+    "AnalysisBase.TimeSpaces.exists_unique_global_cauchy_lipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

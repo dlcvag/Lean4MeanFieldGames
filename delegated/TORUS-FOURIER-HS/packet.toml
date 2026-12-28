@@ -1,0 +1,12 @@
+id = "TORUS-FOURIER-HS"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["TORUS-FOURIER-HS", "TORUS-HS-SMOOTH-EMBEDDING", "TORUS-POLYHARMONIC-RESOLVENT"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusFourierHs.lean",
+  "lean/AnalysisBase/Sobolev/TorusHsEmbedding.lean",
+  "lean/PDEBase/Elliptic/TorusPolyharmonicResolvent.lean",
+  "docs/proposals/TORUS-FOURIER-HS.md",
+  "bibliography/proposed.bib",
+  "delegated/TORUS-FOURIER-HS/REPORT.md",
+]

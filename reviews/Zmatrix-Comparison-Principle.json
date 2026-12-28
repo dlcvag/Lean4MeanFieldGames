@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7ede360632bf9dda33c228cdb9db3ac04f84759025028b4664019384403f9ba6",
+    "comparison": "reviews/Zmatrix-Comparison-Principle.codex.comparison.md",
+    "comparison_sha256": "8e2e7d72617024b7b71f4795ef9c6341c601f17599216247884a11ab35ae8378",
+    "reviewed_commit": "f33b707d2827e807b983495380fa2dcefa31e194",
+    "date": "2026-12-15T04:32:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "502855ac1eb568303817aa9e6a63708c545faed82909bc6b1850b7ef8365d3ed",
+    "comparison": "reviews/Zmatrix-Comparison-Principle.codex.comparison.md",
+    "comparison_sha256": "e5f89e5b069b3fd5cfb6b9c0d6443ddc15ba9bd2047f4d83dfbe6c419c885b69",
+    "reviewed_commit": "23d93dc4a84ae414d9d4cf5d7cb37873539d14e7",
+    "date": "2026-12-15T04:40:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "502855ac1eb568303817aa9e6a63708c545faed82909bc6b1850b7ef8365d3ed",
+    "comparison": "reviews/Zmatrix-Comparison-Principle.antigravity.comparison.md",
+    "comparison_sha256": "8e1915958c84054d12acc7caf69305a0314aba2b801f1841ac04526015995ca2",
+    "reviewed_commit": "43ee252a91b2fb07f53b03d9c0f54f289b19b40f",
+    "date": "2026-12-15T12:04:42+00:00"
+  }
+]

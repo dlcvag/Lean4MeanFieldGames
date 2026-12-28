@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "57dd4e418f48ab89986fbb793cce26289a31d2daee3a73142ca4dd5b324552a6",
+    "comparison": "reviews/Potential-Simplex-VI-Iff-KKT-On-Support.comparison.md",
+    "comparison_sha256": "f591c4946bf7429594c6e21b13ea7f604037ee877b6889e79703f6c047526cf9",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "57dd4e418f48ab89986fbb793cce26289a31d2daee3a73142ca4dd5b324552a6",
+    "comparison": "reviews/Potential-Simplex-VI-Iff-KKT-On-Support.codex.comparison.md",
+    "comparison_sha256": "5acc5cf95e414c08b20f75b0f5d8c2346e7ac3323dd24850d13983fd27be5c77",
+    "reviewed_commit": "61d77e5b95756ae9d1567cdc81990341afca6745",
+    "date": "2026-12-05T10:08:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "57dd4e418f48ab89986fbb793cce26289a31d2daee3a73142ca4dd5b324552a6",
+    "comparison": "reviews/Potential-Simplex-VI-Iff-KKT-On-Support.codex.comparison.md",
+    "comparison_sha256": "d2fbe438879dc6aeadbf7744487cc8b41e5dbf24f7883d2debad55ba99d3c89f",
+    "reviewed_commit": "35d87d26c9fc700f30cb63b77efca34229ec71a8",
+    "date": "2026-12-05T14:58:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "57dd4e418f48ab89986fbb793cce26289a31d2daee3a73142ca4dd5b324552a6",
+    "comparison": "reviews/Potential-Simplex-VI-Iff-KKT-On-Support.claude.comparison.md",
+    "comparison_sha256": "08988a541d852d1abfe10f0e115e1972076f1756cee6f7a791631981e50d0593",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

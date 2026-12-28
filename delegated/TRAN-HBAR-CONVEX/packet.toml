@@ -1,0 +1,9 @@
+id = "TRAN-HBAR-CONVEX"
+assigned_to = "claude"
+priority = 148
+tasks = ["TRAN-HBAR-CONVEX"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianConvex.lean",
+  "docs/proposals/TRAN-HBAR-CONVEX.md",
+  "delegated/TRAN-HBAR-CONVEX/REPORT.md"
+]

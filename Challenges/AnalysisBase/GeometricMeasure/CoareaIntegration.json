@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.CoareaIntegration",
+  "solution_module": "AnalysisBase.GeometricMeasure.CoareaIntegration",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.lintegral_mul_jacobian_eq_lintegral_lintegral_preimage_singleton",
+    "AnalysisBase.GeometricMeasure.integrable_and_integral_mul_jacobian_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

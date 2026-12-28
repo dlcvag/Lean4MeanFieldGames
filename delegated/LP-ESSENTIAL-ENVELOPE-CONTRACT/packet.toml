@@ -1,0 +1,14 @@
+id = "LP-ESSENTIAL-ENVELOPE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-ESSENTIAL-ENVELOPE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Essential-Supremum-Family-Exists.md",
+  "vault/AnalysisBase/Lp/Essential-Supremum-Countable-Subfamily.md",
+  "vault/AnalysisBase/Lp/Essential-Supremum-Directed-Increasing.md",
+  "vault/AnalysisBase/Lp/Finite-Valued.md",
+  "vault/AnalysisBase/Lp/Essential-Supremum-Countable-Subfamily-Real.md",
+  "Challenges/AnalysisBase/Lp/EssentialEnvelope.lean",
+  "Challenges/AnalysisBase/Lp/EssentialEnvelope.json",
+  "delegated/LP-ESSENTIAL-ENVELOPE-CONTRACT/REPORT.md",
+]

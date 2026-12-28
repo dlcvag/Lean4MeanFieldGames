@@ -1,0 +1,8 @@
+id = "BIBLIOGRAPHY-CHECK"
+assigned_to = "antigravity"
+tasks = ["BIBLIOGRAPHY-CHECK"]
+allowed_paths = [
+  "bibliography/proposed.bib",
+  "docs/BIBLIOGRAPHY_CHECK.md",
+  "delegated/BIBLIOGRAPHY-CHECK/REPORT.md",
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c7a50ecf7cfca91ba825fb4362e01c24075d6d73cf7b0f909a30ec9e42275fdf",
+    "comparison": "reviews/Power-Stepsize-Conditions.codex.comparison.md",
+    "comparison_sha256": "5d6a75942267315798f663676dd59261836cfef4ca28e61b08e4944d836e2e07",
+    "reviewed_commit": "0e75fe7a406e4803e7330f5a2d7761261bcbefc0",
+    "date": "2026-12-13T15:30:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c7a50ecf7cfca91ba825fb4362e01c24075d6d73cf7b0f909a30ec9e42275fdf",
+    "comparison": "reviews/Power-Stepsize-Conditions.codex.comparison.md",
+    "comparison_sha256": "2bef6a1be80956b0b055da9aa8b46f317a569958ff333cc5daf19655bc29a8e5",
+    "reviewed_commit": "ab0d7034e5fe7da474c24a02d506cc6956ab62b7",
+    "date": "2026-12-15T14:35:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c7a50ecf7cfca91ba825fb4362e01c24075d6d73cf7b0f909a30ec9e42275fdf",
+    "comparison": "reviews/Power-Stepsize-Conditions.antigravity.comparison.md",
+    "comparison_sha256": "ae5d8aafebc5fe86e817938575477e827c85d75c61024fa61ac97eaa089ef938",
+    "reviewed_commit": "f2602c382479074db5c00b32e71864c3691162cc",
+    "date": "2026-12-15T17:01:27+00:00"
+  }
+]

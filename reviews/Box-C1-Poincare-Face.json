@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "af176efe4d827800f1f91718282c05afe975827aba25f8586f693fc15e9033e3",
+    "comparison": "reviews/Box-C1-Poincare-Face.comparison.md",
+    "comparison_sha256": "2b1ee8da94f44e6752020a50801603da144804ce80d68ccfde4e16bf97cddc0e",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "af176efe4d827800f1f91718282c05afe975827aba25f8586f693fc15e9033e3",
+    "comparison": "reviews/Box-C1-Poincare-Face.antigravity.comparison.md",
+    "comparison_sha256": "70b594ce056b9a3365defe6c6d1af4fd546cbeee684c88a4709e22ca94d00b66",
+    "reviewed_commit": "cdc87cbf048b19555556c16817a9b6d12cbb4724",
+    "date": "2026-11-25T01:22:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ae1a79395b0cffef0ae5bbc8b5b4efb53ed014c606169e336fd2bf6f32395c40",
+    "comparison": "reviews/Box-C1-Poincare-Face.antigravity.comparison.md",
+    "comparison_sha256": "206a816b3047cadbbf166e80a1fcc0f5eea928642a5afe3cafdf0bea3db05a85",
+    "reviewed_commit": "0338c972486cdd93939e8164d0f6e5b1f2a60242",
+    "date": "2026-12-08T04:44:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ae1a79395b0cffef0ae5bbc8b5b4efb53ed014c606169e336fd2bf6f32395c40",
+    "comparison": "reviews/Box-C1-Poincare-Face.claude.comparison.md",
+    "comparison_sha256": "882ca8672a73b6b0ded8c34adeaf0f111f91e2ea0a7110329e0c395ac91e09b0",
+    "reviewed_commit": "484eb7ecc37e9a332e521e070993cd3bd133bcf8",
+    "date": "2026-12-15T04:16:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ae1a79395b0cffef0ae5bbc8b5b4efb53ed014c606169e336fd2bf6f32395c40",
+    "comparison": "reviews/Box-C1-Poincare-Face.codex.comparison.md",
+    "comparison_sha256": "de9e9a60e515944553c246048f0aca4f46fb331560fd46d120c90d856c72d29e",
+    "reviewed_commit": "2f07165420450659465a71296cf5493423b955fe",
+    "date": "2026-12-15T04:25:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ae1a79395b0cffef0ae5bbc8b5b4efb53ed014c606169e336fd2bf6f32395c40",
+    "comparison": "reviews/Box-C1-Poincare-Face.antigravity.comparison.md",
+    "comparison_sha256": "5afc01643da3b69fe968a74589ca48a8e37ee01e146f9ea8ea30f4250fe17533",
+    "reviewed_commit": "b80e01553393de323dc19dafdc405d42cf20bb77",
+    "date": "2026-12-15T06:34:25+00:00"
+  }
+]

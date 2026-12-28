@@ -1,0 +1,11 @@
+id = "BV-SOBOLEV-INEQUALITIES-CONTRACT"
+assigned_to = "codex"
+tasks = ["BV-SOBOLEV-INEQUALITIES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/BoundedVariation/BV-Sobolev-Inequality.md",
+  "vault/AnalysisBase/BoundedVariation/BV-Poincare-Ball.md",
+  "vault/AnalysisBase/BoundedVariation/BV-Poincare-Ball-Zero-Set.md",
+  "Challenges/AnalysisBase/BoundedVariation/SobolevInequalities.lean",
+  "Challenges/AnalysisBase/BoundedVariation/SobolevInequalities.json",
+  "delegated/BV-SOBOLEV-INEQUALITIES-CONTRACT/REPORT.md",
+]

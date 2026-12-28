@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "536e1265574f5d7baae907999423af4e0a46fd43fd0ada49a70b516ab9c6ffde",
+    "comparison": "reviews/Static-Vanishing-Viscosity.codex.comparison.md",
+    "comparison_sha256": "9cee9a064fb911462dba784a32956f65fa32f3445915a51c79f84d05211236e1",
+    "reviewed_commit": "d4fd0ccc8017dded80402d7f3a0e453f90ab8401",
+    "date": "2026-12-11T07:57:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "536e1265574f5d7baae907999423af4e0a46fd43fd0ada49a70b516ab9c6ffde",
+    "comparison": "reviews/Static-Vanishing-Viscosity.antigravity.comparison.md",
+    "comparison_sha256": "7dd03382c3af0e18513bd7a9fde5afd881d15bdc0a52de31c021b855bd6fd308",
+    "reviewed_commit": "1a6bd20ea92bac747638a80c0847ca18c7756b6e",
+    "date": "2026-12-11T10:55:37+00:00"
+  }
+]

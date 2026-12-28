@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f3f453fd4b1adb99d6ec1651ba3dbcbbc8048387143095ef9bbc1725cd04296f",
+    "comparison": "reviews/Gagliardo-Nirenberg-Sobolev-Whole-Space.codex.comparison.md",
+    "comparison_sha256": "98675cd528ae223532ac82d614172f0abd1387d2ee2f6a3e066713cc3d8f4b4e",
+    "reviewed_commit": "5f7382751d6d5088a67642d34c8140f33795a246",
+    "date": "2026-12-17T03:21:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f3f453fd4b1adb99d6ec1651ba3dbcbbc8048387143095ef9bbc1725cd04296f",
+    "comparison": "reviews/Gagliardo-Nirenberg-Sobolev-Whole-Space.antigravity.comparison.md",
+    "comparison_sha256": "cb2ef43c6d6933c1db59c0178e3c8f27a956cda6799533c17487f46f6249654b",
+    "reviewed_commit": "f62077f86aa400f66f455776a0bf6dffe0d75d49",
+    "date": "2026-12-17T03:54:56+00:00"
+  }
+]

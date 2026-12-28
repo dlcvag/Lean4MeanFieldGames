@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "844af9493cc63cb51c7bfa247a4907e6717f66fabea7d5882f057c87b97ed00f",
+    "comparison": "reviews/One-Dimensional-Potential-Hamiltonians.codex.comparison.md",
+    "comparison_sha256": "0c88ce89a6bcc1ca1696c5080ffdfb7dd2fdf49971052e710d6bc5a5f4921771",
+    "reviewed_commit": "32af86b094370edbcc8902981a6f07631fca6b55",
+    "date": "2026-12-11T09:12:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "844af9493cc63cb51c7bfa247a4907e6717f66fabea7d5882f057c87b97ed00f",
+    "comparison": "reviews/One-Dimensional-Potential-Hamiltonians.antigravity.comparison.md",
+    "comparison_sha256": "65c061c98164a5777bd8332b2af971377194d5945d74d08bdefab12119eeb307",
+    "reviewed_commit": "4e7ce3c181a76d40c75d3b33bb901d68de8cba94",
+    "date": "2026-12-11T12:17:31+00:00"
+  }
+]

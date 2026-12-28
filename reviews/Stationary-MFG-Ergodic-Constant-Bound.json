@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e158172c049e219d39f7763db07a442d2790b8f52a930f4f8285e0ae01538af0",
+    "comparison": "reviews/Stationary-MFG-Ergodic-Constant-Bound.comparison.md",
+    "comparison_sha256": "04e936684e927a0385c60e1713027b4b28f7cc3aa78995c29b070c12a62462e2",
+    "reviewed_commit": "6c786bd24ccdc3942483912345deac3a020e8eb9",
+    "date": "2026-11-29T02:31:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e158172c049e219d39f7763db07a442d2790b8f52a930f4f8285e0ae01538af0",
+    "comparison": "reviews/Stationary-MFG-Ergodic-Constant-Bound.codex.comparison.md",
+    "comparison_sha256": "4cb89dc0c0f7217c7ebdaf2365748ed5894d50bd12524af7213971bd23e87489",
+    "reviewed_commit": "5d8b96890b0ee42856a80581da5198e671b0af07",
+    "date": "2026-12-05T09:55:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e158172c049e219d39f7763db07a442d2790b8f52a930f4f8285e0ae01538af0",
+    "comparison": "reviews/Stationary-MFG-Ergodic-Constant-Bound.claude.comparison.md",
+    "comparison_sha256": "7e8164e3e27948655eba43511c9e68c19c78713b78ce1aac7408e355a7e4d7ac",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

@@ -1,0 +1,8 @@
+id = "GT-CLASSIFY"
+assigned_to = "codex"
+priority = 70
+tasks = ["GT-CLASSIFY"]
+allowed_paths = [
+  "paper_registry/inventory/GilbargTrudinger2001-classified.csv",
+  "delegated/GT-CLASSIFY/REPORT.md"
+]

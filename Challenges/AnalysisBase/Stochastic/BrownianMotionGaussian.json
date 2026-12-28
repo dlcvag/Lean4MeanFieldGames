@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianMotionGaussian",
+  "solution_module": "AnalysisBase.Stochastic.BrownianMotionGaussian",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.isGaussianProcess",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.covariance_eval_coord",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.hasLaw_multivariateGaussian",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.hasIndepIncrements",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.iIndepFun_eval_increments"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4cfe93b89a3f5240753dbae0c35d0adafb006643f62891fac7943799e64fd7fd",
+    "comparison": "reviews/Eikonal-Potential-Maximal-Solution-Formula.antigravity.comparison.md",
+    "comparison_sha256": "0af0a14fc12c8683ea414dca3ceb8fed0e96b1f4283796f9ce2194859dac8ff1",
+    "reviewed_commit": "7186351120de144af36990bf22cfef279fdeb4b4",
+    "date": "2026-12-13T04:15:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4cfe93b89a3f5240753dbae0c35d0adafb006643f62891fac7943799e64fd7fd",
+    "comparison": "reviews/Eikonal-Potential-Maximal-Solution-Formula.codex.comparison.md",
+    "comparison_sha256": "9d592c878964a2cf4fd9b3744b5e2dd1bc866b60ad18c8770650fbac4309a361",
+    "reviewed_commit": "07ef34666e218d2a0cc5e6be59c7aee3fb118941",
+    "date": "2026-12-13T04:34:30+00:00"
+  }
+]

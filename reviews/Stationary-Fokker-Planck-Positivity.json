@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ed7e8f9c6f41a3cdc47a0d58070244b878e4b08cf2d76fac329bf828f4d9df28",
+    "comparison": "reviews/Stationary-Fokker-Planck-Positivity.codex.comparison.md",
+    "comparison_sha256": "05f5d9e4fc1022920d824563315e87ad1bc938379ede330bad5958e4ba8b3e1e",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  }
+]

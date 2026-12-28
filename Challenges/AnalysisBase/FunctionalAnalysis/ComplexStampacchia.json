@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.ComplexStampacchia",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.ComplexStampacchia",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.existsUnique_complex_stampacchia",
+    "AnalysisBase.FunctionalAnalysis.complex_stampacchia_iff_eq_iInf"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

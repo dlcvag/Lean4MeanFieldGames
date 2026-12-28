@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-spec",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "651f0b8bdc3680c757c862240c2c67a49fd16d5aa0ccd1ff7ce97210729ddd4b",
+    "comparison": "reviews/Cylinder-Quotient-Measure-Preserving.comparison.md",
+    "reviewed_commit": "4836b3c5d454bf66b8fc91c4b909f6a41175b65b",
+    "date": "2026-11-04T15:40:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0483e440c8e4071d12b56fe7b90568bdac9e4a50c523112c05c0bfd4b565d055",
+    "comparison": "reviews/Cylinder-Quotient-Measure-Preserving.comparison.md",
+    "comparison_sha256": "3c375e48cdf05110b4a161e461aff3f538b2297164ef757ec8052acd32bdd7ae",
+    "reviewed_commit": "fa3c2b808f1a6b830dbaf53a2ca91d818fcd8921",
+    "date": "2026-11-10T20:17:02+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "0483e440c8e4071d12b56fe7b90568bdac9e4a50c523112c05c0bfd4b565d055",
+    "date": "2026-11-19T10:19:34+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e97218b77e87c567a9c51a3134ffd59e719f98d4051494b1c849fc99b0ac5dab",
+    "comparison": "reviews/Iterated-Deriv-Comp-Add-Smul.codex.comparison.md",
+    "comparison_sha256": "564723b3b751d4eaed3be12e321b0f8807f8ec51925fa0131085df995f72b201",
+    "reviewed_commit": "a51d98c5159f71bfb66ec5dbab46141ed34e7a10",
+    "date": "2026-12-23T05:50:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e97218b77e87c567a9c51a3134ffd59e719f98d4051494b1c849fc99b0ac5dab",
+    "comparison": "reviews/Iterated-Deriv-Comp-Add-Smul.antigravity.comparison.md",
+    "comparison_sha256": "0a61bf54951bc12f406727b304f4e8efd2ba1fb3fc8e83aa44988c5341929a07",
+    "reviewed_commit": "197d261196233053f81b04f3653cb73b1e501390",
+    "date": "2026-12-27T06:40:41+00:00"
+  }
+]

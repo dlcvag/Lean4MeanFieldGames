@@ -1,0 +1,4 @@
+id = "LP-MINKOWSKI"
+assigned_to = "antigravity"
+tasks = ["LP-MINKOWSKI"]
+allowed_paths = ["lean/AnalysisBase/Lp/MinkowskiIntegral.lean", "delegated/LP-MINKOWSKI/REPORT.md"]

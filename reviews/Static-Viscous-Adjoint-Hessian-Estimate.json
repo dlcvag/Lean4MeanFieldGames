@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e6ea1238fdd79b56717a25ba78a6b4b21ba16ee29685f4207c6be5879a595a26",
+    "comparison": "reviews/Static-Viscous-Adjoint-Hessian-Estimate.codex.comparison.md",
+    "comparison_sha256": "28efb6c16253e13fd821dff8914870ff0f41eaa0cd088323e41498ee442635d7",
+    "reviewed_commit": "07ef34666e218d2a0cc5e6be59c7aee3fb118941",
+    "date": "2026-12-13T04:34:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e6ea1238fdd79b56717a25ba78a6b4b21ba16ee29685f4207c6be5879a595a26",
+    "comparison": "reviews/Static-Viscous-Adjoint-Hessian-Estimate.antigravity.comparison.md",
+    "comparison_sha256": "4a777171c7e015bf2b6d16b1a504f952aafdff9bbcb49e81fcc8ec2ac4edbe00",
+    "reviewed_commit": "d0de521a7fc74e69299e0f0970fba8bd32f1ec77",
+    "date": "2026-12-13T05:05:57+00:00"
+  }
+]

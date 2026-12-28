@@ -1,0 +1,13 @@
+id = "FA-SPECTRAL-COMPACT-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-SPECTRAL-COMPACT-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Schmidt-Abstract-Compact.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Self-Adjoint-Spectrum-Bounds.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Compact-Self-Adjoint-Eigenbasis.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Schmidt-Compact.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SpectralCompact.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SpectralCompact.json",
+  "delegated/FA-SPECTRAL-COMPACT-CONTRACT/REPORT.md",
+]

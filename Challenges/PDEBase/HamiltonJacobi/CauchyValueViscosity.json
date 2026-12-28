@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CauchyValueViscosity",
+  "solution_module": "PDEBase.HamiltonJacobi.CauchyValueViscosity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.cauchyValue_isViscositySubsolution",
+    "PDEBase.HamiltonJacobi.cauchyValue_isViscositySupersolution",
+    "PDEBase.HamiltonJacobi.cauchyValue_isViscositySolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

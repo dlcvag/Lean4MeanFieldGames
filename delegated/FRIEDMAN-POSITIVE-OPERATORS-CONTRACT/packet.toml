@@ -1,0 +1,12 @@
+id = "FRIEDMAN-POSITIVE-OPERATORS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-POSITIVE-OPERATORS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Positive-Operator-Series-Of-Squares.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Positive-Product-Of-Commuting-Positive.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Vigier-Monotone-Self-Adjoint-Convergence.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/PositiveOperators.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/PositiveOperators.json",
+  "delegated/FRIEDMAN-POSITIVE-OPERATORS-CONTRACT/REPORT.md",
+]

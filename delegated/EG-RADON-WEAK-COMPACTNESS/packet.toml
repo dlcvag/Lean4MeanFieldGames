@@ -1,0 +1,10 @@
+id = "EG-RADON-WEAK-COMPACTNESS"
+assigned_to = "antigravity"
+priority = 107
+tasks = ["EG-RADON-WEAK-COMPACTNESS"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/RadonWeakConvergence.lean",
+  "lean/AnalysisBase/Lp/RadonWeakCompactness.lean",
+  "docs/proposals/EG-RADON-WEAK-COMPACTNESS.md",
+  "delegated/EG-RADON-WEAK-COMPACTNESS/REPORT.md"
+]

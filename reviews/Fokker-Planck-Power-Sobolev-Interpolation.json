@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ae064ea786c3eb8f7394fa5c3fe0a41e4ca8fc02b307fb49683676351b0dbe26",
+    "comparison": "reviews/Fokker-Planck-Power-Sobolev-Interpolation.codex.comparison.md",
+    "comparison_sha256": "6ad8a9060eef503ae7365e3d176172090cee5d2badfafe1f65a35c0b7a097fe0",
+    "reviewed_commit": "b87c66faa58766b964a9a1aef85d2ddcfb6d6418",
+    "date": "2026-12-11T19:53:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8a9628abf5c0b5c5358fc8fddc41715f9e6c94e63bd841d7bfa489d797ca064d",
+    "comparison": "reviews/Fokker-Planck-Power-Sobolev-Interpolation.codex.comparison.md",
+    "comparison_sha256": "aa430bacd0325ada44a4159f00920f3386df0881f26e2334032cf620a578e57d",
+    "reviewed_commit": "86b5f9f4bc7cd41b91748de4e6a6c403bf719901",
+    "date": "2026-12-12T05:35:33+00:00"
+  }
+]

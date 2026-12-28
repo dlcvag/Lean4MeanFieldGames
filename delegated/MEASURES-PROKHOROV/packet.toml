@@ -1,0 +1,8 @@
+id = "MEASURES-PROKHOROV"
+assigned_to = "antigravity"
+tasks = ["MEASURES-PROKHOROV"]
+allowed_paths = [
+  "lean/AnalysisBase/Transport/NarrowConvergence.lean",
+  "docs/proposals/MEASURES-PROKHOROV.md",
+  "delegated/MEASURES-PROKHOROV/REPORT.md",
+]

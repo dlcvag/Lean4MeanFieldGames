@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusDensity",
+  "solution_module": "AnalysisBase.Sobolev.TorusDensity",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.TorusDensity.integrable_convolution_prod",
+    "AnalysisBase.Sobolev.TorusDensity.continuous_convolution",
+    "AnalysisBase.Sobolev.TorusDensity.contDiff_convolution_lift"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

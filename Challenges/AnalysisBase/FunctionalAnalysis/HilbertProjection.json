@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.HilbertProjection",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.HilbertProjection",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.hilbert_uniformConvexSpace_and_reflexive",
+    "AnalysisBase.FunctionalAnalysis.projection_convex_nonexpansive",
+    "AnalysisBase.FunctionalAnalysis.lax_milgram_energy_minimizer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

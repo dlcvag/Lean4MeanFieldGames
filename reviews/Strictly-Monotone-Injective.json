@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d930607d455da1b2f0059a9eb1d607bc57a32fe3ca6febf7f487fc7e11039b22",
+    "comparison": "reviews/Strictly-Monotone-Injective.comparison.md",
+    "comparison_sha256": "ec6c79bf1e722606118131d1b83eadf61147b6a4e6a1b4494755344946546b23",
+    "reviewed_commit": "67b45544838fe8005f27aa3a9ec83286c22c339d",
+    "date": "2026-11-28T03:18:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d930607d455da1b2f0059a9eb1d607bc57a32fe3ca6febf7f487fc7e11039b22",
+    "comparison": "reviews/Strictly-Monotone-Injective.claude.comparison.md",
+    "comparison_sha256": "9d49a754d8504d6cfdd94f44a4baf22005c281fbf8c87ee6a329cec77100615e",
+    "reviewed_commit": "1211f98510352d70f2f7af564d671547aa83cd50",
+    "date": "2026-11-28T23:56:15+00:00"
+  }
+]

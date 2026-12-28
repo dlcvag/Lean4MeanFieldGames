@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c679178165424474cc84953f4bc0df764bfc631154460f57cb86c8a14ff143a3",
+    "comparison": "reviews/Periodic-Viscosity-Comparison-Lipschitz-Supersolution.codex.comparison.md",
+    "comparison_sha256": "240ab676f29a0b86fdd9eaf804f6d3c2ac62065d92e088d30846c1215ad29e3a",
+    "reviewed_commit": "119590c19ce2bc8657659d2d7567a9db5a77d9e6",
+    "date": "2026-12-18T23:45:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c679178165424474cc84953f4bc0df764bfc631154460f57cb86c8a14ff143a3",
+    "comparison": "reviews/Periodic-Viscosity-Comparison-Lipschitz-Supersolution.antigravity.comparison.md",
+    "comparison_sha256": "5a416c4f4804495c5865cf3b20a16d010fac11d43216cd4b0aef99d594ed6e70",
+    "reviewed_commit": "8f33d36d2878115aa2ce94154c5d9d924ce88a4c",
+    "date": "2026-12-19T09:48:13+00:00"
+  }
+]

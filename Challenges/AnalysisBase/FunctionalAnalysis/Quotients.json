@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.Quotients",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.Quotients",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.quotient_dual_annihilator_isometry",
+    "AnalysisBase.FunctionalAnalysis.subspace_dual_quotient_isometry",
+    "AnalysisBase.FunctionalAnalysis.reflexive_quotient",
+    "AnalysisBase.FunctionalAnalysis.uniformConvexSpace_quotient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

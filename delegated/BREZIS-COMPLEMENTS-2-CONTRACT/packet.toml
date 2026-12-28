@@ -1,0 +1,18 @@
+id = "BREZIS-COMPLEMENTS-2-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["BREZIS-COMPLEMENTS-2-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Complex-Conjugate.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Fenchel-Moreau-Complex.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Stampacchia-Complex.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Stampacchia-Complex-Hermitian-Minimization.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Numerical-Range-Convex.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/ComplexConvexDuality.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/ComplexConvexDuality.json",
+  "Challenges/AnalysisBase/FunctionalAnalysis/ComplexStampacchia.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/ComplexStampacchia.json",
+  "Challenges/AnalysisBase/FunctionalAnalysis/NumericalRangeConvex.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/NumericalRangeConvex.json",
+  "delegated/BREZIS-COMPLEMENTS-2-CONTRACT/REPORT.md",
+]

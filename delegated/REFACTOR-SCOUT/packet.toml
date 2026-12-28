@@ -1,0 +1,7 @@
+id = "REFACTOR-SCOUT"
+assigned_to = "antigravity"
+tasks = ["REFACTOR-SCOUT"]
+allowed_paths = [
+  "docs/REFACTOR_CANDIDATES.md",
+  "delegated/REFACTOR-SCOUT/REPORT.md",
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5dc3c3a4f879b80dac2eeea6ca67fafd4bd5e439e955e433dd1899ac9dca5120",
+    "comparison": "reviews/Continuous-Time-Finite-State-MFG-Solution.comparison.md",
+    "comparison_sha256": "62b9b84ffcc6544790ffd807ce18036aaa1e91297cd2f3371c7a979e2998180d",
+    "reviewed_commit": "cbb51a237d3b6ecfe267a7e79278195107575ff3",
+    "date": "2026-11-28T16:05:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a98a2a0d5fdb06c679e387b69a5f184b28875194e689fd5891db5b9b767068c8",
+    "comparison": "reviews/Continuous-Time-Finite-State-MFG-Solution.codex.comparison.md",
+    "comparison_sha256": "a1aaaef997eb6802feda2e1351e39b16dba99ed35828d222de1a969f72b53d58",
+    "reviewed_commit": "4a38730a7076f9566ee95d5f95805f4bec1dd886",
+    "date": "2026-12-05T23:02:18+00:00"
+  }
+]

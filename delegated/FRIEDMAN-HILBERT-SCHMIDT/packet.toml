@@ -1,0 +1,10 @@
+id = "FRIEDMAN-HILBERT-SCHMIDT"
+assigned_to = "antigravity"
+priority = 68
+tasks = ["FRIEDMAN-HILBERT-SCHMIDT"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/HilbertSchmidtKernel.lean",
+  "lean/AnalysisBase/FunctionalAnalysis/HilbertSchmidtExpansion.lean",
+  "docs/proposals/FRIEDMAN-HILBERT-SCHMIDT.md",
+  "delegated/FRIEDMAN-HILBERT-SCHMIDT/REPORT.md"
+]

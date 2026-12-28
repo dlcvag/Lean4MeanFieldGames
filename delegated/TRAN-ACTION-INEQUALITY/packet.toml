@@ -1,0 +1,9 @@
+id = "TRAN-ACTION-INEQUALITY"
+assigned_to = "antigravity"
+priority = 131
+tasks = ["TRAN-ACTION-INEQUALITY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/ActionInequality.lean",
+  "docs/proposals/TRAN-ACTION-INEQUALITY.md",
+  "delegated/TRAN-ACTION-INEQUALITY/REPORT.md"
+]

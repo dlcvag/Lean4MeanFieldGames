@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "db37d9fce11e6abc83be86532e0baaaee1e07b38cd4f17e6a99ad91b09ff5db0",
+    "comparison": "reviews/Change-Of-Variables-Multiplicity.codex.comparison.md",
+    "comparison_sha256": "16c943f4473dead78dd3c94db633b36111194a002ddc85982eda36217bebbeb1",
+    "reviewed_commit": "921108a3623d509a1adf8d9db10a9e4b6782d58c",
+    "date": "2026-12-17T03:01:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "db37d9fce11e6abc83be86532e0baaaee1e07b38cd4f17e6a99ad91b09ff5db0",
+    "comparison": "reviews/Change-Of-Variables-Multiplicity.antigravity.comparison.md",
+    "comparison_sha256": "644920562bddc2a2b9ef8bbc395dcbe9dff7f5f27512fb3d0a93b9e576b3612d",
+    "reviewed_commit": "e9dc9f7bbcaf5a16d0a326e8024f7432456d99a7",
+    "date": "2026-12-17T03:27:13+00:00"
+  }
+]

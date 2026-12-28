@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "99a4d80844f9930cf344098a965ca8eead73e70e6a18ac572ba25f2a6460bc57",
+    "comparison": "reviews/Riemann-Problem-Rarefaction-Wave.comparison.md",
+    "comparison_sha256": "4c4233e795fff8793523a2d29a301cb254f0366b5d8900a154b5e5e74269fbfa",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cbc80a74afd098cbe2f6e7d1cca5d88b097218cfaa9a661594dae1b8e5ab58a9",
+    "comparison": "reviews/Riemann-Problem-Rarefaction-Wave.codex.comparison.md",
+    "comparison_sha256": "0757c8ed259de4fa417e188d6ea765bfbf4b7c5bee95e9c484122304a9bba5c6",
+    "reviewed_commit": "afa91d1e47c2ee5a1900ac4cfe1f37729c77edbb",
+    "date": "2026-12-20T16:30:25+00:00"
+  }
+]

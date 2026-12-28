@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.HahnBanachBasics",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.HahnBanachBasics",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_dual_norm_eq_and_apply_eq_norm_sq",
+    "AnalysisBase.FunctionalAnalysis.isGreatest_abs_apply_closedUnitBall_dual",
+    "AnalysisBase.FunctionalAnalysis.isClosed_hyperplane_iff_continuous"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

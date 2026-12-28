@@ -1,0 +1,8 @@
+id = "EKELAND-TEMAM-INVENTORY"
+assigned_to = "antigravity"
+tasks = ["EKELAND-TEMAM-INVENTORY"]
+allowed_paths = [
+  "paper_registry/inventory/EkelandTemam1999.csv",
+  "paper_registry/inventory/EkelandTemam1999-classified.csv",
+  "delegated/EKELAND-TEMAM-INVENTORY/REPORT.md",
+]

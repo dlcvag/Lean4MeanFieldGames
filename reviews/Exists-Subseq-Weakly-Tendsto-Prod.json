@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "95df6d07891516e9663c6050b8a75f4445776d057f041d0f361bd46fb6d89053",
+    "comparison": "reviews/Exists-Subseq-Weakly-Tendsto-Prod.comparison.md",
+    "comparison_sha256": "6b79e5c0c8c0f486a2ceee08ece7af93da3cc4c58aaf2e96667f8b6646f4fe1d",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "95df6d07891516e9663c6050b8a75f4445776d057f041d0f361bd46fb6d89053",
+    "comparison": "reviews/Exists-Subseq-Weakly-Tendsto-Prod.comparison.md",
+    "comparison_sha256": "c86805920203a61d4ea406413a73dbbeb4ae7f92384929fdf91e271981f1b4f0",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "95df6d07891516e9663c6050b8a75f4445776d057f041d0f361bd46fb6d89053",
+    "comparison": "reviews/Exists-Subseq-Weakly-Tendsto-Prod.claude.comparison.md",
+    "comparison_sha256": "3c2b707791e3af036228686cd0d9a81334ef728ab3d6d6f7e8486ac7bf97b736",
+    "reviewed_commit": "39698eae1dbd6e95bd08e4aa0b9f569c3dd8d775",
+    "date": "2026-12-04T13:21:43+00:00"
+  }
+]

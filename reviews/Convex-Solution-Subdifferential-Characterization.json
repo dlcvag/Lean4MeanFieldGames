@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7abab27e772c7d831065b089cb7bc816261d592e991e98e09e719520b159b467",
+    "comparison": "reviews/Convex-Solution-Subdifferential-Characterization.codex.comparison.md",
+    "comparison_sha256": "7bd96d2127887b7fd6f2b768f44065afd090a2c065a2bcc6d06ea342f9487514",
+    "reviewed_commit": "9d8c06f0fd9e0ff7934a9bb9b9ee709830c67078",
+    "date": "2026-12-10T16:33:03+00:00"
+  }
+]

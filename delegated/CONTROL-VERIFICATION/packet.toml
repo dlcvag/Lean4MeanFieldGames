@@ -1,0 +1,9 @@
+id = "CONTROL-VERIFICATION"
+assigned_to = "antigravity"
+priority = 36
+tasks = ["CONTROL-VERIFICATION"]
+allowed_paths = [
+  "lean/PDEBase/Control/Verification.lean",
+  "docs/proposals/CONTROL-VERIFICATION.md",
+  "delegated/CONTROL-VERIFICATION/REPORT.md"
+]

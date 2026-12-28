@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianVariationMesh",
+  "solution_module": "AnalysisBase.Stochastic.BrownianVariationMesh",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.tendsto_eLpNorm_sum_mul_sq_inc_sub_sum_mul_of_mesh",
+    "AnalysisBase.Stochastic.tendsto_eLpNorm_sum_mul_mul_inc_of_mesh"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianExistence",
+  "solution_module": "AnalysisBase.Stochastic.BrownianExistence",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_isBrownianReal",
+    "AnalysisBase.Stochastic.exists_isBrownianMotion",
+    "AnalysisBase.Stochastic.exists_isFilteredPreBrownianReal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

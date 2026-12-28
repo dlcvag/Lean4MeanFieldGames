@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenges.Papers.AshrafyanGomes2026.MainTheorems",
+  "solution_module": "Papers.AshrafyanGomes2026.MainTheorems",
+  "theorem_names": [
+    "CrowdCollision.influx_smallRadius",
+    "CrowdCollision.collisionIntegral_closedForm",
+    "CrowdCollision.eq_kernelPoly_of_TD2VanishesOn_loc",
+    "CrowdCollision.zeroTraceKernel_geometry",
+    "CrowdCollision.dense_coercivity",
+    "CrowdCollision.relaxed_existence",
+    "CrowdCollision.strict_recovery",
+    "CrowdCollision.relaxation_identity_min",
+    "CrowdCollision.dense_duality_optimality",
+    "CrowdCollision.smooth_optimality",
+    "CrowdCollision.sectorStream_isMin",
+    "CrowdCollision.zeroCollision_minimizers",
+    "CrowdCollision.squareFamily_nonuniqueness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

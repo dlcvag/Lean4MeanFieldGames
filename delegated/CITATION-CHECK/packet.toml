@@ -1,0 +1,8 @@
+id = "CITATION-CHECK"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["CITATION-CHECK"]
+allowed_paths = [
+  "docs/CITATION_CHECK.md",
+  "delegated/CITATION-CHECK/REPORT.md",
+]

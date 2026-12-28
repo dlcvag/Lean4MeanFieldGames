@@ -1,0 +1,8 @@
+id = "FA-SEQUENCE-DUALS"
+assigned_to = "antigravity"
+tasks = ["FA-SEQUENCE-DUALS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/SequenceDuals.lean",
+  "docs/proposals/FA-SEQUENCE-DUALS.md",
+  "delegated/FA-SEQUENCE-DUALS/REPORT.md",
+]

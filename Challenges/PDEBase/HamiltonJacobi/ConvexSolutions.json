@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ConvexSolutions",
+  "solution_module": "PDEBase.HamiltonJacobi.ConvexSolutions",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_iff_frechetSubdiff_eq_zero_of_convex",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_min_of_convex",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_iInf_of_convex"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

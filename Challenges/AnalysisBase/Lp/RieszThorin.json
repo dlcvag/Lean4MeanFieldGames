@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.RieszThorin",
+  "solution_module": "AnalysisBase.Lp.RieszThorin",
+  "theorem_names": [
+    "AnalysisBase.Lp.riesz_thorin_interpolation"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

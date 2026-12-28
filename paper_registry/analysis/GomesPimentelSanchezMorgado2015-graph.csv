@@ -1,0 +1,381 @@
+from,to,kind,source_line,proof_line,note
+teo:intro1,eq:smfg0,uses_hypothesis,272,2659,Target unregularized MFG PDE system
+teo:intro1,itvp,uses_hypothesis,272,2660,"Initial-terminal conditions m(x,0)=m_0, u(x,T)=u_0"
+teo:intro1,eq:smfg,uses_hypothesis,272,2641,"Regularized approximating family (u^eps, m^eps)"
+teo:intro1,gap:reg-existence,uses_gap,272,296,"Assumes existence and smoothness of solutions (u^eps, m^eps) to eq:smfg"
+teo:intro1,ah,uses_hypothesis,272,273,Assumption A1
+teo:intro1,ag,uses_hypothesis,272,273,Assumption A2
+teo:intro1,aele,uses_hypothesis,272,273,Assumption A3
+teo:intro1,ag2,uses_hypothesis,272,273,Assumption A4
+teo:intro1,strong,uses_hypothesis,272,273,Assumption A5
+teo:intro1,bcc,uses_hypothesis,272,273,Assumption A6
+teo:intro1,coerca,uses_hypothesis,272,273,Assumption A7
+teo:intro1,dphs,uses_hypothesis,272,273,Assumption A8
+teo:intro1,asbdpph,uses_hypothesis,272,273,Assumption A9
+teo:intro1,alphaimp,uses_hypothesis,272,273,Assumption A10
+teo:intro1,m+regular,uses_internal,272,2639,"Uniform C^{{0,alpha}} bounds on derivatives of u^eps and m^eps for Arzela-Ascoli"
+teo:intro1,mLip,uses_internal,272,2639,Uniform Lipschitz bound on ln m^eps and strict positivity m^eps >= c > 0
+teo:intro1,cor1sec17,uses_internal,272,2657,Uniform convergence g_eps(m^eps) -> g(m)
+teo:intro1,P.MathlibMeasure,uses_evidence,272,2641,"Arzela-Ascoli compactness on compact manifold T^d x [0,T]"
+teo:intro1,rem:uniqueness-sec17,uses_internal,272,2663,Uniqueness of smooth solution when g is monotone
+rem:uniqueness-sec17,cite:ll2,cites_external,2663,279,Lasry-Lions monotonicity uniqueness argument
+rem:uniqueness-sec17,cite:ll3,cites_external,2663,279,Lasry-Lions monotonicity uniqueness argument
+rem:uniqueness-sec17,ext:lasry-lions-uniqueness,uses_evidence,2663,2663,Classical MFG uniqueness proof by duality
+cpp2,eq:smfg,uses_hypothesis,302,1068,"Solution (u^eps, m^eps) of regularized system"
+cpp2,ah,uses_hypothesis,302,1068,Assumption A1
+cpp2,ag,uses_hypothesis,302,1068,Assumption A2
+cpp2,aele,uses_hypothesis,302,1068,Assumption A3
+cpp2,ag2,uses_hypothesis,302,1068,Assumption A4
+cpp2,strong,uses_hypothesis,302,1068,Assumption A5
+cpp2,bcc,uses_hypothesis,302,1068,Assumption A6
+cpp2,asbdpph,uses_hypothesis,302,1068,Assumption A9
+cpp2,em,uses_internal,302,1132,Entropy + div(D_pH) bound
+cpp2,pehm,uses_internal,302,1168,Bounds int Hm^eps
+cpp2,elsoe1,uses_internal,302,1168,Bounds int tr(D^2_{pp}H (D^2u^eps)^2) m^eps
+cpp2,eq:exponent,uses_internal,302,1089,Definition of interpolation weight lambda_n
+cpp2,igm-eq5a,uses_internal,302,1095,Holder interpolation between 1+beta_n and q_n
+cpp2,igm-eq2,uses_internal,302,1115,Time-slice L^{2beta_{n+1}+1} bound
+cpp2,igm-eq4,uses_internal,302,1123,Time-integrated L^{2beta_{n+1}+1} bound
+cpp2,igm-eq6a,uses_internal,302,1135,Combined entropy inequality at step n+1
+cpp2,igm-eq3a,uses_internal,302,1146,Sobolev embedding bound for m^{(beta_{n+1}+1)/2}
+cpp2,ext:sobolev-embedding-torus,uses_evidence,302,1146,Torus Sobolev embedding H^1(T^d) -> L^{2^*}(T^d) (and L^q for d=2)
+cpp2,P.LpInterpolation,uses_evidence,302,1095,Lp Holder interpolation
+igm-eq5a,eq:exponent,uses_internal,1095,1095,Uses lambda_n
+igm-eq2,igm-eq5a,uses_internal,1115,1115,Uses induction bound on ||m||_{1+beta_n}
+igm-eq4,igm-eq2,uses_internal,1123,1123,"Integrates igm-eq2 over [0,T]"
+igm-eq6a,em,uses_internal,1135,1132,Applies Proposition em with beta = beta_{n+1}
+igm-eq6a,igm-eq2,uses_internal,1135,1132,Substitutes igm-eq2
+igm-eq6a,igm-eq4,uses_internal,1135,1132,Substitutes igm-eq4
+igm-eq3a,ext:sobolev-embedding-torus,uses_evidence,1146,1146,Uses H^1(T^d) -> L^{2^*}(T^d)
+DmaL2,cpp2,uses_internal,1176,1185,Uses d=2 bound ||m^eps||_{L^infty(L^r)} <= C from Theorem cpp2
+DmaL2,ent-prod,uses_internal,1176,1181,Multiplies FP by m^{alpha-1} and integrates by parts
+DmaL2,asbdpph,uses_hypothesis,1176,1183,Uses A9 to absorb div(D_pH) into int Hm + int tr(D^2_{pp}H (D^2u)^2)m
+DmaL2,pehm,uses_internal,1176,1197,Bounds int Hm^eps
+DmaL2,elsoe1,uses_internal,1176,1197,Bounds int tr(D^2_{pp}H (D^2u^eps)^2) m^eps
+bbkappa,eq:eq221,uses_internal,308,315,Exponent kappa = 2/(d(theta-1)+2)
+bbkappa,ppp2,uses_internal,308,1396,Proved via Proposition ppp2 and Theorem cpp2 in Section 6.2
+bbkappa,cpp2,uses_internal,308,1400,Uses int (m^eps)^{beta_0} <= C from Theorem cpp2
+l8421,imphc0,uses_internal,320,1455,Special case r = infty (s = 1) of Lemma imphc0
+c92,eq:smfg,uses_hypothesis,332,1621,"Solution (u^eps, m^eps) of regularized system"
+c92,ah,uses_hypothesis,332,1621,Assumption A1
+c92,ag,uses_hypothesis,332,1621,Assumption A2
+c92,aele,uses_hypothesis,332,1621,Assumption A3
+c92,ag2,uses_hypothesis,332,1621,Assumption A4
+c92,strong,uses_hypothesis,332,1621,Assumption A5
+c92,bcc,uses_hypothesis,332,1621,Assumption A6
+c92,coerca,uses_hypothesis,332,1622,Uses H <= C|p|^gamma + C (Assumption A7)
+c92,c91,uses_internal,332,1640,Hopf-Cole transformed PDE for psi^eps
+c92,lrsqc2,uses_internal,332,1641,"Mixed-norm L^r(0,T;L^p(T^d)) maximal regularity for backward heat equation"
+c92,lrsqc3,uses_internal,332,1625,"Identity relating |Du^eps|^2, Delta u^eps, and Delta psi^eps"
+c92,plest,uses_internal,332,1630,Lower bound on u^eps so u^eps - inf u^eps >= 0
+ele,hatele,uses_internal,399,399,"L(x,-D_pH(x,p)) = hat{L}(x,p)"
+aele,hatele,uses_internal,408,408,"States hat{L}(x,p) >= c H(x,p) - C"
+dphs,coerca,uses_internal,487,491,Shares subquadratic growth exponent gamma from coerca
+techlemma,eq:1sec10,uses_internal,516,519,Constraint eq:1sec10
+techlemma,eq:2sec10,uses_internal,516,519,Constraint eq:2sec10
+techlemma,eq:c4,uses_internal,516,519,Constraint eq:c4
+techlemma,eq:5sec10,uses_internal,516,520,Constraint eq:5sec10
+techlemma,eq:6sec10,uses_internal,516,520,Constraint eq:6sec10
+techlemma,eq:7sec10,uses_internal,516,520,Constraint eq:7sec10
+techlemma,eq:8sec10,uses_internal,516,520,Constraint eq:8sec10
+techlemma,cite:PIM,cites_external,516,524,Refers to unavailable preprint [PIM] for Mathematica verification
+techlemma,gap:techlemma-pim,uses_gap,516,524,Proof omitted in paper and deferred to [PIM]
+alphaimp,coerca,uses_internal,535,536,Exponent bound alpha < gamma/(d(gamma-1)) uses gamma from coerca
+prop:model-ham,ah,uses_internal,545,545,Verifies A1 for H_s
+prop:model-ham,aele,uses_internal,545,549,Verifies A3 for H_s
+prop:model-ham,strong,uses_internal,545,558,Verifies A5 for H_s
+prop:model-ham,bcc,uses_internal,545,578,Verifies A6 for H_s
+prop:model-ham,coerca,uses_internal,545,580,Verifies A7 for H_s
+prop:model-ham,dphs,uses_internal,545,581,Verifies A8 for H_s
+prop:model-ham,asbdpph,uses_internal,545,603,Verifies A9 for H_s
+plb,eq:smfg,uses_hypothesis,635,637,"Solution (u^eps, m^eps) of regularized system"
+plb,ah,uses_hypothesis,635,636,Assumption A1 (convexity of H)
+plb,ag,uses_hypothesis,635,636,Assumption A2
+plb,ele,uses_hypothesis,635,682,"Legendre transform L(x,b)"
+plb,diflaw2,uses_internal,635,641,Test PDE for zeta
+plb,lhe2,uses_internal,635,648,Target inequality display
+plb,etreze,uses_internal,635,683,Fenchel-Young inequality
+plb,ecatorze,uses_internal,635,691,Pointwise differential inequality for u^eps
+plb,P.ConvexFenchel,uses_evidence,635,683,Fenchel-Young inequality
+plb,P.WeakMaxPrinciple,uses_evidence,635,686,Weak maximum principle / positivity of zeta
+lhe2,diflaw2,uses_internal,648,641,Evaluates integral against solution zeta of diflaw2
+etreze,ele,uses_internal,683,682,"Definition of L(x,q)"
+ecatorze,eq:smfg,uses_internal,691,690,Substitutes etreze into HJ equation of eq:smfg
+ecatorze,etreze,uses_internal,691,690,Uses Fenchel-Young inequality
+pehm,eq:smfg,uses_hypothesis,713,714,"Solution (u^eps, m^eps) of regularized system"
+pehm,ah,uses_hypothesis,713,714,Assumption A1
+pehm,ag,uses_hypothesis,713,714,Assumption A2
+pehm,aele,uses_hypothesis,713,756,Uses D_pH . p - H >= c H - C
+pehm,ag2,uses_hypothesis,713,756,Uses (w-1)g(w) >= c G(w) - C
+pehm,ihm,uses_internal,713,717,Target inequality display
+pehm,plb,uses_internal,713,761,"Applies Proposition plb with b=0, zeta=1 at t=0"
+pehm,P.MathlibMeasure,uses_evidence,713,738,Self-adjointness of convolution with symmetric mollifier eta_eps
+ihm,eq:smfg,uses_internal,717,714,"Energy integral for (u^eps, m^eps)"
+capu,pehm,uses_internal,791,797,Combines proof of pehm with positivity of G and H
+capu,ah,uses_hypothesis,791,792,H >= 0
+capu,ag2,uses_hypothesis,791,792,G bounded below
+plest,eq:smfg,uses_hypothesis,810,811,HJ equation in eq:smfg
+plest,ah,uses_hypothesis,810,811,"H(x,p) >= H(x,0) + D_pH(x,0).p by convexity"
+plest,ag,uses_hypothesis,810,811,g_eps(m^eps) >= 0
+plest,lest,uses_internal,810,819,Target lower bound display
+plest,P.WeakMaxPrinciple,uses_evidence,810,829,Parabolic comparison principle against affine-in-t subsolution
+lest,eq:smfg,uses_internal,819,811,Pointwise lower bound on u^eps
+P41,eq:smfg,uses_hypothesis,846,847,"Integrates HJ equation over [t,T] x T^d"
+P41,ah,uses_hypothesis,846,847,Assumption A1
+P41,ag,uses_hypothesis,846,847,Assumption A2
+P41,hest,uses_internal,846,851,Target inequality display
+P41,eq:qh1,uses_internal,846,860,Integrated HJ identity
+hest,eq:qh1,uses_internal,851,860,Follows from eq:qh1
+eq:qh1,eq:smfg,uses_internal,860,857,"Integrates HJ equation in eq:smfg over [t,T] x T^d"
+ilb,plest,uses_internal,870,873,Lower bound on u^eps gives |u^eps| <= u^eps + 2(u^eps)_-
+ilb,P41,uses_internal,870,873,"Uses int u^eps(x,t) <= int u^eps(x,T) + int g_eps(m^eps) since H >= 0"
+c4p1,P41,uses_internal,877,882,Combines P41 with ilb
+c4p1,ilb,uses_internal,877,882,"Bounds ||u^eps(.,t)||_{L^1}"
+elsoe1,eq:smfg,uses_hypothesis,911,912,Differentiates HJ and tests against m^eps
+elsoe1,ah,uses_hypothesis,911,912,Assumption A1
+elsoe1,ag,uses_hypothesis,911,912,Assumption A2 (g' >= 0)
+elsoe1,aele,uses_hypothesis,911,912,Assumption A3
+elsoe1,ag2,uses_hypothesis,911,912,Assumption A4
+elsoe1,strong,uses_hypothesis,911,912,Assumption A5 (|D^2_{xx}H| <= CH + C)
+elsoe1,bcc,uses_hypothesis,911,980,Assumption A6 (bounds mixed D^2_{xp}H D^2u term)
+elsoe1,eq:elsoe1,uses_internal,911,946,Laplacian of HJ equation
+elsoe1,mhjr,uses_internal,911,973,Integrated Bochner identity
+elsoe1,ctpt,uses_internal,911,989,Positivity of g' |D_x(eta_eps * m^eps)|^2
+elsoe1,pehm,uses_internal,911,1003,Bounds int Hm^eps
+elsoe1,capu,uses_internal,911,1003,"Bounds int u^eps(x,0)m^eps(x,0) using D^2u_0 bounded"
+elsoe1,S.FGU2025,uses_evidence,911,960,Shares periodic Bochner trace identity with FerreiraGomesUcer2025
+eq:elsoe1,eq:smfg,uses_internal,946,944,Applies Delta to HJ equation in eq:smfg
+mhjr,eq:elsoe1,uses_internal,973,956,Multiplies eq:elsoe1 by m^eps and integrates by parts with FP equation
+ctpt,ag,uses_hypothesis,989,988,Uses g' >= 0 from A2
+ent-prod,eq:smfg,uses_hypothesis,1033,1034,Multiplies FP equation by (beta+1)(m^eps)^beta and integrates by parts
+em,ent-prod,uses_internal,1056,1070,Starts from entropy identity ent-prod
+em,asbdpph,uses_hypothesis,1056,1074,Uses A9: |D^2_{xp}H|^2 <= CH and |D^2_{pp}HM|^2 <= C tr(D^2_{pp}HM^2)
+lem-ent-prod,eq:smfg,uses_hypothesis,1216,1217,Time-differential version of Proposition ent-prod
+lem-ent-prod,ent-prod,uses_internal,1216,1225,Same spatial integration by parts as ent-prod
+lpp1,lem-ent-prod,uses_internal,1231,1241,Integrates div(D_pH)(m^eps)^beta by parts and uses Cauchy-Schwarz
+lpp1,elpp1,uses_internal,1231,1235,Target differential inequality display
+elpp1,lem-ent-prod,uses_internal,1235,1241,Derived from lem-ent-prod
+def:def1,eq:eq221,uses_internal,1247,1249,Uses kappa from eq:eq221
+lpp2,def:def1,uses_internal,1254,1255,Uses q from Definition def:def1
+lpp2,eq:eq221,uses_internal,1254,1255,Uses kappa from eq:eq221
+lpp2,eq:eq16,uses_internal,1254,1271,Uses 1-lambda = kappa and lambda = 1-kappa
+lpp2,P.LpInterpolation,uses_evidence,1254,1261,Holder interpolation between beta_0 and 2^* beta_1 / 2
+eq:eq16,def:def1,uses_internal,1271,1266,Follows from formula for q in def:def1
+lpp3,eq:eq221,uses_internal,1285,1288,Uses kappa from eq:eq221
+lpp3,eq:eq06,uses_internal,1285,1295,Holder exponent relation
+lpp3,eq:eq21,uses_internal,1285,1301,Holder inequality display
+lpp3,P.LpInterpolation,uses_evidence,1285,1292,Holder interpolation for beta_1 = theta beta_0
+eq:eq06,eq:eq221,uses_internal,1295,1295,Equivalent to kappa = 2/(d(theta-1)+2)
+eq:eq21,eq:eq06,uses_internal,1301,1295,Holder inequality with exponents from eq:eq06
+lpp4,eq:eq221,uses_internal,1307,1307,Uses kappa from eq:eq221
+lpp4,P.LpInterpolation,uses_evidence,1307,1315,Holder interpolation between L^1 (mass 1) and L^{2^* beta_1 / 2} plus Young's inequality
+ppp1,lpp3,uses_internal,1329,1346,Substitutes eq:eq17 into Lemma lpp3
+ppp1,lpp4,uses_internal,1329,1341,Absorbs L^{beta_1} term via Lemma lpp4
+ppp1,eq:eq17,uses_internal,1329,1344,Intermediate Sobolev bound
+ppp1,ext:sobolev-embedding-torus,uses_evidence,1329,1336,Sobolev embedding H^1(T^d) -> L^{2^*}(T^d)
+eq:eq17,lpp4,uses_internal,1344,1341,Combines Sobolev embedding with lpp4
+eq:eq17,ext:sobolev-embedding-torus,uses_evidence,1344,1336,Uses H^1(T^d) -> L^{2^*}(T^d)
+ppp2,lpp1,uses_internal,1351,1363,Starts from ODE inequality lpp1 with beta = beta_1
+ppp2,ppp1,uses_internal,1351,1364,Substitutes ppp1 into lpp1 and applies Young's inequality
+ppp2,lpp2,uses_internal,1351,1412,Uses lpp2 to bound ||m||_{L^{\tilde q}(L^q)}^q
+ppp2,cpp2,uses_internal,1351,1400,Uses ||m^eps||_{L^infty(L^{beta_0})} <= C from Theorem cpp2
+ppp2,eq:eq18,uses_internal,1351,1356,First claim of Proposition ppp2
+ppp2,eq:der,uses_internal,1351,1419,Time-integrated gradient dissipation bound
+eq:eq18,lpp1,uses_internal,1356,1363,Follows from lpp1 and ppp1
+eq:eq18,ppp1,uses_internal,1356,1364,Substitutes ppp1
+eq:der,lpp1,uses_internal,1419,1418,"Integrates lpp1 over (0,T)"
+eq:der,cpp2,uses_internal,1419,1400,Uses boundedness of int m^{beta_1} from eq:eq18 + cpp2
+imphc0,eq:smfg,uses_hypothesis,1455,1456,"Solution (u^eps, m^eps) of regularized system"
+imphc0,ah,uses_hypothesis,1455,1456,Assumption A1
+imphc0,ag,uses_hypothesis,1455,1456,Assumption A2
+imphc0,aele,uses_hypothesis,1455,1456,Assumption A3
+imphc0,ag2,uses_hypothesis,1455,1456,Assumption A4
+imphc0,strong,uses_hypothesis,1455,1456,Assumption A5
+imphc0,bcc,uses_hypothesis,1455,1456,Assumption A6
+imphc0,plb,uses_internal,1455,1471,Applies Proposition plb with b=0 and zeta_0 = delta_x (heat kernel theta)
+imphc0,plest,uses_internal,1455,1445,Lower bound on u^eps already established in Proposition plest
+imphc0,ext:heat-kernel-torus,uses_evidence,1455,1485,"Heat kernel bound ||theta(.,t)||_{L^q(T^d)} <= C t^{-d/(2p)}"
+imphc,imphc0,uses_internal,1520,1528,Applies Lemma imphc0 with r = \tilde q
+imphc,ppp2,uses_internal,1520,1530,Bounds ||g_eps(m^eps)||_{L^{\tilde q}(L^p)} via Proposition ppp2
+imphc,dphs,uses_hypothesis,1520,1535,Uses A8 (|D_pH| <= C|p|^{gamma-1}+C) to replace |||D_pH|^2||_{L^infty} by ||Du^eps||_{L^infty}^{2(gamma-1)}
+imphc,alphaimp,uses_hypothesis,1520,1522,Uses g(m) <= C + C m^alpha
+imphc2,l8421,uses_internal,1539,1546,Applies Lemma l8421 (r=infty case of imphc0)
+imphc2,bbkappa,uses_internal,1539,1548,Bounds ||m^eps||_{L^infty(L^{theta beta_0})} via Theorem bbkappa
+imphc2,dphs,uses_hypothesis,1539,1551,Uses A8 (|D_pH| <= C|p|^{gamma-1}+C)
+imphc2,alphaimp,uses_hypothesis,1539,1541,Uses g(m) <= C + C m^alpha
+c91,eq:smfg,uses_hypothesis,1588,1588,Applies Hopf-Cole transform psi^eps = e^{-(u^eps - inf u^eps)/sigma} to HJ equation
+c91,eq:e91a,uses_internal,1588,1590,Target PDE display
+eq:e91a,eq:smfg,uses_internal,1590,1588,Direct chain-rule computation from HJ equation
+lrsqc2,cite:Lad,cites_external,1598,1607,Cites Ladyzenskaja-Solonnikov-Ural'ceva [Lad] for mixed-norm maximal regularity
+lrsqc2,cite:LiFM,cites_external,1598,1607,Cites Lieberman [LiFM] for mixed-norm maximal regularity
+lrsqc2,gap:lrsqc2-statement,uses_gap,1598,1601,"Statement omits constant C, terminal datum ||v(.,T)||_{W^{2,p}}, and strict range 1 < p, r < infty"
+lrsqc3,c91,uses_internal,1610,1610,Computes Delta psi^eps from psi^eps = e^{-(u^eps - inf u^eps)/sigma}
+eq:2sec10,eq:1sec10,uses_internal,1668,1665,Uses kappa from eq:1sec10
+lemma2sec10,eq:smfg,uses_hypothesis,1672,1672,"Solution (u^eps, m^eps) of regularized system"
+lemma2sec10,ah,uses_hypothesis,1672,1673,Convexity of H in p
+lemma2sec10,aele,uses_hypothesis,1672,1673,Coercivity hat{L} >= c H - C
+lemma2sec10,dphs,uses_hypothesis,1672,1698,"Uses |D_pH| <= C|p|^{gamma-1}+C together with convexity to obtain H(x,p) >= c|p|^gamma - C"
+lemma2sec10,c4p1,uses_internal,1672,1710,"Integrates H(x,Du^eps) <= C + C int g_eps(m^eps)"
+lemma1sec10,lemma2sec10,uses_internal,1713,1721,Combines Lemma lemma2sec10 with L^1 bound on g_eps(m^eps)
+lemma1sec10,cpp2,uses_internal,1713,1723,Uses Theorem cpp2 + Holder interpolation to bound int g_eps(m^eps) <= C under eq:c4
+lemma1sec10,eq:c4,uses_hypothesis,1713,1715,Condition alpha < 1 + 2/d
+lemma1sec10,alphaimp,uses_hypothesis,1713,1721,Uses g(m) <= C + C m^alpha
+lemma1sec10,eq:3sec10,uses_internal,1713,1717,Target inequality display
+eq:3sec10,lemma2sec10,uses_internal,1717,1721,Follows from lemma2sec10 and cpp2
+lem:newint,ppp2,uses_internal,1729,1744,Interpolates between L^{\tilde q_theta}(L^{q_theta}) and L^infty(L^{theta beta_0}) bounds from ppp2
+lem:newint,bbkappa,uses_internal,1729,1744,Uses L^infty(L^{theta beta_0}) bound from Theorem bbkappa
+lem:newint,eq:1sec10,uses_internal,1729,1731,Uses kappa and r
+lem:newint,eq:2sec10,uses_internal,1729,1731,Uses q_theta and \tilde q_theta
+lem:newint,eq:eq1ni,uses_internal,1729,1732,"Interpolation exponents a_upsilon, b_upsilon"
+lem:newint,eq:eq2ni,uses_internal,1729,1735,Formula for a_upsilon
+lem:newint,eq:eq3ni,uses_internal,1729,1738,Formula for b_upsilon
+lem:newint,P.LpInterpolation,uses_evidence,1729,1743,Mixed-norm Holder interpolation
+eq:eq2ni,eq:eq1ni,uses_internal,1735,1732,Substitutes \tilde q_theta from eq:2sec10 into eq:eq1ni
+eq:eq2ni,eq:2sec10,uses_internal,1735,1668,Uses \tilde q_theta
+eq:eq3ni,eq:eq1ni,uses_internal,1738,1732,Substitutes q_theta from eq:2sec10 into eq:eq1ni
+eq:eq3ni,eq:2sec10,uses_internal,1738,1668,Uses q_theta
+lemma03sec10,lem:newint,uses_internal,1749,1765,Applies lem:newint to g(m^eps) <= C + C (m^eps)^alpha
+lemma03sec10,dphs,uses_hypothesis,1749,1768,Uses A8 (|D_pH| <= C|p|^{gamma-1}+C)
+lemma03sec10,alphaimp,uses_hypothesis,1749,1765,Uses g(m) <= C + C m^alpha
+lemma03sec10,eq:eqF,uses_internal,1749,1755,Definition of F = a_upsilon / alpha
+lemma03sec10,eq:eqG,uses_internal,1749,1759,Definition of G = b_upsilon / alpha
+lemma03sec10,eq:eq88plus,uses_internal,1749,1769,Target inequality display
+eq:eqF,eq:eq2ni,uses_internal,1755,1735,Divides a_upsilon by alpha
+eq:eqG,eq:eq3ni,uses_internal,1759,1738,Divides b_upsilon by alpha
+eq:eq88plus,lem:newint,uses_internal,1769,1765,Follows from lem:newint and dphs
+lemma3sec10,c92,uses_internal,1776,1796,"Starts from mixed-norm Sobolev estimate Theorem c92 with r = F/gamma, p = G/gamma"
+lemma3sec10,imphc0,uses_internal,1776,1809,"Bounds ||u^eps||_{L^infty} by ||g_eps(m^eps)||_{L^{\tilde r, \tilde p}} under eq:6sec10"
+lemma3sec10,eq:5sec10,uses_hypothesis,1776,1779,"Admissibility F/gamma > 1, G/gamma > 1"
+lemma3sec10,eq:6sec10,uses_hypothesis,1776,1783,Admissibility d \tilde s / (2 \tilde p) < 1
+lemma3sec10,eq:lrf4,uses_internal,1776,1798,Intermediate bound before substituting imphc0
+lemma3sec10,eq:eq3sec10,uses_internal,1776,1811,Bound after substituting imphc0
+lemma3sec10,gap:lemma3sec10-algebra,uses_gap,1776,1798,Denominator bound and exponent/index substitutions in lines 1798-1821
+eq:5sec10,eq:eqF,uses_internal,1779,1755,Uses F = a_upsilon / alpha
+eq:5sec10,eq:eqG,uses_internal,1779,1759,Uses G = b_upsilon / alpha
+eq:lrf4,c92,uses_internal,1798,1796,Derived from c92
+eq:eq3sec10,eq:lrf4,uses_internal,1811,1798,Substitutes imphc0 into eq:lrf4
+eq:eq3sec10,imphc0,uses_internal,1811,1809,Uses Lemma imphc0
+cor1sec10,lemma3sec10,uses_internal,1830,1846,"Sets (\tilde theta, \tilde upsilon) = (theta, upsilon) in Lemma lemma3sec10"
+cor2sec10,lemma3sec10,uses_internal,1850,1869,"Substitutes interpolated ||Du^eps||_{L^{gamma r, gamma p}} bound into Lemma lemma3sec10"
+cor2sec10,lemma1sec10,uses_internal,1850,1867,"Uses ||Du^eps||_{L^{gamma, gamma}} <= C from Lemma lemma1sec10"
+cor2sec10,P.LpInterpolation,uses_evidence,1850,1864,"Interpolates L^{gamma r, gamma p} between L^{gamma, gamma} and L^{infty, infty}"
+cor2sec10,gap:cor2sec10-exponent-typo,uses_gap,1850,1871,Line 1871 writes 2+2zeta-zeta*gamma in numerator instead of (4-gamma)zeta
+lemma4sec10,cor2sec10,uses_internal,1876,1887,Substitutes Lemma lemma03sec10 into Corollary cor2sec10
+lemma4sec10,lemma03sec10,uses_internal,1876,1887,"Bounds ||g_eps(m^eps)||_{L^{F,G}} by power of ||Du^eps||_{L^infty}"
+teosec10,lemma4sec10,uses_internal,1907,1920,Applies sublinear exponent conditions eq:7sec10 and eq:8sec10 to Lemma lemma4sec10
+teosec10,eq:7sec10,uses_hypothesis,1907,1912,First sublinear closing inequality
+teosec10,eq:8sec10,uses_hypothesis,1907,1912,Second sublinear closing inequality
+sec10final,teosec10,uses_internal,1924,1933,Combines Theorem teosec10 with Lemma techlemma
+sec10final,techlemma,uses_internal,1924,1935,"Uses Lemma techlemma to guarantee admissible parameters with p, r > d+2 and delta < 1"
+sec10final,alphaimp,uses_hypothesis,1924,1926,Uses A10 (alpha < gamma/(d(gamma-1)))
+teo1sec13,eq:heatf,uses_internal,1946,1953,Rewrites HJ equation with source f^eps = g_eps(m^eps)
+teo1sec13,ADJ1,uses_internal,1946,1962,Uses forward heat kernel rho
+teo1sec13,step:sec10-step1,uses_internal,1946,1968,Step 1 bound on ||D(rho^{nu/2})||_{L^2}
+teo1sec13,step:sec10-step2,uses_internal,1946,1986,Step 2 representation of u^eps_xi
+teo1sec13,step:sec10-step3,uses_internal,1946,2004,Step 3 Holder + Sobolev + Young closing of ||Du^eps||_{L^infty}
+eq:heatf,eq:smfg,uses_internal,1953,1952,First equation of eq:smfg
+step:sec10-step1,ADJ1,uses_internal,1968,1968,Multiplies ADJ1 by nu rho^{nu-1}
+step:sec10-step1,blabla,uses_internal,1968,1973,"Integrates blabla over [tau,T] x T^d"
+blabla,ADJ1,uses_internal,1973,1971,Chain rule on rho^nu
+step:sec10-step2,eq:heatf,uses_internal,1986,1988,Differentiates eq:heatf in direction xi
+step:sec10-step2,ADJ1,uses_internal,1986,1989,Tests against rho and integrates by parts
+step:sec10-step2,7A1,uses_internal,1986,1991,Representation formula 7A1
+step:sec10-step2,strong,uses_hypothesis,1986,1999,Uses A5: |D_xH| <= CH + C
+step:sec10-step2,coerca,uses_hypothesis,1986,1999,Uses A7: H <= C|Du|^gamma + C
+7A1,eq:heatf,uses_internal,1991,1988,Integration by parts between differentiated eq:heatf and ADJ1
+7A1,ADJ1,uses_internal,1991,1989,Uses ADJ1
+step:sec10-step3,step:sec10-step1,uses_internal,2004,2029,Uses ||D(rho^{nu/2})||_{L^2} <= C
+step:sec10-step3,step:sec10-step2,uses_internal,2004,2004,Bounds the three integrals on the RHS of Step 2
+step:sec10-step3,sec10final,uses_internal,2004,2040,"Uses ||Du^eps_xi||_{L^{r,p}} <= C + C||Du^eps||_{L^infty}^delta with r, p > d+2 and delta < 1"
+step:sec10-step3,lemma03sec10,uses_internal,2004,2042,"Bounds ||g_eps(m^eps)||_{L^{r,p}} sublinearly in ||Du^eps||_{L^infty}"
+step:sec10-step3,dphs,uses_hypothesis,2004,2036,Uses A8: |D_pH| <= C|Du|^{gamma-1}+C
+step:sec10-step3,ext:sobolev-embedding-torus,uses_evidence,2004,2021,Sobolev embedding for rho^{nu/2} in H^1(T^d) -> L^{2^*}(T^d)
+ent-prod2,ent-prod,uses_internal,2058,2064,Specializes Proposition ent-prod to beta = 1 and integrates by parts
+firstreg,teo1sec13,uses_internal,2078,2084,"Uses ||Du^eps||_{L^infty} <= C so |D_pH(x,Du^eps)| <= C"
+firstreg,ent-prod2,uses_internal,2078,2085,Applies Gronwall's inequality to ent-prod2 for beta = 1
+firstreg,ent-prod,uses_internal,2078,2103,Applies Proposition ent-prod for general beta_{n+1} with |D_pH| <= C
+firstreg,elsoe1,uses_internal,2078,2096,Combines L^2 gradient bound with second-order estimate elsoe1
+firstreg,est,uses_internal,2078,2099,Mollified gradient bound
+firstreg,eq:simple,uses_internal,2078,2106,Energy inequality for m^{beta_{n+1}+1}
+firstreg,gg0,uses_internal,2078,2145,Inductive L^{beta_{n+1}+1} bound
+firstreg,ext:sobolev-embedding-torus,uses_evidence,2078,2131,Sobolev embedding H^1(T^d) -> L^{2^*}(T^d)
+est,elsoe1,uses_internal,2099,2096,Combines elsoe1 with int |D_xm^eps|^2 <= C
+eq:simple,ent-prod,uses_internal,2106,2103,Uses Cauchy-Schwarz on beta int div(D_pH) m^{beta+1} with |D_pH| <= C
+eq:simple,teo1sec13,uses_internal,2106,2103,"Uses ||D_pH(x,Du^eps)||_{L^infty} <= C"
+gg0,eq:simple,uses_internal,2145,2140,Follows from eq:simple and Sobolev embedding
+freg,firstreg,uses_internal,2161,2167,"Uses m^eps in L^infty(0,T;L^r(T^d)) for all r > 1"
+freg,eq:simple,uses_internal,2161,2151,Uses space-time Sobolev bound on (m^eps)^{(beta_n+1)/2}
+freg,teo1sec13,uses_internal,2161,2167,"Uses bounded drift D_pH(x,Du^eps) in L^infty"
+freg,ext:parabolic-cz-isotropic,uses_evidence,2161,2167,De Giorgi-Nash-Moser / parabolic L^infty bound for FP equation with bounded drift
+freg,gap:mholder-parabolic-embedding,uses_gap,2161,2167,"Proof sketch invokes Morrey embedding on [0,T]xT^d from spatial H^1 + L^infty_t L^2_x"
+uregular,freg,uses_internal,2177,2183,"Since m^eps in L^infty, g_eps(m^eps) in L^infty([0,T]xT^d)"
+uregular,teo1sec13,uses_internal,2177,2183,"Since Du^eps in L^infty, H(x,Du^eps) in L^infty([0,T]xT^d)"
+uregular,ext:parabolic-cz-isotropic,uses_evidence,2177,2185,"Isotropic parabolic W^{2,1}_r regularity and Morrey embedding Du^eps in C^{{0,alpha}} for r > d+2"
+mregular,uregular,uses_internal,2202,2223,"Uses u^eps in W^{2,1}_r([0,T]xT^d) for all r > 1"
+mregular,freg,uses_internal,2202,2223,"Uses m^eps in L^infty([0,T]xT^d)"
+mregular,firstreg,uses_internal,2202,2223,"Starts from D_xm^eps in L^2([0,T]xT^d)"
+mregular,eq:div,uses_internal,2202,2215,Rewrites FP equation as heat equation with RHS div(D_pH m^eps)
+mregular,divexp,uses_internal,2202,2220,Expands div(D_pH m^eps)
+mregular,ext:parabolic-cz-isotropic,uses_evidence,2202,2225,"Parabolic W^{2,1}_r regularity and Sobolev embedding for D_xm^eps"
+mregular,gap:mholder-parabolic-embedding,uses_gap,2202,2227,Uses d-dimensional Sobolev conjugate 2^* on (d+1)-dimensional space-time
+eq:div,eq:smfg,uses_internal,2215,2214,Second equation of eq:smfg
+divexp,eq:div,uses_internal,2220,2219,"Product and chain rule on div(D_pH(x,Du^eps) m^eps)"
+mholder,mregular,uses_internal,2239,2246,Iterates Corollary mregular to get D_xm^eps in L^r for all r > 1
+mholder,uregular,uses_internal,2239,2246,"Uses u^eps in W^{2,1}_r"
+mholder,divexp,uses_internal,2239,2246,RHS of eq:div is in L^r for all r > 1
+mholder,ext:parabolic-cz-isotropic,uses_evidence,2239,2248,"Parabolic W^{2,1}_r regularity for m^eps and differentiated HJ equation"
+mholder,gap:mholder-parabolic-embedding,uses_gap,2239,2258,Cites r > d instead of parabolic threshold r > d+2
+m+regular,mholder,uses_internal,2275,2281,Differentiates eq:div and HJ equation one further order using mholder bounds
+m+regular,eq:dd(mdiv),uses_internal,2275,2295,Differentiated FP equation
+m+regular,ddiv,uses_internal,2275,2301,Expanded third-order terms in (div(D_pH m^eps))_{x_k}
+m+regular,ext:parabolic-cz-isotropic,uses_evidence,2275,2310,"Parabolic W^{2,1}_r and Schauder/Morrey bootstrap"
+eq:dd(mdiv),eq:div,uses_internal,2295,2293,Differentiates eq:div with respect to x_k
+ddiv,eq:dd(mdiv),uses_internal,2301,2295,Expands derivatives in eq:dd(mdiv)
+eq:logm,eq:smfg,uses_internal,2341,2339,Substitutes m^eps = e^{-w} into FP equation of eq:smfg
+eq:logm,gap:reg-existence,uses_gap,2341,2339,Uses strict positivity m^eps > 0 of regularized solution
+prop:lhw-unlabelled,eq:logm,uses_internal,2360,2360,Multiplies eq:logm by zeta and integrates by parts with dlaw
+prop:lhw-unlabelled,dlaw,uses_internal,2360,2370,Test equation for zeta
+prop:lhw-unlabelled,lhw,uses_internal,2360,2363,Target Lax-Hopf inequality for w
+lhw,eq:logm,uses_internal,2363,2360,Completes the square |D_xw|^2 + (D_pH - b).D_xw + |b - D_pH|^2/4 >= 0
+lhw,dlaw,uses_internal,2363,2370,Uses solution zeta of dlaw
+imphk,prop:lhw-unlabelled,uses_internal,2376,2379,"Applies lhw with b = 0 and zeta(.,tau) = delta_x (backward heat kernel)"
+imphk,lhw,uses_internal,2376,2379,Uses inequality lhw
+imphk,atron,uses_internal,2376,2380,"Heat kernel bound display for w(x,tau)"
+imphk,teo1sec13,uses_internal,2376,2384,"Uses |D_pH(x,Du^eps)| <= C"
+imphk,mholder,uses_internal,2376,2386,"Uses D^2_{xx}u^eps in L^infty(0,T;L^p(T^d)) for p > d/2"
+imphk,ext:heat-kernel-torus,uses_evidence,2376,2385,Heat kernel L^q integrable singularity for p > d/2
+atron,lhw,uses_internal,2380,2379,"Specializes lhw to b=0, zeta=theta"
+7z,eq:logm,uses_internal,2410,2408,"Multiplies eq:logm by adjoint rho of ADJw and integrates over [0,tau] x T^d"
+7z,ADJw,uses_internal,2410,2405,Uses backward adjoint equation ADJw
+c8p,7z,uses_internal,2420,2436,Subtracts atron from 7z
+c8p,atron,uses_internal,2420,2436,"Uses upper bound on w(x_0,tau) from atron"
+c8p,pqr1,uses_internal,2420,2426,Target inequality display
+c8p,teo1sec13,uses_internal,2420,2437,"Uses |D^2_{xp}H|, |D^2_{pp}H| <= C since ||Du^eps||_{L^infty} <= C"
+c8p,ag,uses_hypothesis,2420,2436,"Uses m_0 > 0 smooth on T^d so ||w(.,0)||_{L^infty} = ||ln m_0||_{L^infty} <= C"
+c8p,gap:c8p-initial-datum-sign,uses_gap,2420,2436,"Line 2436 drops int w(x,0)rho(x,0) as if w(x,0) <= 0 instead of bounding via ||ln m_0||_{L^infty}"
+pqr1,7z,uses_internal,2426,2436,Derived from 7z and atron
+pqr1,atron,uses_internal,2426,2436,Uses atron
+p8p3,ADJw,uses_internal,2440,2448,Multiplies ADJw by nu rho^{nu-1} and integrates by parts
+p8p3,teo1sec13,uses_internal,2440,2451,Uses |D_pH| <= C
+cor:cor153,p8p3,uses_internal,2456,2465,Combines Proposition p8p3 with Corollary c8p
+cor:cor153,c8p,uses_internal,2456,2465,Substitutes pqr1 bound on int |D_xw|^2 rho
+prop:prop153,cor:cor153,uses_internal,2469,2478,Applies Holder + Sobolev interpolation (as in uReg1 Step 4) to RHS of cor:cor153
+prop:prop153,ext:sobolev-embedding-torus,uses_evidence,2469,2501,Sobolev embedding H^1(T^d) -> L^{2^*}(T^d) for rho^{nu/2}
+prop:prop153,ext:heat-kernel-torus,uses_evidence,2469,2518,Heat kernel bound for int |D^2_{xx}u^eps| theta
+c8p14,prop:prop153,uses_internal,2532,2545,Combines prop:prop153 with ||D^2_{xx}u^eps||_{L^infty(L^p)} <= C from Corollary mholder
+c8p14,mholder,uses_internal,2532,2545,"Supplies D^2_{xx}u^eps in C^{{0,alpha}} subset L^infty(0,T;L^p(T^d))"
+c8p14,c8p,uses_internal,2532,2546,Deduces int |D_xw|^2 rho <= C from cor:cor153 and nubound
+c8p14,nubound,uses_internal,2532,2527,Target inequality display
+nubound,prop:prop153,uses_internal,2527,2545,Follows from prop:prop153 and mholder
+mLip,eq:logm,uses_internal,2550,2557,Differentiates eq:logm in direction xi
+mLip,ADJw,uses_internal,2550,2558,Tests differentiated eq:logm against adjoint rho of ADJw
+mLip,eq:dw,uses_internal,2550,2561,"Representation formula for w_xi(x_0,tau)"
+mLip,c8p14,uses_internal,2550,2595,Uses ||D(rho^{nu/2})||_{L^2} <= C and int |D_xw|^2 rho <= C
+mLip,mholder,uses_internal,2550,2592,"Uses D^2_{xx}u^eps in L^infty(0,T;L^p(T^d)) for p > d"
+mLip,imphk,uses_internal,2550,2552,Combines upper bound on w from imphk with gradient bound ||D_xw||_{L^infty} <= C
+eq:dw,eq:logm,uses_internal,2561,2557,Differentiates eq:logm in direction xi and integrates by parts with ADJw
+eq:dw,ADJw,uses_internal,2561,2558,Uses ADJw
+lemma01sec17,P.MathlibMeasure,uses_evidence,2605,2610,"Standard mollifier Holder approximation ||eta_eps * v - v||_{L^infty} <= C eps^alpha ||v||_{C^{{0,alpha}}}"
+lemma1sec17,lemma01sec17,uses_internal,2619,2624,Triangle inequality ||eta_eps * v^eps - v|| <= ||eta_eps * (v^eps - v)|| + ||eta_eps * v - v||
+cor1sec17,lemma1sec17,uses_internal,2628,2634,Applies Lemma lemma1sec17 twice to g_eps(m^eps) = eta_eps * g(eta_eps * m^eps)
+cor1sec17,mholder,uses_internal,2628,2633,"Uses uniform C^{{0,alpha}} bound on m^eps"

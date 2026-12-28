@@ -1,0 +1,16 @@
+id = "ET-PERTURBATION-LAGRANGIAN-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-PERTURBATION-LAGRANGIAN-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Lagrangian-Perturbation.md",
+  "vault/AnalysisBase/Convex/Lagrangian-Perturbation-Convex-LSC-Right.md",
+  "vault/AnalysisBase/Convex/Lagrangian-Perturbation-Joint-Convex-LSC.md",
+  "vault/AnalysisBase/Convex/Lagrangian-Perturbation-Duality-Equivalence.md",
+  "vault/AnalysisBase/Convex/Lagrangian-Perturbation-Continuity-Iff-Bounded-Superlevels.md",
+  "vault/AnalysisBase/Convex/Cone-Constrained-Lagrangian-Strong-Duality.md",
+  "vault/AnalysisBase/Convex/Slater-Iff-Polar-Cone-Anticoercivity.md",
+  "Challenges/AnalysisBase/Convex/PerturbationLagrangian.lean",
+  "Challenges/AnalysisBase/Convex/PerturbationLagrangian.json",
+  "delegated/ET-PERTURBATION-LAGRANGIAN-CONTRACT/REPORT.md",
+]

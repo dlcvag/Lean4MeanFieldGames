@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3f0401684e51ad8100e27ea208b9fda75d75e43f37041963bc711f0339e6a43b",
+    "comparison": "reviews/Brownian-Motion-Ball.codex.comparison.md",
+    "comparison_sha256": "f9eae1516fb5ef22fe6f6d19974ca348df42daf7a2127517f7230ed4f2c90c03",
+    "reviewed_commit": "450e89ef02a2211bb20f39f4582584ec74dadf19",
+    "date": "2026-12-19T06:43:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3f0401684e51ad8100e27ea208b9fda75d75e43f37041963bc711f0339e6a43b",
+    "comparison": "reviews/Brownian-Motion-Ball.antigravity.comparison.md",
+    "comparison_sha256": "c3c1c51ea7867899080c88dd9bb8ca6c75215870fea8ea80d2d506ebc57655e5",
+    "reviewed_commit": "8818db9ca64450d890570a0d5bf96021accc682a",
+    "date": "2026-12-19T08:42:59+00:00"
+  }
+]

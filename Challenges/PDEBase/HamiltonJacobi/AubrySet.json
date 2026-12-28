@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.AubrySet",
+  "solution_module": "PDEBase.HamiltonJacobi.AubrySet",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.periodicMetricSubsolution_properties",
+    "PDEBase.HamiltonJacobi.projectedAubrySet_nonempty",
+    "PDEBase.HamiltonJacobi.projectedAubrySet_nonempty_compact",
+    "PDEBase.HamiltonJacobi.projectedAubrySet_norm_sub",
+    "PDEBase.HamiltonJacobi.not_mem_projectedAubrySet_iff",
+    "PDEBase.HamiltonJacobi.exists_strict_subsolution_off_aubry",
+    "PDEBase.HamiltonJacobi.le_of_le_on_projectedAubrySet",
+    "PDEBase.HamiltonJacobi.isLeast_aubry_representation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

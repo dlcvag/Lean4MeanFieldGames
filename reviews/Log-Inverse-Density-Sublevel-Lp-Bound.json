@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4934a87618293adc26b7630748edc002d94472891d5ddbe61506cfbe49c9614b",
+    "comparison": "reviews/Log-Inverse-Density-Sublevel-Lp-Bound.comparison.md",
+    "comparison_sha256": "37fd18626bf2ed7c74685ff9fc3e1f2883600b647f3c8695c9a2eec82826bdc6",
+    "reviewed_commit": "ca183f58c546c9a952ba25e3f07eed9468d4db6c",
+    "date": "2026-11-28T21:52:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "4934a87618293adc26b7630748edc002d94472891d5ddbe61506cfbe49c9614b",
+    "comparison": "reviews/Log-Inverse-Density-Sublevel-Lp-Bound.claude.comparison.md",
+    "comparison_sha256": "5ecc1661ff3b59a0f3b7106b585970c81024be178ab023bce7e179b30293f945",
+    "reviewed_commit": "e6e33e15bf2a0b5be9a6707103ac67e86cc2b731",
+    "date": "2026-11-29T12:41:23+00:00"
+  }
+]

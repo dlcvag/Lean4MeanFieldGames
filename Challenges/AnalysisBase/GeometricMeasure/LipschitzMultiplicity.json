@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.LipschitzMultiplicity",
+  "solution_module": "AnalysisBase.GeometricMeasure.LipschitzMultiplicity",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.nullMeasurableSet_image_of_lipschitz",
+    "AnalysisBase.GeometricMeasure.isCaratheodory_image_of_lipschitz",
+    "AnalysisBase.GeometricMeasure.aemeasurable_euclideanHausdorffMeasure_zero_inter_preimage_singleton_of_lipschitz",
+    "AnalysisBase.GeometricMeasure.lintegral_euclideanHausdorffMeasure_zero_inter_preimage_singleton_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4c46881255af4a471028713bfcebf050a8ccd3b663dfebe8b6449c3b6bf31812",
+    "comparison": "reviews/Linear-Coarea-Slice-Measurable.comparison.md",
+    "comparison_sha256": "908814ccfc71b92690e5cc7a44f59fc8c09d69611c96b692b6eb99344530d667",
+    "reviewed_commit": "ca183f58c546c9a952ba25e3f07eed9468d4db6c",
+    "date": "2026-11-28T21:52:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "4c46881255af4a471028713bfcebf050a8ccd3b663dfebe8b6449c3b6bf31812",
+    "comparison": "reviews/Linear-Coarea-Slice-Measurable.claude.comparison.md",
+    "comparison_sha256": "40c5b5b4fcce8edd637955e9fd1222ec0479867f5fdf76dfc7385372d56b29ac",
+    "reviewed_commit": "952d14c512104f61bc0582df3166337ee5640ea0",
+    "date": "2026-11-29T12:25:09+00:00"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9e9059e51c2f75174a14cf2bf4e224f0b256bde487fae582b69c0729c125a0df",
+    "comparison": "reviews/Lyapunov-Inequality.comparison.md",
+    "reviewed_commit": "0d3183de69a0d5c4c0d282e4fc0716d2f4992a5b",
+    "date": "2026-11-01T18:53:48+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "9e9059e51c2f75174a14cf2bf4e224f0b256bde487fae582b69c0729c125a0df",
+    "date": "2026-11-02T06:18:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a84a9eaf8dd8e2f2949125343307e99b2bbf012d2b4e1719350c2a2d356eaa0a",
+    "comparison": "reviews/Lyapunov-Inequality.comparison.md",
+    "comparison_sha256": "32fb1ccc0cff72717ab5b201e95fca77412f8d54f9141015463b58763fa9307f",
+    "reviewed_commit": "cdb62bcc26aa7ed0af0a1ed5282744aadf115724",
+    "date": "2026-11-10T18:35:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a84a9eaf8dd8e2f2949125343307e99b2bbf012d2b4e1719350c2a2d356eaa0a",
+    "comparison": "reviews/Lyapunov-Inequality.codex.comparison.md",
+    "comparison_sha256": "8c221dfecf58cb181e84b16e941e0a3833ca61078fe1165136d6c4e0ed9e87c1",
+    "reviewed_commit": "caf482ff303d7cd6ed3c5a1685e3a4769758d94c",
+    "date": "2026-11-27T12:13:03+00:00"
+  }
+]

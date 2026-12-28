@@ -1,0 +1,9 @@
+id = "HOPF-LAX-VALUE-FUNCTION"
+assigned_to = "antigravity"
+priority = 48
+tasks = ["HOPF-LAX-VALUE-FUNCTION"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/HopfLaxValue.lean",
+  "docs/proposals/HOPF-LAX-VALUE-FUNCTION.md",
+  "delegated/HOPF-LAX-VALUE-FUNCTION/REPORT.md"
+]

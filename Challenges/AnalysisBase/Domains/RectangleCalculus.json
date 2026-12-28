@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.RectangleCalculus",
+  "solution_module": "AnalysisBase.Domains.RectangleCalculus",
+  "theorem_names": [
+    "AnalysisBase.Domains.rect_uniqueDiffOn",
+    "AnalysisBase.Domains.rect_continuousOn_partials",
+    "AnalysisBase.Domains.rect_hasDerivWithinAt_slices",
+    "AnalysisBase.Domains.rect_hasDerivAt_interior",
+    "AnalysisBase.Domains.rect_contDiffOn_partials",
+    "AnalysisBase.Domains.rect_mixed_partials_symm",
+    "AnalysisBase.Domains.rect_ftc_slice_snd",
+    "AnalysisBase.Domains.rect_ftc_slice_fst",
+    "AnalysisBase.Domains.rect_c1_integral_snd",
+    "AnalysisBase.Domains.rect_c2_integral_snd",
+    "AnalysisBase.Domains.rect_c1_integral_fst",
+    "AnalysisBase.Domains.rect_c2_integral_fst",
+    "AnalysisBase.Domains.rect_is_const_of_partials_eq_zero",
+    "AnalysisBase.Domains.rect_contDiffOn_two_of_partials"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

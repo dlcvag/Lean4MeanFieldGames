@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b973f829a952d6aa9551fcde8f2a37cc65950c9f5baf09bc9eb44e229e2f5038",
+    "comparison": "reviews/ABGU-Lagrangian-Growth.comparison.md",
+    "comparison_sha256": "3e5e53d66ed3ddb68d506af3b0ea66beb824bd3d6160d003c3164f95b5d4d08b",
+    "reviewed_commit": "ed6ddad020a38b0f4f53efc5d1d89ae4ad8b72db",
+    "date": "2026-11-21T20:36:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b973f829a952d6aa9551fcde8f2a37cc65950c9f5baf09bc9eb44e229e2f5038",
+    "comparison": "reviews/ABGU-Lagrangian-Growth.comparison.md",
+    "comparison_sha256": "c31e588999e8275ed6c468c563e247ad3be37ad1cae99d8611360be9d2ce902a",
+    "reviewed_commit": "73601160f21624e077aca1626946f0db05b34edb",
+    "date": "2026-11-23T09:18:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b973f829a952d6aa9551fcde8f2a37cc65950c9f5baf09bc9eb44e229e2f5038",
+    "comparison": "reviews/ABGU-Lagrangian-Growth.antigravity.comparison.md",
+    "comparison_sha256": "139bfda2f295c99548d0293b5e66b7554638c2cc51a995f4d992ccff63ef7e0a",
+    "reviewed_commit": "a076919fb0767b3bccd75189cbc00850d43acbeb",
+    "date": "2026-11-27T20:26:36+00:00"
+  }
+]

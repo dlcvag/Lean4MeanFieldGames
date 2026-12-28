@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1f7be4320cf98f88ea15f0b7fafb2df3ce3a612aec1368d000b39493257d27f2",
+    "comparison": "reviews/Static-Viscosity-Reflection.comparison.md",
+    "comparison_sha256": "bda4738f599e67e8a7ad2e3eee69fb930ee3498d8d4af311bd62bc0c79ecbfd5",
+    "reviewed_commit": "b635b118c36957fbb51d7e939e5b6fb1cb4e9b60",
+    "date": "2026-12-01T00:38:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a418b6aecf63ec4154bc0a07dd8bd555c0e45241653080cb0096c298e791567b",
+    "comparison": "reviews/Static-Viscosity-Reflection.codex.comparison.md",
+    "comparison_sha256": "3bde65dd07805ac2f3114f5d16b4eb559b8b705a2f43a5137f721a8731c02439",
+    "reviewed_commit": "c8c3655b8411cdc119326c257a0872e0ef660f09",
+    "date": "2026-12-05T14:53:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a418b6aecf63ec4154bc0a07dd8bd555c0e45241653080cb0096c298e791567b",
+    "comparison": "reviews/Static-Viscosity-Reflection.comparison.md",
+    "comparison_sha256": "26e88613b2a59e8672b75b433b3586ef8cb5197e4e4e5a7de61b6d5b03958706",
+    "reviewed_commit": "04353a7e76d0dec6ee751cb9788c4c2db03ac17d",
+    "date": "2026-12-06T03:59:59+00:00"
+  }
+]

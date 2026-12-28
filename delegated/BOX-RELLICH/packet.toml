@@ -1,0 +1,8 @@
+id = "BOX-RELLICH"
+assigned_to = "antigravity"
+tasks = ["BOX-RELLICH"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/BoxRellich.lean",
+  "docs/proposals/BOX-RELLICH.md",
+  "delegated/BOX-RELLICH/REPORT.md",
+]

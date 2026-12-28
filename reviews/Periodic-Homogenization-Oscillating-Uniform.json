@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "42e76ed57521b0a9e81a2bf47cb5e11ae0c41b19fe2fa42b7015c2d8c81e4616",
+    "comparison": "reviews/Periodic-Homogenization-Oscillating-Uniform.codex.comparison.md",
+    "comparison_sha256": "dee10cda0815755621a82541194bda58c4a74f2cd34417457cd96f5fac4d4b2e",
+    "reviewed_commit": "5af93c45dd7e34253cffb61aedef70ee5c1984c6",
+    "date": "2026-12-12T03:46:04+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "42e76ed57521b0a9e81a2bf47cb5e11ae0c41b19fe2fa42b7015c2d8c81e4616",
+    "comparison": "reviews/Periodic-Homogenization-Oscillating-Uniform.antigravity.comparison.md",
+    "comparison_sha256": "0c4b65719a13edb8b6744480efb44515d82d19ab4384e85b9b65d35d1d89928e",
+    "reviewed_commit": "1998923146122865086dd1e855fa5a4e2cbf4bd3",
+    "date": "2026-12-12T13:12:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "42e76ed57521b0a9e81a2bf47cb5e11ae0c41b19fe2fa42b7015c2d8c81e4616",
+    "comparison": "reviews/Periodic-Homogenization-Oscillating-Uniform.antigravity.comparison.md",
+    "comparison_sha256": "55280891fdd1c32ada92b383f7a94f4f8ee1e1a3f73fe5b8a837ee0a7662ebc7",
+    "reviewed_commit": "ea0c5250dc51b3554d22df094824ca5c0e6f02f4",
+    "date": "2026-12-13T11:39:56+00:00"
+  }
+]

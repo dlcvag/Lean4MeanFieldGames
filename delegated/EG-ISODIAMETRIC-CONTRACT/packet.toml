@@ -1,0 +1,15 @@
+id = "EG-ISODIAMETRIC-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["EG-ISODIAMETRIC-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/GeometricMeasure/Steiner-Symmetrization.md",
+  "vault/AnalysisBase/GeometricMeasure/Steiner-Symmetrization-Diameter.md",
+  "vault/AnalysisBase/GeometricMeasure/Steiner-Symmetrization-Measure.md",
+  "vault/AnalysisBase/GeometricMeasure/Isodiametric-Inequality.md",
+  "Challenges/AnalysisBase/GeometricMeasure/SteinerSymmetrization.lean",
+  "Challenges/AnalysisBase/GeometricMeasure/SteinerSymmetrization.json",
+  "Challenges/AnalysisBase/GeometricMeasure/Isodiametric.lean",
+  "Challenges/AnalysisBase/GeometricMeasure/Isodiametric.json",
+  "delegated/EG-ISODIAMETRIC-CONTRACT/REPORT.md",
+]

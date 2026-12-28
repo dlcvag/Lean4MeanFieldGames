@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ffc0faf1ad7ac09d35e9ff364fada2624299674523f2eb7ce6e5fb7177ec9960",
+    "comparison": "reviews/Global-Cauchy-Lipschitz.comparison.md",
+    "comparison_sha256": "4a3cd0509dd5d776fdf2447fe1df0f42f927e089fd4d971d5888a0bb60634905",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ffc0faf1ad7ac09d35e9ff364fada2624299674523f2eb7ce6e5fb7177ec9960",
+    "comparison": "reviews/Global-Cauchy-Lipschitz.claude.comparison.md",
+    "comparison_sha256": "6984b20af6158340898590340473212507840c7196c200368c70ea3cc3baf346",
+    "reviewed_commit": "69b092a8e73410ec7b40fc50ce2e0206d1c3907a",
+    "date": "2026-11-27T07:40:48+00:00"
+  }
+]

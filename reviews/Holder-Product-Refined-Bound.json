@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "efe85550367c63ce8173065f83ab593c2b2592514ea6152a45988c874b457400",
+    "comparison": "reviews/Holder-Product-Refined-Bound.codex.comparison.md",
+    "comparison_sha256": "40ce6b355920bbb0b7c96f8a3869abae19c2266c9a09e4d2f625faa05970e89b",
+    "reviewed_commit": "7c96528f57120dfb236d8d5cae6685dfa8ad0009",
+    "date": "2026-12-11T19:58:33+00:00"
+  }
+]

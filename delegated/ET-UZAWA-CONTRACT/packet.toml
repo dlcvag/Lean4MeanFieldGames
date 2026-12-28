@@ -1,0 +1,13 @@
+id = "ET-UZAWA-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-UZAWA-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Strongly-Monotone-Gateaux-Strict-Convex-Coercive.md",
+  "vault/AnalysisBase/Convex/Uzawa-Algorithm-Convergence.md",
+  "vault/AnalysisBase/Convex/Arrow-Hurwicz-Contraction-Step.md",
+  "vault/AnalysisBase/Convex/Arrow-Hurwicz-Algorithm-Convergence.md",
+  "Challenges/AnalysisBase/Convex/Uzawa.lean",
+  "Challenges/AnalysisBase/Convex/Uzawa.json",
+  "delegated/ET-UZAWA-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,9 @@
+id = "HOPF-LAX-SEMICONCAVITY"
+assigned_to = "antigravity"
+priority = 50
+tasks = ["HOPF-LAX-SEMICONCAVITY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/HopfLaxSemiconcavity.lean",
+  "docs/proposals/HOPF-LAX-SEMICONCAVITY.md",
+  "delegated/HOPF-LAX-SEMICONCAVITY/REPORT.md"
+]

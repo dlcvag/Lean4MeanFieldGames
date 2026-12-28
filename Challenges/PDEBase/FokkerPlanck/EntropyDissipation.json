@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.EntropyDissipation",
+  "solution_module": "PDEBase.FokkerPlanck.EntropyDissipation",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.fokker_planck_entropy_dissipation",
+    "PDEBase.FokkerPlanck.fokker_planck_log_entropy_dissipation",
+    "PDEBase.FokkerPlanck.fokker_planck_grad_log_l2_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

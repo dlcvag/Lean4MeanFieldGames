@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e692d38843ffe6a5f03c76cc80b1da6ae106f6b99cf1f8f732412e9b7b4a2f2c",
+    "comparison": "reviews/Lipschitz-Domain-Integration-By-Parts.codex.comparison.md",
+    "comparison_sha256": "b85d6444b8dd64357fbe8cb4276a24a2a643960b19f0fac767a9fdd26b018214",
+    "reviewed_commit": "8fa8042296fa8aa7c3313abb466246d04fec2afc",
+    "date": "2026-12-06T10:26:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e692d38843ffe6a5f03c76cc80b1da6ae106f6b99cf1f8f732412e9b7b4a2f2c",
+    "comparison": "reviews/Lipschitz-Domain-Integration-By-Parts.antigravity.comparison.md",
+    "comparison_sha256": "591f69c891e5e2f53f082a2b89249f401b3d563593b74aa53ebecfebff8e7453",
+    "reviewed_commit": "c083ab018f4799a8ed00683bd2a694b17464cc5e",
+    "date": "2026-12-06T15:51:24+00:00"
+  }
+]

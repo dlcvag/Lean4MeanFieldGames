@@ -1,0 +1,9 @@
+id = "TRAN-HBAR-LARGE-TIME"
+assigned_to = "claude"
+priority = 149
+tasks = ["TRAN-HBAR-LARGE-TIME"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianLargeTime.lean",
+  "docs/proposals/TRAN-HBAR-LARGE-TIME.md",
+  "delegated/TRAN-HBAR-LARGE-TIME/REPORT.md"
+]

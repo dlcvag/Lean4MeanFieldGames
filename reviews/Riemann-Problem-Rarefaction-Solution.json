@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "59f805779f5cf76f2dfa9ff91b68b6fefd1848824d38f3ad6c656d326cd60149",
+    "comparison": "reviews/Riemann-Problem-Rarefaction-Solution.comparison.md",
+    "comparison_sha256": "219b119a02b36463c904cadbd38d985fe1732824e26eb2fa902d678dd9bcba1b",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "59f805779f5cf76f2dfa9ff91b68b6fefd1848824d38f3ad6c656d326cd60149",
+    "comparison": "reviews/Riemann-Problem-Rarefaction-Solution.claude.comparison.md",
+    "comparison_sha256": "23f2dfaa27c098c4dfa93ce5001617041837b80b0a3ed31abaedfc696614a3e8",
+    "reviewed_commit": "1b70687ba57f1120a0e158cbfeccb2901ea584b4",
+    "date": "2026-11-29T14:53:26+00:00"
+  }
+]

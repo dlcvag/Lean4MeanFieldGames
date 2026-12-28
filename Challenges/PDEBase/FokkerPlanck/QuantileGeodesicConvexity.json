@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.QuantileGeodesicConvexity",
+  "solution_module": "PDEBase.FokkerPlanck.QuantileGeodesicConvexity",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.integral_comp_density_eq_integral_volumePerspective",
+    "PDEBase.FokkerPlanck.deriv2_volumePerspective",
+    "PDEBase.FokkerPlanck.volumePerspective_geodesic_convex",
+    "PDEBase.FokkerPlanck.geodesic_iteratedDeriv_sq_convexOn"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

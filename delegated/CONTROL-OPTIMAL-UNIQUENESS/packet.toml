@@ -1,0 +1,9 @@
+id = "CONTROL-OPTIMAL-UNIQUENESS"
+assigned_to = "claude"
+priority = 5
+tasks = ["CONTROL-OPTIMAL-UNIQUENESS"]
+allowed_paths = [
+  "lean/PDEBase/Control/OptimalTrajectoryUniqueness.lean",
+  "docs/proposals/CONTROL-OPTIMAL-UNIQUENESS.md",
+  "delegated/CONTROL-OPTIMAL-UNIQUENESS/REPORT.md"
+]

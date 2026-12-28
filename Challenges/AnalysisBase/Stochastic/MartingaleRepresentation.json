@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.MartingaleRepresentation",
+  "solution_module": "AnalysisBase.Stochastic.MartingaleRepresentation",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_itoIntegral_representation",
+    "AnalysisBase.Stochastic.itoIntegral_representation_unique",
+    "AnalysisBase.Stochastic.exists_martingale_representation",
+    "AnalysisBase.Stochastic.martingale_representation_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

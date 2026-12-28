@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianCrossTerm",
+  "solution_module": "AnalysisBase.Stochastic.BrownianCrossTerm",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.integral_sq_sum_mul_mul_inc",
+    "AnalysisBase.Stochastic.tendsto_eLpNorm_sum_mul_mul_inc"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

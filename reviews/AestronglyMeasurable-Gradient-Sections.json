@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-composition",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c798f9dcaa657c9d9d9c323dd349abf99d5d4aaa3f064f4368deaba72ca626fd",
+    "comparison": "reviews/AestronglyMeasurable-Gradient-Sections.comparison.md",
+    "reviewed_commit": "9a40aed8e5cca9074f48502ab92a29b7edf43d2d",
+    "date": "2026-11-04T05:30:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e523c58f93d586c6e32677def889f59b22766d32ebcf8914357744f6ef6a6e95",
+    "comparison": "reviews/AestronglyMeasurable-Gradient-Sections.comparison.md",
+    "comparison_sha256": "abea2383ddcc75201985faa5df15ef80dc776f8504cc0da4c5c44dec6a40fef8",
+    "reviewed_commit": "46cffc2627cfea13a1d9de230081ee408ddd5723",
+    "date": "2026-11-10T17:31:25+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e523c58f93d586c6e32677def889f59b22766d32ebcf8914357744f6ef6a6e95",
+    "comparison": "reviews/AestronglyMeasurable-Gradient-Sections.claude.comparison.md",
+    "comparison_sha256": "0783eaa16a20c3711ad7f7ad0078f8992d43dc46658b02b714b7e5f754753db2",
+    "reviewed_commit": "96deff6a5da123aa27867037a4b98839f0af7245",
+    "date": "2026-11-27T08:10:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e523c58f93d586c6e32677def889f59b22766d32ebcf8914357744f6ef6a6e95",
+    "comparison": "reviews/AestronglyMeasurable-Gradient-Sections.claude.comparison.md",
+    "comparison_sha256": "768cec9f87bb577710ab88487bb4e4f6436d7ab1e98a00fdb6e6c782ddc42ee6",
+    "reviewed_commit": "fe22f78e0edabfff4080df5b45d540b2b0ed23b9",
+    "date": "2026-11-27T18:29:26+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "62a980c068677f72f5f6243a28a79e82fe92dbf50c552235e2cf4c7423e1d1de",
+    "comparison": "reviews/Second-Adjoint-Extends-Operator.comparison.md",
+    "comparison_sha256": "b035db9bd071bb3ae6ed4808c0b7187a7be151f4bd70668c0af5b2ae34f1bc16",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "62a980c068677f72f5f6243a28a79e82fe92dbf50c552235e2cf4c7423e1d1de",
+    "comparison": "reviews/Second-Adjoint-Extends-Operator.claude.comparison.md",
+    "comparison_sha256": "2b208dc6d15aa16f33afcad30c68f053ef2673cb975fbe7e9d105a66c9a8daa6",
+    "reviewed_commit": "7fbd7034103c302e3076f7c6a490d2b5a855bee2",
+    "date": "2026-11-29T14:05:34+00:00"
+  }
+]

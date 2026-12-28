@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "63517be82d9cb99d9c5b24e29ee3af725840ca867ebdf53b94e171759921bf85",
+    "comparison": "reviews/Banach-Adjoint-Is-Closed.comparison.md",
+    "comparison_sha256": "f06012145da0c0778e215f77513c70d58fab94b50213f8a6f431192d991221d6",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "63517be82d9cb99d9c5b24e29ee3af725840ca867ebdf53b94e171759921bf85",
+    "comparison": "reviews/Banach-Adjoint-Is-Closed.claude.comparison.md",
+    "comparison_sha256": "7a12a2470c3963ac38daf0746c3ccddaec854d78586d219f24e2d132489d5843",
+    "reviewed_commit": "9ee683ed063457eeccac9db06f79c6b26e8ec462",
+    "date": "2026-11-27T08:16:07+00:00"
+  }
+]

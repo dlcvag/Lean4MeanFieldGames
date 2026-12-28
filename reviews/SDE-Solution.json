@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6c6c85eccb690c4b33f676b1148983b7f5de1affde0fdce4174259b0bed9b881",
+    "comparison": "reviews/SDE-Solution.codex.comparison.md",
+    "comparison_sha256": "b41c9f38a6cb9da0c2843754b4233fae267bf6f3faa9bba800aeb1ce0ee78345",
+    "reviewed_commit": "272d994561313b364e7159304a13d530e9541b05",
+    "date": "2026-12-18T23:08:18+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6c6c85eccb690c4b33f676b1148983b7f5de1affde0fdce4174259b0bed9b881",
+    "comparison": "reviews/SDE-Solution.codex.comparison.md",
+    "comparison_sha256": "ff48d1dbec841cec22c110ca5d8272da6a95d4a1e3d343c8ecd0daea0940e2c8",
+    "reviewed_commit": "7435f44a7f0df65b22bf2d2b9c5cb3706a49ec14",
+    "date": "2026-12-19T05:37:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6928cb9b4a4f3725a12e2632871aaee0f3e6b2546055535f6c7dfdbb8159494f",
+    "comparison": "reviews/SDE-Solution.codex.comparison.md",
+    "comparison_sha256": "ea26f5d9d6bdae756091f2328169b987a1cd79e214b962f91b16a9a008338e56",
+    "reviewed_commit": "f276b7644dc50f428688e3d2cdd051f8dbd68054",
+    "date": "2026-12-19T06:29:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c1fd496473144cff30fcf85630dbab2e5fe46e06d0af6e404202fcc1aecdb3ca",
+    "comparison": "reviews/SDE-Solution.antigravity.comparison.md",
+    "comparison_sha256": "f860556df2a2900c25cbf308c78372969ea8553e89984cb658b39de070443694",
+    "reviewed_commit": "a00d485635e1478fb6cce0c4de6d6afdb1ae10e1",
+    "date": "2026-12-19T07:18:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c1fd496473144cff30fcf85630dbab2e5fe46e06d0af6e404202fcc1aecdb3ca",
+    "comparison": "reviews/SDE-Solution.codex.comparison.md",
+    "comparison_sha256": "9fa5256c95cfc0b13ae424872c2c9594afc1cd651253dc8c32bea6c1fda757cc",
+    "reviewed_commit": "8c533334a513ecadafb9548a6f991dae032b2c5c",
+    "date": "2026-12-19T07:25:30+00:00"
+  }
+]

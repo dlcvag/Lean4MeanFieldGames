@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5ac5b8e5bb2cc702549887c52bed3d98214dd56f431ca3029799e94bffb97e93",
+    "comparison": "reviews/Strongly-Monotone-Gradient-Strongly-Convex.codex.comparison.md",
+    "comparison_sha256": "d7dacb6a05dbae640e7d22533a20a5c33e5698306ca77ee1dd188cac296bad0f",
+    "reviewed_commit": "b913aef416b6b4231ec27a8790796fc908388394",
+    "date": "2026-12-15T04:03:14+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5ac5b8e5bb2cc702549887c52bed3d98214dd56f431ca3029799e94bffb97e93",
+    "comparison": "reviews/Strongly-Monotone-Gradient-Strongly-Convex.antigravity.comparison.md",
+    "comparison_sha256": "7246c982d3b4a2a8ce0b503c14040a90013e224f89bfd096c5b9cba66fd87afc",
+    "reviewed_commit": "c481119c3c7d3f70104129ec5ee78b63169aefb7",
+    "date": "2026-12-15T11:11:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5ac5b8e5bb2cc702549887c52bed3d98214dd56f431ca3029799e94bffb97e93",
+    "comparison": "reviews/Strongly-Monotone-Gradient-Strongly-Convex.codex.comparison.md",
+    "comparison_sha256": "debcfa064984974300ccf36b33ffad0309a1aa40c3b2a11c2bd0f38d17c8c95c",
+    "reviewed_commit": "41cdc0c4d9de30fa4eaef3a1e0a6d70c28bf488f",
+    "date": "2026-12-15T17:36:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5ac5b8e5bb2cc702549887c52bed3d98214dd56f431ca3029799e94bffb97e93",
+    "comparison": "reviews/Strongly-Monotone-Gradient-Strongly-Convex.codex.comparison.md",
+    "comparison_sha256": "e31f2fdb3b0144e15e2aa523d41cf3e7b45a6fe454b5cc1257da5f03c42f2cc7",
+    "reviewed_commit": "3c06efa9ca792bc608cdeced8668b41cd5ca0561",
+    "date": "2026-12-16T15:09:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5ac5b8e5bb2cc702549887c52bed3d98214dd56f431ca3029799e94bffb97e93",
+    "comparison": "reviews/Strongly-Monotone-Gradient-Strongly-Convex.antigravity.comparison.md",
+    "comparison_sha256": "ae43908a8aebaff0cb0732214a5ca8af1370fcb171481fc133932920e5d0bed3",
+    "reviewed_commit": "70c4ba20c1a55d7a5ba5eeb9b7c848a4300ffac7",
+    "date": "2026-12-20T11:43:40+00:00"
+  }
+]

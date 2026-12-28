@@ -1,0 +1,8 @@
+id = "INTERVAL-EXTENSION-DENSITY"
+assigned_to = "antigravity"
+tasks = ["INTERVAL-EXTENSION-DENSITY"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/IntervalExtension.lean",
+  "docs/proposals/INTERVAL-EXTENSION-DENSITY.md",
+  "delegated/INTERVAL-EXTENSION-DENSITY/REPORT.md",
+]

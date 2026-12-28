@@ -1,0 +1,9 @@
+id = "TRAN-CONTROLLED-ODE-EXISTENCE"
+assigned_to = "claude"
+priority = 60
+tasks = ["TRAN-CONTROLLED-ODE-EXISTENCE"]
+allowed_paths = [
+  "lean/PDEBase/Control/ControlledODEExistence.lean",
+  "docs/proposals/TRAN-CONTROLLED-ODE-EXISTENCE.md",
+  "delegated/TRAN-CONTROLLED-ODE-EXISTENCE/REPORT.md"
+]

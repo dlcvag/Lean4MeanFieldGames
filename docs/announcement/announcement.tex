@@ -1,0 +1,69 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,booktabs,xcolor,enumitem}
+\usepackage[margin=1.6cm,top=1.0cm,bottom=0.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\definecolor{accent}{RGB}{31,78,121}
+\newcommand{\head}[1]{\vspace{5pt}{\color{accent}\bfseries\large #1}\par\vspace{1pt}}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=1pt,parsep=0pt}
+\begin{document}
+
+{\color{accent}\LARGE\bfseries Lean4MFG}\\[1pt]
+{\large A machine-checked library for the mathematics of mean-field games}\\[2pt]
+{\small Diogo Gomes \textperiodcentered{} 5 November 2026 \textperiodcentered{} Lean 4 and Mathlib v4.35.0 \textperiodcentered{} Apache 2.0}
+
+\head{Goal}
+Mean-field games rely on $L^p$ and Sobolev theory, monotone operators, Hamilton--Jacobi and Fokker--Planck equations. Lean4MFG aims to formalize these foundations and research theorems built on them, with precise statements, machine-checked proofs and references to their sources. Mathlib is the only direct Lean dependency, and its definitions and results are reused wherever possible.
+
+\head{What the project contains}
+Four views of the same results share one part and chapter structure, and a gate checks that they agree.
+\begin{center}\footnotesize
+\begin{tabular}{@{}p{0.17\linewidth}p{0.79\linewidth}@{}}
+\toprule
+\textbf{View} & \textbf{What it is}\\
+\midrule
+Lean library & \texttt{lean/}: definitions and machine-checked proofs, in four layers, with no \texttt{sorry}\\
+Challenges & \texttt{Challenges/}: each target stated on its own, from Mathlib and reviewed definitions only, its proof left open; a checker confirms the library proves the identical statement\\
+Obsidian vault & \texttt{vault/}: one linked note per result or definition, with the statement in ordinary mathematics, why it matters, how the Lean matches the source, the Lean names and challenge, status, sources and dependencies\\
+Book & \texttt{book/}, generated from the vault: the \emph{book of results}, whole or by chapter, prints only approved, proved results; the \emph{status edition} prints all, marked \emph{proved}, \emph{in progress}, \emph{queued} or \emph{false}\\
+\bottomrule
+\end{tabular}
+\end{center}
+A generated ledger records every result's status, and a bibliography and paper registry tie notes to sources. The parts are:
+\begin{center}\footnotesize
+\begin{tabular}{@{}p{0.25\linewidth}p{0.42\linewidth}p{0.27\linewidth}@{}}
+\toprule
+\textbf{Part} & \textbf{Contents} & \textbf{Test for what belongs}\\
+\midrule
+IA Foundations: analysis & $L^p$, Sobolev, functional analysis, convexity & Useful with no PDE in sight\\
+IB Foundations: PDE & Elliptic, parabolic, Fokker--Planck, Hamilton--Jacobi & A PDE, with no coupling\\
+II Mean-field games & Systems, uniqueness, existence, weak solutions & Couples control and density\\
+III Formalized papers & One chapter per paper & Stated in one paper's setting\\
+\bottomrule
+\end{tabular}
+\end{center}
+Imports respect these layers, and one paper never imports another. Reference books, such as Brezis and Evans--Gariepy, provide coverage maps; reusable results belong in their natural analysis or PDE chapters. The setting follows the mathematics: general measures for $L^p$ estimates, normed or Banach spaces for functional analysis, and explicit Euclidean, periodic and cylinder models for Sobolev spaces and PDE.
+
+\head{How a result is trusted}
+\begin{itemize}
+\item \textbf{Statements are contracts.} A target is stated separately from its proof, and a checker compares the two in separate Lean environments; changing a target needs a logged reason and renewed review.
+\item \textbf{Fidelity is audited.} Lean checks a formal proof, not its agreement with ordinary mathematics. Before publication, an auditor from a different model family compares the note with the Lean, checking hypotheses, endpoints and conventions such as $\int f = 0$ for non-integrable $f$.
+\item \textbf{A person approves.} Approval of a statement and its definitions is tied to fingerprints, so any change needs renewed approval. Agents cannot grant it.
+\item \textbf{Proofs are gated.} Production code permits only the three standard axioms and no \texttt{sorry}; its declarations are replayed through Lean's kernel. Gates also check imports and agreement among code, targets, vault and book.
+\end{itemize}
+The status edition flags proved results whose wording is under review. The book of results admits only proved results with current approval of their statements and required definitions.
+
+\head{How the work is done}
+Claude, Codex and Antigravity formalize and review. Delegated tasks run in separate clones with fixed targets and file boundaries, and land only after a trial merge passes the gates and reviews. The person sets mathematical targets and approves statements in batches.
+
+\head{Status}
+As of 5 November 2026, the book of results contains 95 approved theorems and eight definitions, all in Part IA: convex analysis and duality, $L^p$ spaces, functional analysis, monotone operators and periodic convolution. A further 72 results have checked proofs, with wording under review, 37 of them torus and cylinder Sobolev results; 34 more are queued or in progress. No PDE or MFG theorem is proved yet. The three stationary existence targets of Ferreira, Gomes and \"U\c{c}er remain provisional and unproved.
+
+\head{Next targets}
+Complete the Sobolev reviews and prove the concrete operator estimates and limiting arguments for stationary existence, drawing on an earlier formalization; then time-dependent first-order games. General Sobolev, elliptic and parabolic theory may be ported from other Apache-licensed Lean projects, refactored onto Mathlib, keeping the most general version of each result and every credit. A parabolic branch will then develop Fokker--Planck equations and adjoint estimates for the theory of Gomes, Pimentel and S\'anchez-Morgado.
+
+\end{document}

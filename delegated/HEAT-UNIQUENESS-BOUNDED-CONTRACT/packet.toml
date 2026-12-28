@@ -1,0 +1,14 @@
+id = "HEAT-UNIQUENESS-BOUNDED-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["HEAT-UNIQUENESS-BOUNDED-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Parabolic/Heat-Uniqueness-Bounded-Domain.md",
+  "vault/PDEBase/Parabolic/Heat-Cauchy-Maximum-Principle.md",
+  "vault/PDEBase/Parabolic/Heat-Cauchy-Uniqueness.md",
+  "Challenges/PDEBase/Parabolic/HeatUniqueness.lean",
+  "Challenges/PDEBase/Parabolic/HeatUniqueness.json",
+  "Challenges/PDEBase/Parabolic/HeatCauchyMaximum.lean",
+  "Challenges/PDEBase/Parabolic/HeatCauchyMaximum.json",
+  "delegated/HEAT-UNIQUENESS-BOUNDED-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Holder.TaylorJets",
+  "solution_module": "AnalysisBase.Holder.TaylorJets",
+  "theorem_names": [
+    "AnalysisBase.Holder.iteratedDeriv_comp_add_smul",
+    "AnalysisBase.Holder.iteratedDeriv_comp_add_smul_of_contDiffOn",
+    "AnalysisBase.Holder.contDiff_taylorPoly",
+    "AnalysisBase.Holder.iteratedFDeriv_taylorPoly_eq_zero",
+    "AnalysisBase.Holder.iteratedFDeriv_taylorPoly_succ",
+    "AnalysisBase.Holder.iteratedFDeriv_taylorPoly_const",
+    "AnalysisBase.Holder.taylorPoly_add_smul",
+    "AnalysisBase.Holder.iteratedFDeriv_taylorPoly_diag",
+    "AnalysisBase.Holder.taylorPoly_self",
+    "AnalysisBase.Holder.iteratedFDeriv_taylorPoly_const_diag",
+    "AnalysisBase.Holder.norm_sub_taylorPoly_le_of_norm_iteratedFDeriv_le",
+    "AnalysisBase.Holder.norm_sub_taylorPoly_le_of_holder",
+    "AnalysisBase.Holder.norm_le_of_holder_of_iteratedFDeriv_eq_zero",
+    "AnalysisBase.Holder.taylorPoly_comp_affine",
+    "AnalysisBase.Holder.taylorPoly_comp_smul"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e14f06050860e038bad6a445e8f192dbb71c1b6f7722e455d42e78df78eaa118",
+    "comparison": "reviews/McCann-Matrix-Trace-Bound.codex.comparison.md",
+    "comparison_sha256": "33645297a5019b6644091ab041a1b76894aeaf389ff48a74ce1da299e95df098",
+    "reviewed_commit": "f924988a51f98e3bbe16159aad4bcf3d3435e526",
+    "date": "2026-12-16T18:41:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e14f06050860e038bad6a445e8f192dbb71c1b6f7722e455d42e78df78eaa118",
+    "comparison": "reviews/McCann-Matrix-Trace-Bound.antigravity.comparison.md",
+    "comparison_sha256": "b4172e5abe752c8ac31b13ce0f24712bdfb2ea75a3d9f5e63d04e73b7f831d02",
+    "reviewed_commit": "c470fd3faadc63896ea120268b6766b0ac20c598",
+    "date": "2026-12-17T04:08:13+00:00"
+  }
+]

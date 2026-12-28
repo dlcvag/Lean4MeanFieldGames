@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.LipschitzWeak",
+  "solution_module": "AnalysisBase.Sobolev.LipschitzWeak",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.lipschitz_weak_gradient",
+    "AnalysisBase.Sobolev.bounded_weak_gradient_lipschitz",
+    "AnalysisBase.Sobolev.local_lipschitz_iff_local_bounded_weak_gradient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

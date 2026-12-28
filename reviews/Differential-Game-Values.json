@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5796a1e84d2556137a0e07b6bffaea0c04d1738d6bab48697e847bb9af2866b0",
+    "comparison": "reviews/Differential-Game-Values.codex.comparison.md",
+    "comparison_sha256": "fde3af976adc3289eb11661bbcf897886a0285fa8fbb37f582d91a74635ca125",
+    "reviewed_commit": "9125365ddf1d4615947d8818f86a966099601490",
+    "date": "2026-12-11T04:13:56+00:00"
+  }
+]

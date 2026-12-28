@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.TraceSquareInequalities",
+  "solution_module": "AnalysisBase.Convex.TraceSquareInequalities",
+  "theorem_names": [
+    "AnalysisBase.Convex.trace_mul_sq_ge_sq_trace_div_d",
+    "AnalysisBase.Convex.trace_mul_sq_ge_kappa_sq",
+    "AnalysisBase.Convex.mccann_matrix_trace_nonneg",
+    "AnalysisBase.Convex.posSemidef_integral_sq_sub_sq",
+    "AnalysisBase.Convex.rpow_norm_eps_hessian_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

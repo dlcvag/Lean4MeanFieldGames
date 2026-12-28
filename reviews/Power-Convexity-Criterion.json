@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d8925e2b6d07bb3f19f500e2d9a6f8700141a8e48df8da6c76f77817e5dbe762",
+    "comparison": "reviews/Power-Convexity-Criterion.codex.comparison.md",
+    "comparison_sha256": "90834a87839c24076046f02862bcb544ee9fdc5bd0c7f2a7b7ee7b168efda69c",
+    "reviewed_commit": "f924988a51f98e3bbe16159aad4bcf3d3435e526",
+    "date": "2026-12-16T18:41:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "63b6addd9d11c2069c0084fda18a1022dc24dca7132f389d88fe9a15ab8d30d2",
+    "comparison": "reviews/Power-Convexity-Criterion.codex.comparison.md",
+    "comparison_sha256": "7283367b627d839ae8e40a8384702744b6499146e6ba58a9a6ab050982caab95",
+    "reviewed_commit": "50876edd6c77da8cdff2d031f19102c7cbe1d071",
+    "date": "2026-12-16T19:20:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "63b6addd9d11c2069c0084fda18a1022dc24dca7132f389d88fe9a15ab8d30d2",
+    "comparison": "reviews/Power-Convexity-Criterion.antigravity.comparison.md",
+    "comparison_sha256": "ef245922ebbe7e50db9c2b7bfccce31cc9e6f194a9562c5c507bc972064e8a0a",
+    "reviewed_commit": "b61b7f085a832513e9e7d6fcc22f1bff61e1447e",
+    "date": "2026-12-17T04:08:53+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.LegendreParameter",
+  "solution_module": "AnalysisBase.Convex.LegendreParameter",
+  "theorem_names": [
+    "AnalysisBase.Convex.strictMono_continuous_bijective_of_superlinear"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

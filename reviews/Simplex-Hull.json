@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5bfab0612a389c2369b8f73b8edc6a36569554fec24e655bf264da0ac5852664",
+    "comparison": "reviews/Simplex-Hull.comparison.md",
+    "comparison_sha256": "f5a5bd20edb1cf78bc49056ea0060334724b1c2b8757d39583b73f440ce1a279",
+    "reviewed_commit": "9bc1bd7784b73be8905fde2b6d9b78ef9394d12c",
+    "date": "2026-11-29T02:00:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5bfab0612a389c2369b8f73b8edc6a36569554fec24e655bf264da0ac5852664",
+    "comparison": "reviews/Simplex-Hull.codex.comparison.md",
+    "comparison_sha256": "d9b3acfe67c7f80256bf285a4c6ef9b1fcde0b9a799ec021e8aeace3f2cdc886",
+    "reviewed_commit": "2b77b2f213416f026b95b5384c6640c40d923d4b",
+    "date": "2026-12-05T09:50:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5bfab0612a389c2369b8f73b8edc6a36569554fec24e655bf264da0ac5852664",
+    "comparison": "reviews/Simplex-Hull.claude.comparison.md",
+    "comparison_sha256": "cfa09b286e4df00de71f47f6d6b1967c801c5ab2cf8c976173ac86e409d57d81",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

@@ -1,0 +1,8 @@
+id = "TIME-DEPENDENT-EXISTENCE-PLAN"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["TIME-DEPENDENT-EXISTENCE-PLAN"]
+allowed_paths = [
+  "docs/TIME_DEPENDENT_EXISTENCE_PLAN.md",
+  "delegated/TIME-DEPENDENT-EXISTENCE-PLAN/REPORT.md",
+]

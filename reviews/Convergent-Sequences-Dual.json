@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1178183b2f452f109ba4db6d8a6dfb9691324aa96611b0f8db7fd5f58f9071af",
+    "comparison": "reviews/Convergent-Sequences-Dual.comparison.md",
+    "comparison_sha256": "369015a77e02aaecd2f7012554cc3077a794c167ecc1271ad1c8962f34e38ce7",
+    "reviewed_commit": "45b1762f44166f1a2644148b2996756bf765dbc5",
+    "date": "2026-11-22T09:37:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1178183b2f452f109ba4db6d8a6dfb9691324aa96611b0f8db7fd5f58f9071af",
+    "comparison": "reviews/Convergent-Sequences-Dual.codex.comparison.md",
+    "comparison_sha256": "893801c2d8257698b4b354e666f826b600c62928121b75e2c14d87e892a6434a",
+    "reviewed_commit": "0a3e0322d3ed9b87cf6685ef8273242712f1ccf8",
+    "date": "2026-11-22T22:24:17+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+id = "ET-EASY-2-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-EASY-2-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Convex-Boundary-Supporting-Hyperplane.md",
+  "vault/AnalysisBase/Convex/Ekeland-Gateaux-Almost-Minimizer.md",
+  "vault/AnalysisBase/Convex/Bishop-Phelps-Conical-Maximal.md",
+  "vault/AnalysisBase/Convex/Biconjugate-Epigraph-Closed-Convex-Hull.md",
+  "Challenges/AnalysisBase/Convex/EkelandTemamComplements.lean",
+  "Challenges/AnalysisBase/Convex/EkelandTemamComplements.json",
+  "delegated/ET-EASY-2-CONTRACT/REPORT.md",
+]

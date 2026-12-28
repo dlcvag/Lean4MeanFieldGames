@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cc1ef76595a8a068e75df28d61edcce59b5c000854875b498556fef7d526dea5",
+    "comparison": "reviews/Mesh-Zero-Dim-Card.codex.comparison.md",
+    "comparison_sha256": "019659180c25230720dc5dd7f3f34ab995308a0dfe5b39a0aca3dfa649188dad",
+    "reviewed_commit": "fd88a860d69399a6d682a42c630949e351a2a626",
+    "date": "2026-12-05T09:32:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "cc1ef76595a8a068e75df28d61edcce59b5c000854875b498556fef7d526dea5",
+    "comparison": "reviews/Mesh-Zero-Dim-Card.claude.comparison.md",
+    "comparison_sha256": "7c1f2a4ee7ace1b9e628c4cb24f1c047bf12502fcd11e2907bdc784140d7de2a",
+    "reviewed_commit": "b769e959ebd46a141cc9d4ff8866fb6b384d34f0",
+    "date": "2026-12-20T08:46:20+00:00"
+  }
+]

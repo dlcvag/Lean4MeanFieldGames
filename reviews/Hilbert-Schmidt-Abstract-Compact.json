@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2bda45773ffd745b617e1857ff6d5241a1f31180de5ed33177c5ee65d49285da",
+    "comparison": "reviews/Hilbert-Schmidt-Abstract-Compact.comparison.md",
+    "comparison_sha256": "cd4a59f0ba4ab413df6c212094e54dae922ee01575dc774f28c625640e2c0ddf",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2bda45773ffd745b617e1857ff6d5241a1f31180de5ed33177c5ee65d49285da",
+    "comparison": "reviews/Hilbert-Schmidt-Abstract-Compact.antigravity.comparison.md",
+    "comparison_sha256": "3ccf9ed5615a6bc5ed19a605b28d9a68c7789a6d8150fa0f2a0bcaf44499780a",
+    "reviewed_commit": "8539d172f941c02b7d8d3770d7661ec99181dbc0",
+    "date": "2026-11-24T23:38:01+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+id = "LP-CONVERGENCE-THEOREMS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-CONVERGENCE-THEOREMS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Beppo-Levi-Monotone-Convergence.md",
+  "vault/AnalysisBase/Lp/Lebesgue-Dominated-Convergence.md",
+  "vault/AnalysisBase/Lp/Lp-Limit-Dominated-AE-Subsequence.md",
+  "Challenges/AnalysisBase/Lp/ConvergenceTheorems.lean",
+  "Challenges/AnalysisBase/Lp/ConvergenceTheorems.json",
+  "delegated/LP-CONVERGENCE-THEOREMS-CONTRACT/REPORT.md",
+]

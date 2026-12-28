@@ -1,0 +1,11 @@
+id = "LAPLACE-METHOD-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LAPLACE-METHOD-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Laplace-Method.md",
+  "vault/AnalysisBase/Lp/Laplace-Method-Real.md",
+  "Challenges/AnalysisBase/Lp/LaplaceMethod.lean",
+  "Challenges/AnalysisBase/Lp/LaplaceMethod.json",
+  "delegated/LAPLACE-METHOD-CONTRACT/REPORT.md",
+]

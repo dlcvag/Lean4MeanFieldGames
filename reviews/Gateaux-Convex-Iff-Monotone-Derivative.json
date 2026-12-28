@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b99e7e7df63f2b15ad4bd78cc59cce1bccfb43355a567d22973926c64c1bc373",
+    "comparison": "reviews/Gateaux-Convex-Iff-Monotone-Derivative.comparison.md",
+    "comparison_sha256": "88b14a6d7faa2b3ed3ed777cdda470818019afaca147c6a4e95596688aaeea41",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b99e7e7df63f2b15ad4bd78cc59cce1bccfb43355a567d22973926c64c1bc373",
+    "comparison": "reviews/Gateaux-Convex-Iff-Monotone-Derivative.codex.comparison.md",
+    "comparison_sha256": "6d3b67a0d300e2eeb3be3975977eecb8a483cd917696a38a449cf8fb9b514145",
+    "reviewed_commit": "ef0bd7f7295bba7f62640f4327cf20273e30100e",
+    "date": "2026-11-23T03:03:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b99e7e7df63f2b15ad4bd78cc59cce1bccfb43355a567d22973926c64c1bc373",
+    "comparison": "reviews/Gateaux-Convex-Iff-Monotone-Derivative.codex.comparison.md",
+    "comparison_sha256": "b499b99a7e5762496768bf3c21d579384ae07588139e6ddcc63d2585aa3db5c9",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  }
+]

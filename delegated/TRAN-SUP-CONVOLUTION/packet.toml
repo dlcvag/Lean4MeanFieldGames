@@ -1,0 +1,10 @@
+id = "TRAN-SUP-CONVOLUTION"
+assigned_to = "antigravity"
+priority = 83
+tasks = ["TRAN-SUP-CONVOLUTION"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/QuadraticSupConvolution.lean",
+  "lean/AnalysisBase/Convex/QuadraticSupConvolutionDifferentials.lean",
+  "docs/proposals/TRAN-SUP-CONVOLUTION.md",
+  "delegated/TRAN-SUP-CONVOLUTION/REPORT.md"
+]

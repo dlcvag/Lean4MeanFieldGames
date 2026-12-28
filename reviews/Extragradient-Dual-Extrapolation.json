@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "98f1a0364b29bbf77f987fd18d60530fd2cadd3ee271e95205f18f9e6f18a43f",
+    "comparison": "reviews/Extragradient-Dual-Extrapolation.codex.comparison.md",
+    "comparison_sha256": "6c5a648e913309b9ad65e201b549bfd268a1791489fd0a5c8b0d7276397f0e7e",
+    "reviewed_commit": "119590c19ce2bc8657659d2d7567a9db5a77d9e6",
+    "date": "2026-12-18T23:45:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "98f1a0364b29bbf77f987fd18d60530fd2cadd3ee271e95205f18f9e6f18a43f",
+    "comparison": "reviews/Extragradient-Dual-Extrapolation.antigravity.comparison.md",
+    "comparison_sha256": "57c3b1ecd87c0b1557c73dd01d8ece7fa1c2ea858db4921e983377df89e4e122",
+    "reviewed_commit": "2fa16e94736126fd9adbbd51b9ec76c0aaa6c4dd",
+    "date": "2026-12-19T09:34:15+00:00"
+  }
+]

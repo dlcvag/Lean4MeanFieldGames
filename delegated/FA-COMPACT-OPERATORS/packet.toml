@@ -1,0 +1,8 @@
+id = "FA-COMPACT-OPERATORS"
+assigned_to = "antigravity"
+tasks = ["FA-COMPACT-OPERATORS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/CompactOperators.lean",
+  "docs/proposals/FA-COMPACT-OPERATORS.md",
+  "delegated/FA-COMPACT-OPERATORS/REPORT.md",
+]

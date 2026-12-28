@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.CutoffExhaustion",
+  "solution_module": "AnalysisBase.BoundedVariation.CutoffExhaustion",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.exists_cutoff_exhaustion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

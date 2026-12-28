@@ -1,0 +1,9 @@
+id = "TRAN-CELL-PROBLEM"
+assigned_to = "claude"
+priority = 130
+tasks = ["TRAN-CELL-PROBLEM"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/CellProblemExistence.lean",
+  "docs/proposals/TRAN-CELL-PROBLEM.md",
+  "delegated/TRAN-CELL-PROBLEM/REPORT.md"
+]

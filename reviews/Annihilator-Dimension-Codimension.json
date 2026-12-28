@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "36ada2de437b649bd91fb381dc8c7377747e935dd543a4a92d642e27b9ba32e4",
+    "comparison": "reviews/Annihilator-Dimension-Codimension.comparison.md",
+    "comparison_sha256": "b37eef0f2a9a5850dbb776d5c94fe990a171985296afba6092b56f378ed4681d",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "36ada2de437b649bd91fb381dc8c7377747e935dd543a4a92d642e27b9ba32e4",
+    "comparison": "reviews/Annihilator-Dimension-Codimension.codex.comparison.md",
+    "comparison_sha256": "b7c90a8e7cca2fe9d98c847dfbd8b8fcdb11c6dcd59c64cf6e70ba089302bd55",
+    "reviewed_commit": "356489a4a0d17c833aaf88c8abd02a44e9d1d9d4",
+    "date": "2026-11-22T21:23:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ae0bcd784e057734d79c2f90225bf73abbdf980f5c985ec969fab7e7a96fe992",
+    "comparison": "reviews/Annihilator-Dimension-Codimension.codex.comparison.md",
+    "comparison_sha256": "c8205074aff999b296a6b7cadb2287568b61d97738962256c6031bd223bf3d08",
+    "reviewed_commit": "e07d82d5a0e0e5f048feb2acbc7e853bf182dbe0",
+    "date": "2026-11-30T19:22:30+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0e4cfb79c01381e731c766fa3ca02d42e1da08bc596b5505a08cd2728dc4f777",
+    "comparison": "reviews/Game-Values-Solve-Isaacs-Equations.codex.comparison.md",
+    "comparison_sha256": "85e01e17504c56106a567e74e2b13d097713266f48d6e03e47994d7dc2c1afac",
+    "reviewed_commit": "d6a9928cd2b3e0d9fa8ac017804dec23da1a3b7d",
+    "date": "2026-12-11T04:14:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0e4cfb79c01381e731c766fa3ca02d42e1da08bc596b5505a08cd2728dc4f777",
+    "comparison": "reviews/Game-Values-Solve-Isaacs-Equations.antigravity.comparison.md",
+    "comparison_sha256": "6f8afc74a7b7fad2bc78ffdec4cf2dcd0b0490bb45b17556e3bea9ecab6b0469",
+    "reviewed_commit": "9902c1d2cff33db634ef3fd5828fa0108e109b85",
+    "date": "2026-12-11T05:04:20+00:00"
+  }
+]

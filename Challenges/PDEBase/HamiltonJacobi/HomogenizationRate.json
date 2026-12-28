@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.HomogenizationRate",
+  "solution_module": "PDEBase.HamiltonJacobi.HomogenizationRate",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.homogenization_rate_cube_root",
+    "PDEBase.HamiltonJacobi.homogenization_rate_sqrt_of_lipschitz_selection"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

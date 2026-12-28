@@ -1,0 +1,18 @@
+id = "LP-TRANSLATION-TRUNCATION-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-TRANSLATION-TRUNCATION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Lp-Translation-Continuity.md",
+  "vault/AnalysisBase/Lp/Lp-Translation-Sub-Continuity.md",
+  "vault/AnalysisBase/Lp/MemLp-Truncation.md",
+  "vault/AnalysisBase/Lp/Lp-Truncation-Convergence.md",
+  "vault/AnalysisBase/Lp/Compact-Support-Not-Dense-Linfty.md",
+  "Challenges/AnalysisBase/Lp/TranslationContinuity.lean",
+  "Challenges/AnalysisBase/Lp/TranslationContinuity.json",
+  "Challenges/AnalysisBase/Lp/Truncation.lean",
+  "Challenges/AnalysisBase/Lp/Truncation.json",
+  "Challenges/AnalysisBase/Lp/CompactSupportNotDense.lean",
+  "Challenges/AnalysisBase/Lp/CompactSupportNotDense.json",
+  "delegated/LP-TRANSLATION-TRUNCATION-CONTRACT/REPORT.md",
+]

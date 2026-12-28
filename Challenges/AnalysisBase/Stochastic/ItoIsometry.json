@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoIsometry",
+  "solution_module": "AnalysisBase.Stochastic.ItoIsometry",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.ElementaryGen.toLp_ae_eq",
+    "AnalysisBase.Stochastic.ElementaryGen.integral_ae_eq",
+    "AnalysisBase.Stochastic.norm_elementaryIntegral",
+    "AnalysisBase.Stochastic.integral_sq_elementary",
+    "AnalysisBase.Stochastic.itoIntegralCLM_elementaryEmbedding",
+    "AnalysisBase.Stochastic.itoIntegral_elementary",
+    "AnalysisBase.Stochastic.norm_itoIntegralCLM"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

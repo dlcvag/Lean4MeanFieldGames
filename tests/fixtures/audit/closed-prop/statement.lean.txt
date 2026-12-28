@@ -1,0 +1,25 @@
+-- Not compiled. A seeded fixture for testing auditors.
+
+/-- Assumption A, with its constants. Its body is given in full in the project. -/
+opaque AssumptionA (d : ℕ) (H : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → ℝ) (C α β : ℝ) : Prop
+
+/-- A strong solution. Its body is given in full in the project. -/
+opaque IsStrongSolution (d : ℕ) (H : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → ℝ)
+  (V m u : (Fin d → ℝ) → ℝ) (Du : (Fin d → ℝ) → Fin d → ℝ) : Prop
+
+/-- Proposition 5.1: the a priori estimate, for every Hamiltonian and potential at once. -/
+def APrioriEstimate : Prop :=
+  ∀ (d : ℕ) (H : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → ℝ) (A α β : ℝ) (V : (Fin d → ℝ) → ℝ),
+    AssumptionA d H A α β → MemLp V (ENNReal.ofReal (β + 1)) volume →
+    ∃ C, ∀ m u Du, IsStrongSolution d H V m u Du →
+      (eLpNorm m (ENNReal.ofReal (β + 1)) volume).toReal +
+        (eLpNorm (fun x => ‖Du x‖) (ENNReal.ofReal α) volume).toReal ≤ C
+
+theorem strong_solutions_exist_and_are_bounded (hest : APrioriEstimate) (d : ℕ)
+    (H : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → ℝ) (A α β : ℝ) (hH : AssumptionA d H A α β)
+    (V : (Fin d → ℝ) → ℝ) (hV : MemLp V (ENNReal.ofReal (β + 1)) volume) :
+    (∃ m u Du, IsStrongSolution d H V m u Du) ∧
+      ∃ C, ∀ m u Du, IsStrongSolution d H V m u Du →
+        (eLpNorm m (ENNReal.ofReal (β + 1)) volume).toReal +
+          (eLpNorm (fun x => ‖Du x‖) (ENNReal.ofReal α) volume).toReal ≤ C := by
+  sorry

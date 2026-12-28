@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b5cff862e2b56b260bed5b6fe923de074f0e4c001fb8b56ce61b5f9e00ea2c9c",
+    "comparison": "reviews/AG-Smooth-Optimality.codex.comparison.md",
+    "comparison_sha256": "6d984135a1a99c24c21bc246fefd7a5e1c1d7035222cb9a4d3e188b3d460921b",
+    "reviewed_commit": "ba43a5c5d09a96e4e465886774b4803c6f9b6077",
+    "date": "2026-12-10T20:06:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b5cff862e2b56b260bed5b6fe923de074f0e4c001fb8b56ce61b5f9e00ea2c9c",
+    "comparison": "reviews/AG-Smooth-Optimality.antigravity.comparison.md",
+    "comparison_sha256": "1da85fc8594460cbece4d6c79e9c516b141c6faa0eea2094555ad536a98e37f6",
+    "reviewed_commit": "54513455aed13cfb6b22596bbfb639a80b9c6685",
+    "date": "2026-12-11T04:42:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b5cff862e2b56b260bed5b6fe923de074f0e4c001fb8b56ce61b5f9e00ea2c9c",
+    "comparison": "reviews/AG-Smooth-Optimality.codex.comparison.md",
+    "comparison_sha256": "ab20271597998dcb4dc6282bb8e15299aa75b932ccbe2e47f44c6f2f6c2d259e",
+    "reviewed_commit": "9762d87efb53c3f91f290daecce08308eb14a7ce",
+    "date": "2026-12-11T14:43:57+00:00"
+  }
+]

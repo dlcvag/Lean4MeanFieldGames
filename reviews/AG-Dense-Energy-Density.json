@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d3fd52059f59863c2ec21ab3d5e87cec6f876c44cc925f3258441d28df77acc4",
+    "comparison": "reviews/AG-Dense-Energy-Density.codex.comparison.md",
+    "comparison_sha256": "08c758146c64639a15a1155b890fe80a69e703a73aa54885b10ccb627816d2fb",
+    "reviewed_commit": "71f7f733f6e3afcdf29187620293c2529e436f95",
+    "date": "2026-12-08T12:34:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d3fd52059f59863c2ec21ab3d5e87cec6f876c44cc925f3258441d28df77acc4",
+    "comparison": "reviews/AG-Dense-Energy-Density.antigravity.comparison.md",
+    "comparison_sha256": "4bdc51d0357474577727fdd17b7fcbbe28cbf3865c40aae71fd7438364ac8594",
+    "reviewed_commit": "9266774b25bf3b46a88d9d2ea0b0e3b404e4dbfb",
+    "date": "2026-12-08T12:39:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c7e3f2d5c3a8b011e8cfebdf13278258ef5a203f1f4bfb4c53123d70da889e43",
+    "comparison": "reviews/AG-Dense-Energy-Density.antigravity.comparison.md",
+    "comparison_sha256": "c945b61690cf853a4f465e49236db684028f967a181089fe78ee26e9ba0d5bb5",
+    "reviewed_commit": "44b06cdf7a79cc3963fdb1eb73b6818778c1fa24",
+    "date": "2026-12-15T10:47:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c7e3f2d5c3a8b011e8cfebdf13278258ef5a203f1f4bfb4c53123d70da889e43",
+    "comparison": "reviews/AG-Dense-Energy-Density.codex.comparison.md",
+    "comparison_sha256": "76ba13bd85ccfd1d36d260bfe7fe24c7a6f1d96cc026004ec09208a1365e4173",
+    "reviewed_commit": "bceaa00c4477df576b0792d047ae367ba4e4720e",
+    "date": "2026-12-15T10:51:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "554675aada7666ee1605f13e5c900058cde457e7b3718f0f26b8b1d83c36a319",
+    "comparison": "reviews/AG-Dense-Energy-Density.codex.comparison.md",
+    "comparison_sha256": "4b67ec135a39637cf5ae7541b593ecc16db9b7b1c04b842bfd39e828033fa62d",
+    "reviewed_commit": "b2b3ce795b4754c66a253cddf9e7dcc872da04bf",
+    "date": "2026-12-21T07:09:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "554675aada7666ee1605f13e5c900058cde457e7b3718f0f26b8b1d83c36a319",
+    "comparison": "reviews/AG-Dense-Energy-Density.antigravity.comparison.md",
+    "comparison_sha256": "2d4a58e3950d60f70acd9ef9baf16d29aff9bb185778af56631e8a69455266bb",
+    "reviewed_commit": "992c414b3041795e8f728952792dd1b5c32e9102",
+    "date": "2026-12-21T20:33:44+00:00"
+  }
+]

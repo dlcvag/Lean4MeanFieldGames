@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.DecompositionNonnegative",
+  "solution_module": "AnalysisBase.Lp.DecompositionNonnegative",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_measurableSet_eq_tsum_indicator"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

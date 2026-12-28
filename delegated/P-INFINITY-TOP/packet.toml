@@ -1,0 +1,23 @@
+id = "P-INFINITY-TOP"
+assigned_to = "antigravity"
+priority = 10
+tasks = [
+  "P-INFINITY-TOP",
+  "AE-NORM-CONVERGENCE-STRONG",
+  "BREZIS-LIEB",
+  "TORUS-POINCARE-WIRTINGER",
+  "TORUS-POINCARE-WIRTINGER-ONE-DIMENSIONAL-SMOOTH",
+  "TORUS-POSITIVE-PART",
+  "TORUS-SMOOTH-CHAIN-RULE",
+  "TORUS-SMOOTH-POINCARE-POWER",
+  "TORUS-WEAK-GRADIENT-ZERO-ON-ZERO-SET",
+  "WEAK-LIMIT-OF-AE-LIMIT",
+  "WEAK-LIMIT-OF-L1-LIMIT",
+]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/AeLimits.lean",
+  "lean/AnalysisBase/Sobolev/TorusLattice.lean",
+  "lean/AnalysisBase/Sobolev/TorusPoincare.lean",
+  "docs/proposals/P-INFINITY-TOP.md",
+  "delegated/P-INFINITY-TOP/REPORT.md",
+]

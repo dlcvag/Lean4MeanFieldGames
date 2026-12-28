@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e271e1b73902851e87d36dcc0a3dbdfe0f7698a8feb7106df3c21a641d998594",
+    "comparison": "reviews/Touching-By-C1-Function-Open.codex.comparison.md",
+    "comparison_sha256": "1752facc2c4219b5f255eea6d5c2ec06e6960304c0ae45ddbf8c19c526db720a",
+    "reviewed_commit": "e37749d3cd6532c4180f339445f93c372467a58a",
+    "date": "2026-12-07T08:30:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e271e1b73902851e87d36dcc0a3dbdfe0f7698a8feb7106df3c21a641d998594",
+    "comparison": "reviews/Touching-By-C1-Function-Open.antigravity.comparison.md",
+    "comparison_sha256": "3021b1ef2120b00aaff09211b5d50cc016435407b0ae7888e11b0fac245de528",
+    "reviewed_commit": "29cfd1b30191bafb66edc9824b6f2c10b88a7244",
+    "date": "2026-12-07T10:22:30+00:00"
+  }
+]

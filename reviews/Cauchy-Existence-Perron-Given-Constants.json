@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "49dcbee65354d3a2bc8a211d2a6031aaa63d1b8d74b5a7b76b08798a8bcb9a43",
+    "comparison": "reviews/Cauchy-Existence-Perron-Given-Constants.codex.comparison.md",
+    "comparison_sha256": "03fe852433be6bb816fa197a167d808e7de05d81685aa20bae9b16bbb6a89269",
+    "reviewed_commit": "e7b1293a864c9bd71b576d791be47db2764194c0",
+    "date": "2026-12-11T19:10:53+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "49dcbee65354d3a2bc8a211d2a6031aaa63d1b8d74b5a7b76b08798a8bcb9a43",
+    "comparison": "reviews/Cauchy-Existence-Perron-Given-Constants.antigravity.comparison.md",
+    "comparison_sha256": "0b3a2da4e792b63d9ad75d961533469dfeadafcec75e388c8a84dbbad9495431",
+    "reviewed_commit": "d997c51930436d75da681fe6d0f390ac84084db7",
+    "date": "2026-12-12T12:38:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "49dcbee65354d3a2bc8a211d2a6031aaa63d1b8d74b5a7b76b08798a8bcb9a43",
+    "comparison": "reviews/Cauchy-Existence-Perron-Given-Constants.codex.comparison.md",
+    "comparison_sha256": "b7274a8607325ee8fafcd9fc96576475ea4eb10f67153b3898ff47bd3e3ce26a",
+    "reviewed_commit": "d4c119f6cc66b6ab477e23516f466658f01705ec",
+    "date": "2026-12-13T02:16:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "49dcbee65354d3a2bc8a211d2a6031aaa63d1b8d74b5a7b76b08798a8bcb9a43",
+    "comparison": "reviews/Cauchy-Existence-Perron-Given-Constants.antigravity.comparison.md",
+    "comparison_sha256": "89a7d0c4cf37cd828fa8a4b907015264db483a9f447c114177ace73530f6affb",
+    "reviewed_commit": "97adb47c84f30a3699eb49f13041f8a6a740cb6b",
+    "date": "2026-12-13T11:36:57+00:00"
+  }
+]

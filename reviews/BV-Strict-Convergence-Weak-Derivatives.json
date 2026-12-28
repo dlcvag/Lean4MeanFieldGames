@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "028941318255e1ef04bd6710bde840c81586946627d2ce518871da4fadab4385",
+    "comparison": "reviews/BV-Strict-Convergence-Weak-Derivatives.comparison.md",
+    "comparison_sha256": "6262217044313fb7340d94d500039544dbb04ee72b894b542d821879b5ae3bce",
+    "reviewed_commit": "eca1096eb8931059b0d2009bc74dfc1c90b5329b",
+    "date": "2026-11-27T23:48:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "028941318255e1ef04bd6710bde840c81586946627d2ce518871da4fadab4385",
+    "comparison": "reviews/BV-Strict-Convergence-Weak-Derivatives.claude.comparison.md",
+    "comparison_sha256": "42cada15a5c9cce50c6482ec183b043af66fada7467203a924657aca0aa24435",
+    "reviewed_commit": "36693221da3ae784ed0a6e5d65345de322a298d1",
+    "date": "2026-11-28T20:53:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "028941318255e1ef04bd6710bde840c81586946627d2ce518871da4fadab4385",
+    "comparison": "reviews/BV-Strict-Convergence-Weak-Derivatives.comparison.md",
+    "comparison_sha256": "1c22e05ce548127ddd44e00e5cfc715568a08a87fff55e4a3f39c07490fdd06c",
+    "reviewed_commit": "79d777589ca51cd72b8202be07fa8445e1d9b6a2",
+    "date": "2026-12-09T09:27:18+00:00"
+  }
+]

@@ -1,0 +1,10 @@
+id = "GPV-FP-RELATIVE-ENTROPY"
+assigned_to = "antigravity"
+priority = 100
+tasks = ["GPV-FP-RELATIVE-ENTROPY"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/RelativeEntropy.lean",
+  "lean/PDEBase/FokkerPlanck/RelativeEntropyIntegral.lean",
+  "docs/proposals/GPV-FP-RELATIVE-ENTROPY.md",
+  "delegated/GPV-FP-RELATIVE-ENTROPY/REPORT.md"
+]

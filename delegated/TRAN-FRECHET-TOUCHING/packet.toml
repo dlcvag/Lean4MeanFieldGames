@@ -1,0 +1,9 @@
+id = "TRAN-FRECHET-TOUCHING"
+assigned_to = "antigravity"
+priority = 91
+tasks = ["TRAN-FRECHET-TOUCHING"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/FrechetTouching.lean",
+  "docs/proposals/TRAN-FRECHET-TOUCHING.md",
+  "delegated/TRAN-FRECHET-TOUCHING/REPORT.md"
+]

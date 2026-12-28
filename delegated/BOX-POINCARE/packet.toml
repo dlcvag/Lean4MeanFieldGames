@@ -1,0 +1,8 @@
+id = "BOX-POINCARE"
+assigned_to = "antigravity"
+tasks = ["BOX-POINCARE"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/BoxPoincare.lean",
+  "docs/proposals/BOX-POINCARE.md",
+  "delegated/BOX-POINCARE/REPORT.md",
+]

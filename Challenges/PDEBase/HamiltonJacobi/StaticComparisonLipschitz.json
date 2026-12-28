@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.StaticComparisonLipschitz",
+  "solution_module": "PDEBase.HamiltonJacobi.StaticComparisonLipschitz",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.staticViscosity_comparison_of_lipschitz_right",
+    "PDEBase.HamiltonJacobi.staticViscosity_comparison_of_lipschitz_left",
+    "PDEBase.HamiltonJacobi.staticViscosity_unique_of_lipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

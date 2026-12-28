@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Duality",
+  "solution_module": "AnalysisBase.Convex.Duality",
+  "theorem_names": [
+    "AnalysisBase.Convex.exists_subgradient_of_continuousAt",
+    "AnalysisBase.Convex.eq_iSup_affine_minorants"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.LipschitzLevelSets",
+  "solution_module": "AnalysisBase.Lp.LipschitzLevelSets",
+  "theorem_names": [
+    "AnalysisBase.Lp.ae_hasFDerivAt_zero_of_locallyLipschitz",
+    "AnalysisBase.Lp.ae_hasFDerivAt_zero_of_eq_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

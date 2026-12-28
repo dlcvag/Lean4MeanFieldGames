@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "57924fef6e30696a58ca4e686da1fa0539646d2bc06c460b311614125802e342",
+    "comparison": "reviews/Norm-Eikonal-Viscosity.comparison.md",
+    "comparison_sha256": "58bed70e130150235d8aede8e5c0aa3038b51faa9d9336d845f8f76aff3c4980",
+    "reviewed_commit": "91fb78254f730ae0b4a2ea8652fb830d5aaec84e",
+    "date": "2026-11-30T22:28:20+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d08832312ee133e0d7913dff410150cb6c2b030893a8e55472322cc70c154ff5",
+    "comparison": "reviews/Norm-Eikonal-Viscosity.codex.comparison.md",
+    "comparison_sha256": "35bae216fe3f13059578ede288b150e3f6b73aecbc2011617f638d34e8ec624e",
+    "reviewed_commit": "c8c3655b8411cdc119326c257a0872e0ef660f09",
+    "date": "2026-12-05T14:53:40+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d08832312ee133e0d7913dff410150cb6c2b030893a8e55472322cc70c154ff5",
+    "comparison": "reviews/Norm-Eikonal-Viscosity.codex.comparison.md",
+    "comparison_sha256": "a1b50f9d3398b87bc451654bdb67d9b4e84fa2c028bf22994cb435a1bb99113a",
+    "reviewed_commit": "d09c5a92d95206530616293ec112baed8a322ee7",
+    "date": "2026-12-05T19:02:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d08832312ee133e0d7913dff410150cb6c2b030893a8e55472322cc70c154ff5",
+    "comparison": "reviews/Norm-Eikonal-Viscosity.codex.comparison.md",
+    "comparison_sha256": "aca77d192700d279342a3907baffbf009f0dc6961e2302614ad04c1c0e8e1d02",
+    "reviewed_commit": "4ba43f9111ebd4ec05ffde3ff7c1e294df6ab859",
+    "date": "2026-12-06T01:59:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d08832312ee133e0d7913dff410150cb6c2b030893a8e55472322cc70c154ff5",
+    "comparison": "reviews/Norm-Eikonal-Viscosity.comparison.md",
+    "comparison_sha256": "e354dd62808b6a24c5ee01b829ff24f65c0da941132999e17589f32af221c769",
+    "reviewed_commit": "af90e615bb695d98a762fc571f9e9d051e4a6d8b",
+    "date": "2026-12-06T03:59:15+00:00"
+  }
+]

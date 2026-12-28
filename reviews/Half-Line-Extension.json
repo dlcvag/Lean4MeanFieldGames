@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "da8b81d3dbba6d9de48c52d212972b178658aedd0a20d8a77fb6ad5d847ca8eb",
+    "comparison": "reviews/Half-Line-Extension.comparison.md",
+    "comparison_sha256": "881e00515d8e99967c6072c0db7323871c25696fcce4936f8c9aeb2c9bcc58b3",
+    "reviewed_commit": "cf8e217f4daf6a67870d90ec3a515e082ef7b5f1",
+    "date": "2026-11-28T07:38:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da8b81d3dbba6d9de48c52d212972b178658aedd0a20d8a77fb6ad5d847ca8eb",
+    "comparison": "reviews/Half-Line-Extension.codex.comparison.md",
+    "comparison_sha256": "912bb34b5e7f509f3cf1b9e81546d4ab31bcc5d10d77c50308e8341062a6a616",
+    "reviewed_commit": "0cf9b5f0abe38de87d2d838ee977df2ddfbe45b2",
+    "date": "2026-11-30T04:59:22+00:00"
+  }
+]

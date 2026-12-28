@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "092f68cfab3e4a0d8637c58de9e343cd22631d8e258dd0c70db869dd1d53ca44",
+    "comparison": "reviews/Effective-Hamiltonian-Large-Oscillation.codex.comparison.md",
+    "comparison_sha256": "182a3fef8705c82a6c47401fc18723c9eccb946a22018eb4f2a782f7db0d1735",
+    "reviewed_commit": "624ecb296f3e20e5cce1d943a02d25da1c026bd4",
+    "date": "2026-12-13T04:48:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "092f68cfab3e4a0d8637c58de9e343cd22631d8e258dd0c70db869dd1d53ca44",
+    "comparison": "reviews/Effective-Hamiltonian-Large-Oscillation.antigravity.comparison.md",
+    "comparison_sha256": "a99ead45e281574f2b7fdf62dc83c3702609be30b3a7fb18c4844cab982f1514",
+    "reviewed_commit": "4c60dbda6415765f64247f4a27b184c5b8dfdfda",
+    "date": "2026-12-13T05:35:53+00:00"
+  }
+]

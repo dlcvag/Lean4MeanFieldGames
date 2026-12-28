@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.MFG.Uniqueness.TimeDependent",
+  "solution_module": "MFG.Uniqueness.TimeDependent",
+  "theorem_names": [
+    "MFG.Uniqueness.cylinder_firstOrder_lasryLions_pairing",
+    "MFG.Uniqueness.spacetime_coupling_pos_of_strictMono",
+    "MFG.Uniqueness.periodic_mfg_unique_classical",
+    "MFG.Uniqueness.periodic_secondOrder_lasryLions_pairing",
+    "MFG.Uniqueness.periodic_weakFP_of_classical"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7548a92463e6e35da363f510d5c8e4b43e217b7f92aabaee32f604c759c2e8b0",
+    "comparison": "reviews/Hopf-Lax-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "831ad726e6db44b311759c450ecca9282464c2b30fc6edc65ea6cf6679933b6c",
+    "reviewed_commit": "9d8c06f0fd9e0ff7934a9bb9b9ee709830c67078",
+    "date": "2026-12-10T16:33:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7548a92463e6e35da363f510d5c8e4b43e217b7f92aabaee32f604c759c2e8b0",
+    "comparison": "reviews/Hopf-Lax-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "a8e8ba3bfa59675705c8dcb4992cc9ed8e8dfc9eaa6448e9233d4ebd4f5500d6",
+    "reviewed_commit": "8e51f7b371dea9cf81ff2a5ca91e54dcc8b532cb",
+    "date": "2026-12-10T17:36:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cac81a545a97c2efdda72b21265d4d59ada292b56c79181aee713173fcfd20c6",
+    "comparison": "reviews/Hopf-Lax-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "080c2dd736467d6d800d110330bea54151106471b2d3c31600405d67e37c6f7e",
+    "reviewed_commit": "da40bef354f41c527fb7325bf10cbe1162717055",
+    "date": "2026-12-11T08:07:10+00:00"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.IsaacsExample",
+  "solution_module": "PDEBase.HamiltonJacobi.TerminalViscosity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.example3_7_lowerIsaacsHamiltonian",
+    "PDEBase.HamiltonJacobi.example3_7_upperIsaacsHamiltonian",
+    "PDEBase.HamiltonJacobi.example3_7_minimaxCondition"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

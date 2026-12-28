@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianMotionCoordinates",
+  "solution_module": "AnalysisBase.Stochastic.BrownianMotionCoordinates",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isPreBrownianMotion_of_measure_forall_mem_eq_lintegral",
+    "AnalysisBase.Stochastic.isBrownianMotion_of_measure_forall_mem_eq_lintegral",
+    "AnalysisBase.Stochastic.isPreBrownianMotion_iff_measure_forall_mem_eq_lintegral"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

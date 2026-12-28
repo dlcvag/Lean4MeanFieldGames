@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9268481a082775b4637d790db52e02c7d5945422f5989c3f5ce7b33e27b7cc10",
+    "comparison": "reviews/Brownian-Motion-Mean.codex.comparison.md",
+    "comparison_sha256": "7ea1c6b960eafdbd66e17ad733a30ee5d46e15a10f83507ef4046284d8cecaa8",
+    "reviewed_commit": "bad935a3954b68ea52b4b99f3d94de93f06d7ce6",
+    "date": "2026-12-19T05:46:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9268481a082775b4637d790db52e02c7d5945422f5989c3f5ce7b33e27b7cc10",
+    "comparison": "reviews/Brownian-Motion-Mean.codex.comparison.md",
+    "comparison_sha256": "532ca927310fffabb59a07829c979f5b06e972a58bb3bf549074ad676fca9b5e",
+    "reviewed_commit": "f6dd9f117af423d003e58fa34d1ca827b0b7dc91",
+    "date": "2026-12-19T07:23:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9268481a082775b4637d790db52e02c7d5945422f5989c3f5ce7b33e27b7cc10",
+    "comparison": "reviews/Brownian-Motion-Mean.antigravity.comparison.md",
+    "comparison_sha256": "ef5e5046a2f540d1113e9784ffaa558f488a509e3808d46811341e5be05163af",
+    "reviewed_commit": "617a0e01ed268597cabce097a5ae7d4abce77c0d",
+    "date": "2026-12-19T07:30:58+00:00"
+  }
+]

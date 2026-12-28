@@ -1,0 +1,27 @@
+# Fidelity audit (claude, claude-audit-1): Viscosity-Solution-Consistency
+
+Rechecked on 4 December 2026 against the branch spec/viscosity-relative-extrema. The note's statement and the four Lean statements are textually unchanged since 854f682c, but the definitions used in parts 1-3 changed: `IsViscositySubsolution` and `IsViscositySupersolution` now test at extrema of u - phi relative to `I ×ˢ univ` (`IsLocalMaxOn`/`IsLocalMinOn`) rather than ambient ones (owner's ruling of 3 December 2026, docs/SPEC_CHANGES.md). Since every statement here assumes hI (I open), I x R^d is a neighbourhood of each of its points, so a relative extremum at (t0,x0) in I x R^d is exactly an ambient one, and the hypotheses of parts 1-3 mean the same as before. The affected rows and paragraphs are revised; every verdict holds. Source re-read: Evans, literature/books/foundations/Evans2010.pdf, printed pp. 582-583 and 585-586.
+
+## Premises from the source
+Evans 2010, section 10.1.2, Theorem 1 (Consistency of viscosity solutions) (printed pp. 585-586). Setting: u_t + H(Du, x) = 0 in R^n x (0,infinity), u bounded and uniformly continuous, H continuous; viscosity sub/supersolution defined by test functions v in C^infinity (section 10.1.1 (16)-(17)): if u - v has a local maximum at (x0,t0) then v_t + H(Dv, x0) <= 0, and for a local minimum >= 0. Theorem 1: if u is a viscosity solution and u is differentiable at some point (x0,t0) then u_t(x0,t0) + H(Du(x0,t0), x0) = 0. The proof uses the "touching by a C^1 function" lemma (a function differentiable at a point is touched from above and below by C^1 functions with the same derivative there) and mollification of the C^1 test function to C^infinity (needs continuity of H).
+
+## Binder table
+| Binder or hypothesis | Classification | Why |
+|---|---|---|
+| d : N, H : R -> R^d -> (R^d)* -> R (time dependent, Hamiltonian evaluated on covectors) | ruled | section 14 generalization of the autonomous H(Du, x) to H(t, x, p); sketch: the touching lemma and the evaluation of the inequality at (t0,x0,Du) do not see how H depends on t; for part 4 only continuity of H at the point and nearby matters in the mollification step |
+| I open subset of R (hI) | ruled | section 14 generalization of the time interval (0,infinity); sketch: the argument is local near (t0,x0) in the open set I x R^d |
+| u continuous on I x R^d (hu_cont); boundedness and uniform continuity of the source dropped | ruled | section 14 generalization (weaker hypothesis); sketch: the touching lemma is local and needs continuity near the point; global boundedness is not used |
+| t0 in I and x0, u differentiable at (t0,x0) | source | the point of differentiability |
+| parts 1-3: IsViscositySubsolution, Supersolution, Solution (global C^1 test functions, extrema relative to I x R^d; under hI the same as ambient extrema) | standing | the project's definition of viscosity solution through C^1 test functions (audited in its own notes); for continuous H and continuous u it is equivalent to Evans' C^infinity test functions (isViscositySubsolution_iff_contDiffOn_infty), and for H without continuity it is simply the stronger notion; no continuity of H is needed in parts 1-3 because C^1 tests give the touching function directly |
+| part 4: H continuous on I x R^d x (R^d)*; the local max inequality <= 0 and the local min inequality >= 0 against all phi in C^infinity on I x R^d | source | exactly Evans' definition and hypotheses (H continuous, C^infinity test functions) |
+| conclusions: u_t + H(t0,x0,D_x u) <= 0, >= 0, = 0 | source | the three classical-sense statements at a differentiability point |
+
+## Own check of the mathematics
+Parts 1 and 2: u continuous and differentiable at p0 = (t0,x0) gives a C^1 function phi with u - phi having a local max (resp. min) at p0 and D phi(p0) = D u(p0) (touching lemma; the construction is local, so it works on the open set I x R^d, extended to a globally C^1 function by a cutoff). The definition at phi gives phi_t + H(t0,x0,D_x phi) <= 0 (resp. >= 0), and D phi = D u at p0 gives the claim. Part 3 is the conjunction. Part 4: for continuous H, mollify phi to phi_eps in C^infinity with phi_eps -> phi in C^1 locally uniformly, u - phi_eps has a local max at points p_eps -> p0 (strict max), and passing to the limit using continuity of H and D phi_eps(p_eps) -> D phi(p0) = D u(p0) gives the inequality; then both inequalities give equality. The statements are true.
+
+## Note against Lean
+The four Lean theorems (viscositySubsolution_pde_le_zero_of_differentiableAt, viscositySupersolution_pde_ge_zero_of_differentiableAt, viscositySolution_pde_eq_zero_of_differentiableAt, pde_eq_zero_of_contDiffOn_infty_viscosity) state the four items: with deriv (s -> u (s, x0)) t0 + H t0 x0 (fderiv (y -> u (t0, y)) x0) compared to 0 (the partial derivatives are genuine since u is jointly differentiable at the point). The definitions: IsViscositySubsolution I H u is: for all C^1 phi, t0 in I, x0, local max of u - phi at (t0,x0) relative to I x R^d (IsLocalMaxOn, equal to the ambient IsLocalMax at points of the open set I x R^d) implies fderiv phi (1,0) + H t0 x0 (fderiv phi restricted to the spatial slot) <= 0; the supersolution is the mirror. In part 4 the local max is IsLocalMaxOn relative to I x R^d and phi is ContDiffOn infinity on I x R^d, with fderiv genuine since I is open. Not a weak target: all four items of the note are stated.
+
+`mfg.py coherence` prints no warning for this note or its declarations.
+
+Verdict: PASS

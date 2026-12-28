@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "575b13595fffa331a9c3c023bd27dbb414956722065689483c0d5625c12885f4",
+    "comparison": "reviews/Almost-Periodic-Effective-Hamiltonian-Convex-Inf-Sup.codex.comparison.md",
+    "comparison_sha256": "623375bb9e6e49f59bae94921e4149e87302f682925285e821360dc7b259f89e",
+    "reviewed_commit": "c3765ddc77917bc0bb5b4bee5aeb3b065ee48669",
+    "date": "2026-12-13T04:32:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "575b13595fffa331a9c3c023bd27dbb414956722065689483c0d5625c12885f4",
+    "comparison": "reviews/Almost-Periodic-Effective-Hamiltonian-Convex-Inf-Sup.antigravity.comparison.md",
+    "comparison_sha256": "2a41c3a60768fa06be8adf6b5debe2f9d6f7764c34f4b4e72770bf25535e95fb",
+    "reviewed_commit": "c44537b1d073e9d7c8d0e705a19f4aedb23a46ae",
+    "date": "2026-12-13T05:17:05+00:00"
+  }
+]

@@ -1,0 +1,11 @@
+id = "ABGU-TRACE-TEMPORAL"
+assigned_to = "claude"
+priority = 7
+tasks = ["ABGU-TRACE-TEMPORAL"]
+public_contract = "exempt"
+public_contract_reason = "A step of one proof. The public contract is the paper's challenge and its notes, which the last packet, ABGU-EXISTENCE-MAIN, connects."
+allowed_paths = [
+  "examples/AlmadehBakaryanGomesUcer2026/lean/Papers/AlmadehBakaryanGomesUcer2026/Existence/TraceTemporal.lean",
+  "delegated/ABGU-TRACE-TEMPORAL/PROPOSAL.md",
+  "delegated/ABGU-TRACE-TEMPORAL/REPORT.md",
+]

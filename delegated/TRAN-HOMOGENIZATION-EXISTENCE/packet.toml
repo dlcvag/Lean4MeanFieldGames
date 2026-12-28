@@ -1,0 +1,11 @@
+id = "TRAN-HOMOGENIZATION-EXISTENCE"
+assigned_to = "antigravity"
+priority = 25
+tasks = ["TRAN-HOMOGENIZATION-EXISTENCE"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianLargeTimeExistence.lean",
+  "lean/PDEBase/HamiltonJacobi/CauchyExistenceLipschitzData.lean",
+  "lean/PDEBase/HamiltonJacobi/PeriodicHomogenizationExistence.lean",
+  "docs/proposals/TRAN-HOMOGENIZATION-EXISTENCE.md",
+  "delegated/TRAN-HOMOGENIZATION-EXISTENCE/REPORT.md",
+]

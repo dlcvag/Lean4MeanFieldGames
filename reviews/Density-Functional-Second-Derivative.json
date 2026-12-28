@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "93a6545435c12f955f38a634de4b98e5ef917d43788673b7ad412d1189d9ecfe",
+    "comparison": "reviews/Density-Functional-Second-Derivative.codex.comparison.md",
+    "comparison_sha256": "367a24e5a1b217b01bedeabe0b4b97def8b367b9d48f9184000bda7380eb4bb3",
+    "reviewed_commit": "9e46b4669dd982a9e31f7be224913ff57f740a86",
+    "date": "2026-12-17T08:20:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "93a6545435c12f955f38a634de4b98e5ef917d43788673b7ad412d1189d9ecfe",
+    "comparison": "reviews/Density-Functional-Second-Derivative.antigravity.comparison.md",
+    "comparison_sha256": "36670e8799ddd5421943097addc8cd6923f550d5664944382dda833a615a9801",
+    "reviewed_commit": "637529bfbb3ceca721dfb9c24e08e019c1430e5e",
+    "date": "2026-12-17T14:39:56+00:00"
+  }
+]

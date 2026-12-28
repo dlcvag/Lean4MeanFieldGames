@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "824f62bc27639285c7d747814c15841103981fabe59b04313cce04b2c80f70e5",
+    "comparison": "reviews/Lipschitz-Domain-Compact-Embedding-Linfty.comparison.md",
+    "comparison_sha256": "09896e1b8c2b552e1af2555b5e89387926f21ea4254eae9ffce09921ab2b0865",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:13:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "824f62bc27639285c7d747814c15841103981fabe59b04313cce04b2c80f70e5",
+    "comparison": "reviews/Lipschitz-Domain-Compact-Embedding-Linfty.comparison.md",
+    "comparison_sha256": "09896e1b8c2b552e1af2555b5e89387926f21ea4254eae9ffce09921ab2b0865",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:24:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "824f62bc27639285c7d747814c15841103981fabe59b04313cce04b2c80f70e5",
+    "comparison": "reviews/Lipschitz-Domain-Compact-Embedding-Linfty.comparison.md",
+    "comparison_sha256": "1e624c2921143d6077d25c976343386b7d4f38eeb1dc3ced0680ff7128b3cc9b",
+    "reviewed_commit": "b9eb4f7737d73d8ff7143c4b82c7274dfd04ca92",
+    "date": "2026-11-26T02:36:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3471e82e353504825537a009802d7997d35c35dd285e82a0c242208222239e44",
+    "comparison": "reviews/Lipschitz-Domain-Compact-Embedding-Linfty.antigravity.comparison.md",
+    "comparison_sha256": "6504f5f8dbd41f9bb93d211f50f5a9f70a9f5657c88ddf0d8c9fdc1a08fecc7d",
+    "reviewed_commit": "d9f2e5285938e03ad9040fd4985c38fed78db4a0",
+    "date": "2026-12-03T04:47:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3471e82e353504825537a009802d7997d35c35dd285e82a0c242208222239e44",
+    "comparison": "reviews/Lipschitz-Domain-Compact-Embedding-Linfty.comparison.md",
+    "comparison_sha256": "960ad202642446e746baf193696f68b0229f1be0957b07dc8ee4bb3bc58e17e2",
+    "reviewed_commit": "c54a78a8a2ad1719e908b7c20eb42e9f91200227",
+    "date": "2026-12-03T12:19:56+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+id = "FRIEDMAN-CLOSABLE-DIFFERENTIAL-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-CLOSABLE-DIFFERENTIAL-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Compact-Support-IBP.md",
+  "vault/AnalysisBase/Sobolev/Closable-Differential-Operator-Lp.md",
+  "vault/AnalysisBase/Sobolev/Closable-Differential-Operator-LinearPMap.md",
+  "Challenges/AnalysisBase/Sobolev/ClosableDifferentialOperator.lean",
+  "Challenges/AnalysisBase/Sobolev/ClosableDifferentialOperator.json",
+  "delegated/FRIEDMAN-CLOSABLE-DIFFERENTIAL-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1f1f71defab976f6e8c93ae42305848405b30d685db31d941094986541dc8883",
+    "comparison": "reviews/Interval-C1-Poincare.comparison.md",
+    "comparison_sha256": "59c86b1dbcb097be45430c12424b9e8a4355ef28fe62a1d7c48c2b3942fa176d",
+    "reviewed_commit": "87b8884ebc059ad593e9b473b66fbcaae211a728",
+    "date": "2026-11-28T04:39:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1f1f71defab976f6e8c93ae42305848405b30d685db31d941094986541dc8883",
+    "comparison": "reviews/Interval-C1-Poincare.comparison.md",
+    "comparison_sha256": "fcc5b08652de94bccd0e304f5051d9cb9ebb9494b5488bdea7e01a1456a877de",
+    "reviewed_commit": "831b9f163f5fb8b8c1129dde29c5125e278e0faa",
+    "date": "2026-12-04T06:49:58+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1f1f71defab976f6e8c93ae42305848405b30d685db31d941094986541dc8883",
+    "comparison": "reviews/Interval-C1-Poincare.claude.comparison.md",
+    "comparison_sha256": "d1110d5d358919116b235617416098c56ddabc65def95aa51ae5d70c74811224",
+    "reviewed_commit": "88d2a31a4b67b1f8ecfac9975aef22bce9e66345",
+    "date": "2026-12-04T06:50:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1f1f71defab976f6e8c93ae42305848405b30d685db31d941094986541dc8883",
+    "comparison": "reviews/Interval-C1-Poincare.claude.comparison.md",
+    "comparison_sha256": "a5320c205aa4fecdda1ccef753fd2b8206ee759b8a6af2a7025bfab271bf0514",
+    "reviewed_commit": "aaa353cc7f8f19c2bfaf1ce1bc58ff188f6c7fa1",
+    "date": "2026-12-04T09:43:14+00:00"
+  }
+]

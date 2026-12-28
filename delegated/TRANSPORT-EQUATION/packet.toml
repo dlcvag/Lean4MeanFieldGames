@@ -1,0 +1,9 @@
+id = "TRANSPORT-EQUATION"
+assigned_to = "antigravity"
+priority = 44
+tasks = ["TRANSPORT-EQUATION"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/TransportConstant.lean",
+  "docs/proposals/TRANSPORT-EQUATION.md",
+  "delegated/TRANSPORT-EQUATION/REPORT.md"
+]

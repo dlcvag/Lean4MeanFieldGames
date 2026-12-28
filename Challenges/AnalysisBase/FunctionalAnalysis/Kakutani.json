@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.Kakutani",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.Kakutani",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.kakutani_reflexive_iff_weakly_compact_ball",
+    "AnalysisBase.FunctionalAnalysis.reflexive_iff_dual_reflexive",
+    "AnalysisBase.FunctionalAnalysis.closed_convex_bounded_weakly_compact",
+    "AnalysisBase.FunctionalAnalysis.convex_coercive_minimizer_exists"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

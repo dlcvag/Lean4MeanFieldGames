@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8ad189fcf34d7134f1a2f7f697d6985e74b533a983dba415e20f415a74352e90",
+    "comparison": "reviews/Lp-Dual-Separable.comparison.md",
+    "reviewed_commit": "dfee62c9108e00833c6f1f13dbb288802775a186",
+    "date": "2026-11-02T11:19:40+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "8ad189fcf34d7134f1a2f7f697d6985e74b533a983dba415e20f415a74352e90",
+    "date": "2026-11-02T15:47:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9a787e03d4c82f1ae8cd81663498c1c8f5b7e5525e56b0f0c31fab729304c369",
+    "comparison": "reviews/Lp-Dual-Separable.comparison.md",
+    "comparison_sha256": "7ba316764c4bef90805b34b7164626fcf6b00a07127a88e00c230ef7cfca66d9",
+    "reviewed_commit": "82c9e254aa4562768f597099d193b680d7468f89",
+    "date": "2026-11-10T18:12:29+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9a787e03d4c82f1ae8cd81663498c1c8f5b7e5525e56b0f0c31fab729304c369",
+    "comparison": "reviews/Lp-Dual-Separable.codex.comparison.md",
+    "comparison_sha256": "281695131a076427e3413584118452fc58a1267146a8fdd0be7db2439e2ebee4",
+    "reviewed_commit": "caf482ff303d7cd6ed3c5a1685e3a4769758d94c",
+    "date": "2026-11-27T12:13:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4ae01732384bfa08a1979965197803faa173ab002fdec35af4d36a714b4a7b99",
+    "comparison": "reviews/Lp-Dual-Separable.codex.comparison.md",
+    "comparison_sha256": "96cfacec8c1f306bbfe615281793612a9f554d8831591664ae56a85d7921c7c6",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4ae01732384bfa08a1979965197803faa173ab002fdec35af4d36a714b4a7b99",
+    "comparison": "reviews/Lp-Dual-Separable.antigravity.comparison.md",
+    "comparison_sha256": "5e02614984fb6b2db17c0a4f9ca6fc1d2fd79aa236efe12868d288e08770a331",
+    "reviewed_commit": "ee9c9d93ee1af0e9582db968785faeb86ade07e1",
+    "date": "2026-11-27T20:20:16+00:00"
+  }
+]

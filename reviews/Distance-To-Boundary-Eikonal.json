@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2ea159800aba74466d0ea859ebb5779a44ce7ad84f9c27b8eaee2cd6a5b641ab",
+    "comparison": "reviews/Distance-To-Boundary-Eikonal.comparison.md",
+    "comparison_sha256": "75b75b55a1e5e476feee99012ff2041c3683ab0427d2602ccffa1fb11ba2eb8c",
+    "reviewed_commit": "21d00a4e93ab10955a5fdcb4a2e30bbb790aac90",
+    "date": "2026-11-30T19:25:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2ea159800aba74466d0ea859ebb5779a44ce7ad84f9c27b8eaee2cd6a5b641ab",
+    "comparison": "reviews/Distance-To-Boundary-Eikonal.codex.comparison.md",
+    "comparison_sha256": "aaca516f7f9813d755371b96e1abda5576ae94120f68e68a3895ac1cd807e3e6",
+    "reviewed_commit": "a944f026e2fa9fa54dbe8a62827ebb6b7759c117",
+    "date": "2026-12-04T13:17:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0836fd1b338fb9115943f429448aaf0634dc475634838fd5ef741671045cd7a8",
+    "comparison": "reviews/Distance-To-Boundary-Eikonal.comparison.md",
+    "comparison_sha256": "a1ff7518c40bf53b0ff679ee19a5ee68da7c9592f5ddb2e65b96185fa2c64140",
+    "reviewed_commit": "1d50922b1c0a7d12976c03d9d0a59fcdf9659000",
+    "date": "2026-12-07T11:32:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0836fd1b338fb9115943f429448aaf0634dc475634838fd5ef741671045cd7a8",
+    "comparison": "reviews/Distance-To-Boundary-Eikonal.codex.comparison.md",
+    "comparison_sha256": "c606648ebb0d53c750d3c8576f1f6ee4aefbbcbed46065b4e229f1a6156666ee",
+    "reviewed_commit": "1c60346971ef830086f8269cc8f37e8820001266",
+    "date": "2026-12-07T11:40:19+00:00"
+  }
+]

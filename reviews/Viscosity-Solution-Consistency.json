@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cbe31b31ddc5c7cc8c351300e72795b379c8e84ad190f91d1bfeb5f38af45e69",
+    "comparison": "reviews/Viscosity-Solution-Consistency.comparison.md",
+    "comparison_sha256": "68bc56b94a7982063675a6497e52b7821ec7996669f68603bc732c1b5db3c54a",
+    "reviewed_commit": "4eb7b3749afb0dc91b0b78eb27ba21ea71fbae74",
+    "date": "2026-11-29T03:32:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "cbe31b31ddc5c7cc8c351300e72795b379c8e84ad190f91d1bfeb5f38af45e69",
+    "comparison": "reviews/Viscosity-Solution-Consistency.claude.comparison.md",
+    "comparison_sha256": "e9e13b34a15017a85ec908a47d4bdfb9778d99bb603ac11e8c67d4317f4bc9df",
+    "reviewed_commit": "854f682c69fc88301463b3d1d772a38b04c0b9c6",
+    "date": "2026-11-29T17:25:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b04be3e343616f3a51ed87efb054fe413f76209c6af3b8c83c6bfd5f41d5b105",
+    "comparison": "reviews/Viscosity-Solution-Consistency.comparison.md",
+    "comparison_sha256": "11e6d65a3393a22fdf7759f8ddb225f55ef1edd2643e546eaef6557479a143f3",
+    "reviewed_commit": "3ad09e44915bc26af7a4db9077b00d4a925fadf8",
+    "date": "2026-12-03T22:40:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b04be3e343616f3a51ed87efb054fe413f76209c6af3b8c83c6bfd5f41d5b105",
+    "comparison": "reviews/Viscosity-Solution-Consistency.claude.comparison.md",
+    "comparison_sha256": "9d575ce1b05a7f1777900f8a17614633029accc40d15e38fd0774301372a4872",
+    "reviewed_commit": "7452549c29d166498464634dc1d8be23d3f76350",
+    "date": "2026-12-04T04:13:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b04be3e343616f3a51ed87efb054fe413f76209c6af3b8c83c6bfd5f41d5b105",
+    "comparison": "reviews/Viscosity-Solution-Consistency.codex.comparison.md",
+    "comparison_sha256": "d0ddbeb9c8d7876b1d73824677b12e8b9dae84b97f0a7a8134737c7cba1c7630",
+    "reviewed_commit": "a1ac771d7e8164a46397b554a73e85c64b028188",
+    "date": "2026-12-10T11:16:29+00:00"
+  }
+]

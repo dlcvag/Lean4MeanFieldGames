@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "eaf768625ce96ab328e5fad733c23209492c4d30fc21c328774a4341c98c6b76",
+    "comparison": "reviews/FGU-Exact-Sobolev-Gradient.codex.comparison.md",
+    "comparison_sha256": "e99cd8aaa974e1621820aa59b11efe267fe93321e74c8075de1a8f05ef9f042b",
+    "reviewed_commit": "427de72ae5ec894a080cdcd708eef7edb32ab29e",
+    "date": "2026-12-26T19:01:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "eaf768625ce96ab328e5fad733c23209492c4d30fc21c328774a4341c98c6b76",
+    "comparison": "reviews/FGU-Exact-Sobolev-Gradient.antigravity.comparison.md",
+    "comparison_sha256": "48c90cb3b40f5b1c4cfc1dadac2faac28f14c1444f1ebb56aea4a1767244c7e6",
+    "reviewed_commit": "0d716ee4f91e2a16f9303bbe388eb3d6d07d8525",
+    "date": "2026-12-26T21:45:48+00:00"
+  }
+]

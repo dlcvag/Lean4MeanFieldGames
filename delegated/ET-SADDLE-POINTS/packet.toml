@@ -1,0 +1,9 @@
+id = "ET-SADDLE-POINTS"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["ET-SADDLE-POINTS"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/SaddlePoints.lean",
+  "docs/proposals/ET-SADDLE-POINTS.md",
+  "delegated/ET-SADDLE-POINTS/REPORT.md",
+]

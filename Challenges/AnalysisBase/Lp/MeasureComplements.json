@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.MeasureComplements",
+  "solution_module": "AnalysisBase.Lp.MeasureComplements",
+  "theorem_names": [
+    "AnalysisBase.Lp.tendsto_measure_of_liminf_eq_limsup",
+    "AnalysisBase.Lp.exists_tendstoInMeasure_of_cauchyInMeasure",
+    "AnalysisBase.Lp.integrable_tfae",
+    "AnalysisBase.Lp.exists_simpleFunc_cauchy_ae_iff_tendstoInMeasure",
+    "AnalysisBase.Lp.tendsto_setIntegral_zero_of_liminf_eq_limsup_of_measure_zero",
+    "AnalysisBase.Lp.exists_delta_of_absolutelyContinuous",
+    "AnalysisBase.Lp.exists_delta_totalVariation_of_absolutelyContinuous"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

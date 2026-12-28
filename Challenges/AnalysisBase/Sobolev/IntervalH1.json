@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.IntervalH1",
+  "solution_module": "AnalysisBase.Sobolev.IntervalBanach",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.Interval.H1.value_equivW1p",
+    "AnalysisBase.Sobolev.Interval.H1.weakDeriv_equivW1p",
+    "AnalysisBase.Sobolev.Interval.H1.norm_eq",
+    "AnalysisBase.Sobolev.Interval.H1.inner_eq",
+    "AnalysisBase.Sobolev.Interval.h1Graph_isClosed",
+    "AnalysisBase.Sobolev.Interval.h1_complete",
+    "AnalysisBase.Sobolev.Interval.h1_separableSpace"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

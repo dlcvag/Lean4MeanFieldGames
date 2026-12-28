@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0fa8322af06e0829b4a7c4152f69b80798676d28c1523766817f564e29d9f0da",
+    "comparison": "reviews/Lagrangian-Perturbation.comparison.md",
+    "comparison_sha256": "988329d0957c14f4641db03fbe1e7a4ed4e93c1ae595b1aef2a28f501f1cfb7e",
+    "reviewed_commit": "420fbdbffb0f1eba95cd68368a060fc153a25508",
+    "date": "2026-11-28T19:17:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0fa8322af06e0829b4a7c4152f69b80798676d28c1523766817f564e29d9f0da",
+    "comparison": "reviews/Lagrangian-Perturbation.claude.comparison.md",
+    "comparison_sha256": "8338c4103cc63e2527c821d90703abd87f533385baa5c7d6c6782c8f4a0d58c4",
+    "reviewed_commit": "d644ca3f1a8f2d5c5b14ba0e79d28f553eeeff1e",
+    "date": "2026-11-29T13:39:20+00:00"
+  }
+]

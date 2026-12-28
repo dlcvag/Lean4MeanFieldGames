@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d40c8b40091698b91e1433e6480a1b317c1fa3c400518ced1699ce1823aa4baa",
+    "comparison": "reviews/Box-Integration-By-Parts-Zero-Boundary.comparison.md",
+    "comparison_sha256": "986e782f2c0939fede37b0ae28e015457051590ede2bf2b5b61d734ddd13cb59",
+    "reviewed_commit": "c5b1641288caf3ca2f3c38b7328bdf1ba8adc00f",
+    "date": "2026-11-28T01:23:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d40c8b40091698b91e1433e6480a1b317c1fa3c400518ced1699ce1823aa4baa",
+    "comparison": "reviews/Box-Integration-By-Parts-Zero-Boundary.claude.comparison.md",
+    "comparison_sha256": "e60395de6f0c989e04a96c3244f00996b699391083435e7c3b40f46263784f0c",
+    "reviewed_commit": "ca0df9d76bee96bab01b03541223919269fa4fee",
+    "date": "2026-11-28T19:41:59+00:00"
+  }
+]

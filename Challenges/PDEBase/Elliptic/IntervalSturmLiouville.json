@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.PDEBase.Elliptic.IntervalSturmLiouville",
+  "solution_module": "PDEBase.Elliptic.IntervalSturmLiouville",
+  "theorem_names": [
+    "PDEBase.Elliptic.interval_sturm_liouville_dirichlet_weak_solution",
+    "PDEBase.Elliptic.interval_sturm_liouville_dirichlet_h2_regularity",
+    "PDEBase.Elliptic.interval_sturm_liouville_dirichlet_classical_regularity",
+    "PDEBase.Elliptic.interval_neumann_homogeneous_solution",
+    "PDEBase.Elliptic.interval_neumann_inhomogeneous_solution",
+    "PDEBase.Elliptic.interval_neumann_classical_regularity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

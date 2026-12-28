@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6f4c3fce5937c33a757b5521e6a61a6fa0797863b6ff0ff3d04edf0b207f18a7",
+    "comparison": "reviews/Torus-Cell-Density-Transport-Rule.codex.comparison.md",
+    "comparison_sha256": "0f060f983a60173a80717825becc288fe14348c4f6e2325bcb4082466f75ef77",
+    "reviewed_commit": "6c9c9ab9247b9de6dcac6c861046c0eef707fe47",
+    "date": "2026-12-17T08:13:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6f4c3fce5937c33a757b5521e6a61a6fa0797863b6ff0ff3d04edf0b207f18a7",
+    "comparison": "reviews/Torus-Cell-Density-Transport-Rule.antigravity.comparison.md",
+    "comparison_sha256": "ae88008a8010266290d418cea1e30fdf19835baf1523f30a4bf310753f53e78e",
+    "reviewed_commit": "2888f69a6500974dc72ad6bcfc02e9c8457cecc1",
+    "date": "2026-12-17T14:19:39+00:00"
+  }
+]

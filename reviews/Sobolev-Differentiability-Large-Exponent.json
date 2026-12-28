@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "746b249c300b45b2a15677409a1d5a83e912a4b2f302dc38a4b358a2d7c89ec3",
+    "comparison": "reviews/Sobolev-Differentiability-Large-Exponent.codex.comparison.md",
+    "comparison_sha256": "d2a81a043867b940258ae57b1ea98a5897100db1531152ed555e4dd2d861f46a",
+    "reviewed_commit": "f3873bce2525c5eeea24f6b7b9352e1897754cb9",
+    "date": "2026-12-19T12:04:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "746b249c300b45b2a15677409a1d5a83e912a4b2f302dc38a4b358a2d7c89ec3",
+    "comparison": "reviews/Sobolev-Differentiability-Large-Exponent.antigravity.comparison.md",
+    "comparison_sha256": "8bbf2cea99be52879cd52059bbc2a016ca98bf8dcd22a52ad0146eda2d7ccc72",
+    "reviewed_commit": "63525ee6e2a2429adba638c6c259b4111ad2e086",
+    "date": "2026-12-19T14:19:15+00:00"
+  }
+]

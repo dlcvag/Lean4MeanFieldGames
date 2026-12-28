@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d48d00352165690f50e34dc65d24e7e9279555c34e1495437eb95c45d5ed1fcc",
+    "comparison": "reviews/Torus-Sobolev-Embedding-Subcritical-Le.comparison.md",
+    "comparison_sha256": "296629afd69b3a578306374708ca6d8054d76dd49a2e0718590f22d98bbcc6d3",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d48d00352165690f50e34dc65d24e7e9279555c34e1495437eb95c45d5ed1fcc",
+    "comparison": "reviews/Torus-Sobolev-Embedding-Subcritical-Le.codex.comparison.md",
+    "comparison_sha256": "1c93f84219983b0ef875b92e056ee9f5064dd496ac9bce5b691da3c941c9d21e",
+    "reviewed_commit": "7fe753d4192d872bc985b8900213dc5234a1ae97",
+    "date": "2026-11-23T07:25:17+00:00"
+  }
+]

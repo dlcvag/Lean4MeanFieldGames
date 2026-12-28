@@ -1,0 +1,15 @@
+id = "PHO-TAYLOR-REMAINDER-CONTRACT"
+assigned_to = "claude"
+priority = 40
+tasks = ["PHO-TAYLOR-REMAINDER-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Holder/Taylor-Poly.md",
+  "vault/AnalysisBase/Holder/Iterated-Deriv-Comp-Add-Smul.md",
+  "vault/AnalysisBase/Holder/Taylor-Poly-Iterated-FDeriv.md",
+  "vault/AnalysisBase/Holder/Taylor-Poly-Remainder-Bound.md",
+  "vault/AnalysisBase/Holder/Taylor-Poly-Remainder-Holder.md",
+  "vault/AnalysisBase/Holder/Taylor-Poly-Comp-Affine.md",
+  "Challenges/AnalysisBase/Holder/TaylorJets.lean",
+  "Challenges/AnalysisBase/Holder/TaylorJets.json",
+  "delegated/PHO-TAYLOR-REMAINDER-CONTRACT/REPORT.md",
+]

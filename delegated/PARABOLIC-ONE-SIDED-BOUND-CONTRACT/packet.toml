@@ -1,0 +1,18 @@
+id = "PARABOLIC-ONE-SIDED-BOUND-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["PARABOLIC-ONE-SIDED-BOUND-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Parabolic/Whole-Space-Parabolic-One-Sided-Bound-Subquadratic.md",
+  "vault/PDEBase/Parabolic/Whole-Space-Parabolic-One-Sided-Bound.md",
+  "vault/PDEBase/Parabolic/Whole-Space-Parabolic-Two-Sided-Bound-Subquadratic.md",
+  "vault/PDEBase/Parabolic/Whole-Space-Parabolic-Two-Sided-Bound.md",
+  "vault/PDEBase/Parabolic/Whole-Space-Parabolic-Sup-Bound.md",
+  "vault/PDEBase/Parabolic/Whole-Space-Parabolic-Comparison-Subquadratic.md",
+  "vault/PDEBase/Parabolic/Whole-Space-Parabolic-Comparison.md",
+  "vault/PDEBase/Parabolic/Whole-Space-Parabolic-Uniqueness-Subquadratic.md",
+  "vault/PDEBase/Parabolic/Whole-Space-Parabolic-Uniqueness.md",
+  "Challenges/PDEBase/Parabolic/WholeSpaceOneSidedBound.lean",
+  "Challenges/PDEBase/Parabolic/WholeSpaceOneSidedBound.json",
+  "delegated/PARABOLIC-ONE-SIDED-BOUND-CONTRACT/REPORT.md",
+]

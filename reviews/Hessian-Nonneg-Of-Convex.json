@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "317ae9f029786256d8f858e048bfc0d402510faf3950386b011e608f9222414e",
+    "comparison": "reviews/Hessian-Nonneg-Of-Convex.codex.comparison.md",
+    "comparison_sha256": "3578418a45f16624b6ef539c95e95473edd3ee2a71945df6d3ddd8e3d4eaba82",
+    "reviewed_commit": "b913aef416b6b4231ec27a8790796fc908388394",
+    "date": "2026-12-15T04:03:14+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "317ae9f029786256d8f858e048bfc0d402510faf3950386b011e608f9222414e",
+    "comparison": "reviews/Hessian-Nonneg-Of-Convex.antigravity.comparison.md",
+    "comparison_sha256": "c88da07b320bb367f19098e53b4d6614a241827c0ba95e4cf6d972fb02254df3",
+    "reviewed_commit": "c44e0a1acd615073da156910dbacbc656948be2b",
+    "date": "2026-12-15T11:05:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "317ae9f029786256d8f858e048bfc0d402510faf3950386b011e608f9222414e",
+    "comparison": "reviews/Hessian-Nonneg-Of-Convex.codex.comparison.md",
+    "comparison_sha256": "9a425eeb04a33022a3d4d200cc85746d0f828c95cfc5ba5085a59e1d36239c49",
+    "reviewed_commit": "41cdc0c4d9de30fa4eaef3a1e0a6d70c28bf488f",
+    "date": "2026-12-15T17:36:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "317ae9f029786256d8f858e048bfc0d402510faf3950386b011e608f9222414e",
+    "comparison": "reviews/Hessian-Nonneg-Of-Convex.codex.comparison.md",
+    "comparison_sha256": "b16d34ae0aaec94b0d857d89dcaf10f0f01c8b50cb53f54a7ff8abedc140bbdc",
+    "reviewed_commit": "3c06efa9ca792bc608cdeced8668b41cd5ca0561",
+    "date": "2026-12-16T15:09:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "317ae9f029786256d8f858e048bfc0d402510faf3950386b011e608f9222414e",
+    "comparison": "reviews/Hessian-Nonneg-Of-Convex.antigravity.comparison.md",
+    "comparison_sha256": "5130643ba5183f03ca02b12b348d9d97a73f0d76f06d0ab6d520587f62971a18",
+    "reviewed_commit": "42c08fb8b4b188298c32fb4e549512b928574de3",
+    "date": "2026-12-20T11:41:25+00:00"
+  }
+]

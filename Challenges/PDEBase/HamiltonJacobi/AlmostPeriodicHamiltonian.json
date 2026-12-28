@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.AlmostPeriodicHamiltonian",
+  "solution_module": "PDEBase.HamiltonJacobi.AlmostPeriodicHamiltonian",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.example_quasiperiodic_isAlmostPeriodicInSpace",
+    "PDEBase.HamiltonJacobi.example_quasiperiodic_coercive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

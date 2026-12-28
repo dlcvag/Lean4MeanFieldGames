@@ -1,0 +1,4 @@
+id = "NEMYTSKII"
+assigned_to = "antigravity"
+tasks = ["NEMYTSKII-LP", "NEMYTSKII-CONTINUOUS"]
+allowed_paths = ["lean/AnalysisBase/Lp/Nemytskii.lean", "delegated/NEMYTSKII/REPORT.md"]

@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1874c56c8da17668cebc196efc30674d14f84893e2aa0700fd7b5b83661e0c79",
+    "comparison": "reviews/Box-C1-Slice-Holder.comparison.md",
+    "comparison_sha256": "142a4957bf9ac787c0bc408e1e976d218eece365b163ce9f8ebf3e1d006f5d7e",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1874c56c8da17668cebc196efc30674d14f84893e2aa0700fd7b5b83661e0c79",
+    "comparison": "reviews/Box-C1-Slice-Holder.antigravity.comparison.md",
+    "comparison_sha256": "d4e0bc87f3214dd9bf64767842bb6d621973acdcd62dabf27bc9cf95b0339f93",
+    "reviewed_commit": "31dcfb130fbaf6f08093de422a324de0e7412449",
+    "date": "2026-11-25T02:12:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9068932bba883e6bc77254190758dd03e83b05ae58a024cf166ee06ca03cd398",
+    "comparison": "reviews/Box-C1-Slice-Holder.antigravity.comparison.md",
+    "comparison_sha256": "137207d7f7bb7e2a7bbebbf492bda9fad14457eef064d58c866444a879064e1a",
+    "reviewed_commit": "aaf4ece20ed70cc9ce6d8e076b6a245cae14bf77",
+    "date": "2026-12-08T04:42:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9068932bba883e6bc77254190758dd03e83b05ae58a024cf166ee06ca03cd398",
+    "comparison": "reviews/Box-C1-Slice-Holder.claude.comparison.md",
+    "comparison_sha256": "929d91b987fc4e1f8f8f4223f355e7e55c21120a452813733e2415293f6b43c7",
+    "reviewed_commit": "b420c6ff0f892e989e63d68383f8b2ecc4d12c26",
+    "date": "2026-12-15T04:17:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9068932bba883e6bc77254190758dd03e83b05ae58a024cf166ee06ca03cd398",
+    "comparison": "reviews/Box-C1-Slice-Holder.codex.comparison.md",
+    "comparison_sha256": "dbeb1dda998ab9646dd5314d230f54ceeeee6230bc09f3263d4a137dc10cbb17",
+    "reviewed_commit": "2f07165420450659465a71296cf5493423b955fe",
+    "date": "2026-12-15T04:25:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9068932bba883e6bc77254190758dd03e83b05ae58a024cf166ee06ca03cd398",
+    "comparison": "reviews/Box-C1-Slice-Holder.antigravity.comparison.md",
+    "comparison_sha256": "620c47d055330e837b8254707c6b8a11dbdca8161f9167c299f80d6a6e8c7112",
+    "reviewed_commit": "364a2e1b94779772b14730dba6e4ef8eab42bb17",
+    "date": "2026-12-15T06:35:40+00:00"
+  }
+]

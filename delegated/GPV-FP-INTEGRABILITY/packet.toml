@@ -1,0 +1,9 @@
+id = "GPV-FP-INTEGRABILITY"
+assigned_to = "antigravity"
+priority = 59
+tasks = ["GPV-FP-INTEGRABILITY"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/IntegrabilityEstimates.lean",
+  "docs/proposals/GPV-FP-INTEGRABILITY.md",
+  "delegated/GPV-FP-INTEGRABILITY/REPORT.md"
+]

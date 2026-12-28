@@ -1,0 +1,13 @@
+id = "MONOTONE-ROOT-C1-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["MONOTONE-ROOT-C1-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Monotone-Root-Has-Deriv.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Monotone-Root-ContDiff.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Monotone-Root-Strict-Monotone.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Monotone-Root-Exists-Unique.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/MonotoneRootC1.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/MonotoneRootC1.json",
+  "delegated/MONOTONE-ROOT-C1-CONTRACT/REPORT.md",
+]

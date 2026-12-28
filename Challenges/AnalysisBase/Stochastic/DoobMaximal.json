@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.DoobMaximal",
+  "solution_module": "AnalysisBase.Stochastic.DoobMaximal",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.doob_maximal_ineq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,8 @@
+id = "RELEASE-ATTRIBUTION-AUDIT"
+assigned_to = "codex"
+priority = 61
+tasks = ["RELEASE-ATTRIBUTION-AUDIT"]
+allowed_paths = [
+  "docs/release/ATTRIBUTION_AUDIT.md",
+  "delegated/RELEASE-ATTRIBUTION-AUDIT/REPORT.md"
+]

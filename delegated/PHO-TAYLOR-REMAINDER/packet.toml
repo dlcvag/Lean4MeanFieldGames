@@ -1,0 +1,10 @@
+id = "PHO-TAYLOR-REMAINDER"
+assigned_to = "claude"
+priority = 151
+tasks = ["PHO-TAYLOR-REMAINDER"]
+allowed_paths = [
+  "lean/AnalysisBase/Holder/TaylorJets.lean",
+  "docs/proposals/PHO-TAYLOR-REMAINDER.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-TAYLOR-REMAINDER/REPORT.md"
+]

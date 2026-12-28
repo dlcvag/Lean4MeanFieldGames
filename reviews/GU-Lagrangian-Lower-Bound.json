@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0205d1d83707289cb5c298b2292daa2b9b16aae1b38ac1d99027688a012bf6cc",
+    "comparison": "reviews/GU-Lagrangian-Lower-Bound.comparison.md",
+    "comparison_sha256": "3f56a4b07185fc317ed1cd760fa2fb0247a5531b7f6d45751dbbf44e03c1adaf",
+    "reviewed_commit": "94222de838a16e984a1cf5d610eb76869f83227f",
+    "date": "2026-11-28T18:07:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0205d1d83707289cb5c298b2292daa2b9b16aae1b38ac1d99027688a012bf6cc",
+    "comparison": "reviews/GU-Lagrangian-Lower-Bound.antigravity.comparison.md",
+    "comparison_sha256": "5233fb0ab952eef3c19ab3fa78911e12f9d80ddc3af05f55369d2322c204fbde",
+    "reviewed_commit": "3580b5537cf9eb555b1d73a29d1385b97a995740",
+    "date": "2026-11-29T01:01:21+00:00"
+  }
+]

@@ -1,0 +1,8 @@
+id = "BV-COAREA"
+assigned_to = "antigravity"
+tasks = ["BV-COAREA"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/Coarea.lean",
+  "docs/proposals/BV-COAREA.md",
+  "delegated/BV-COAREA/REPORT.md",
+]

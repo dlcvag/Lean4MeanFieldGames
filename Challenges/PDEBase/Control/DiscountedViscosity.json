@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.DiscountedViscosity",
+  "solution_module": "PDEBase.Control.DiscountedViscosity",
+  "theorem_names": [
+    "PDEBase.Control.uniformContinuous_discountedValue",
+    "PDEBase.Control.discountedValue_isStaticViscositySolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

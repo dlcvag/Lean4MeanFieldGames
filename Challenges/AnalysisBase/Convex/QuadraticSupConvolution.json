@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.QuadraticSupConvolution",
+  "solution_module": "AnalysisBase.Convex.QuadraticSupConvolutionDifferentials",
+  "theorem_names": [
+    "AnalysisBase.Convex.quadraticInfConvolution_eq_neg_quadraticSupConvolution",
+    "AnalysisBase.Convex.quadraticSupConvolution_bounds",
+    "AnalysisBase.Convex.convexOn_quadraticSupConvolution_add_sq",
+    "AnalysisBase.Convex.quadraticSupConvolution_isSupergradient_norm_le_and_shift"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

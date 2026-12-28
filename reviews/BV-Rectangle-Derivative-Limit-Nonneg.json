@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a70d9f4de159ac1ec4e5824cbbb60c44d193d39361edb9bd94c68704953e99f9",
+    "comparison": "reviews/BV-Rectangle-Derivative-Limit-Nonneg.codex.comparison.md",
+    "comparison_sha256": "4417793d32b9965fba047c945540add9abd27d39b299f27d4bdd66247403431c",
+    "reviewed_commit": "bfc1de8d062c54c611b187242ec7173679100116",
+    "date": "2026-12-11T19:48:15+00:00"
+  }
+]

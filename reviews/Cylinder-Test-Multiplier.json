@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c9d892abf7278ce8312498d33d36318f1bc0a722f690c596829774c98fa99c5d",
+    "comparison": "reviews/Cylinder-Test-Multiplier.comparison.md",
+    "comparison_sha256": "3ee4a1f0e5ba678c7bfdad73729446b7920720c41730e0e9f2e8ce7b8608e50a",
+    "reviewed_commit": "0695be8e8aece5656eea1fcce638d20de8aba16b",
+    "date": "2026-11-28T04:20:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c9d892abf7278ce8312498d33d36318f1bc0a722f690c596829774c98fa99c5d",
+    "comparison": "reviews/Cylinder-Test-Multiplier.claude.comparison.md",
+    "comparison_sha256": "ce517a85685daf73b3cc6c47e59b32b9a3f6de17350688edc7e3379c833a284d",
+    "reviewed_commit": "7d8cea7727770bb78e784be30cb12731ffb3284a",
+    "date": "2026-11-28T22:51:23+00:00"
+  }
+]

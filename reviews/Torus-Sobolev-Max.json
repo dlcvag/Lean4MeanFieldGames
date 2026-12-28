@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ca60298cbf970c1ccf901f28cb117a99e2c8a623c770895412becfb71278dca",
+    "comparison": "reviews/Torus-Sobolev-Max.comparison.md",
+    "comparison_sha256": "302cc33e8dba3c992a527e7d13233ad0c7487779bc38adf33c19ccf0811f9580",
+    "reviewed_commit": "7aa00168953b3d5e19758fb469cbdf355bb07eb5",
+    "date": "2026-11-28T07:01:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "69ada594f6f06365cd3c09400715fbd1a1c62222b7099e2b8bd0c44a5ae584fa",
+    "comparison": "reviews/Torus-Sobolev-Max.comparison.md",
+    "comparison_sha256": "def9d63d5b54d3c14e9aac628f42109d9d71a7767995d9ffd3d7348ad4806ba7",
+    "reviewed_commit": "57197e53aa3362e0516defe7c77c6f72dc570dc2",
+    "date": "2026-12-03T16:49:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "69ada594f6f06365cd3c09400715fbd1a1c62222b7099e2b8bd0c44a5ae584fa",
+    "comparison": "reviews/Torus-Sobolev-Max.claude.comparison.md",
+    "comparison_sha256": "90a1f5ab3e428542d8e915490a0362be70c49168400f5571cfe5e9371ad8cf9c",
+    "reviewed_commit": "025560bb32bc802bb346845bb97da32b316e9e43",
+    "date": "2026-12-15T04:19:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "69ada594f6f06365cd3c09400715fbd1a1c62222b7099e2b8bd0c44a5ae584fa",
+    "comparison": "reviews/Torus-Sobolev-Max.codex.comparison.md",
+    "comparison_sha256": "250615b520e90dd451014471e46fb2fd123975292288a74aaa6cfe99a8a2d671",
+    "reviewed_commit": "b25f05c8f5245987db6f7c2d139cdde30e588546",
+    "date": "2026-12-15T04:25:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "69ada594f6f06365cd3c09400715fbd1a1c62222b7099e2b8bd0c44a5ae584fa",
+    "comparison": "reviews/Torus-Sobolev-Max.comparison.md",
+    "comparison_sha256": "dc5b36b31d0cda6ed65278aa4a87074737e95314892465fa30b8d8c0a6f8376f",
+    "reviewed_commit": "f65c57339d788f1fd4c7b65562ffef9cb56d04ce",
+    "date": "2026-12-15T06:51:16+00:00"
+  }
+]

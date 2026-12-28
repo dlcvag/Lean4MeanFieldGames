@@ -1,0 +1,5 @@
+id = "VALLEE-POUSSIN"
+assigned_to = "antigravity"
+priority = 2
+tasks = ["VALLEE-POUSSIN", "VALLEE-POUSSIN-CONVERSE"]
+allowed_paths = ["lean/AnalysisBase/Lp/ValleePoussin.lean", "delegated/VALLEE-POUSSIN/REPORT.md"]

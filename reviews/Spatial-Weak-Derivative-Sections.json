@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2b7520dfabcff0392d73c0f326fa69c206ee1d94e132f6052e6c87433fa4ed31",
+    "comparison": "reviews/Spatial-Weak-Derivative-Sections.comparison.md",
+    "reviewed_commit": "6bce9dc5fa83d970b763425998e0eb80a5abc396",
+    "date": "2026-11-04T15:28:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0b300afc6d37018025bbb1be9259b49ca985329548fd04206574c7da20e36b4f",
+    "comparison": "reviews/Spatial-Weak-Derivative-Sections.comparison.md",
+    "reviewed_commit": "ee885d132020c848d0709017326e1476c3abbb08",
+    "date": "2026-11-10T11:50:20+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "0b300afc6d37018025bbb1be9259b49ca985329548fd04206574c7da20e36b4f",
+    "date": "2026-11-11T05:53:09+00:00"
+  }
+]

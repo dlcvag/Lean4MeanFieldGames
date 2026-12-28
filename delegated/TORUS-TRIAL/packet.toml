@@ -1,0 +1,6 @@
+id = "TORUS-TRIAL"
+assigned_to = "codex"
+tasks = ["TORUS-TRIAL"]
+allowed_paths = ["lean/AnalysisBase/Domains/TorusTrial.lean", "lean/AnalysisBase/Domains/CylinderTrial.lean", "docs/TORUS_TRIAL.md", "delegated/TORUS-TRIAL/REPORT.md"]
+# A comparison for a person to decide on. Its Lean stayed off main by decision.
+land = false

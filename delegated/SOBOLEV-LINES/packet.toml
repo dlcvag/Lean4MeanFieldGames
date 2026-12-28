@@ -1,0 +1,9 @@
+id = "SOBOLEV-LINES"
+assigned_to = "antigravity"
+priority = 90
+tasks = ["SOBOLEV-LINES"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/SobolevLines.lean",
+  "docs/proposals/SOBOLEV-LINES.md",
+  "delegated/SOBOLEV-LINES/REPORT.md",
+]

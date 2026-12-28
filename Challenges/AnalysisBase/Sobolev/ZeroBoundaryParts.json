@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.ZeroBoundaryParts",
+  "solution_module": "AnalysisBase.Sobolev.ZeroBoundaryParts",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.integral_value_mul_lineDeriv_eq_neg_of_mem_w1p0Submodule",
+    "AnalysisBase.Sobolev.integral_value_mul_lineDeriv_eq_neg_of_continuousOn_closure",
+    "AnalysisBase.Sobolev.integral_norm_gradient_sq_eq_neg_integral_value_mul_laplacian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

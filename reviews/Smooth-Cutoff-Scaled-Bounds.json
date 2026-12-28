@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "270a9632d246edcf3f55b3e911fd8f5ff0b176df28c44a4e4650c3bc97ab16a2",
+    "comparison": "reviews/Smooth-Cutoff-Scaled-Bounds.codex.comparison.md",
+    "comparison_sha256": "6fb23253bba8051868829fd8e49637a29e9482cb7840b8d6e0e1d490cd127f6f",
+    "reviewed_commit": "7c96528f57120dfb236d8d5cae6685dfa8ad0009",
+    "date": "2026-12-11T19:58:33+00:00"
+  }
+]

@@ -1,0 +1,8 @@
+id = "PARABOLIC-WEAK-MAXIMUM-PRINCIPLE"
+assigned_to = "antigravity"
+tasks = ["PARABOLIC-WEAK-MAXIMUM-PRINCIPLE"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/WeakMaximumPrinciple.lean",
+  "docs/proposals/PARABOLIC-WEAK-MAXIMUM-PRINCIPLE.md",
+  "delegated/PARABOLIC-WEAK-MAXIMUM-PRINCIPLE/REPORT.md",
+]

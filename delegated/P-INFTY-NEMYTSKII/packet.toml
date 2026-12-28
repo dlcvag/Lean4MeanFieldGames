@@ -1,0 +1,18 @@
+id = "P-INFTY-NEMYTSKII"
+assigned_to = "codex"
+priority = 30
+model = "gpt-6-astra"
+effort = "ultra"
+tasks = ["P-INFTY-NEMYTSKII"]
+allowed_paths = [
+  "Challenges/AnalysisBase/Lp/NemytskiiMixed.lean",
+  "lean/AnalysisBase/Lp/NemytskiiMixed.lean",
+  "vault/AnalysisBase/Lp/Nemytskii-Mixed-Lp.md",
+  "vault/AnalysisBase/Lp/Nemytskii-Mixed-Nonneg-Lp.md",
+  "vault/AnalysisBase/Lp/Nemytskii-Mixed-Vec-Lp.md",
+  "vault/AnalysisBase/Lp/Nemytskii-Mixed-Nonneg-Vec-Lp.md",
+  "docs/SPEC_CHANGES.md",
+  "delegated/P-INFTY-NEMYTSKII/REPORT.md",
+]
+writes_statements = true
+writes_statements_reason = "Owner rulings R12 and R15 (pending_decisions.md): drop the p ≠ ∞ exclusion from the existing statement, with the change logged in docs/SPEC_CHANGES.md."

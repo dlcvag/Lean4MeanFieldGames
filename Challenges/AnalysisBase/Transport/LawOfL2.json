@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Transport.LawOfL2",
+  "solution_module": "AnalysisBase.Transport.LawOfL2",
+  "theorem_names": [
+    "AnalysisBase.Transport.lawOfFun_congr_ae",
+    "AnalysisBase.Transport.dist_lawOfFun_sq_le",
+    "AnalysisBase.Transport.dist_lawOfLp_le",
+    "AnalysisBase.Transport.dist_pairLaw_sq_le",
+    "AnalysisBase.Transport.marginalFst_pairLaw",
+    "AnalysisBase.Transport.marginalSnd_pairLaw",
+    "AnalysisBase.Transport.lipschitzWith_marginalFst",
+    "AnalysisBase.Transport.lipschitzWith_marginalSnd",
+    "AnalysisBase.Transport.dist_safeLaw_sq_le",
+    "AnalysisBase.Transport.dist_safePairLaw_sq_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

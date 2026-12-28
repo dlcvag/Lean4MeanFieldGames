@@ -1,0 +1,12 @@
+id = "TAUCETI-SOBOLEV-BOUNDARY-INTERFACE"
+assigned_to = "claude"
+priority = 6
+tasks = ["TAUCETI-SOBOLEV-BOUNDARY-INTERFACE"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's results on truncation, restriction, traces on half-spaces and graph regions, convex Poincaré inequalities and interior Hölder estimates in the new interface module `AnalysisBase/Interface/SobolevBoundary.lean`."
+allowed_paths = [
+  "lean/AnalysisBase/Interface/SobolevBoundary.lean",
+  "docs/SPEC_CHANGES.md",
+  "docs/proposals/TAUCETI-SOBOLEV-BOUNDARY-INTERFACE.md",
+  "delegated/TAUCETI-SOBOLEV-BOUNDARY-INTERFACE/REPORT.md"
+]

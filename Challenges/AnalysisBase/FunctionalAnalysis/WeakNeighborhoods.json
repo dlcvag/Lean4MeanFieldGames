@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.WeakNeighborhoods",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.WeakNeighborhoods",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.hasBasis_nhds_weakSpace",
+    "AnalysisBase.FunctionalAnalysis.hasBasis_nhds_weakDual"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0196831c2983e86633a8321a3aa1b4220854bccbd0b4b4233c02af097d10a7c1",
+    "comparison": "reviews/Boundary-Inequality-Calculus.comparison.md",
+    "comparison_sha256": "9b4deb56853433de81050d63d14b2db5d1bb2830cc8004ef073548df0589d7ad",
+    "reviewed_commit": "3745e351e57c4f5946b00f9afeef1d24e0db44e0",
+    "date": "2026-11-25T11:19:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9976a16121cd7a9aadcae47cf580e8c45999daeebd290da6ccb01640ff787ad5",
+    "comparison": "reviews/Boundary-Inequality-Calculus.comparison.md",
+    "comparison_sha256": "038eebe82ac4f60d39bbf54e1c7a97f8ed2a348dce2566ba89f7930e18f25c0c",
+    "reviewed_commit": "a0a1bf7a9787e2b1ba43bf6d496a4266f9757807",
+    "date": "2026-11-25T18:51:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fe374e6fcbb2c31219a500a06b2261dc05eeef1327018ea627af5ac2c3315700",
+    "comparison": "reviews/Boundary-Inequality-Calculus.antigravity.comparison.md",
+    "comparison_sha256": "2ed2567109527d9bfcc366729d298ae660f9564ec0b10246c3f92e16467d9306",
+    "reviewed_commit": "27a6029bea9191e77b59143c26c963681946ae85",
+    "date": "2026-12-03T04:43:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fe374e6fcbb2c31219a500a06b2261dc05eeef1327018ea627af5ac2c3315700",
+    "comparison": "reviews/Boundary-Inequality-Calculus.comparison.md",
+    "comparison_sha256": "3b4d1385e7de2ed889baf7ab1e4cc54bcddf62e601f5aab43749f920f3a4f587",
+    "reviewed_commit": "c54a78a8a2ad1719e908b7c20eb42e9f91200227",
+    "date": "2026-12-03T12:19:56+00:00"
+  }
+]

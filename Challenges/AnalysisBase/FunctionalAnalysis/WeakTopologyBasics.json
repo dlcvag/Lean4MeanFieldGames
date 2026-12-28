@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.WeakTopologyBasics",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.WeakTopologyBasics",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.weakSpace_isTopologicalBasis",
+    "AnalysisBase.FunctionalAnalysis.finiteDimensional_weak_eq_norm",
+    "AnalysisBase.FunctionalAnalysis.weakStar_convergence_properties",
+    "AnalysisBase.FunctionalAnalysis.weakStar_hyperplane_isClosed_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

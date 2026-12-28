@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "36c2371cf5bd388f8d8a6c5ad6ef74d72730d00b493a793df432702dcb12a121",
+    "comparison": "reviews/BV-Membership-Of-Finite-Derivative.comparison.md",
+    "reviewed_commit": "7665035f49b0e8392d0b6aa72f17ea1f225cfa16",
+    "date": "2026-11-04T17:19:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d70f32a0ae36269cf9668d40983dfc8c1b60106e62638373802fa6b4b201bc4b",
+    "comparison": "reviews/BV-Membership-Of-Finite-Derivative.comparison.md",
+    "reviewed_commit": "22c1a7429fa3ae062ff13475cc195dfd0311898d",
+    "date": "2026-11-10T10:56:51+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "d70f32a0ae36269cf9668d40983dfc8c1b60106e62638373802fa6b4b201bc4b",
+    "date": "2026-11-11T05:49:11+00:00"
+  }
+]

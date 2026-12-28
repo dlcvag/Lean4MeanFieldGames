@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dbd60b483911be8f08aa1cb2f8365a81c9484fa71be0f44d8640145a6f84fd2a",
+    "comparison": "reviews/Ito-Formula-Multidim.codex.comparison.md",
+    "comparison_sha256": "731384d77fcc65131f603b9659cb430e36344226e43d1cddaea03076898fc3a4",
+    "reviewed_commit": "b515b618f32f68d09b2d359b67fcb3ffd97f2b55",
+    "date": "2026-12-19T06:32:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "dbd60b483911be8f08aa1cb2f8365a81c9484fa71be0f44d8640145a6f84fd2a",
+    "comparison": "reviews/Ito-Formula-Multidim.antigravity.comparison.md",
+    "comparison_sha256": "4d90d98c4fe48e20e00aa545f7e9f4950c9d6c7210c48448e571293fc446ece7",
+    "reviewed_commit": "bd9793d6f030865b88ab2ae79d804c0d2595b9ad",
+    "date": "2026-12-19T08:14:02+00:00"
+  }
+]

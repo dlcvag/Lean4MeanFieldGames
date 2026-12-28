@@ -1,0 +1,9 @@
+id = "CONTROL-TONELLI-EXISTENCE"
+assigned_to = "claude"
+priority = 4
+tasks = ["CONTROL-TONELLI-EXISTENCE"]
+allowed_paths = [
+  "lean/PDEBase/Control/TonelliExistence.lean",
+  "docs/proposals/CONTROL-TONELLI-EXISTENCE.md",
+  "delegated/CONTROL-TONELLI-EXISTENCE/REPORT.md"
+]

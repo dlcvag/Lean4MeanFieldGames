@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f187e2c263367f06b9746ab64f2461a69913d982468db82f934a2461b556d4c4",
+    "comparison": "reviews/Convex-Envelope-Of-Infimum.codex.comparison.md",
+    "comparison_sha256": "2a5e443cd7dc50dd585f14b00cc224feb3e597f80397ba8a933cc31f2fd19c63",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f187e2c263367f06b9746ab64f2461a69913d982468db82f934a2461b556d4c4",
+    "comparison": "reviews/Convex-Envelope-Of-Infimum.antigravity.comparison.md",
+    "comparison_sha256": "d8a9a8760df7ab8bf33645059841cc6e9cadf15fd963edbfc3ea31816fd5e4e3",
+    "reviewed_commit": "eb4fe17549af01d898befcecee5d9a62f0185dc4",
+    "date": "2026-12-11T14:00:23+00:00"
+  }
+]

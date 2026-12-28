@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4399de0afb44637703fa224d9ab8d5f3d0e34dff80ef22abc3a60a8616fa3e77",
+    "comparison": "reviews/Boundary-Trace-Definitions.comparison.md",
+    "comparison_sha256": "6d8f9a2c17450cb63bb9c51e06db7af16a2f46a056011046508ecc22a8bdd905",
+    "reviewed_commit": "82817f034905917e6e80e6c3021ebf76f9f61379",
+    "date": "2026-12-01T10:44:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "757a40125472ae6e6b344951a0cd0e09f1a7267c08606aaa0684d0faecae58d1",
+    "comparison": "reviews/Boundary-Trace-Definitions.antigravity.comparison.md",
+    "comparison_sha256": "2b63283f3a4911122feef0e292f5110d63686f490f101ac9ba2f5e7e7f229f73",
+    "reviewed_commit": "c7c39e61d561052b6507d6c04942089b5ccba972",
+    "date": "2026-12-03T04:45:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "757a40125472ae6e6b344951a0cd0e09f1a7267c08606aaa0684d0faecae58d1",
+    "comparison": "reviews/Boundary-Trace-Definitions.comparison.md",
+    "comparison_sha256": "d8bc55d8bb6789f4f76b751bc0c4571d4fef5e1c41aeb153168bb69a65a10af4",
+    "reviewed_commit": "ee7a6b744df19860dd52a84566a08ee5720c46ae",
+    "date": "2026-12-03T11:23:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6ad3d39de0dff91bb116fa3f3882f2b2ccbafb30ae2f388e981660d18dc445b3",
+    "comparison": "reviews/Boundary-Trace-Definitions.antigravity.comparison.md",
+    "comparison_sha256": "e8b93238d8883211bbfca3eb6906b170107200318cc7ac45277f95e9d6b1cd30",
+    "reviewed_commit": "33553c30e3eb1f5946ab9d41f2eaa1686ae4d65c",
+    "date": "2026-12-03T18:31:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6ad3d39de0dff91bb116fa3f3882f2b2ccbafb30ae2f388e981660d18dc445b3",
+    "comparison": "reviews/Boundary-Trace-Definitions.comparison.md",
+    "comparison_sha256": "e74519edf03a5ede84d158d5dc2935400a6c9ee571d24fafe909a25d0a2422b2",
+    "reviewed_commit": "5a4065b7d4c8b3c78b8f8447e35869511a286d52",
+    "date": "2026-12-03T21:13:38+00:00"
+  }
+]

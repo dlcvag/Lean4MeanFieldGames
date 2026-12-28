@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "61ae7d528bfbad6f240dd017a478e4763a71dbdc58adcb05d91d64c8d033cff3",
+    "comparison": "reviews/Torus-Sobolev-Weak-Subsequence.comparison.md",
+    "reviewed_commit": "9e86de5bc3e61b81321c241191fb633217698152",
+    "date": "2026-11-04T16:02:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7a995d134cd9f26a50e7dfe31dacb19b7ec42039324d76d0d5f2cd0f329f8b6e",
+    "comparison": "reviews/Torus-Sobolev-Weak-Subsequence.comparison.md",
+    "comparison_sha256": "d9aa3ca9898a3a4e2760dce30afd2e6a0aff4b8719c3edddf31805acfc77893b",
+    "reviewed_commit": "cad2b3716accb3ffaa34195d2cafb68f37db0b35",
+    "date": "2026-11-10T21:36:54+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "7a995d134cd9f26a50e7dfe31dacb19b7ec42039324d76d0d5f2cd0f329f8b6e",
+    "date": "2026-11-19T18:15:03+00:00"
+  }
+]

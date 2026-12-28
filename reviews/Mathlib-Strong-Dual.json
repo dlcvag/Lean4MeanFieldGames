@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "claude-audit-4",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b6b13ba404f231150b6c4e335a5431c660f3707baf6dc86c3bbc311499cb974e",
+    "comparison": "reviews/Mathlib-Strong-Dual.claude.comparison.md",
+    "comparison_sha256": "3d8d0ccd94009e6a57fd7763eede124dee0ddaab8de9382c538a5f86157b5c49",
+    "reviewed_commit": "e0af093cda9c15c5d48e05383cecedf1a3ce1e38",
+    "date": "2026-12-13T03:15:59+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "680c6232564aff85fb081dd594320ff6c54f9a42962eb8321d37a583d2c0c60f",
+    "comparison": "reviews/Mathlib-Strong-Dual.codex.comparison.md",
+    "comparison_sha256": "3d05b6b2e5b2f1b19f3a399040feef90cc425be7758d9ed43ed97b4f634a43e3",
+    "reviewed_commit": "c15687666a199c4881ecffac5a1a946116be9df1",
+    "date": "2026-12-13T04:02:51+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e4ae99abe0035f99586f6048e9b21d947a722879dbf0589a601c26cf80774535",
+    "comparison": "reviews/Mathlib-Strong-Dual.codex.comparison.md",
+    "comparison_sha256": "b7f5cfeb4ae924eddd24f2b05b08fb0f991ab29efa5a0aef15cd42a18dad2fb3",
+    "reviewed_commit": "466474f4af528eecb12ef3875b0c64cf2caf015d",
+    "date": "2026-12-13T04:49:03+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e4ae99abe0035f99586f6048e9b21d947a722879dbf0589a601c26cf80774535",
+    "comparison": "reviews/Mathlib-Strong-Dual.codex.comparison.md",
+    "comparison_sha256": "211e978c6c763b5b408f0c469da023c0d2fb436a385d50fb817f3377b492e583",
+    "reviewed_commit": "a55cb25f5eccad8bde0358f46102a2314ab5bf5a",
+    "date": "2026-12-13T05:11:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e6544d557c638f2836b629d685b60f3dc413a601edb6cb3fdca2c70399043e17",
+    "comparison": "reviews/Mathlib-Strong-Dual.codex.comparison.md",
+    "comparison_sha256": "88d4939ee7d7c68c5ead0e80bf6293a58d9fe64c9731a92d900efe8a407f994e",
+    "reviewed_commit": "5ec689f8f3a6a26167f799a57508ef7c64c1e9f7",
+    "date": "2026-12-14T07:28:11+00:00"
+  }
+]

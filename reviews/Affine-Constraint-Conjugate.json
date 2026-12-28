@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-affine-power",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f78c03354a934d0c4d6ffd55b81df69c60729ef3afaf66ec10f73ef527370654",
+    "comparison": "reviews/Affine-Constraint-Conjugate.comparison.md",
+    "reviewed_commit": "50765abd3a3e2b0752e0ed77bbb020befccfb066",
+    "date": "2026-11-04T05:34:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "aa4593c6b1aee13879cf9c0b8da7d0d36573fce30fb35d021ba5f88ff73b2d29",
+    "comparison": "reviews/Affine-Constraint-Conjugate.comparison.md",
+    "reviewed_commit": "174198b4a8dcfb8ac36dca1118050cb983b8b2a7",
+    "date": "2026-11-10T12:09:55+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "aa4593c6b1aee13879cf9c0b8da7d0d36573fce30fb35d021ba5f88ff73b2d29",
+    "date": "2026-11-19T15:48:21+00:00"
+  }
+]

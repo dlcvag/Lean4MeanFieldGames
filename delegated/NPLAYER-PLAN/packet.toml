@@ -1,0 +1,7 @@
+id = "NPLAYER-PLAN"
+assigned_to = "antigravity"
+tasks = ["NPLAYER-PLAN"]
+allowed_paths = [
+  "docs/NPLAYER_PLAN.md",
+  "delegated/NPLAYER-PLAN/REPORT.md",
+]

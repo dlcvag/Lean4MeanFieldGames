@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-hamiltonian",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "67ea74e484f2ee56b389d32bde13ab97eccf26cd594905978dbbfa01e36bd757",
+    "comparison": "reviews/Lagrangian-Lower-Bound.comparison.md",
+    "reviewed_commit": "03c708b678bf0264db297020cd8bace6eb6e8d01",
+    "date": "2026-11-04T05:27:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2a2ae869ef56c5697fd4523bc214dd04e25da442978d8f56ba718ad55a3f0d90",
+    "comparison": "reviews/Lagrangian-Lower-Bound.comparison.md",
+    "comparison_sha256": "444bfa9a51a13327563cdb22a24fa39039d8c930d635e2c468f726fc9d8067c4",
+    "reviewed_commit": "dfc7374e434b5529cb5a476a7ae8e09dcb8a9cc2",
+    "date": "2026-11-10T21:51:29+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "2a2ae869ef56c5697fd4523bc214dd04e25da442978d8f56ba718ad55a3f0d90",
+    "date": "2026-11-19T18:15:39+00:00"
+  }
+]

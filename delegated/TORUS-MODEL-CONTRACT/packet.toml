@@ -1,0 +1,25 @@
+id = "TORUS-MODEL-CONTRACT"
+assigned_to = "antigravity"
+priority = 45
+tasks = ["TORUS-MODEL-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Domains/Torus-Translation-Extended-Lp-Norm.md",
+  "vault/AnalysisBase/Domains/Torus-Translation-Lp-Continuity.md",
+  "vault/AnalysisBase/Domains/Torus-Quotient-Measure-Preserving.md",
+  "vault/AnalysisBase/Domains/Torus-Integral-Cell-Lift.md",
+  "vault/AnalysisBase/Domains/Torus-Quotient-Lp-Norm.md",
+  "vault/AnalysisBase/Domains/Torus-Lift-AE-Equality.md",
+  "vault/AnalysisBase/Domains/Torus-Fourier-Coefficient-Cell-Integral.md",
+  "vault/AnalysisBase/Domains/Torus-Weak-Derivative-Haar-Form.md",
+  "vault/AnalysisBase/Domains/Smooth-Periodic-Classical-Weak-Derivative.md",
+  "vault/AnalysisBase/Domains/Torus-Weak-Derivative-Representative-Invariance.md",
+  "vault/AnalysisBase/Domains/Torus-Weak-Derivative-Uniqueness.md",
+  "vault/AnalysisBase/Domains/Periodic-Compact-Kernel-Smoothing.md",
+  "Challenges/AnalysisBase/Domains/TorusModel.lean",
+  "Challenges/AnalysisBase/Domains/TorusModel.json",
+  "Challenges/AnalysisBase/Domains/TorusWeakDerivative.lean",
+  "Challenges/AnalysisBase/Domains/TorusWeakDerivative.json",
+  "Challenges/AnalysisBase/Domains/TorusSmoothing.lean",
+  "Challenges/AnalysisBase/Domains/TorusSmoothing.json",
+  "delegated/TORUS-MODEL-CONTRACT/REPORT.md",
+]

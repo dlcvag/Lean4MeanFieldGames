@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.HilleYosida",
+  "solution_module": "AnalysisBase.Monotone.HilleYosida",
+  "theorem_names": [
+    "AnalysisBase.Monotone.hilleYosida"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

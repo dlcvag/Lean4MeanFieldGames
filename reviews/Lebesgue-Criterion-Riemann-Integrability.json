@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e0c597f21e594b4231ba14cc8580e361ac2842448f3ece27708eb6b7629624ca",
+    "comparison": "reviews/Lebesgue-Criterion-Riemann-Integrability.comparison.md",
+    "comparison_sha256": "fbe6bb55bf5bed19aff43b8de49857056a75dd212c21cbb954944d8b73749945",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e0c597f21e594b4231ba14cc8580e361ac2842448f3ece27708eb6b7629624ca",
+    "comparison": "reviews/Lebesgue-Criterion-Riemann-Integrability.claude.comparison.md",
+    "comparison_sha256": "c707c2034d844e5db265768afe98d9b174f8603a8dfb3d6f5573d398331ad795",
+    "reviewed_commit": "69b092a8e73410ec7b40fc50ce2e0206d1c3907a",
+    "date": "2026-11-27T07:40:48+00:00"
+  }
+]

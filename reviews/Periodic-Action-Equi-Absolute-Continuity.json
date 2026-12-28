@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "aa362e90f73bb56102a613230f627213c51c8e6bb017eda433544c0c6e319ad0",
+    "comparison": "reviews/Periodic-Action-Equi-Absolute-Continuity.codex.comparison.md",
+    "comparison_sha256": "fa3d63389b1cb458de109679b9124f0fe04e586988f33792f6ea07df0da1fd76",
+    "reviewed_commit": "26bd6c9a7dd6f7d53b2320b6cab6e61c15f5ddf5",
+    "date": "2026-12-11T09:59:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "aa362e90f73bb56102a613230f627213c51c8e6bb017eda433544c0c6e319ad0",
+    "comparison": "reviews/Periodic-Action-Equi-Absolute-Continuity.antigravity.comparison.md",
+    "comparison_sha256": "7a8072ea2f5815b1d3b08e25236f5ebb7958f192c566a795dd75ea4845a633c3",
+    "reviewed_commit": "72decc3064163176d65d33b6f3c21c69fa190d44",
+    "date": "2026-12-11T13:28:34+00:00"
+  }
+]

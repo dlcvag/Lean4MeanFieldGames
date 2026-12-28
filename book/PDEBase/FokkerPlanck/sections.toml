@@ -1,0 +1,24 @@
+# Sections of the chapter "Transport and Fokker–Planck equations", in order. Each lists
+# the Lean files whose notes it holds, named from the chapter's folder;
+# `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Transport equations and conservation of mass"
+files = ["TransportConstant", "TransportPushforward", "ClassicalBasics"]
+
+[[section]]
+title = "Entropy dissipation and integrability"
+files = ["EntropyDissipation", "IntegrabilityEstimates", "RelativeEntropy",
+  "RelativeEntropyIntegral"]
+
+[[section]]
+title = "Power iteration"
+files = ["PowerIteration", "DivergenceBound"]
+
+[[section]]
+title = "Positivity of stationary solutions"
+files = ["StationaryPositivity"]
+
+[[section]]
+title = "The nonlinear adjoint method"
+files = ["AdjointEstimates.Representation", "AdjointEstimates.ConservedQuantities"]

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.GrowthExponents",
+  "solution_module": "AnalysisBase.Lp.GrowthExponents",
+  "theorem_names": [
+    "AnalysisBase.Lp.memLp_of_mfg_hamiltonian_growth",
+    "AnalysisBase.Lp.memLp_smul_of_mfg_drift_growth",
+    "AnalysisBase.Lp.integrable_mfg_segment_majorant"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

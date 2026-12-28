@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "345b46a4962c317174eeeec23772d04fcb8f3e899bd9067a51890f28e2efe779",
+    "comparison": "reviews/Dirichlet-Viscosity-Example.codex.comparison.md",
+    "comparison_sha256": "29f20c2b4ca724cc4fb325f209944b7c14489885b5268fec91795b0832059ca0",
+    "reviewed_commit": "4f13021ecb6dfaa10f19af269c549410f1093425",
+    "date": "2026-12-11T09:55:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "345b46a4962c317174eeeec23772d04fcb8f3e899bd9067a51890f28e2efe779",
+    "comparison": "reviews/Dirichlet-Viscosity-Example.antigravity.comparison.md",
+    "comparison_sha256": "6bbffb50313163d923a0461b2a6002baa70227e3012d0807df548f00bf2f0d18",
+    "reviewed_commit": "fc82010e8c9737289e83f6c27948ad86f5e46cf1",
+    "date": "2026-12-11T12:49:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "345b46a4962c317174eeeec23772d04fcb8f3e899bd9067a51890f28e2efe779",
+    "comparison": "reviews/Dirichlet-Viscosity-Example.codex.comparison.md",
+    "comparison_sha256": "775ef7414251a3cb8c880f8c780057955c4e11e4292aa6a9758d36245e97db9d",
+    "reviewed_commit": "6131fafaa4f178b3bb0c7ec704759037717bf920",
+    "date": "2026-12-13T04:57:48+00:00"
+  }
+]

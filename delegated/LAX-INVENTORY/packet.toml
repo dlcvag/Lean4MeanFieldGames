@@ -1,0 +1,9 @@
+id = "LAX-INVENTORY"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["LAX-INVENTORY"]
+allowed_paths = [
+  "paper_registry/inventory/Lax2002.csv",
+  "paper_registry/inventory/Lax2002-classified.csv",
+  "delegated/LAX-INVENTORY/REPORT.md"
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4c5bf4f9e4b92b7b0ba4f9c7c86bf8ae71e105402d0237f54133d0b01e4979de",
+    "comparison": "reviews/Maximal-Subsolution-Action-Formula.antigravity.comparison.md",
+    "comparison_sha256": "08a8946004da6741032bb40be4f896edb6f4c28ded2d600b145ac4aadf9c6d1d",
+    "reviewed_commit": "8f3dd29c71a5b086f33ca05985fa6a33725ed90d",
+    "date": "2026-12-13T04:33:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4c5bf4f9e4b92b7b0ba4f9c7c86bf8ae71e105402d0237f54133d0b01e4979de",
+    "comparison": "reviews/Maximal-Subsolution-Action-Formula.codex.comparison.md",
+    "comparison_sha256": "d25db69da9eae2344ed6f9b89e11f1341daa9d5aceec928c920d3b721ac0b848",
+    "reviewed_commit": "07ef34666e218d2a0cc5e6be59c7aee3fb118941",
+    "date": "2026-12-13T04:34:30+00:00"
+  }
+]

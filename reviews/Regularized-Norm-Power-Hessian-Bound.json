@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ace87f83a19f99be8719b1bac2f312cf845a672caba4d7158f9ac466a55bd867",
+    "comparison": "reviews/Regularized-Norm-Power-Hessian-Bound.codex.comparison.md",
+    "comparison_sha256": "b399c7215c072612321cc5134f7ddd51afe038a620f6793a99e4b1697dae9e0f",
+    "reviewed_commit": "f924988a51f98e3bbe16159aad4bcf3d3435e526",
+    "date": "2026-12-16T18:41:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cc505a2c595f6b9c1352f057d1d1b6abfd4f7e607349945a3f3452f445ad5865",
+    "comparison": "reviews/Regularized-Norm-Power-Hessian-Bound.codex.comparison.md",
+    "comparison_sha256": "2cb8e033c4429140983fa9b69cb090f85f67d3f4a2848e8a224d637c27df6976",
+    "reviewed_commit": "50876edd6c77da8cdff2d031f19102c7cbe1d071",
+    "date": "2026-12-16T19:20:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cc505a2c595f6b9c1352f057d1d1b6abfd4f7e607349945a3f3452f445ad5865",
+    "comparison": "reviews/Regularized-Norm-Power-Hessian-Bound.antigravity.comparison.md",
+    "comparison_sha256": "94dd42555ac9b13ffff6644ad2f746b045a607377abaa1e2fd7a48a32d3fe05c",
+    "reviewed_commit": "129c147d8c97964dc69cb3a0fe89e392fff8676f",
+    "date": "2026-12-17T04:09:36+00:00"
+  }
+]

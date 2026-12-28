@@ -1,0 +1,11 @@
+id = "TORUS-DIFFERENCE-QUOTIENTS-CONTRACT"
+assigned_to = "codex"
+tasks = ["TORUS-DIFFERENCE-QUOTIENTS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Torus-Difference-Quotient-Criterion.md",
+  "vault/AnalysisBase/Sobolev/Torus-Difference-Quotient-Tendsto.md",
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Iff-Translation-Lipschitz.md",
+  "Challenges/AnalysisBase/Sobolev/TorusDifferenceQuotients.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusDifferenceQuotients.json",
+  "delegated/TORUS-DIFFERENCE-QUOTIENTS-CONTRACT/REPORT.md",
+]

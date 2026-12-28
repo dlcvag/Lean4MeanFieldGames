@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d8480ab98086a224628dbf566ef7d5bbf0840c8b3adf22ceb27aea7bd03e9196",
+    "comparison": "reviews/Stationary-Fokker-Planck-Periodic-Integral-Positivity.codex.comparison.md",
+    "comparison_sha256": "18e58467b9b47f06979e67e02ec91406ae3adebce22a944107bfabe0106e1e8b",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  }
+]

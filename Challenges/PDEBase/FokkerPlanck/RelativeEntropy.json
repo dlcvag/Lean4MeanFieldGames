@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.RelativeEntropy",
+  "solution_module": "PDEBase.FokkerPlanck.RelativeEntropy",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.relativeEntropy_theta_pde",
+    "PDEBase.FokkerPlanck.relativeEntropy_phi_theta_pde",
+    "PDEBase.FokkerPlanck.relativeEntropy_theta_rpow_pde"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

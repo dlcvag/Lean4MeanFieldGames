@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "003aaea35eea4a12896deff944884665b13236ac955e6aa1094109399dee77e6",
+    "comparison": "reviews/Brownian-Motion-Transition-Density.codex.comparison.md",
+    "comparison_sha256": "27e3cf0d1ba6e08502a5b527182e0685952227470817b63aa0c925c03a652e4d",
+    "reviewed_commit": "3537c6af347b93064654ed67396e85e6d71cbda4",
+    "date": "2026-12-19T05:47:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "003aaea35eea4a12896deff944884665b13236ac955e6aa1094109399dee77e6",
+    "comparison": "reviews/Brownian-Motion-Transition-Density.antigravity.comparison.md",
+    "comparison_sha256": "67bf49331b82f96298cbe474bec2746d5e46020e2bcf7983c4725db1160bc786",
+    "reviewed_commit": "a858a0d548cf6de1853dabf096885783539e13e6",
+    "date": "2026-12-19T07:28:40+00:00"
+  }
+]

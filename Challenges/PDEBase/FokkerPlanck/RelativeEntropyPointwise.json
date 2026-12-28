@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.RelativeEntropyPointwise",
+  "solution_module": "PDEBase.FokkerPlanck.RelativeEntropyPointwise",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.relEnt_nonneg",
+    "PDEBase.FokkerPlanck.sq_sqrt_sub_le_relEnt",
+    "PDEBase.FokkerPlanck.quarter_le_relEnt_of_gt_four_mul",
+    "PDEBase.FokkerPlanck.abs_mul_diff_le_relEnt_right",
+    "PDEBase.FokkerPlanck.abs_mul_diff_le_relEnt_left"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,11 @@
+id = "LP-BITING-YOUNG-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-BITING-YOUNG-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Biting-Lemma.md",
+  "vault/AnalysisBase/Lp/Young-Measure-Existence.md",
+  "Challenges/AnalysisBase/Lp/BitingYoung.lean",
+  "Challenges/AnalysisBase/Lp/BitingYoung.json",
+  "delegated/LP-BITING-YOUNG-CONTRACT/REPORT.md",
+]

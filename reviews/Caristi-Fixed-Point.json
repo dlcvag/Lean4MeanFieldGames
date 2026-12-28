@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8c93b5bb24911a9e32bb259d4fbfd4561dfc4c25bef6dc554bfeb7ad4f606a04",
+    "comparison": "reviews/Caristi-Fixed-Point.comparison.md",
+    "comparison_sha256": "72ae138fb3c70aac9b266fe4f538d6d2b41543437accf36e1098b08b0afaa90a",
+    "reviewed_commit": "4874b8ee2cc80770204b51adfa82529dc43eb772",
+    "date": "2026-11-28T00:24:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8c93b5bb24911a9e32bb259d4fbfd4561dfc4c25bef6dc554bfeb7ad4f606a04",
+    "comparison": "reviews/Caristi-Fixed-Point.claude.comparison.md",
+    "comparison_sha256": "0e35f2b7ff643282d2659cf215b6b4b0d7c88b622fdb6faadbc5d5536e68606d",
+    "reviewed_commit": "7997ad1d5bc1ce56b0848baadbfab64d091009a3",
+    "date": "2026-11-28T19:22:02+00:00"
+  }
+]

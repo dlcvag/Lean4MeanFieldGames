@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "aa9ba31efdbd5ee2bf562ceaa963f317bb605f8436cc8e210f8c9bb040c4078c",
+    "comparison": "reviews/Fokker-Planck-Divergence-Power-Identity.codex.comparison.md",
+    "comparison_sha256": "45f458865f09f8705fbdeadd7b0e7a1b90b3308b29b2f854dd766554a18b459c",
+    "reviewed_commit": "b87c66faa58766b964a9a1aef85d2ddcfb6d6418",
+    "date": "2026-12-11T19:53:18+00:00"
+  }
+]

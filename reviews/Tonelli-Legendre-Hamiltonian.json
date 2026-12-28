@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "96bda1562606d2a2cec47a2b42f3089ebf5b9099ac662b4392acfdd6609f776d",
+    "comparison": "reviews/Tonelli-Legendre-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "2897194f36b7b1627c186c89e106e3bd37d304ef2fbae1ef98931fd70987a449",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "96bda1562606d2a2cec47a2b42f3089ebf5b9099ac662b4392acfdd6609f776d",
+    "comparison": "reviews/Tonelli-Legendre-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "7f63e4b58460033c2394e6dcd77575f984351e944024ecdf34e9ab09db5b8c0a",
+    "reviewed_commit": "9c226a324057d9373e00dfae9e4b7aa211376fdc",
+    "date": "2026-12-11T14:26:26+00:00"
+  }
+]

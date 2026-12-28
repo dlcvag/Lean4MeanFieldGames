@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c111a89e35f47123077fd7216aa5189258f289d35e70a437e67f69ec33ed71e1",
+    "comparison": "reviews/Monotone-Operator-Sum.comparison.md",
+    "comparison_sha256": "15ed35d996e8018b056be459c3e3e641d83b06561f0e7991d613275d638444e2",
+    "reviewed_commit": "2a2f23fb89c11d1a6a5d5b42f5e5d34279c58791",
+    "date": "2026-11-24T08:35:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c111a89e35f47123077fd7216aa5189258f289d35e70a437e67f69ec33ed71e1",
+    "comparison": "reviews/Monotone-Operator-Sum.codex.comparison.md",
+    "comparison_sha256": "7ea6501e686195f360cbe1d7ee523edbbce7a78d7946d926c2d02a2d5ac4b88b",
+    "reviewed_commit": "82805f4cf3060fd6b414cabb452ade9c6ffdde7d",
+    "date": "2026-12-05T09:42:32+00:00"
+  }
+]

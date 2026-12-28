@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8ecb35fc64bd557fa0c179c0adced18d6b2cc183a8c5e0316af59a35dcae9780",
+    "comparison": "reviews/GU-Theorem-Strong-Exists.comparison.md",
+    "comparison_sha256": "09c3e783bc8b3280ffb6e02a81847b66eacff80871d32ac6e95c4833dbcff916",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e953ad8f6fc46ada085c3e6a70969ee55b8b23416d67b8ab31774b0df38bc6d5",
+    "comparison": "reviews/GU-Theorem-Strong-Exists.comparison.md",
+    "comparison_sha256": "e8fd42629cb00e75c273b4774fb5bb139052aba39631c78771109b5b4ac636ec",
+    "reviewed_commit": "e975d6692217c39888004dce9dd8458f4ba92bb0",
+    "date": "2026-11-24T20:38:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e953ad8f6fc46ada085c3e6a70969ee55b8b23416d67b8ab31774b0df38bc6d5",
+    "comparison": "reviews/GU-Theorem-Strong-Exists.antigravity.comparison.md",
+    "comparison_sha256": "093cc046792de3779c9b83f416e8b44d5dc619fffe37c52e123437489a148e93",
+    "reviewed_commit": "7681996fede005203318559b6d7b07660f395204",
+    "date": "2026-11-27T23:07:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "17eebe69bd2d8e02fdaebf24a8e8dde90f5ef86bfd7f459ca0c544b536307ed3",
+    "comparison": "reviews/GU-Theorem-Strong-Exists.antigravity.comparison.md",
+    "comparison_sha256": "d47283858a6ab2df6e3f8159e7a938ef906f067e4ac738205d6ae9d01ae502ab",
+    "reviewed_commit": "291ee73769ff0383d0065df3bf6408620d1c6ccc",
+    "date": "2026-12-03T09:47:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "17eebe69bd2d8e02fdaebf24a8e8dde90f5ef86bfd7f459ca0c544b536307ed3",
+    "comparison": "reviews/GU-Theorem-Strong-Exists.comparison.md",
+    "comparison_sha256": "5f9d6cb42e25637d2f14bc4a15928cd28995bf4c71c13fdc5d19dea66b04233e",
+    "reviewed_commit": "ce481e4cbd6f030ea864a37f80af17fb64de86a3",
+    "date": "2026-12-03T10:28:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c70d22609a33557e60187daaf682ad1e15eb6954e730ddf7f7aee0ac516bd1ba",
+    "comparison": "reviews/GU-Theorem-Strong-Exists.antigravity.comparison.md",
+    "comparison_sha256": "97c079df2cdecf8785b25917c4691615360cc6f2a13274164246652889e26fca",
+    "reviewed_commit": "51b862cb0d564edb1080c19b1fc12a907d190a2a",
+    "date": "2026-12-03T22:40:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c70d22609a33557e60187daaf682ad1e15eb6954e730ddf7f7aee0ac516bd1ba",
+    "comparison": "reviews/GU-Theorem-Strong-Exists.comparison.md",
+    "comparison_sha256": "06aae3514796ad86deac92d0fc281e5123357a45d9acc628a32e42d06d5c4293",
+    "reviewed_commit": "6e02dcc8e739e2ca00e8aabe5d1cf9c25deb907b",
+    "date": "2026-12-03T22:48:15+00:00"
+  }
+]

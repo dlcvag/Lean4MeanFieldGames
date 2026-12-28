@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.DerivativeInterface",
+  "solution_module": "AnalysisBase.BoundedVariation.DerivativeInterface",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.memBV_iff_gradient",
+    "AnalysisBase.BoundedVariation.variation_le_gradient_mass",
+    "AnalysisBase.BoundedVariation.memBV_of_hasBVGradient",
+    "AnalysisBase.BoundedVariation.gradient_unique_mass",
+    "AnalysisBase.BoundedVariation.gradient_unique",
+    "AnalysisBase.BoundedVariation.variation_congr_ae",
+    "AnalysisBase.BoundedVariation.memBV_congr_ae",
+    "AnalysisBase.BoundedVariation.hasBVGradient_congr_ae",
+    "AnalysisBase.BoundedVariation.signedMeasure_decomposition",
+    "AnalysisBase.BoundedVariation.signedMeasure_decomposition_unique",
+    "AnalysisBase.BoundedVariation.signedMeasure_decomposition_null",
+    "AnalysisBase.BoundedVariation.HasBVGradient.coord_decomposition"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

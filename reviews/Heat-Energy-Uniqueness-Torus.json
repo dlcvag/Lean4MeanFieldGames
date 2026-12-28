@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "215765aa5a26a3537a5e4f6f6862aac4471afdbb5af6432cc98d90514fb51ad4",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Torus.comparison.md",
+    "comparison_sha256": "1e7aeff22711864f338f763ee2eba259ceb477ef56a963ce68f79ea8d982f66f",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "215765aa5a26a3537a5e4f6f6862aac4471afdbb5af6432cc98d90514fb51ad4",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Torus.comparison.md",
+    "comparison_sha256": "ea1f01547ba0d1b991dca52898e8c559b27a1084e1116732681bb7bb62322ae4",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0275d6d1768aaf4a3d9227acd1409a43488a723c468cea43bc44bed72da98194",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Torus.comparison.md",
+    "comparison_sha256": "c0fe3cb3f610fda709312c74af0504ea588bc9ee2e3f37e2fe3851f37c9deb26",
+    "reviewed_commit": "727ba0772defdd2f581bcdf4c549a5d4942245fd",
+    "date": "2026-12-01T08:22:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f38d2207f620e3ab20c9d9ab54e2e2b8429f50c3fdeb89449e42cecc0191ba9f",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Torus.comparison.md",
+    "comparison_sha256": "6d26e5162585a2b41c1d589b15164b780812160edbda4c168e116af8b79ae678",
+    "reviewed_commit": "b7cf2a17d22d3962f9d7310f0ef768dd5835e9d4",
+    "date": "2026-12-03T22:04:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f38d2207f620e3ab20c9d9ab54e2e2b8429f50c3fdeb89449e42cecc0191ba9f",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Torus.claude.comparison.md",
+    "comparison_sha256": "a107ff60e196795cce98395e6dc01740999a0a57028c8affb0be77c58f1cfafa",
+    "reviewed_commit": "025560bb32bc802bb346845bb97da32b316e9e43",
+    "date": "2026-12-15T04:19:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f38d2207f620e3ab20c9d9ab54e2e2b8429f50c3fdeb89449e42cecc0191ba9f",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Torus.codex.comparison.md",
+    "comparison_sha256": "d84c4fec829f2c5d90d525bd61e922cf594a61dd41c2b02d119a086b44062707",
+    "reviewed_commit": "b25f05c8f5245987db6f7c2d139cdde30e588546",
+    "date": "2026-12-15T04:25:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f38d2207f620e3ab20c9d9ab54e2e2b8429f50c3fdeb89449e42cecc0191ba9f",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Torus.antigravity.comparison.md",
+    "comparison_sha256": "75064a033ab37f3c8940bed477e1d64d0e92b2d6e9977671d41d3c64b73fec74",
+    "reviewed_commit": "4bdb59a4327c00047e9db46e172b5c3168242e4e",
+    "date": "2026-12-15T06:55:53+00:00"
+  }
+]

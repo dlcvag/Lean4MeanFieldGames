@@ -1,0 +1,8 @@
+id = "BV-WEAK-APPROXIMATION"
+assigned_to = "antigravity"
+tasks = ["BV-WEAK-APPROXIMATION"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/WeakApproximation.lean",
+  "docs/proposals/BV-WEAK-APPROXIMATION.md",
+  "delegated/BV-WEAK-APPROXIMATION/REPORT.md",
+]

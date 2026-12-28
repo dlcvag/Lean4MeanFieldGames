@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "acdc4d055014c4944e74f6923cf091e2474dda36f251e3200de436c5526cf64d",
+    "comparison": "reviews/Periodic-Viscosity-Uniqueness-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "03b5c086db429da942ff45b5b4925084e2b71a190d6de66ee25d5b2a130281b7",
+    "reviewed_commit": "119590c19ce2bc8657659d2d7567a9db5a77d9e6",
+    "date": "2026-12-18T23:45:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "acdc4d055014c4944e74f6923cf091e2474dda36f251e3200de436c5526cf64d",
+    "comparison": "reviews/Periodic-Viscosity-Uniqueness-Lipschitz.antigravity.comparison.md",
+    "comparison_sha256": "cc888d2dafb761d014e1dcb4757c03c5bbf493392d45070d9bd7b0d8d9faa2ec",
+    "reviewed_commit": "18487d522d3dcc6219dd359ca7299eb399657457",
+    "date": "2026-12-19T09:49:12+00:00"
+  }
+]

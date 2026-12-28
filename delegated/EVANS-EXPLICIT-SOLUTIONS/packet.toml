@@ -1,0 +1,10 @@
+id = "EVANS-EXPLICIT-SOLUTIONS"
+assigned_to = "antigravity"
+priority = 50
+tasks = ["EVANS-EXPLICIT-SOLUTIONS"]
+allowed_paths = [
+  "lean/PDEBase/Hyperbolic/KdVSoliton.lean",
+  "lean/PDEBase/Parabolic/Barenblatt.lean",
+  "docs/proposals/EVANS-EXPLICIT-SOLUTIONS.md",
+  "delegated/EVANS-EXPLICIT-SOLUTIONS/REPORT.md"
+]

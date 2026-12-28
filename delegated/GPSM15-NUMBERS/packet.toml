@@ -1,0 +1,11 @@
+id = "GPSM15-NUMBERS"
+assigned_to = "antigravity"
+priority = 50
+tasks = ["GPSM15-EXPONENT-IDENTITIES", "GPSM15-SECTION10-CLOSING"]
+allowed_paths = [
+  "examples/GomesPimentelSanchezMorgado2015/lean/Papers/GomesPimentelSanchezMorgado2015/ExponentIdentities.lean",
+  "examples/GomesPimentelSanchezMorgado2015/lean/Papers/GomesPimentelSanchezMorgado2015/Section10Closing.lean",
+  "paper_registry/misprints/GomesPimentelSanchezMorgado2015.md",
+  "docs/proposals/GPSM15-NUMBERS.md",
+  "delegated/GPSM15-NUMBERS/REPORT.md",
+]

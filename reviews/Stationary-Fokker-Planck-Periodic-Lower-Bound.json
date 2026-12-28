@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9abc88402d5f989076018bd12ef07c862d3a896f78c09064eaa54db0831ff7af",
+    "comparison": "reviews/Stationary-Fokker-Planck-Periodic-Lower-Bound.codex.comparison.md",
+    "comparison_sha256": "f71503e62505688b660e43c973674e1ae692d3c7cccdc3f4eaa9414eabf0cafb",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  }
+]

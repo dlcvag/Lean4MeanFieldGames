@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "44d8762d6fd138af76a46193a20d449bab8bd17787131d9b8a6120e1ee855fc4",
+    "comparison": "reviews/Projection-Onto-Convex-Set-Complex.comparison.md",
+    "comparison_sha256": "ad6dd82e255bbca1e745e83b668a9e4c9a2d5b52596ca221598511ef3754fbaf",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "44d8762d6fd138af76a46193a20d449bab8bd17787131d9b8a6120e1ee855fc4",
+    "comparison": "reviews/Projection-Onto-Convex-Set-Complex.codex.comparison.md",
+    "comparison_sha256": "c17fdffc7f0810837c0e8a0b2deebc016b4282c928f0313d3d5688b283b0b029",
+    "reviewed_commit": "40803b79d74588aeb7ab533d9f09595ecb669a03",
+    "date": "2026-11-23T06:44:31+00:00"
+  }
+]

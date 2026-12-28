@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cd34f2eaf4529ca1b0a1401e8dc27ba82b8b39ac498259761bec93f316c70066",
+    "comparison": "reviews/Adjoint-Upper-Bound.codex.comparison.md",
+    "comparison_sha256": "6d2a50b00afc28d808b8824c209d376c199e7503625354764be81fed28a6a810",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  }
+]

@@ -1,0 +1,7 @@
+id = "GMT-PLAN"
+assigned_to = "antigravity"
+tasks = ["GMT-PLAN"]
+allowed_paths = [
+  "docs/GMT_PLAN.md",
+  "delegated/GMT-PLAN/REPORT.md",
+]

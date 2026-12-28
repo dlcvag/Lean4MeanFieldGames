@@ -1,0 +1,9 @@
+id = "TRAN-PERRON-STATIC"
+assigned_to = "antigravity"
+priority = 106
+tasks = ["TRAN-PERRON-STATIC"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/PerronStatic.lean",
+  "docs/proposals/TRAN-PERRON-STATIC.md",
+  "delegated/TRAN-PERRON-STATIC/REPORT.md"
+]

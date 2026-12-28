@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ab61bcd8ccee32a9b2e522463dcf4271782e7b7849047ad97d5894b2b1e17cc4",
+    "comparison": "reviews/Prokhorov-Theorem.comparison.md",
+    "comparison_sha256": "51bf896d4ca34b8c2300edb1903ac0173af9d2ebe0e802f09d537b8006c7f338",
+    "reviewed_commit": "eff04ca26cfdd33b63ea132bb4944c4522c9c1d0",
+    "date": "2026-11-28T12:31:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ab61bcd8ccee32a9b2e522463dcf4271782e7b7849047ad97d5894b2b1e17cc4",
+    "comparison": "reviews/Prokhorov-Theorem.codex.comparison.md",
+    "comparison_sha256": "7ca8555009da6a3c16089eeea41bd6a833eb5982aaa99e2e3d8904931e4714f8",
+    "reviewed_commit": "61d77e5b95756ae9d1567cdc81990341afca6745",
+    "date": "2026-12-05T10:08:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ab61bcd8ccee32a9b2e522463dcf4271782e7b7849047ad97d5894b2b1e17cc4",
+    "comparison": "reviews/Prokhorov-Theorem.claude.comparison.md",
+    "comparison_sha256": "0eb03cc014357e7edeba6ec3d1e4f90af359eb55b3ac9ed5b374e98bfba105f1",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

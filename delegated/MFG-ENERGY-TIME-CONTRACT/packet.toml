@@ -1,0 +1,11 @@
+id = "MFG-ENERGY-TIME-CONTRACT"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["MFG-ENERGY-TIME-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/TimeDependentExistence/Value-Function-Lower-Bound.md",
+  "vault/MFG/TimeDependentExistence/Time-Dependent-First-Order-Energy-Bound.md",
+  "Challenges/MFG/TimeDependentExistence/FirstOrderEnergy.lean",
+  "Challenges/MFG/TimeDependentExistence/FirstOrderEnergy.json",
+  "delegated/MFG-ENERGY-TIME-CONTRACT/REPORT.md",
+]

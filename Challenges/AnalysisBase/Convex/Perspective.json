@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Perspective",
+  "solution_module": "AnalysisBase.Convex.Perspective",
+  "theorem_names": [
+    "AnalysisBase.Convex.hasFDerivAt_perspective",
+    "AnalysisBase.Convex.perspective_euler",
+    "AnalysisBase.Convex.perspective_tangent_le",
+    "AnalysisBase.Convex.perspective_tangent_eq_iff",
+    "AnalysisBase.Convex.convexOn_perspective",
+    "AnalysisBase.Convex.perspective_monotone_nonneg",
+    "AnalysisBase.Convex.perspective_monotone_eq_zero_iff",
+    "AnalysisBase.Convex.perspective_legendre_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

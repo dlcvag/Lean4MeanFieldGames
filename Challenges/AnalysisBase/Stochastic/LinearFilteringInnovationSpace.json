@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.LinearFilteringInnovationSpace",
+  "solution_module": "AnalysisBase.Stochastic.LinearFilteringInnovationSpace",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.linearClosedSpan_innovation_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

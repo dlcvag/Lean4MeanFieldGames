@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "edc51dbb071865e5403031fff1e0b27da6a31b6fb315fad6dae8e26daf791475",
+    "comparison": "reviews/Geometric-Brownian-Motion-Asymptotics.codex.comparison.md",
+    "comparison_sha256": "ef261410d9863324aaf4a195e11c1f242854a3f847a626b67bce86c561d27ac2",
+    "reviewed_commit": "a2bc170223cfaea092bd7f466979aa5b8e3a2857",
+    "date": "2026-12-19T06:58:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "edc51dbb071865e5403031fff1e0b27da6a31b6fb315fad6dae8e26daf791475",
+    "comparison": "reviews/Geometric-Brownian-Motion-Asymptotics.antigravity.comparison.md",
+    "comparison_sha256": "2ba840c7b2b19601c4548173f3cc07c4bf68aad1e23e5aefe0ddfb2902072d9f",
+    "reviewed_commit": "42f6fdea048683efaecb0b714ee5df68da5cd164",
+    "date": "2026-12-19T08:17:18+00:00"
+  }
+]

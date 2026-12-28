@@ -1,0 +1,9 @@
+id = "GT-POISSON-GRADIENT"
+assigned_to = "antigravity"
+priority = 80
+tasks = ["GT-POISSON-GRADIENT"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/PoissonGradientEstimates.lean",
+  "docs/proposals/GT-POISSON-GRADIENT.md",
+  "delegated/GT-POISSON-GRADIENT/REPORT.md"
+]

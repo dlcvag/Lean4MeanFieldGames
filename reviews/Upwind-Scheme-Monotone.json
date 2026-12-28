@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "16bc57b88a4d53fe9286ee7924469e9c1bbeffed3284558ddbc3de38145f97a0",
+    "comparison": "reviews/Upwind-Scheme-Monotone.codex.comparison.md",
+    "comparison_sha256": "b0baa9d30e36e043c47bf5370af91aef7359aec6c20163cfbf5b2e9a8330a1a1",
+    "reviewed_commit": "3d2495942771236cb0d21bdcda31e73fdd933a68",
+    "date": "2026-12-11T04:20:08+00:00"
+  }
+]

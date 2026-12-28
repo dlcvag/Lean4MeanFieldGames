@@ -1,0 +1,53 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1c71d561c28789bc539d8a635df734ca7e07b12cd0a8c1263ac6c07656eb37a4",
+    "comparison": "reviews/Closable-Operator-Sequential-Criterion.comparison.md",
+    "comparison_sha256": "39cf1732f02ae1a64e6cee53c77205d37578fc1984f7c2fbf513f1c4e5740793",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1c71d561c28789bc539d8a635df734ca7e07b12cd0a8c1263ac6c07656eb37a4",
+    "comparison": "reviews/Closable-Operator-Sequential-Criterion.claude.comparison.md",
+    "comparison_sha256": "75918570d33033bd2a50923b4cb1593daf431f80d429fe2c4088be86ade557cc",
+    "reviewed_commit": "752a7e4ceab07ad67cd4f3e677c52d4ef1ed2240",
+    "date": "2026-11-27T07:28:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1c71d561c28789bc539d8a635df734ca7e07b12cd0a8c1263ac6c07656eb37a4",
+    "comparison": "reviews/Closable-Operator-Sequential-Criterion.comparison.md",
+    "comparison_sha256": "286fcb443d71a2422661f76b8b50f3300bb02a95409cb1615e74504012f9b50e",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  },
+  {
+    "kind": "reaudit",
+    "by": "dlcvag",
+    "fingerprint": "1c71d561c28789bc539d8a635df734ca7e07b12cd0a8c1263ac6c07656eb37a4",
+    "comment": "Re-review",
+    "date": "2026-11-28T06:03:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1c71d561c28789bc539d8a635df734ca7e07b12cd0a8c1263ac6c07656eb37a4",
+    "comparison": "reviews/Closable-Operator-Sequential-Criterion.comparison.md",
+    "comparison_sha256": "688b5b2e4e0955fcfd656cc738d4ebdd91b0ff8d4fae6cde3536ffc854f9e6c5",
+    "reviewed_commit": "221dad87b5887974834498853b6e9f342a3fcc1e",
+    "date": "2026-11-28T06:38:05+00:00"
+  }
+]

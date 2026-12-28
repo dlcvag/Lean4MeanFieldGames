@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5af896751a842c7af5d4396c29ba5685119513ddae800d0b770490717121f520",
+    "comparison": "reviews/Lipschitz-Outward-Normal-Definition.codex.comparison.md",
+    "comparison_sha256": "cbe6454cba0ac19ac810022f2a71b2f0c5934c8d6d833a21b70195b1a1118f58",
+    "reviewed_commit": "8fa8042296fa8aa7c3313abb466246d04fec2afc",
+    "date": "2026-12-06T10:26:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5af896751a842c7af5d4396c29ba5685119513ddae800d0b770490717121f520",
+    "comparison": "reviews/Lipschitz-Outward-Normal-Definition.antigravity.comparison.md",
+    "comparison_sha256": "571bc85f3535fd221c1fa7a8be85603b771b702f49b3d396a0d56915d31edd8f",
+    "reviewed_commit": "7bcf7c3f5f6a66ed13ff6d2dfa44bd5c064dbb87",
+    "date": "2026-12-06T15:47:43+00:00"
+  }
+]

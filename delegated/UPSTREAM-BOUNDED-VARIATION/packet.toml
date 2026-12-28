@@ -1,0 +1,25 @@
+id = "UPSTREAM-BOUNDED-VARIATION"
+assigned_to = "antigravity"
+priority = 25
+tasks = ["UPSTREAM-BOUNDED-VARIATION"]
+allowed_paths = [
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Bounded-Variation-On.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Bounded-Variation-On-Right-Lim.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Bounded-Variation-On-Vector-Measure.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Cont-Diff-On.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Function-Right-Lim.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Has-Compact-Support.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Locally-Integrable-On.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Measure-Mutually-Singular.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Measure-With-Density.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Measure-With-Density-Vector.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Signed-Measure-RN-Deriv.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Signed-Measure-Singular-Part.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Vector-Measure.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Vector-Measure-Integrable.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Vector-Measure-Map-Range.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Vector-Measure-Variation.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-E-Variation-On.md",
+  "docs/proposals/upstream/AnalysisBase/BoundedVariation/Mathlib-Tsupport.md",
+  "delegated/UPSTREAM-BOUNDED-VARIATION/REPORT.md",
+]

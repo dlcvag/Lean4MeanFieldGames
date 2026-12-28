@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b6b6aec5f4f81c34e84d22cae3c231022a51d9a1963dc9594397a7637781fc85",
+    "comparison": "reviews/Unitary-Spectrum-On-Circle.comparison.md",
+    "comparison_sha256": "e8d17b0ecba071247aaaee75b700642a34bcf5d1e5e4d53efe1805241595ef3f",
+    "reviewed_commit": "45b1762f44166f1a2644148b2996756bf765dbc5",
+    "date": "2026-11-22T09:37:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b6b6aec5f4f81c34e84d22cae3c231022a51d9a1963dc9594397a7637781fc85",
+    "comparison": "reviews/Unitary-Spectrum-On-Circle.codex.comparison.md",
+    "comparison_sha256": "292b10a929f9ea2b1a7ef6b61b9735952d1392d2db346480d9d715b1f34828a6",
+    "reviewed_commit": "7fe753d4192d872bc985b8900213dc5234a1ae97",
+    "date": "2026-11-23T07:25:17+00:00"
+  }
+]

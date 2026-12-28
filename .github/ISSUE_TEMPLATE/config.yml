@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and plans
+    url: https://github.com/dlcvag/Lean4MeanFieldGames/discussions
+    about: General questions, and plans you'd like to discuss before starting, go to GitHub Discussions.

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.MFG.Uniqueness.StationaryDensity",
+  "solution_module": "MFG.Uniqueness.StationaryDensity",
+  "theorem_names": [
+    "MFG.Uniqueness.stationary_lasryLions_pairing",
+    "MFG.Uniqueness.stationary_mfg_unique_density",
+    "MFG.Uniqueness.stationary_nonseparated_lasryLions_pairing",
+    "MFG.Uniqueness.stationary_nonseparated_mfg_unique",
+    "MFG.Uniqueness.stationary_weakFP_of_classical"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

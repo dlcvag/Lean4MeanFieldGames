@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.TimeSpaces.BoundedGronwall",
+  "solution_module": "AnalysisBase.TimeSpaces.BoundedGronwall",
+  "theorem_names": [
+    "AnalysisBase.TimeSpaces.gronwall_bounded_forward",
+    "AnalysisBase.TimeSpaces.gronwall_bounded_backward"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

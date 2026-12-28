@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e6a16470442a23c63bf073f1f565e146371fdd80eb6048e64f59af1dac50c3fc",
+    "comparison": "reviews/Box-C1-Poincare-Wirtinger-Top.comparison.md",
+    "comparison_sha256": "ab069bcab3835f5574a6f21d54e00f40d1df350bbdfcb225f995d1c6fb12a9c4",
+    "reviewed_commit": "4ecdf782f706d80eb644474d3e12b9f001a35c3a",
+    "date": "2026-11-30T09:49:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e6a16470442a23c63bf073f1f565e146371fdd80eb6048e64f59af1dac50c3fc",
+    "comparison": "reviews/Box-C1-Poincare-Wirtinger-Top.codex.comparison.md",
+    "comparison_sha256": "0d414eb7714f9385fe1e5103fc5f9ac46b62fabf3410a5a67343a1cc082b82c7",
+    "reviewed_commit": "226b2641db1d388480c292fa365beb626f8074ca",
+    "date": "2026-12-05T08:26:03+00:00"
+  }
+]

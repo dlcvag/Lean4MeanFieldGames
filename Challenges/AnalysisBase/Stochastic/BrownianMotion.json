@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianMotion",
+  "solution_module": "AnalysisBase.Stochastic.BrownianMotion",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.isProbabilityMeasure",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.ae_eq_start",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.integral_norm_sub_sq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

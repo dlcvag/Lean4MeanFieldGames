@@ -1,0 +1,101 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "32adfa5d3ae7eba5742c1172bd2d66f39277f615baccdd027361bc7b433aa824",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Interval.comparison.md",
+    "comparison_sha256": "8406d4b249c7b43364fc76306fd9f400b6d782f1105ce364ae1a8c0d83c83f72",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "32adfa5d3ae7eba5742c1172bd2d66f39277f615baccdd027361bc7b433aa824",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Interval.claude.comparison.md",
+    "comparison_sha256": "803d2c7a4260a8a92577ecd843d8495423db98c9ddda45086b8537edc0a053ba",
+    "reviewed_commit": "3d165a3280fd9ad91708e39765ff6f6290eb6b82",
+    "date": "2026-11-27T09:34:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "32adfa5d3ae7eba5742c1172bd2d66f39277f615baccdd027361bc7b433aa824",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Interval.claude.comparison.md",
+    "comparison_sha256": "8f4fc283b468f3575882c170384287e6500003269becf604a618e2a30fb1be52",
+    "reviewed_commit": "fe22f78e0edabfff4080df5b45d540b2b0ed23b9",
+    "date": "2026-11-27T18:29:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "32adfa5d3ae7eba5742c1172bd2d66f39277f615baccdd027361bc7b433aa824",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Interval.comparison.md",
+    "comparison_sha256": "edcc5e72999dd7b09ffc3bfbd290b6c08ea0e87d56a4d3be5c9528ddae61db79",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "16b140accec8c31e77448d27f28cb6ca641154fa6b23bf0ae607d539f04e52a2",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Interval.comparison.md",
+    "comparison_sha256": "4837a229dd71fd56c3608c7023f2601a84dd71b84d884155b08bae4c2785745b",
+    "reviewed_commit": "727ba0772defdd2f581bcdf4c549a5d4942245fd",
+    "date": "2026-12-01T08:22:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6698297fa70806a22ad692528ddbfb3620c4986fcb78192c5101b1ee82c9543d",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Interval.comparison.md",
+    "comparison_sha256": "115bbbf4bb5e0d299545e4dccb29e94d62a038ee650d7b9fff933cea690a3807",
+    "reviewed_commit": "b7cf2a17d22d3962f9d7310f0ef768dd5835e9d4",
+    "date": "2026-12-03T22:04:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6698297fa70806a22ad692528ddbfb3620c4986fcb78192c5101b1ee82c9543d",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Interval.claude.comparison.md",
+    "comparison_sha256": "c28a396e7885a98ace6b38b25e69329078cce63cd3e93ee1dc3e3f474825271a",
+    "reviewed_commit": "025560bb32bc802bb346845bb97da32b316e9e43",
+    "date": "2026-12-15T04:19:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6698297fa70806a22ad692528ddbfb3620c4986fcb78192c5101b1ee82c9543d",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Interval.codex.comparison.md",
+    "comparison_sha256": "573bf07c97a517b13cef46624583343d604609c93d4e3c68ac84a1b650e26933",
+    "reviewed_commit": "b25f05c8f5245987db6f7c2d139cdde30e588546",
+    "date": "2026-12-15T04:25:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6698297fa70806a22ad692528ddbfb3620c4986fcb78192c5101b1ee82c9543d",
+    "comparison": "reviews/Heat-Backwards-Uniqueness-Interval.antigravity.comparison.md",
+    "comparison_sha256": "a5a0542ee5390b8e7370357d52d689f163fbe3c4b397c77133322dae406b7aaa",
+    "reviewed_commit": "a1ec614358d7241e38551da1daeedc893c010964",
+    "date": "2026-12-15T06:52:51+00:00"
+  }
+]

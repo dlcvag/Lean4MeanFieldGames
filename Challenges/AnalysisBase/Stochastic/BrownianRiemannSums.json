@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianRiemannSums",
+  "solution_module": "AnalysisBase.Stochastic.BrownianRiemannSums",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.integral_sum_left_mul_inc_dyadic",
+    "AnalysisBase.Stochastic.integral_sum_right_mul_inc_dyadic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

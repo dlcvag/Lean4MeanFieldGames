@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2db479bfb173fe91801fecc65776a314bf024509154fc198d7d2aeb2597bd390",
+    "comparison": "reviews/Unimodal-Function-On-Circle.codex.comparison.md",
+    "comparison_sha256": "7ac2b0535a12ca1d614025e40da69fc22fa1f69c6790f8327eeac1b11efb00d9",
+    "reviewed_commit": "4b37bc2a64993b7cb16e9f3b5f0ae58fda6455a8",
+    "date": "2026-12-18T23:55:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2db479bfb173fe91801fecc65776a314bf024509154fc198d7d2aeb2597bd390",
+    "comparison": "reviews/Unimodal-Function-On-Circle.antigravity.comparison.md",
+    "comparison_sha256": "440a19174c22afd88dbf28c0df6aed2282f9a8ee8faff727d9e0a85134835d9b",
+    "reviewed_commit": "d207163af3eb89ac5cc50c354b6ea3e75e89874c",
+    "date": "2026-12-19T08:27:19+00:00"
+  }
+]

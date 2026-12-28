@@ -1,0 +1,12 @@
+id = "MFG-PORRETTA-CROSS-CONTRACT"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["MFG-PORRETTA-CROSS-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/Weak/Porretta-Cross-Identity.md",
+  "vault/MFG/Weak/Porretta-Polynomial-Cross-Estimate.md",
+  "vault/MFG/Weak/Porretta-Reorganized-Cross-Identity.md",
+  "Challenges/MFG/Weak/CrossEstimates.lean",
+  "Challenges/MFG/Weak/CrossEstimates.json",
+  "delegated/MFG-PORRETTA-CROSS-CONTRACT/REPORT.md",
+]

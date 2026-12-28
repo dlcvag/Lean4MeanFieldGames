@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Duality",
+  "solution_module": "AnalysisBase.Lp.Duality",
+  "theorem_names": ["AnalysisBase.Lp.exists_representer_of_finiteMeasure"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

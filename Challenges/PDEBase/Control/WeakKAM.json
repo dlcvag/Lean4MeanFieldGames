@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.WeakKAM",
+  "solution_module": "PDEBase.Control.WeakKAM",
+  "theorem_names": [
+    "PDEBase.Control.laxOleinikSemigroup_of_isCellSolution",
+    "PDEBase.Control.exists_weakKAM_solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

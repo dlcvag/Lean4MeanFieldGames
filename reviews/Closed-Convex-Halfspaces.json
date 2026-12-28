@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "04b9d5624d6b29a44b995fc5c1dc6cc2128d5fced5f79785d9eda506eebe6db8",
+    "comparison": "reviews/Closed-Convex-Halfspaces.comparison.md",
+    "reviewed_commit": "74d66c8d60180c9cf74380a2c817f01b2d2c1dbc",
+    "date": "2026-11-03T11:02:12+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "04b9d5624d6b29a44b995fc5c1dc6cc2128d5fced5f79785d9eda506eebe6db8",
+    "date": "2026-11-03T12:38:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "04b9d5624d6b29a44b995fc5c1dc6cc2128d5fced5f79785d9eda506eebe6db8",
+    "comparison": "reviews/Closed-Convex-Halfspaces.comparison.md",
+    "reviewed_commit": "9a68316fdaf3266be652c6feabe33cbbc4e4f80b",
+    "date": "2026-11-03T18:07:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9f7a0f45b9f7caffaf85f3105652f99924c7966add31a31a98de668077de609e",
+    "comparison": "reviews/Closed-Convex-Halfspaces.comparison.md",
+    "reviewed_commit": "41bf4ba50b147f59209254d08a0ac6d76fab252b",
+    "date": "2026-11-10T12:35:02+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "9f7a0f45b9f7caffaf85f3105652f99924c7966add31a31a98de668077de609e",
+    "date": "2026-11-20T03:42:30+00:00"
+  }
+]

@@ -1,0 +1,4 @@
+id = "EVANS-ADJOINT-PLAN"
+assigned_to = "antigravity"
+tasks = ["EVANS-ADJOINT-PLAN"]
+allowed_paths = ["paper_registry/inventory/Evans2010Adjoint.csv", "docs/EVANS_ADJOINT_PLAN.md", "delegated/EVANS-ADJOINT-PLAN/REPORT.md"]

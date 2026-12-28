@@ -1,0 +1,12 @@
+id = "TAUCETI-DIRICHLET-SPECTRUM-INTERFACE"
+assigned_to = "antigravity"
+priority = 31
+tasks = ["TAUCETI-DIRICHLET-SPECTRUM-INTERFACE"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's spectral theory of symmetric elliptic operators (Evans, Sections 6.2 and 6.5) in the new interface module `Interface/DirichletSpectrum.lean`."
+allowed_paths = [
+  "lean/PDEBase/Interface/DirichletSpectrum.lean",
+  "docs/SPEC_CHANGES.md",
+  "docs/proposals/TAUCETI-DIRICHLET-SPECTRUM-INTERFACE.md",
+  "delegated/TAUCETI-DIRICHLET-SPECTRUM-INTERFACE/REPORT.md"
+]

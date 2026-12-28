@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "472fecec4d7e8e0c2b8c534dad7633e1054b183aceef7383319f1b9de55292f2",
+    "comparison": "reviews/Torus-Rellich-Compactness.comparison.md",
+    "reviewed_commit": "405c1c6ba7737e8e1a7ab82b66d89ecf3ae2a127",
+    "date": "2026-11-05T00:11:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6c3d27faf1fcbb18777e62c472b892bb9bccb3917abab893b120b25d43541d64",
+    "comparison": "reviews/Torus-Rellich-Compactness.comparison.md",
+    "comparison_sha256": "3d250113a33cd39739f9faf9f5e38dc88bcc989e86bec4a56b3c396925fd7143",
+    "reviewed_commit": "e9df035849baba7e3c5e106601825e44393ec0a4",
+    "date": "2026-11-10T20:59:44+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "6c3d27faf1fcbb18777e62c472b892bb9bccb3917abab893b120b25d43541d64",
+    "date": "2026-11-19T15:55:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6c3d27faf1fcbb18777e62c472b892bb9bccb3917abab893b120b25d43541d64",
+    "comparison": "reviews/Torus-Rellich-Compactness.comparison.md",
+    "comparison_sha256": "087e1b6518cf4f3caafe637941c51a2971e2d19d4050d5f8669ee049c80e3ff6",
+    "reviewed_commit": "5c2df51da5e17627c70bcbc059cd07724dffade3",
+    "date": "2026-12-08T13:52:23+00:00"
+  }
+]

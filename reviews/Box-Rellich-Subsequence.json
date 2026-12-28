@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "892cd9115073dc20c460a086ed31796da9fa0d0a0e7c0832fb8aa157602b4c4f",
+    "comparison": "reviews/Box-Rellich-Subsequence.comparison.md",
+    "comparison_sha256": "8c32a4ff1a026267563fece6521b2003defb97bed2dae64faf413dfbee98157f",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "892cd9115073dc20c460a086ed31796da9fa0d0a0e7c0832fb8aa157602b4c4f",
+    "comparison": "reviews/Box-Rellich-Subsequence.antigravity.comparison.md",
+    "comparison_sha256": "67d6d833b2ffddecf80c207f0c2e5b90fb27f583e66b907ae89d59cfa6a5c43a",
+    "reviewed_commit": "c32663da9cfb7100b2e9f669c720d42c4d036dea",
+    "date": "2026-11-28T03:37:01+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "892cd9115073dc20c460a086ed31796da9fa0d0a0e7c0832fb8aa157602b4c4f",
+    "comparison": "reviews/Box-Rellich-Subsequence.claude.comparison.md",
+    "comparison_sha256": "91361139497cc7bd62f8ea4246a6fd65965630411d207575b9eb57793e859257",
+    "reviewed_commit": "0b9f1fdd108ad84521c3fcd13e197a05c3575ef8",
+    "date": "2026-12-06T07:26:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a880ca41d86b3425461a62916546c646bcc492be2c63cffff7664cffa93c35c4",
+    "comparison": "reviews/Box-Rellich-Subsequence.claude.comparison.md",
+    "comparison_sha256": "62d8e9c749ccf795d64b2ac9636bceb6b99b4de8bc38a2e2fe0be8decbc7bd3b",
+    "reviewed_commit": "2ab2cd160e9956e6d7867a814c501f39d26ec0ba",
+    "date": "2026-12-06T20:49:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a880ca41d86b3425461a62916546c646bcc492be2c63cffff7664cffa93c35c4",
+    "comparison": "reviews/Box-Rellich-Subsequence.antigravity.comparison.md",
+    "comparison_sha256": "ca4d5538d7e167e63b6c3e4396d6dd9c1de7d82f7a8fa2a9a87920d30fc391bc",
+    "reviewed_commit": "9194b718cc6680476781457d0dde64687567264c",
+    "date": "2026-12-07T03:32:12+00:00"
+  }
+]

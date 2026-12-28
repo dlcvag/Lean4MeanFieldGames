@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.BochnerIdentity",
+  "solution_module": "PDEBase.HamiltonJacobi.BochnerIdentity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.hasFDerivAt_norm_gradient_sq",
+    "PDEBase.HamiltonJacobi.laplacian_norm_gradient_sq",
+    "PDEBase.HamiltonJacobi.bernstein_identity_stationary_hj"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

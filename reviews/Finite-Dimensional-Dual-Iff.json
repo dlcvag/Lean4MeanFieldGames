@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "57986f82c04dbe9b50c769dbf5f6e6855c71351b9434ec9cd9b5e8f13d5a8630",
+    "comparison": "reviews/Finite-Dimensional-Dual-Iff.comparison.md",
+    "comparison_sha256": "8186fc4f7b94361a2f129e9eeea12738db6ad432da23ea2bde5123ad05c3714f",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "57986f82c04dbe9b50c769dbf5f6e6855c71351b9434ec9cd9b5e8f13d5a8630",
+    "comparison": "reviews/Finite-Dimensional-Dual-Iff.codex.comparison.md",
+    "comparison_sha256": "9432eafc3173985a6d6547dfa1732a624829ebd73fefd79b4864ec1977c79970",
+    "reviewed_commit": "1136e25cd573151e9600afbdcca056dd912300d7",
+    "date": "2026-11-28T09:24:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f0be3191a60ee7c64ef5ff4d3a19f4cd12c3e5878f39ce7b6b0d3c8fa86a77f3",
+    "comparison": "reviews/Finite-Dimensional-Dual-Iff.codex.comparison.md",
+    "comparison_sha256": "301f892a81699df7c60b55e4fb06386138c42c2199bcc9e1f62afc73461d2228",
+    "reviewed_commit": "e07d82d5a0e0e5f048feb2acbc7e853bf182dbe0",
+    "date": "2026-11-30T19:22:30+00:00"
+  }
+]

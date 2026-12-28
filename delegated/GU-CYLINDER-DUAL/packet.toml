@@ -1,0 +1,8 @@
+id = "GU-CYLINDER-DUAL"
+assigned_to = "codex"
+tasks = ["GU-CYLINDER-DUAL"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/CylinderDual.lean",
+  "docs/proposals/GU-CYLINDER-DUAL.md",
+  "delegated/GU-CYLINDER-DUAL/REPORT.md",
+]

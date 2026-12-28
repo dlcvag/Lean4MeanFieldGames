@@ -1,0 +1,15 @@
+id = "EG-WHITNEY-EXTENSION-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["EG-WHITNEY-EXTENSION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/GeometricMeasure/Whitney-Radius.md",
+  "vault/AnalysisBase/GeometricMeasure/Whitney-Partition-Of-Unity.md",
+  "vault/AnalysisBase/GeometricMeasure/Exists-Whitney-Partition-Of-Unity.md",
+  "vault/AnalysisBase/GeometricMeasure/Whitney-Extension-C1.md",
+  "Challenges/AnalysisBase/GeometricMeasure/WhitneyCover.lean",
+  "Challenges/AnalysisBase/GeometricMeasure/WhitneyCover.json",
+  "Challenges/AnalysisBase/GeometricMeasure/WhitneyExtension.lean",
+  "Challenges/AnalysisBase/GeometricMeasure/WhitneyExtension.json",
+  "delegated/EG-WHITNEY-EXTENSION-CONTRACT/REPORT.md",
+]

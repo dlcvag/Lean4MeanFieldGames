@@ -1,0 +1,60 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8efedbf3b4749ad7c3a4c93ed9c3bb9bdb514fd2d5d60cf1a5d9b4a7cf63f764",
+    "comparison": "reviews/Perturbation-Supported.comparison.md",
+    "reviewed_commit": "a7331de8edff2f9facfee1055e6b4f8961351e9b",
+    "date": "2026-11-03T11:02:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8efedbf3b4749ad7c3a4c93ed9c3bb9bdb514fd2d5d60cf1a5d9b4a7cf63f764",
+    "comparison": "reviews/Perturbation-Supported.comparison.md",
+    "reviewed_commit": "a1a75e16273bf90eccfeb418c8c4018e7ab87372",
+    "date": "2026-11-03T18:07:28+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "8efedbf3b4749ad7c3a4c93ed9c3bb9bdb514fd2d5d60cf1a5d9b4a7cf63f764",
+    "date": "2026-11-03T18:17:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "54e3b74ec0ff8afb9eb715e3fd232f1bed2808386f8ae5ab7e8eb7d27bfc9a48",
+    "comparison": "reviews/Perturbation-Supported.comparison.md",
+    "reviewed_commit": "655576a11a6945d4eb472332cad3aa7641340693",
+    "date": "2026-11-10T14:56:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "54e3b74ec0ff8afb9eb715e3fd232f1bed2808386f8ae5ab7e8eb7d27bfc9a48",
+    "comparison": "reviews/Perturbation-Supported.codex.comparison.md",
+    "comparison_sha256": "e90bd31ce89f79439b0bb0e880160fc8a4e6eb8eddef5a6abc60291e9b85cc6c",
+    "reviewed_commit": "dae77b1e4f04cfb2dd91fc0193e544a9d6edcc13",
+    "date": "2026-11-27T10:24:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "54e3b74ec0ff8afb9eb715e3fd232f1bed2808386f8ae5ab7e8eb7d27bfc9a48",
+    "comparison": "reviews/Perturbation-Supported.codex.comparison.md",
+    "comparison_sha256": "1b00e9d7fd74e74c4123868b927e0295b9e5813fe25fbe2549583f798d6c4a42",
+    "reviewed_commit": "ce05c18e6f87b5a1a1093efe47f500049d8916dc",
+    "date": "2026-12-08T19:36:21+00:00"
+  }
+]

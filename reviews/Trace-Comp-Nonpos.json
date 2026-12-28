@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "583cd2f1f0c2857f4171b728ef6f0b9ec3797ec0183da8d9350f8b1f796c1fc1",
+    "comparison": "reviews/Trace-Comp-Nonpos.codex.comparison.md",
+    "comparison_sha256": "3507c6b0b4d659ed652fddeedc157e31a766700b607e43fb8b5bd269bce1c9f2",
+    "reviewed_commit": "b913aef416b6b4231ec27a8790796fc908388394",
+    "date": "2026-12-15T04:03:14+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "583cd2f1f0c2857f4171b728ef6f0b9ec3797ec0183da8d9350f8b1f796c1fc1",
+    "comparison": "reviews/Trace-Comp-Nonpos.antigravity.comparison.md",
+    "comparison_sha256": "1e617f443b30ecd2af46456d79040b8fddf9504547e3428f41e706f6dbf9a528",
+    "reviewed_commit": "ddd304a0706118573197a8d066f2f690da25821d",
+    "date": "2026-12-15T11:13:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "583cd2f1f0c2857f4171b728ef6f0b9ec3797ec0183da8d9350f8b1f796c1fc1",
+    "comparison": "reviews/Trace-Comp-Nonpos.codex.comparison.md",
+    "comparison_sha256": "99bff08334573c5dbdd508aa6c51e36cae1e29c9ef63ed25d2274f2ab68ce36d",
+    "reviewed_commit": "41cdc0c4d9de30fa4eaef3a1e0a6d70c28bf488f",
+    "date": "2026-12-15T17:36:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "583cd2f1f0c2857f4171b728ef6f0b9ec3797ec0183da8d9350f8b1f796c1fc1",
+    "comparison": "reviews/Trace-Comp-Nonpos.codex.comparison.md",
+    "comparison_sha256": "871856dff949705147db4ae6a9741f7ce4f7db89624f65c931839b707eb21be1",
+    "reviewed_commit": "3c06efa9ca792bc608cdeced8668b41cd5ca0561",
+    "date": "2026-12-16T15:09:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "583cd2f1f0c2857f4171b728ef6f0b9ec3797ec0183da8d9350f8b1f796c1fc1",
+    "comparison": "reviews/Trace-Comp-Nonpos.antigravity.comparison.md",
+    "comparison_sha256": "1b4830d53c0ca4d4a7eb257d9f23f6daeaf86f6271d9b417bb14993816732f92",
+    "reviewed_commit": "066e5d9622ef52b35036bb4d24a7214e0bbfd0a3",
+    "date": "2026-12-20T11:44:42+00:00"
+  }
+]

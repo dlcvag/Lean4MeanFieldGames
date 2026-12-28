@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f6355f9026f0d47c583a198fd5696727b025fe8a9304ad0d04589a5beb90d236",
+    "comparison": "reviews/AG-Relaxation-Energy.codex.comparison.md",
+    "comparison_sha256": "1a2e0e2f923a1076fd05ee72dce6ce98ad2e272e0dedcc7378651ec6e4a12a04",
+    "reviewed_commit": "480a39cdfc44f051426ae4f9ad3cab319a1f21aa",
+    "date": "2026-12-10T18:26:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f6355f9026f0d47c583a198fd5696727b025fe8a9304ad0d04589a5beb90d236",
+    "comparison": "reviews/AG-Relaxation-Energy.antigravity.comparison.md",
+    "comparison_sha256": "d44630b49018b89febd2152856e559918215b5f63ceaa948662fa48c254083f0",
+    "reviewed_commit": "86451d7d2333ef2d3580a63b47930ce224aca7f3",
+    "date": "2026-12-11T03:45:21+00:00"
+  }
+]

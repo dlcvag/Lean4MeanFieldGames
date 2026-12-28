@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "35fc1ec5a56e2d888c5d86c34b4eb5ec50f0757f0b783f5d13debab9ae172474",
+    "comparison": "reviews/Static-Viscosity-Comparison-Modulus.codex.comparison.md",
+    "comparison_sha256": "b883a8d70bbbacde82cd4c5fe2de42b415d28a1b4d6f8a790b363a2e37acc821",
+    "reviewed_commit": "6de6137915ec7744eb8e3283609584b4d740c813",
+    "date": "2026-12-07T12:14:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "35fc1ec5a56e2d888c5d86c34b4eb5ec50f0757f0b783f5d13debab9ae172474",
+    "comparison": "reviews/Static-Viscosity-Comparison-Modulus.antigravity.comparison.md",
+    "comparison_sha256": "212a20438f8ff24970c455687ee8ec202590d955ea2d0df1f15e0bab132ef601",
+    "reviewed_commit": "0f63684b28a1a2563cb26d4f9bd083540d10a14c",
+    "date": "2026-12-07T12:15:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "832fe1093a6be2fd9efebccee7badc6e180a1c5e7d576cb5a4d6d47346596f5d",
+    "comparison": "reviews/Static-Viscosity-Comparison-Modulus.antigravity.comparison.md",
+    "comparison_sha256": "a86b37e9c724db3e5887460d8cccb17fbc3903b1bb077d990b4a1e50a8cb6092",
+    "reviewed_commit": "8f8126b2a371befb991c796ad8b0b2a471d3416c",
+    "date": "2026-12-09T17:53:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "832fe1093a6be2fd9efebccee7badc6e180a1c5e7d576cb5a4d6d47346596f5d",
+    "comparison": "reviews/Static-Viscosity-Comparison-Modulus.codex.comparison.md",
+    "comparison_sha256": "b11fea547df26c1195e1c28e45244d0659410115a6a7595dca15924f272f8321",
+    "reviewed_commit": "83461854b92e232cf99d4dab64541fdb9b4acf74",
+    "date": "2026-12-09T21:11:02+00:00"
+  }
+]

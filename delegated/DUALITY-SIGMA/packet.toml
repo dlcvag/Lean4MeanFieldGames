@@ -1,0 +1,4 @@
+id = "DUALITY-SIGMA"
+assigned_to = "codex"
+tasks = ["DUALITY-SIGMA-REPRESENTER", "DUALITY-SIGMA-REFLEXIVE"]
+allowed_paths = ["lean/AnalysisBase/Lp/DualitySigmaFinite.lean", "lean/AnalysisBase/Lp/DualityL1.lean", "delegated/DUALITY-SIGMA/REPORT.md"]

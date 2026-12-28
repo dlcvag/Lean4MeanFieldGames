@@ -1,0 +1,10 @@
+id = "TORUS-SOBOLEV-EMBEDDING"
+assigned_to = "antigravity"
+priority = 6
+tasks = ["TORUS-SOBOLEV-EMBEDDING"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusSobolevEmbedding.lean",
+  "lean/AnalysisBase/Lp/IntermediateConvergence.lean",
+  "docs/proposals/TORUS-SOBOLEV-EMBEDDING.md",
+  "delegated/TORUS-SOBOLEV-EMBEDDING/REPORT.md",
+]

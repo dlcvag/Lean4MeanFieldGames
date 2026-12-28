@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f3ac3b6800dd152e677f3496cc543024e595f15fb7ff6a1e5ffc8802a22a300f",
+    "comparison": "reviews/Regularized-Cauchy-Existence.codex.comparison.md",
+    "comparison_sha256": "6dd42a0357334fb9fa417726f2a8a9c4544cab78f1ee4f1a8a721f1300ae993a",
+    "reviewed_commit": "1224da9f3b8250f13f2a86b5cff857de0c1a60d7",
+    "date": "2026-12-13T11:18:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f3ac3b6800dd152e677f3496cc543024e595f15fb7ff6a1e5ffc8802a22a300f",
+    "comparison": "reviews/Regularized-Cauchy-Existence.antigravity.comparison.md",
+    "comparison_sha256": "ea7dfb11ac5b4adafad2287651307c20dcaec68a16fd9f5bbb5ba53038cf5d52",
+    "reviewed_commit": "a6ec83e3f4420ab698e6e46e80a18c77718f8be1",
+    "date": "2026-12-13T12:37:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7430306136367769e56c64a2f9ea067e12c812e9f90958f903e431ac80c559a0",
+    "comparison": "reviews/Regularized-Cauchy-Existence.antigravity.comparison.md",
+    "comparison_sha256": "9e4474de434c2771b1b8d99169bf6b42a51b995bd71647e6f7cf80f173b5193e",
+    "reviewed_commit": "0b27d9a37460b612ea0546a700e3e63dcde7d59b",
+    "date": "2026-12-15T03:53:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7430306136367769e56c64a2f9ea067e12c812e9f90958f903e431ac80c559a0",
+    "comparison": "reviews/Regularized-Cauchy-Existence.codex.comparison.md",
+    "comparison_sha256": "a5d2db56512f539e3188806adbeab2e089b7ab4694c6c705227e375683ad5dbb",
+    "reviewed_commit": "edfee9bbbee5669ea9b36d2bbe89aa49e2982354",
+    "date": "2026-12-15T03:56:42+00:00"
+  }
+]

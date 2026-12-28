@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e259778db2d2838dbbfda3c6748f9106fd2564d76fbf64704c291d28ee33fea2",
+    "comparison": "reviews/Signed-Derivative-Decomposition-Null-Sets.comparison.md",
+    "reviewed_commit": "1ce06b4c0e08528d70c2b6ecad77487b4c2d4b54",
+    "date": "2026-11-04T17:21:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fad41c471e53c5822e4e6611efeaa9a42102cf58bf7c23a6940689c3251d6206",
+    "comparison": "reviews/Signed-Derivative-Decomposition-Null-Sets.comparison.md",
+    "reviewed_commit": "6a92c77693bd221b4bba8576cb45029560aa650f",
+    "date": "2026-11-10T11:40:39+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "fad41c471e53c5822e4e6611efeaa9a42102cf58bf7c23a6940689c3251d6206",
+    "date": "2026-11-11T05:53:04+00:00"
+  }
+]

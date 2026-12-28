@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6575a74d1ea59bd4b9d3a777c9fc387b46cea539c20a8980bbd215153839e837",
+    "comparison": "reviews/Admissible-Subsolution-Levels.codex.comparison.md",
+    "comparison_sha256": "a95d64e0d2b0d366f33fcb9c8a0495d67a51d5f80b928367c15b5aac8d98ed64",
+    "reviewed_commit": "d484c778e641f96fceab02048db341cdf0fea7ab",
+    "date": "2026-12-10T16:30:02+00:00"
+  }
+]

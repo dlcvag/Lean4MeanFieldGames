@@ -1,0 +1,21 @@
+id = "HOLDER-SPACES-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["HOLDER-SPACES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Holder/Mem-Ck-Holder.md",
+  "vault/AnalysisBase/Holder/Ck-Holder-Space.md",
+  "vault/AnalysisBase/Holder/Ck-Holder-Space-Complete.md",
+  "vault/AnalysisBase/Holder/Ck-Holder-Space-Embedding.md",
+  "vault/AnalysisBase/Holder/Ck-Holder-Space-Product-Bound.md",
+  "vault/AnalysisBase/Holder/Ck-Holder-Space-Derivative-Norm.md",
+  "vault/AnalysisBase/Holder/Parabolic-Holder-Space.md",
+  "vault/AnalysisBase/Holder/Parabolic-C2-Holder-Space.md",
+  "vault/AnalysisBase/Holder/Parabolic-C2-Holder-Space-Complete.md",
+  "vault/AnalysisBase/Holder/Parabolic-C2-Holder-Interpolation.md",
+  "Challenges/AnalysisBase/Holder/CkSpace.lean",
+  "Challenges/AnalysisBase/Holder/CkSpace.json",
+  "Challenges/AnalysisBase/Holder/ParabolicSpace.lean",
+  "Challenges/AnalysisBase/Holder/ParabolicSpace.json",
+  "delegated/HOLDER-SPACES-CONTRACT/REPORT.md",
+]

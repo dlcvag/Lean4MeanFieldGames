@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.PosPartGradient",
+  "solution_module": "AnalysisBase.Sobolev.PosPartGradient",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.norm_gradient_posPartAbove_le_ae",
+    "AnalysisBase.Sobolev.norm_gradient_posPartAbove_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

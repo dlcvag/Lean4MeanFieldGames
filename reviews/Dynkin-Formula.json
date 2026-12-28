@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "40261a1d9dc8aff8b5ffb0b2b0d0cb10b45b17c78347f66ef0a6be4226cd1c2f",
+    "comparison": "reviews/Dynkin-Formula.codex.comparison.md",
+    "comparison_sha256": "a013ac56c7a81006e4a8db3bc7e1e4444e01f59ee7bd68ff9f0b81f09e66ec98",
+    "reviewed_commit": "450e89ef02a2211bb20f39f4582584ec74dadf19",
+    "date": "2026-12-19T06:43:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "40261a1d9dc8aff8b5ffb0b2b0d0cb10b45b17c78347f66ef0a6be4226cd1c2f",
+    "comparison": "reviews/Dynkin-Formula.antigravity.comparison.md",
+    "comparison_sha256": "25bb292a6967f990c00e396bcf564408f1399cbd3b5a469bb0e416d2f5423471",
+    "reviewed_commit": "ffee85039fb14461f6279a4b4f42fa18bb6077bb",
+    "date": "2026-12-19T08:45:32+00:00"
+  }
+]

@@ -1,0 +1,9 @@
+id = "INTERVAL-STURM-LIOUVILLE"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["INTERVAL-STURM-LIOUVILLE"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/IntervalSturmLiouville.lean",
+  "docs/proposals/INTERVAL-STURM-LIOUVILLE.md",
+  "delegated/INTERVAL-STURM-LIOUVILLE/REPORT.md",
+]

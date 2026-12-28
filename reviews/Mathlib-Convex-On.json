@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "62e5e230e6420591a2f9f9e23ce52e1bb7ad00681bdcc5052b2497876e0a7aec",
+    "comparison": "reviews/Mathlib-Convex-On.claude.comparison.md",
+    "comparison_sha256": "e7529d422c3583d5f363bcb66bd60d6112edd2d073071235b8c47b97eedd8822",
+    "reviewed_commit": "69d6f7b34cab075ad15a5aafa0526803a4e9f67c",
+    "date": "2026-12-13T03:16:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "62e5e230e6420591a2f9f9e23ce52e1bb7ad00681bdcc5052b2497876e0a7aec",
+    "comparison": "reviews/Mathlib-Convex-On.codex.comparison.md",
+    "comparison_sha256": "30451cc32c76b18d2fe7dbe2d598990be3aa586390e1e14c81e7a2a714e65877",
+    "reviewed_commit": "c8dc11591eca8f8f444b75489749055e688381b9",
+    "date": "2026-12-13T04:21:56+00:00"
+  }
+]

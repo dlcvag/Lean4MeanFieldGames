@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5dc1cfb683c10919658aac83d2a7f52c1b6f08be50f169e20493c747d9362aa0",
+    "comparison": "reviews/Infimal-Convolution.comparison.md",
+    "reviewed_commit": "12e110980435d41d8079068d545bda17e3a28825",
+    "date": "2026-11-03T11:21:30+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "5dc1cfb683c10919658aac83d2a7f52c1b6f08be50f169e20493c747d9362aa0",
+    "date": "2026-11-03T12:32:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5dc1cfb683c10919658aac83d2a7f52c1b6f08be50f169e20493c747d9362aa0",
+    "comparison": "reviews/Infimal-Convolution.comparison.md",
+    "reviewed_commit": "c02bbb7a0693771fbf8726a468a5473112ae755b",
+    "date": "2026-11-03T18:06:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7c151262f461416abace62d42221f601c66905fc72c54526f8a5c45312e88625",
+    "comparison": "reviews/Infimal-Convolution.comparison.md",
+    "reviewed_commit": "d956dc9b527d0161fff237280b2362f34307270d",
+    "date": "2026-11-10T12:00:09+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "7c151262f461416abace62d42221f601c66905fc72c54526f8a5c45312e88625",
+    "date": "2026-11-19T15:46:33+00:00"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.IntervalCalculus",
+  "solution_module": "AnalysisBase.Sobolev.IntervalCalculus",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.interval_sobolev_product_rule",
+    "AnalysisBase.Sobolev.interval_sobolev_chain_rule",
+    "AnalysisBase.Sobolev.interval_sobolev_zero_boundary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,11 @@
+id = "FA-MAZUR-COMPLEMENTS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-MAZUR-COMPLEMENTS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Mazur-Convex-Combinations.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Closed-Sum-Bounded-Decomposition.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/MazurComplements.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/MazurComplements.json",
+  "delegated/FA-MAZUR-COMPLEMENTS-CONTRACT/REPORT.md",
+]

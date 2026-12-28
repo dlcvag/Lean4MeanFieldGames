@@ -1,0 +1,13 @@
+id = "BD-STRICT-APPROXIMATION"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["BD-STRICT-APPROXIMATION"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's approximate-identity convergence in Lp (`TauCeti.tendsto_eLpNorm_normed_convolution_sub`, `TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity.lean`) in the new interface module `AnalysisBase/Interface/Mollification.lean`, so that one family of bumps can mollify every component of a BD field at once in the strict approximation theorem."
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/DeformationApproximation.lean",
+  "lean/AnalysisBase/BoundedVariation/DeformationStructure.lean",
+  "lean/AnalysisBase/BoundedVariation/SmoothVariation.lean",
+  "lean/AnalysisBase/Interface/Mollification.lean",
+  "delegated/BD-STRICT-APPROXIMATION/REPORT.md",
+]

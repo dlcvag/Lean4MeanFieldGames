@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "040b8c8d37fd39ea807d608c30a7ca51db1669c4d00fb9234f22b7e7c0c6e9d1",
+    "comparison": "reviews/Mather-Set-Energy-Level.codex.comparison.md",
+    "comparison_sha256": "416c4076c739f6735070040ed1a6a6cf8044d4e2f6f7e053953bc8a6aae6acd0",
+    "reviewed_commit": "ab8cb97bb933ae996ee4b6bef52e4f2e0b5e4c56",
+    "date": "2026-12-13T11:23:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "040b8c8d37fd39ea807d608c30a7ca51db1669c4d00fb9234f22b7e7c0c6e9d1",
+    "comparison": "reviews/Mather-Set-Energy-Level.antigravity.comparison.md",
+    "comparison_sha256": "d996430b096ac866156617d4dcb3bc97021c5df6844ba8c27da7a8db071af9a5",
+    "reviewed_commit": "b41ec08dbcb115008b3065fa5a24b87dcf6f45ce",
+    "date": "2026-12-13T17:36:46+00:00"
+  }
+]

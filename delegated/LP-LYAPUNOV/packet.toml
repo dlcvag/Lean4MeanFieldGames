@@ -1,0 +1,4 @@
+id = "LP-LYAPUNOV"
+assigned_to = "antigravity"
+tasks = ["LP-LYAPUNOV"]
+allowed_paths = ["lean/AnalysisBase/Lp/Lyapunov.lean", "delegated/LP-LYAPUNOV/REPORT.md"]

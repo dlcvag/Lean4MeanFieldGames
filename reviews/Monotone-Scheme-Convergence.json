@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "70e9a26466970dd5892c9e03c827cd99da1bafb23fa0f29694ffaa4e04597bf5",
+    "comparison": "reviews/Monotone-Scheme-Convergence.codex.comparison.md",
+    "comparison_sha256": "a702e27cb692c942140976c5436bb1a9ac9e0a678f40ee167bfdd0be0e1b7dbd",
+    "reviewed_commit": "3d2495942771236cb0d21bdcda31e73fdd933a68",
+    "date": "2026-12-11T04:20:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "58838a1854924bd319bee8067504be13ff97b09c27900e6e222eb23c7fa3e962",
+    "comparison": "reviews/Monotone-Scheme-Convergence.codex.comparison.md",
+    "comparison_sha256": "2f2be6a983a3befc98b38eca454b073f969fdbcf852c8813db073fed488e72fc",
+    "reviewed_commit": "6e2ca4f6583f8d97d9ece13e72756971c050d9bc",
+    "date": "2026-12-11T08:57:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ae2014191ff22633dc0d1420a9a4c0c8c45b8b08cc6c580534ddb8aa17db40d0",
+    "comparison": "reviews/Monotone-Scheme-Convergence.codex.comparison.md",
+    "comparison_sha256": "0f403a3f7ec9aa5f60a469faa2937021a98c225836b9dbe1123aad4d450996ea",
+    "reviewed_commit": "e007b37c5fec266a3e542a643537374a7c12e637",
+    "date": "2026-12-11T11:00:38+00:00"
+  }
+]

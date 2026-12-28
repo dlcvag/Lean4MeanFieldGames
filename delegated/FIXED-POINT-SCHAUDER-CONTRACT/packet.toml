@@ -1,0 +1,15 @@
+id = "FIXED-POINT-SCHAUDER-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FIXED-POINT-SCHAUDER-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FixedPoints/Schauder-Projection.md",
+  "vault/AnalysisBase/FixedPoints/Schauder-Fixed-Point.md",
+  "vault/AnalysisBase/FixedPoints/Schaefer-Fixed-Point.md",
+  "vault/AnalysisBase/FixedPoints/Schaefer-Fixed-Point-Convex.md",
+  "Challenges/AnalysisBase/FixedPoints/Schauder.lean",
+  "Challenges/AnalysisBase/FixedPoints/Schauder.json",
+  "Challenges/AnalysisBase/FixedPoints/Schaefer.lean",
+  "Challenges/AnalysisBase/FixedPoints/Schaefer.json",
+  "delegated/FIXED-POINT-SCHAUDER-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "546644a24979388ec7e6dd3c798d696a01bad4709c63545e236104ec50fefa56",
+    "comparison": "reviews/Young-Convolution-Inequality.comparison.md",
+    "reviewed_commit": "396ca866365fff9dfcfb018056e2a2e399c0c985",
+    "date": "2026-11-01T18:53:24+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "546644a24979388ec7e6dd3c798d696a01bad4709c63545e236104ec50fefa56",
+    "date": "2026-11-02T06:19:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "900b3fdd74e4931ac4bc6716db3834b722fcdf0005dda7a94f62089f977b64e0",
+    "comparison": "reviews/Young-Convolution-Inequality.comparison.md",
+    "comparison_sha256": "ac601b201a06bb78359ea68871280183196cb7331b15bf73333b45f74eb70f84",
+    "reviewed_commit": "ee19ddf28c540fdbc2099acb8e822c43ef65cd8e",
+    "date": "2026-11-10T19:13:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "900b3fdd74e4931ac4bc6716db3834b722fcdf0005dda7a94f62089f977b64e0",
+    "comparison": "reviews/Young-Convolution-Inequality.codex.comparison.md",
+    "comparison_sha256": "0f043d85ce9ed2f52e2d5f73a70932add627974d515f0cc68989f0fd3ee23381",
+    "reviewed_commit": "9282af691b9311e6062e3cc070cbc09c52afd59b",
+    "date": "2026-11-27T13:03:35+00:00"
+  }
+]

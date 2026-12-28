@@ -1,0 +1,8 @@
+id = "LP-MOLLIFICATION"
+assigned_to = "antigravity"
+tasks = ["LP-MOLLIFICATION"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/Mollification.lean",
+  "docs/proposals/LP-MOLLIFICATION.md",
+  "delegated/LP-MOLLIFICATION/REPORT.md",
+]

@@ -1,0 +1,15 @@
+id = "ET-SQRT-ENERGY-DUAL-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-SQRT-ENERGY-DUAL-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Sqrt-Energy-Pointwise-Conjugate.md",
+  "vault/AnalysisBase/Convex/Linear-Form-Conjugate-Adjoint.md",
+  "vault/AnalysisBase/Convex/Sqrt-Energy-Conjugate-L2.md",
+  "vault/AnalysisBase/Convex/Sqrt-Energy-Twice-Gateaux-Differentiable.md",
+  "Challenges/AnalysisBase/Convex/SqrtEnergyConjugate.lean",
+  "Challenges/AnalysisBase/Convex/SqrtEnergyConjugate.json",
+  "Challenges/AnalysisBase/Convex/SqrtEnergyDifferentiability.lean",
+  "Challenges/AnalysisBase/Convex/SqrtEnergyDifferentiability.json",
+  "delegated/ET-SQRT-ENERGY-DUAL-CONTRACT/REPORT.md",
+]

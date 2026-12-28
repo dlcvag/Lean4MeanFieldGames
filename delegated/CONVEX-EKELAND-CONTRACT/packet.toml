@@ -1,0 +1,11 @@
+id = "CONVEX-EKELAND-CONTRACT"
+assigned_to = "codex"
+tasks = ["CONVEX-EKELAND-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Ekeland-Variational-Principle.md",
+  "vault/AnalysisBase/Convex/Caristi-Fixed-Point.md",
+  "vault/AnalysisBase/Convex/Almost-Critical-Minimizing-Sequence.md",
+  "Challenges/AnalysisBase/Convex/Ekeland.lean",
+  "Challenges/AnalysisBase/Convex/Ekeland.json",
+  "delegated/CONVEX-EKELAND-CONTRACT/REPORT.md",
+]

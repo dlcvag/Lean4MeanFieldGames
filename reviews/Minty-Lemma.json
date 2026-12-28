@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7ac2b4dcb29ad0db2cdab2d4cf5024323acb246512d409658ba7e06967b32c23",
+    "comparison": "reviews/Minty-Lemma.comparison.md",
+    "reviewed_commit": "5d9963b8b25e63513c4a50dc31d78c8ad1f97d93",
+    "date": "2026-11-02T11:06:54+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "7ac2b4dcb29ad0db2cdab2d4cf5024323acb246512d409658ba7e06967b32c23",
+    "date": "2026-11-02T15:48:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a9cc2ce44558531293204c716a81ea6663389a6bda01e6bd1dcc545536cc9f55",
+    "comparison": "reviews/Minty-Lemma.comparison.md",
+    "comparison_sha256": "1e88f4ef060eac1d585c12b94a236e5aca417d0188caaa7082ccab4da9fdf504",
+    "reviewed_commit": "2cccfffb052e42714413bbaf56fd95b8897d5f51",
+    "date": "2026-11-10T19:29:42+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "a9cc2ce44558531293204c716a81ea6663389a6bda01e6bd1dcc545536cc9f55",
+    "date": "2026-11-19T18:13:38+00:00"
+  }
+]

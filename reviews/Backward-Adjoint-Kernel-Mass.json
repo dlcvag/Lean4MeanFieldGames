@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "471dc8c7318765ef96ff9ebefe756ad62acab064f63df9f6209e9a5942190b8f",
+    "comparison": "reviews/Backward-Adjoint-Kernel-Mass.codex.comparison.md",
+    "comparison_sha256": "8af581199d9e3aacfb07e883067cb71244e78afc9622b6a16e505f030d8f866f",
+    "reviewed_commit": "1224da9f3b8250f13f2a86b5cff857de0c1a60d7",
+    "date": "2026-12-13T11:18:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "471dc8c7318765ef96ff9ebefe756ad62acab064f63df9f6209e9a5942190b8f",
+    "comparison": "reviews/Backward-Adjoint-Kernel-Mass.antigravity.comparison.md",
+    "comparison_sha256": "08c0418bf057af648c2032e687d199e6a2ceca6a445c3941394bc7070f472249",
+    "reviewed_commit": "3a108b253ae9f0eca49b9641ae337af5970f1315",
+    "date": "2026-12-13T12:30:31+00:00"
+  }
+]

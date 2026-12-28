@@ -1,0 +1,8 @@
+id = "P-INFINITY-SWEEP"
+assigned_to = "antigravity"
+priority = 70
+tasks = ["P-INFINITY-SWEEP"]
+allowed_paths = [
+  "docs/proposals/P-INFINITY-SWEEP.md",
+  "delegated/P-INFINITY-SWEEP/REPORT.md",
+]

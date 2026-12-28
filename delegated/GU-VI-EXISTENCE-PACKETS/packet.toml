@@ -1,0 +1,8 @@
+id = "GU-VI-EXISTENCE-PACKETS"
+assigned_to = "codex"
+priority = 65
+tasks = ["GU-VI-EXISTENCE-PACKETS"]
+allowed_paths = [
+  "docs/GU_VI_EXISTENCE_PACKETS.md",
+  "delegated/GU-VI-EXISTENCE-PACKETS/REPORT.md"
+]

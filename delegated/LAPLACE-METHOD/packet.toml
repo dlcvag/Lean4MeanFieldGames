@@ -1,0 +1,9 @@
+id = "LAPLACE-METHOD"
+assigned_to = "antigravity"
+priority = 51
+tasks = ["LAPLACE-METHOD"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/LaplaceMethod.lean",
+  "docs/proposals/LAPLACE-METHOD.md",
+  "delegated/LAPLACE-METHOD/REPORT.md"
+]

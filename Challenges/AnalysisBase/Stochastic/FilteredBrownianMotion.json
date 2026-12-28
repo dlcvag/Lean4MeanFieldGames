@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.FilteredBrownianMotion",
+  "solution_module": "AnalysisBase.Stochastic.FilteredBrownianMotion",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isFilteredPreBrownianReal_natural",
+    "AnalysisBase.Stochastic.IsFilteredPreBrownianReal.martingale",
+    "AnalysisBase.Stochastic.IsFilteredPreBrownianReal.martingale_sq_sub"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

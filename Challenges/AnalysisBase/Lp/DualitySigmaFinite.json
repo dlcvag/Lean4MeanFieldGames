@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.DualitySigmaFinite",
+  "solution_module": "AnalysisBase.Lp.DualitySigmaFinite",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_representer_of_sigmaFinite",
+    "AnalysisBase.Lp.reflexive_lp_of_sigmaFinite"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

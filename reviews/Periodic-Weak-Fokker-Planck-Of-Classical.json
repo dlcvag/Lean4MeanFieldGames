@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "41a4a124ef7e8bfd2a1c0c09e3c9f1cab8ecd249a073da5afb5e1bcd93e62406",
+    "comparison": "reviews/Periodic-Weak-Fokker-Planck-Of-Classical.comparison.md",
+    "comparison_sha256": "29f27e980fb3293edd184b2816d95d2bb985bfcde10d655594d3d9a6f89b2806",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "41a4a124ef7e8bfd2a1c0c09e3c9f1cab8ecd249a073da5afb5e1bcd93e62406",
+    "comparison": "reviews/Periodic-Weak-Fokker-Planck-Of-Classical.codex.comparison.md",
+    "comparison_sha256": "7a82fb434e0ea673d8cbe7de83289b5f6eeda3ad343822001482ae180ba53317",
+    "reviewed_commit": "5a16634d4221351228732e226a549f5e1eed7963",
+    "date": "2026-12-05T09:49:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-e",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "41a4a124ef7e8bfd2a1c0c09e3c9f1cab8ecd249a073da5afb5e1bcd93e62406",
+    "comparison": "reviews/Periodic-Weak-Fokker-Planck-Of-Classical.claude.comparison.md",
+    "comparison_sha256": "f2ec07022ae590f3fd3b1d5e4573dd21d96a0503e8e8c202fcaebf2c27a93176",
+    "reviewed_commit": "20ceedfb24fac4131d8bf68a27008cbf08e32c82",
+    "date": "2026-12-05T14:19:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "41a4a124ef7e8bfd2a1c0c09e3c9f1cab8ecd249a073da5afb5e1bcd93e62406",
+    "comparison": "reviews/Periodic-Weak-Fokker-Planck-Of-Classical.codex.comparison.md",
+    "comparison_sha256": "79628d28ea69fdb5c4d72497652854fa39eb8febb3e58d354fa0c2df93ac6596",
+    "reviewed_commit": "6107274b009f0263442b8a92137980a20059f51b",
+    "date": "2026-12-10T05:02:05+00:00"
+  }
+]

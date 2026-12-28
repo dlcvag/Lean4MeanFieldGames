@@ -1,0 +1,9 @@
+id = "TRAN-VISCOUS-HJ-GLOBAL-EXISTENCE"
+assigned_to = "codex"
+priority = 144
+tasks = ["TRAN-VISCOUS-HJ-GLOBAL-EXISTENCE"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/ViscousHJGlobal.lean",
+  "docs/proposals/TRAN-VISCOUS-HJ-GLOBAL-EXISTENCE.md",
+  "delegated/TRAN-VISCOUS-HJ-GLOBAL-EXISTENCE/REPORT.md"
+]

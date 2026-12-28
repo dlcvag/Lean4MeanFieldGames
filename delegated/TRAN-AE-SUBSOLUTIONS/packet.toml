@@ -1,0 +1,9 @@
+id = "TRAN-AE-SUBSOLUTIONS"
+assigned_to = "antigravity"
+priority = 107
+tasks = ["TRAN-AE-SUBSOLUTIONS"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/ConvexSubsolutions.lean",
+  "docs/proposals/TRAN-AE-SUBSOLUTIONS.md",
+  "delegated/TRAN-AE-SUBSOLUTIONS/REPORT.md"
+]

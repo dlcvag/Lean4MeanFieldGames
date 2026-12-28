@@ -1,0 +1,64 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "144f295c0584276f2f9483e3db6dead56ee8784602fb5728dfde6a40a1a700f9",
+    "comparison": "reviews/Finite-Family-Uniform-Lp-Tails.comparison.md",
+    "date": "2026-10-31T17:35:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "eae57bf7abf35cf27c9e4294fd0ba99a45413f596f6a862d6afa5e0281d4f368",
+    "comparison": "reviews/Finite-Family-Uniform-Lp-Tails.comparison.md",
+    "date": "2026-10-31T18:35:29+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "eae57bf7abf35cf27c9e4294fd0ba99a45413f596f6a862d6afa5e0281d4f368",
+    "date": "2026-11-01T03:27:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4c254b310b5639f19bb38c6c76d9bc32157941ba5ede0aed0e40c5ceced35569",
+    "comparison": "reviews/Finite-Family-Uniform-Lp-Tails.comparison.md",
+    "reviewed_commit": "4e3a38c786e03a50efa4af8b668be56b442898bf",
+    "date": "2026-11-01T05:06:56+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "4c254b310b5639f19bb38c6c76d9bc32157941ba5ede0aed0e40c5ceced35569",
+    "date": "2026-11-01T06:01:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d969f2242d1d54b9e6409f7bf1ac23571db37cc884430a2ec51a655881304045",
+    "comparison": "reviews/Finite-Family-Uniform-Lp-Tails.comparison.md",
+    "comparison_sha256": "5b88b381949cbf9dee91892f5fd7796745c347033d2f2865fed1049d61633b2f",
+    "reviewed_commit": "b62ddabd8422765aa5efbe9b226d83cf3b7a3e8c",
+    "date": "2026-11-10T17:56:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d969f2242d1d54b9e6409f7bf1ac23571db37cc884430a2ec51a655881304045",
+    "comparison": "reviews/Finite-Family-Uniform-Lp-Tails.codex.comparison.md",
+    "comparison_sha256": "2b8dc8fc370ae954cdba1f57da51309d66f446b131ff407c6526941e7c708db7",
+    "reviewed_commit": "caf482ff303d7cd6ed3c5a1685e3a4769758d94c",
+    "date": "2026-11-27T12:13:03+00:00"
+  }
+]

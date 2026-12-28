@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.NumericsBase.Schemes.MonotoneMatrix",
+  "solution_module": "NumericsBase.Schemes.MonotoneMatrix",
+  "theorem_names": [
+    "NumericsBase.Schemes.zMatrix_le_of_mulVec_le",
+    "NumericsBase.Schemes.zMatrix_add_diagonal_le_of_mulVec_le",
+    "NumericsBase.Schemes.zMatrix_mulVec_bijective",
+    "NumericsBase.Schemes.zMatrix_isUnit_and_inv_nonneg",
+    "NumericsBase.Schemes.zMatrix_norm_le_inv_mul_norm_mulVec"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

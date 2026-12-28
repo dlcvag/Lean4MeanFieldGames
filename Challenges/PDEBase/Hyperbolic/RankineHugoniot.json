@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.Hyperbolic.RankineHugoniot",
+  "solution_module": "PDEBase.Hyperbolic.RankineHugoniot",
+  "theorem_names": [
+    "PDEBase.Hyperbolic.isIntegralSolution_piecewiseConst_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b601226253b1c6696972a993181378e7cb218500fd4453a34263df0833b50d6a",
+    "comparison": "reviews/Gronwall-Integral-Form.comparison.md",
+    "comparison_sha256": "0d79af197914ca556e442606400fbe6814d13b758f3ec5cf43b892a1fb18d63f",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b601226253b1c6696972a993181378e7cb218500fd4453a34263df0833b50d6a",
+    "comparison": "reviews/Gronwall-Integral-Form.comparison.md",
+    "comparison_sha256": "f68fcac203cab7c48ab0952bab65b3ef244e7193dbfa4d6b0fb440364afc2ec3",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-a",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b601226253b1c6696972a993181378e7cb218500fd4453a34263df0833b50d6a",
+    "comparison": "reviews/Gronwall-Integral-Form.claude.comparison.md",
+    "comparison_sha256": "57bd86726cf75e0b0fbdb785d97a1c659c325cefd3d62fb2780103da853ca6c1",
+    "reviewed_commit": "e80dde06ea9a6d437d5df074cf1b25b77bb079db",
+    "date": "2026-12-05T14:21:37+00:00"
+  }
+]

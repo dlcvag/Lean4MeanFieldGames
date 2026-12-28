@@ -1,0 +1,15 @@
+id = "ET-AREA-CONJUGATE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-AREA-CONJUGATE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Area-Integrand-Pointwise-Conjugate.md",
+  "vault/AnalysisBase/Convex/Area-Functional-Conjugate-L1.md",
+  "vault/AnalysisBase/Convex/Area-Functional-Fenchel-Equality.md",
+  "vault/AnalysisBase/Convex/Approximate-Extremality-Minimizing-Sequence.md",
+  "Challenges/AnalysisBase/Convex/AreaConjugate.lean",
+  "Challenges/AnalysisBase/Convex/AreaConjugate.json",
+  "Challenges/AnalysisBase/Convex/ApproximateExtremality.lean",
+  "Challenges/AnalysisBase/Convex/ApproximateExtremality.json",
+  "delegated/ET-AREA-CONJUGATE-CONTRACT/REPORT.md",
+]

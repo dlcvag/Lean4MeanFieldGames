@@ -1,0 +1,11 @@
+id = "ELLIPTIC-WEAK-MAXIMUM-PRINCIPLE-CONTRACT"
+assigned_to = "codex"
+tasks = ["ELLIPTIC-WEAK-MAXIMUM-PRINCIPLE-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/Elliptic-Weak-Maximum-Principle.md",
+  "vault/PDEBase/Elliptic/Elliptic-Weak-Maximum-Principle-Nonnegative-Zeroth-Order.md",
+  "vault/PDEBase/Elliptic/Elliptic-Classical-Dirichlet-Uniqueness.md",
+  "Challenges/PDEBase/Elliptic/WeakMaximumPrinciple.lean",
+  "Challenges/PDEBase/Elliptic/WeakMaximumPrinciple.json",
+  "delegated/ELLIPTIC-WEAK-MAXIMUM-PRINCIPLE-CONTRACT/REPORT.md",
+]

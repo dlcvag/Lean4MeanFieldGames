@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.FiniteSpeedLemmas",
+  "solution_module": "PDEBase.HamiltonJacobi.FiniteSpeedLemmas",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.viscositySubsolution_sub_of_sub_sup",
+    "PDEBase.HamiltonJacobi.viscositySubsolution_nonpos_in_cone"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

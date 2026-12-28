@@ -1,0 +1,16 @@
+id = "BREZIS-UNBOUNDED-ADJOINT-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["BREZIS-UNBOUNDED-ADJOINT-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Banach-Adjoint.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Banach-Adjoint-Graph-Orthogonal.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Banach-Adjoint-Is-Closed.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Closable-Operator-Sequential-Criterion.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Banach-Adjoint-Bidual-Reflexive.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/UnboundedAdjoint.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/UnboundedAdjoint.json",
+  "Challenges/AnalysisBase/FunctionalAnalysis/UnboundedAdjointReflexive.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/UnboundedAdjointReflexive.json",
+  "delegated/BREZIS-UNBOUNDED-ADJOINT-CONTRACT/REPORT.md",
+]

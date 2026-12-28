@@ -1,0 +1,9 @@
+id = "EVANS-VECTOR-FIELD-ZEROS"
+assigned_to = "antigravity"
+priority = 111
+tasks = ["EVANS-VECTOR-FIELD-ZEROS"]
+allowed_paths = [
+  "lean/AnalysisBase/FixedPoints/VectorFieldZeros.lean",
+  "docs/proposals/EVANS-VECTOR-FIELD-ZEROS.md",
+  "delegated/EVANS-VECTOR-FIELD-ZEROS/REPORT.md"
+]

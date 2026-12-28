@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8995534c5167116c7a1f7692b4740ebde33e4129c1727b3400c3279bb793379c",
+    "comparison": "reviews/Porretta-Polynomial-Cross-Estimate.comparison.md",
+    "comparison_sha256": "5c0b03f5fc981fa594c7553064027d5584fc2c03468910211460ee6974ca05fd",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8995534c5167116c7a1f7692b4740ebde33e4129c1727b3400c3279bb793379c",
+    "comparison": "reviews/Porretta-Polynomial-Cross-Estimate.codex.comparison.md",
+    "comparison_sha256": "edd3df61af54dc198f709a3414f823f68d4e7efcc14cac76cb6ffb8b15e8ca4e",
+    "reviewed_commit": "748931b5f801866d585d4f0500b75748605bf8f3",
+    "date": "2026-12-05T10:01:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-a",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8995534c5167116c7a1f7692b4740ebde33e4129c1727b3400c3279bb793379c",
+    "comparison": "reviews/Porretta-Polynomial-Cross-Estimate.claude.comparison.md",
+    "comparison_sha256": "78dfbc5bcf548b77d4b92b10df417c64e9b302e64ec4ffb2056470d5c43c9f6f",
+    "reviewed_commit": "1b41c81699d1b1491b5dc6c9e246f2e434576bd9",
+    "date": "2026-12-05T14:20:46+00:00"
+  }
+]

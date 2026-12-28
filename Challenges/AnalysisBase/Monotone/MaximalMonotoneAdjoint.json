@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.MaximalMonotoneAdjoint",
+  "solution_module": "AnalysisBase.Monotone.MaximalMonotoneAdjoint",
+  "theorem_names": [
+    "AnalysisBase.Monotone.IsMaximalMonotoneLinear.isSelfAdjoint_of_isFormalAdjoint"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

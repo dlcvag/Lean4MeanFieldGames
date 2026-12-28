@@ -1,0 +1,30 @@
+id = "WAVE-SPHERICAL-MEANS-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["WAVE-SPHERICAL-MEANS-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Hyperbolic/Radial-Inv-Deriv.md",
+  "vault/PDEBase/Hyperbolic/Radial-Inv-Deriv-Coefficients.md",
+  "vault/PDEBase/Hyperbolic/Radial-Inv-Deriv-Iterate-Regularity.md",
+  "vault/PDEBase/Hyperbolic/Radial-Operator-Second-Deriv.md",
+  "vault/PDEBase/Hyperbolic/Radial-Operator-Expansion.md",
+  "vault/PDEBase/Hyperbolic/Radial-Operator-Leading-Coefficient.md",
+  "vault/PDEBase/Hyperbolic/Spherical-Mean-3D.md",
+  "vault/PDEBase/Hyperbolic/Spherical-Mean-Integrable-3D.md",
+  "vault/PDEBase/Hyperbolic/Darboux-Spherical-Mean-Identity-3D.md",
+  "vault/PDEBase/Hyperbolic/Spherical-Mean-Regularity-3D.md",
+  "vault/PDEBase/Hyperbolic/Euler-Poisson-Darboux-3D.md",
+  "vault/PDEBase/Hyperbolic/Kirchhoff-Formula.md",
+  "vault/PDEBase/Hyperbolic/Kirchhoff-Integrable.md",
+  "vault/PDEBase/Hyperbolic/Kirchhoff-Regularity.md",
+  "vault/PDEBase/Hyperbolic/Kirchhoff-Wave-Equation.md",
+  "vault/PDEBase/Hyperbolic/Kirchhoff-Initial-Value.md",
+  "vault/PDEBase/Hyperbolic/Kirchhoff-Initial-Velocity.md",
+  "Challenges/PDEBase/Hyperbolic/RadialIdentities.lean",
+  "Challenges/PDEBase/Hyperbolic/RadialIdentities.json",
+  "Challenges/PDEBase/Hyperbolic/SphericalMeans.lean",
+  "Challenges/PDEBase/Hyperbolic/SphericalMeans.json",
+  "Challenges/PDEBase/Hyperbolic/Kirchhoff.lean",
+  "Challenges/PDEBase/Hyperbolic/Kirchhoff.json",
+  "delegated/WAVE-SPHERICAL-MEANS-CONTRACT/REPORT.md",
+]

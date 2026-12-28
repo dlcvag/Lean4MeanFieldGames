@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1cff8764cc3f2a00f55eda882f165bf84981e7a417506132ad0c366fe2c00d1a",
+    "comparison": "reviews/BV-Loc-Gradient-Agreement.codex.comparison.md",
+    "comparison_sha256": "109002c2d14279bd68d24d667d6082405fd4197142a459b68f02c9e9e29047c4",
+    "reviewed_commit": "896699b4e6f5403e3b749440e1ed7db708626e55",
+    "date": "2026-12-17T03:21:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1cff8764cc3f2a00f55eda882f165bf84981e7a417506132ad0c366fe2c00d1a",
+    "comparison": "reviews/BV-Loc-Gradient-Agreement.antigravity.comparison.md",
+    "comparison_sha256": "4972636a7f7c2420a8ada39cf4b2b5baefae78c95794992ff80ec584a293f167",
+    "reviewed_commit": "dda78f8912bbb06911bd0cfec7fb259ae6256615",
+    "date": "2026-12-17T03:48:29+00:00"
+  }
+]

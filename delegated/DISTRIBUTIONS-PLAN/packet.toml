@@ -1,0 +1,7 @@
+id = "DISTRIBUTIONS-PLAN"
+assigned_to = "antigravity"
+tasks = ["DISTRIBUTIONS-PLAN"]
+allowed_paths = [
+  "docs/DISTRIBUTIONS_PLAN.md",
+  "delegated/DISTRIBUTIONS-PLAN/REPORT.md",
+]

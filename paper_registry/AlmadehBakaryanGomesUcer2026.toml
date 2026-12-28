@@ -1,0 +1,343 @@
+slug = "AlmadehBakaryanGomesUcer2026"
+kind = "paper"
+citekey = "almadehRankingMeanFieldPlanning2026"
+title = "Ranking Mean-Field Planning Games"
+arxiv = "2603.02921"
+publication_status = "preprint"
+publication_note = "arXiv:2603.02921; bibliography lists it as unpublished; journal to be confirmed by the owner"
+source_file = "literature/papers/AlmadehBakaryanGomesUcer2026/main.tex"
+source_sha256 = "f4f0e3d5644523bf01a1f53d9fe09b9549c8be96e364680cc787483162b70000"
+inventory_file = ""
+reading_note = ""
+inventory_reviewed_at_sha = ""
+status = "partly-proved"
+notes = "Almadeh, Bakaryan, Gomes and Ucer. Supplied by the owner on 19 November 2026 as an archive with main.tex (1,538 lines), main_arxiv.tex (1,521 lines, with an embedded bibliography), a cover letter for a journal submission, Extension.bib and mfgv9_nn.bib. Formalize against main.tex at this hash: it is the later text, adding the remark after Assumption 2, the examples of subsection 2.4 and an appendix that holds the proof of Lemma lem:limit_bv, with the statements of the results unchanged from main_arxiv.tex (SHA-256 cc9519f1f1a6c44d563dfe80c3bdd2a387cf8d1cfda7a455cec812ccdb9fdd31). No arXiv number or journal was in the archive; the owner supplied the arXiv number 2603.02921 on 20 November 2026, and which arXiv version matches main_arxiv.tex has not been checked. There was no PDF, so the numbers below (Theorem 1.2 and so on) are computed from the counters in main.tex, where theorems, lemmas, corollaries, propositions, definitions, remarks and examples share one counter in each section, and assumptions and problems have their own. The citekey is proposed in bibliography/proposed.bib. The inventory below was written on 19 November 2026 from this version by an agent and is not reviewed. It lists every numbered problem, assumption, definition, lemma, proposition, theorem, corollary and example, the remarks the proofs use, and the displayed definitions that have no environment. Items marked required are the results announced in the introduction (Theorems 1.2 and 1.6, Corollary 1.3 and the Linking Lemma 2.4) and what is needed to state them; the rest are steps of proofs. The dependency graph and first assessment are in paper_registry/analysis/AlmadehBakaryanGomesUcer2026-graph.md, and the draft statements in docs/drafts/AlmadehBakaryanGomesUcer2026/. On 15 December 2026, after the project audit of that date and on the owner's instruction, the rows of Theorem 1.2, Corollary 1.3, Theorem 1.6 and Lemma 2.4 were given their notes and marked exact, with the Linking Lemma as two rows, one for each part, and the row of Example 2.5 names the stationary instance as a restricted case. The differences from the paper (the closed rectangle, T > 0 as a hypothesis, traces read through the Gauss-Green formula) are choices of model, listed in each note's Fidelity section. The status went from candidate to partly-proved; the rows of the definitions and assumptions don't yet name their notes."
+
+[[theorem]]
+label = "main problem"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Problem 1 (lines 282 to 300), the ranking mean-field planning problem on the rectangle (0,T) times (0,1): the Hamilton-Jacobi equation -u_t + H(x,u_x) = the integral of m(t,y) over y from 0 to x, the transport equation m_t - (m D_pH(x,u_x))_x = 0, m nonnegative, m(0,x) = m_0(x), m(T,x) = m_T(x), and the zero-flux condition m D_pH(x,u_x) = 0 on the lateral sides x = 0 and x = 1. Labels prob MFP and boundary MFP are its two displays."
+
+[[theorem]]
+label = "Legendre trans"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Equation (1.1), line 263: the Lagrangian L(x,v) is the supremum over p of -v p - H(x,p). The sign is the paper's: the momentum enters as -v p."
+
+[[theorem]]
+label = "defining phi^0"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Equation at line 319: the reference potential phi^0(t,x) = ((T-t)/T) times the integral of m_0 over (0,x) plus (t/T) times the integral of m_T over (0,x)."
+
+[[theorem]]
+label = "gen_pers_func"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Equation at line 323: the perspective function F(x,j,m) is the supremum over p of -j p - m H(x,p). Label non-sing pers func (line 327) is its form for m positive, F(x,j,m) = m L(x,j/m)."
+
+[[theorem]]
+label = "associated problem"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Problem 2 (lines 334 to 343), the associated problem: (F_j(x,-phi_t,phi_x))_t + (-F_m(x,-phi_t,phi_x))_x - phi_x = 0 in the rectangle, phi_x nonnegative, and phi = phi^0 on the boundary. Labels assoc prob and boundary assoc are its two displays."
+
+[[theorem]]
+label = "uniq. assoc. prob."
+required = true
+note = "ABGU-Theorem-Uniqueness-Associated"
+correspondence = "exact"
+derivation = ""
+informal_note = "Theorem 1.2 (Uniqueness), line 358: under Assumptions 1 and 2 the associated problem has at most one classical solution phi with phi_x positive. Proved at lines 631 to 659 by testing the difference of the equations against the difference of the solutions and using strict convexity of L."
+
+[[theorem]]
+label = "uniq. main prob."
+required = true
+note = "ABGU-Theorem-Uniqueness-MFP"
+correspondence = "exact"
+derivation = ""
+informal_note = "Corollary 1.3, line 362: under Assumptions 1 and 2 the ranking problem has at most one classical solution (u,m) with m positive, up to an additive constant in u. Proved at lines 661 to 663 from the Linking Lemma and Theorem 1.2."
+
+[[theorem]]
+label = "def:weak_solution"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition 1.4 (Weak Solution), lines 370 to 381: phi in BV of the rectangle with D_x phi a nonnegative Radon measure, traces equal to those of phi^0 at t = 0 and t = T, trace at x = 0 at least 0 and at x = 1 at most 1, and a variational inequality in the sense of Minty for every C^1 test function eta on the closed rectangle with eta_x positive and eta = phi^0 on the boundary, with the boundary terms L(0,0) times the integral of phi(t,0) and (L(1,0)+1) times the integral of 1 - phi(t,1)."
+
+[[theorem]]
+label = "Existence theorem"
+required = true
+note = "ABGU-Theorem-Existence-Weak"
+correspondence = "exact"
+derivation = ""
+informal_note = "Theorem 1.6 (Existence of Weak Solutions), line 400: under Assumptions 1 to 4 there is a weak solution of the associated problem in the sense of Definition 1.4. Proved at lines 1474 to 1499."
+
+[[theorem]]
+label = "assump:H"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption 1 (Hamiltonian Properties), lines 412 to 421: H and D_pH are of class C^1 on [0,1] times the real line, and for every x, H(x,p)/|p| tends to plus infinity as |p| does and D_pp H(x,p) is positive."
+
+[[theorem]]
+label = "rem:Lagrangian"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Remark 2.1 (Properties of L and F), lines 424 to 447: L is strictly convex in v, L and D_vL are C^1; the Legendre identities D_pH(x,-D_vL(x,v)) = -v and H(x,-D_vL(x,v)) = v D_vL(x,v) - L(x,v) (label compos D_{v}L and D_{p}H); the derivatives F_j = D_vL(x,j/m) and F_m = -D_vL(x,j/m)(j/m) + L(x,j/m) (label eq:pers-derivatives); F, F_j and F_m are C^1 for m positive, and F(x,.,.) is jointly convex. Required because eq:pers-derivatives gives the meaning of F_j and F_m in the associated problem; the regularity claims are stated without proof as standard convex analysis."
+
+[[theorem]]
+label = "lem:pers-mu"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 2.2, line 449: under Assumption 1, F_j(x,j,m) j_0 + F_m(x,j,m) m_0 is at most F(x,j_0,m_0) for all (j,m) and (j_0,m_0) with m and m_0 positive. Used in Proposition 3.19."
+
+[[theorem]]
+label = "assump:positivity"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption 2 (Positivity of Boundary Data), line 465: m_0 and m_T are C^1 on [0,1], positive everywhere, with integral 1. The remark after it (Remark 2.3, lines 468 to 489) records the lower bound phi^0_x at least c_* > 0."
+
+[[theorem]]
+label = "Linking Lemma"
+required = true
+note = "ABGU-Theorem-Linking-Potential-To-MFP"
+correspondence = "exact"
+derivation = ""
+informal_note = "Lemma 2.4 (Linking Lemma), lines 494 to 511: under Assumptions 1 and 2, (i) if phi in C^2 of the closed rectangle is a classical solution of the associated problem with phi_x positive, then m = phi_x and u given by the reconstruction formula (label solutions) is a classical solution of the ranking problem; (ii) if (u,m) in C^2 times C^1 is a classical solution of the ranking problem with m positive and u(0,0) = 0, there is a potential phi satisfying the reconstruction formula that solves the associated problem. Proved at lines 512 to 627; part (ii) uses the Poincare lemma on the rectangle."
+
+[[theorem]]
+label = "Linking Lemma"
+required = true
+note = "ABGU-Theorem-Linking-MFP-To-Potential"
+correspondence = "exact"
+derivation = ""
+informal_note = "Lemma 2.4 (Linking Lemma), lines 494 to 511: under Assumptions 1 and 2, (i) if phi in C^2 of the closed rectangle is a classical solution of the associated problem with phi_x positive, then m = phi_x and u given by the reconstruction formula (label solutions) is a classical solution of the ranking problem; (ii) if (u,m) in C^2 times C^1 is a classical solution of the ranking problem with m positive and u(0,0) = 0, there is a potential phi satisfying the reconstruction formula that solves the associated problem. Proved at lines 512 to 627; part (ii) uses the Poincare lemma on the rectangle."
+
+[[theorem]]
+label = "ex:smooth_construction"
+required = false
+note = "ABGU-Theorem-Example-Stationary"
+correspondence = "restricted"
+derivation = "One explicit stationary instance of the construction, with T = 1, and not a statement of the paper: it is the non-vacuity check for the classical definitions."
+informal_note = "Example 2.5, lines 677 to 828: for H = p^2/2 + W(t,x), any smooth phi with phi(t,0) = 0, phi(t,1) = 1 and phi_x bounded below solves the associated problem for a W built from phi. The stationary instance phi = (8-3x)x/5 with H = p^2/2 + (8-3x)x/5 is within the autonomous setting of the paper; the others use a time-dependent Hamiltonian, which the paper does not treat (line 422)."
+
+[[theorem]]
+label = "def:operator_properties"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition 3.1, line 848: monotone, coercive and hemicontinuous operators from a convex subset K of a reflexive Banach space to the dual. Coercive means there is a point u-bar of K with <A u, u - u-bar>/|u| tending to infinity. Related existing notes: Monotone-Operator, Coercive-Operator, Hemicontinuous-Operator."
+
+[[theorem]]
+label = "coercivity_lemma"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 3.2, line 865: the sum of two monotone operators, one of them coercive, is coercive."
+
+[[theorem]]
+label = "abstract existence theorem"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 3.3 (Abstract Existence Theorem), line 886: on a nonempty closed convex subset of a reflexive Banach space, a monotone, coercive and hemicontinuous operator has a solution of the variational inequality <A u, v - u> >= 0 for all v in K. Cited from Kinderlehrer and Stampacchia, not proved."
+
+[[theorem]]
+label = "BV_functions"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition 3.4 (Bounded Variation), line 901: f in L^1(U) whose distributional derivative is a vector Radon measure, and the norm of BV(U). Required to read Definition 1.4."
+
+[[theorem]]
+label = "thm:Gauss--Green-bv"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 3.5, line 910, and Definition 3.6 (Trace), line 924: on a bounded open set with Lipschitz boundary there is a unique bounded linear trace from BV(U) to L^1 of the boundary satisfying the Gauss-Green formula for C^1 test functions. Cited from Evans and Gariepy. Required because Definition 1.4 uses traces."
+
+[[theorem]]
+label = "compactness"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 3.7 (Compactness for BV Functions), line 928: a sequence bounded in BV(U) has a subsequence converging in L^1 with derivatives converging weakly-* as measures. Cited from Ambrosio, Fusco and Pallara, Chapter 3."
+
+[[theorem]]
+label = "lem:limit_bv"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 3.8, line 943: if f_k in W^{1,1}_0(U) converge weakly-* in BV(U) to f and phi^k converge uniformly to phi, then the integrals of phi^k D_i f_k converge to the integral of phi D_i f minus the boundary integral of phi nu_i tr f. Proved in Appendix A, lines 1502 to 1536."
+
+[[theorem]]
+label = "assump:L-growth"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption 3 (Growth Conditions on the Lagrangian), line 959: there are c > 0 and l > 1 with |D_vL(x,v)| at most c|v|^(l-1) + c. Remark 3.9 (label upp_bnd_L, line 966) derives |L(x,v)| at most c|v|^l + c, with a constant that is not the same c."
+
+[[theorem]]
+label = "assump:low_bnd_L"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption 4 (Lower bound on the Lagrangian), line 972: there are c > 0 and kappa > 1 with L(x,v) at least |v|^kappa / c - c."
+
+[[theorem]]
+label = "admissible_sets"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Displays at lines 982 to 997: the exponent q at least l + 1 (label relation:q_and_l), and the sets S^+ (C^1 functions vanishing on the boundary with w_x + phi^0_x positive), M_0^+ (W^{1,q}_0 functions with w_x + phi^0_x nonnegative) and B^t_0 (BV functions with zero traces at t = 0 and t = T)."
+
+[[theorem]]
+label = "lines 1000 to 1019"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.10 (no label): M_0^+ is a nonempty closed convex subset of W^{1,q}_0."
+
+[[theorem]]
+label = "operator"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition 3.11, lines 1031 to 1045, with the change of variables F-tilde(t,x,j,m) = F(x,-j-phi^0_t,m+phi^0_x) (label F transformation, line 1022): the operator A from S^+ to the dual of B^t_0, with lateral boundary terms, and the regularized operator A_eps from M_0^+ to the dual of W^{1,q}_0 (label reg. operator), which shifts the density argument by eps and adds eps times the q-Laplacian form. Label Split_operator (line 1063) splits A_eps into the perspective, ranking and regularizing parts."
+
+[[theorem]]
+label = "p and l"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.13, line 1080: under Assumptions 1 to 3 and q at least l + 1, A_eps is well defined."
+
+[[theorem]]
+label = "Monotonicity theorem"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.14, line 1119: A_eps is monotone on M_0^+. The perspective part is the Gateaux derivative of a convex functional, the ranking part pairs to zero, and the regularizing part is the derivative of a convex functional."
+
+[[theorem]]
+label = "Coercivity theorem"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.15, line 1155: A_eps is coercive on M_0^+, from Lemma 3.2 and the coercivity of the regularizing part."
+
+[[theorem]]
+label = "hemicontinuity"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.16, line 1173: A_eps is hemicontinuous, by dominated convergence."
+
+[[theorem]]
+label = "approx_existence"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 3.17, line 1185: for every eps in (0,1) the regularized variational inequality <A_eps psi, w - psi> >= 0 for all w in M_0^+ has a solution psi^eps in M_0^+."
+
+[[theorem]]
+label = "finite_energy"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Remark 3.18, line 1198: the integral of F(x,-phi^0_t,phi^0_x+s) over the rectangle is bounded uniformly in s in [0,1]."
+
+[[theorem]]
+label = "Estimates"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.19, line 1206: under Assumptions 1 to 4, a constant independent of eps bounds the integral of |psi^eps_t + phi^0_t|^kappa / |psi^eps_x + phi^0_x + eps|^(kappa-1) and the L^1 norm of D psi^eps."
+
+[[theorem]]
+label = "cor:compactness"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 3.20 (Compactness), line 1305: a subsequence of psi^eps converges in L^1 to some psi in BV with derivatives converging weakly-* as measures, and D_x psi + phi^0_x is a nonnegative measure."
+
+[[theorem]]
+label = "lem:temporal_trace"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.21 (Trace Attainment), line 1318: the limit psi has trace at least 0 at x = 0, at most 0 at x = 1, and zero traces at t = 0 and t = T."
+
+[[theorem]]
+label = "existence of psi"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.22, line 1384: the limit psi satisfies the Minty variational inequality <A eta, eta - psi> >= 0 for every eta in S^+. Proved by Minty's method and Lemma 3.8."
+
+[[finding]]
+id = "ABGU-HEMICONTINUITY-CITATION"
+kind = "source-error"
+status = "open"
+where = "Theorem abstract existence theorem, lines 886 to 896"
+summary = "A citation error, not a mathematical one. Theorem 3.3 is stated for a monotone, coercive and hemicontinuous operator in the sense of Definition 3.1 (continuity along segments, line 858) and its proof cites Kinderlehrer and Stampacchia [KiSt00], whose existence theorem for monotone coercive operators assumes continuity on finite-dimensional subspaces. On the boundary of a closed convex set hemicontinuity does not imply that hypothesis, so the cited theorem doesn't apply as stated. Theorem 3.3 itself is true: it is the Browder-Minty theorem (Browder; Hartman and Stampacchia), and the library proves exactly this form as AnalysisBase.Monotone.exists_strong_vi, which Corollary 3.17 uses. Two corrections are available to the authors: cite the hemicontinuous form where it is stated, or strengthen Proposition 3.16 to continuity on finite-dimensional subspaces, which its dominated convergence argument gives with the same bound (the integrand is dominated uniformly for parameters in a bounded set of R^k), and keep the citation."
+evidence = "Lines 846 to 862 (Definition 3.1), 886 to 896 (Theorem 3.3 and its proof) and 1170 to 1194 (Proposition 3.16 and Corollary 3.17) of main.tex. The hypothesis of Kinderlehrer and Stampacchia's theorem is taken from secondary sources stating it with continuity on finite-dimensional subspaces; no copy of the book is in literature/, so it has not been checked against the book itself. Misprint row 6."
+convention_check = "Checked on 28 November 2026 by searching main.tex for every use of hemicontinuity and of continuity on finite-dimensional subspaces. The only definition is item 3 of Definition 3.1 (lines 858 to 860), continuity of $s \\mapsto \\langle \\mathcal{A}(su + (1-s)v), w \\rangle$ on $[0,1]$ along segments of $\\mathbb{K}$. Theorem 3.3 (line 888) and Proposition 3.16 (line 1173) use the word in that sense, the proof of Theorem 3.3 is the citation alone (line 895), and no standing assumption, remark or footnote strengthens the continuity or names a different statement of the cited book. The phrase finite-dimensional does not occur in the source. So no convention of the source supplies the stronger hypothesis. This check concerns the source only: the hypothesis of the cited theorem is still taken from secondary sources, as the evidence says."
+
+[[finding]]
+id = "ABGU-POSITIVITY-WHERE"
+kind = "deviation"
+status = "open"
+where = "Theorem uniq. assoc. prob., Corollary uniq. main prob., Lemma Linking Lemma and Definition def:weak_solution"
+summary = "The conditions $\\varphi_x > 0$, $m > 0$ and $\\eta_x > 0$ do not say whether they hold on the open rectangle or on its closure. The reconstruction formula evaluates $F_m$ at $x = 0$, and the remark at lines 1047 to 1050 says the density of a function of $\\mathcal{S}^+$ is bounded away from zero on the closure, so the draft statements read all three on the closed rectangle."
+evidence = "Lines 359, 363, 373, 497 to 509 and 1047 to 1050 of main.tex."
+
+[[finding]]
+id = "ABGU-ESTIMATES-EPSILON-RANGE"
+kind = "deviation"
+status = "open"
+where = "Proposition Estimates, lines 1206 to 1211, and its proof at lines 1255 and 1285"
+summary = "Proposition 3.19 takes a solution of the regularized variational inequality \"for a given $\\varepsilon > 0$\" and gives a constant independent of $\\varepsilon$. Its proof uses $\\varepsilon \\le 1$ twice: Remark 3.18 bounds the reference energy for $s \\in [0,1]$ and is applied with $s = \\varepsilon$, and the mass $\\int_\\Omega (\\psi^\\varepsilon_x + \\varphi^0_x + \\varepsilon) = T(1+\\varepsilon)$ is bounded by $2T$. Corollary 3.17, which defines the inequality, has $0 < \\varepsilon < 1$, so the intended range is clear. The formal statement of the estimates, and of the compactness corollary that uses them, assumes $0 < \\varepsilon \\le 1$."
+evidence = "Lines 1186 (Corollary 3.17, $0 < \\varepsilon < 1$), 1198 to 1204 (Remark 3.18, $s \\in [0,1]$), 1207 (the proposition's \"for a given $\\varepsilon > 0$\"), 1255 (use of Remark 3.18) and 1285 (the bound $2T$) of main.tex. Lean: exists_uniform_estimates in Existence/Estimates.lean and exists_compactness_limit in Existence/Compactness.lean, both with the hypotheses $0 < \\varepsilon$ and $\\varepsilon \\le 1$. Neither is a challenge target; Theorem 1.6 is unaffected, since it uses $\\varepsilon_k = 1/(k+1)$."

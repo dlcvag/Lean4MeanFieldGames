@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.CompactOperators",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.CompactOperators",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.schauder_compact_adjoint",
+    "AnalysisBase.FunctionalAnalysis.fredholm_alternative",
+    "AnalysisBase.FunctionalAnalysis.compact_operator_spectrum"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

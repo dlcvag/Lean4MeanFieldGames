@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e1375481930b622b2c03bb0243928d0c4813ec84d926112320c6071a9d8c559d",
+    "comparison": "reviews/Perspective-Function-Convex.codex.comparison.md",
+    "comparison_sha256": "e0ced575fc65c3c599e40fcdce348092930e776d556975f6ff37253894d0c1ce",
+    "reviewed_commit": "099c02e21e35d00aa915bb294e51e4edb1835939",
+    "date": "2026-12-11T19:40:28+00:00"
+  }
+]

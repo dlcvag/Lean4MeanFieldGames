@@ -1,0 +1,15 @@
+id = "TRAN-CLOSED-MEASURES"
+assigned_to = "antigravity"
+priority = 140
+tasks = [
+  "TRAN-CLOSED-MEASURES",
+  "TRAN-THM-7-21-CLOSED-LIP-GRAPH",
+  "TRAN-THM-7-19-CLOSED-MATHER"
+]
+allowed_paths = [
+  "lean/PDEBase/Control/MatherMeasures.lean",
+  "lean/PDEBase/Control/MatherClosedCalibration.lean",
+  "lean/PDEBase/Control/MatherClosedGraph.lean",
+  "lean/PDEBase/Control/MatherClosedInvariant.lean",
+  "delegated/TRAN-CLOSED-MEASURES/REPORT.md"
+]

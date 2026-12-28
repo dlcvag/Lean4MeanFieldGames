@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.MFG.Potential.EnergyConservation",
+  "solution_module": "MFG.Potential.EnergyConservation",
+  "theorem_names": [
+    "MFG.Potential.hamiltonian_energy_conservation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

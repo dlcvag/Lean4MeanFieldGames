@@ -1,0 +1,9 @@
+id = "BREZIS-EBERLEIN-SMULIAN"
+assigned_to = "antigravity"
+priority = 59
+tasks = ["BREZIS-EBERLEIN-SMULIAN"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/EberleinSmulian.lean",
+  "docs/proposals/BREZIS-EBERLEIN-SMULIAN.md",
+  "delegated/BREZIS-EBERLEIN-SMULIAN/REPORT.md"
+]

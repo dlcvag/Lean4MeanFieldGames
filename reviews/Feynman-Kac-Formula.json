@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d16dc9630a5628e3fbbdc526c27b2a5b560a378b2cc507cee5cf66d1432cbae9",
+    "comparison": "reviews/Feynman-Kac-Formula.codex.comparison.md",
+    "comparison_sha256": "5292f2674b0904979861c9e4b7485dacb2af411d1ec1b3c014a3ec6b7dca17de",
+    "reviewed_commit": "450e89ef02a2211bb20f39f4582584ec74dadf19",
+    "date": "2026-12-19T06:43:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d16dc9630a5628e3fbbdc526c27b2a5b560a378b2cc507cee5cf66d1432cbae9",
+    "comparison": "reviews/Feynman-Kac-Formula.antigravity.comparison.md",
+    "comparison_sha256": "940928280a3326fb25b6d8a1e1590018978d295a0241b69c0f3e76abe1de1e70",
+    "reviewed_commit": "3c0706f33ffc057dca8fad3e00d88f73de966c19",
+    "date": "2026-12-19T08:46:33+00:00"
+  }
+]

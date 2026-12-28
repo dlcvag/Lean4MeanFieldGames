@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "813bd18c56af3ca88656c6bc6b31a46e5be6594e6fc58a286898a142e1008356",
+    "comparison": "reviews/Periodic-Second-Order-Lasry-Lions-Pairing.comparison.md",
+    "comparison_sha256": "f7dbbfc523677aa716e3eec7ec6e66013bb64881240ffe3811476a61bae3dedb",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "813bd18c56af3ca88656c6bc6b31a46e5be6594e6fc58a286898a142e1008356",
+    "comparison": "reviews/Periodic-Second-Order-Lasry-Lions-Pairing.claude.comparison.md",
+    "comparison_sha256": "59befba8bbfacd0d9bd7d53e77f6806da46db56df8f1466088a590c1f6fa6002",
+    "reviewed_commit": "0b117c5ce6eaf93a9a49d4868f7003b0901b9755",
+    "date": "2026-11-29T13:53:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "813bd18c56af3ca88656c6bc6b31a46e5be6594e6fc58a286898a142e1008356",
+    "comparison": "reviews/Periodic-Second-Order-Lasry-Lions-Pairing.claude.comparison.md",
+    "comparison_sha256": "bc0ce8d7a7b25f7fd08948f11e09b1a23e5735f4c5c98ae951e132455d9f5b3b",
+    "reviewed_commit": "f8d9a60364b68c33caeb314edee50c5017b40c88",
+    "date": "2026-11-30T19:19:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "813bd18c56af3ca88656c6bc6b31a46e5be6594e6fc58a286898a142e1008356",
+    "comparison": "reviews/Periodic-Second-Order-Lasry-Lions-Pairing.codex.comparison.md",
+    "comparison_sha256": "1736284019738a46c9eed7c2c92c9d855436de6260220dfbe955678497f0ce14",
+    "reviewed_commit": "6107274b009f0263442b8a92137980a20059f51b",
+    "date": "2026-12-10T05:02:05+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9785f2dfb07941cec7ccee57435fd81708203ff768eab629b1431eac89821c95",
+    "comparison": "reviews/Nonnegative-Function-Indicator-Series.comparison.md",
+    "comparison_sha256": "6e8b12d94bcfdfe7380c527ab0a8ec4476e052cf0b30fb9d945e20fd9a84d087",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9785f2dfb07941cec7ccee57435fd81708203ff768eab629b1431eac89821c95",
+    "comparison": "reviews/Nonnegative-Function-Indicator-Series.codex.comparison.md",
+    "comparison_sha256": "b16b0fd6a279a9bec22cf7123de6d5890bc30cea6e05df832b3dc41ef8cc925b",
+    "reviewed_commit": "e95341592b3bc9aca10af9f0a65eba0245c34741",
+    "date": "2026-11-23T05:40:56+00:00"
+  }
+]

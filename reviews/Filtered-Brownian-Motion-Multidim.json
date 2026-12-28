@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4b393faa7cfa9d0d2c7d323498e66ea6c3cf45662f1d4c0a825eb6ce17e5541c",
+    "comparison": "reviews/Filtered-Brownian-Motion-Multidim.codex.comparison.md",
+    "comparison_sha256": "2e795a4772e5a1d60b2975e7a0fe89241f4c5528a9fdf727bfef9edec53061c1",
+    "reviewed_commit": "272d994561313b364e7159304a13d530e9541b05",
+    "date": "2026-12-18T23:08:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4b393faa7cfa9d0d2c7d323498e66ea6c3cf45662f1d4c0a825eb6ce17e5541c",
+    "comparison": "reviews/Filtered-Brownian-Motion-Multidim.codex.comparison.md",
+    "comparison_sha256": "6fb6e556de88ae2d4552f841beec1463c04bb58e70856822648c1fc9553d05aa",
+    "reviewed_commit": "7435f44a7f0df65b22bf2d2b9c5cb3706a49ec14",
+    "date": "2026-12-19T05:37:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4b393faa7cfa9d0d2c7d323498e66ea6c3cf45662f1d4c0a825eb6ce17e5541c",
+    "comparison": "reviews/Filtered-Brownian-Motion-Multidim.antigravity.comparison.md",
+    "comparison_sha256": "774c25d092cc634af390c1bb036f22866593bb615b94e89ff3c3248460c72eed",
+    "reviewed_commit": "506cc0636ec6badd1d11dc8ecb88720f00668bb2",
+    "date": "2026-12-19T07:19:44+00:00"
+  }
+]

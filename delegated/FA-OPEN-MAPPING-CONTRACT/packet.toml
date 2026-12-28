@@ -1,0 +1,13 @@
+id = "FA-OPEN-MAPPING-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-OPEN-MAPPING-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Pointwise-Limit-Of-Continuous-Linear-Maps.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Weakly-Bounded-Set-Is-Bounded.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Comparable-Complete-Norms-Equivalent.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Complemented-Iff-Continuous-Projection.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/OpenMappingCorollaries.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/OpenMappingCorollaries.json",
+  "delegated/FA-OPEN-MAPPING-CONTRACT/REPORT.md",
+]

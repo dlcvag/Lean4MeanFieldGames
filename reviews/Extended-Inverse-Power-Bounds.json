@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "590eb23eed8f9248479c37525bf8ee4dc19057091ab90770d4c98a49b8ccac21",
+    "comparison": "reviews/Extended-Inverse-Power-Bounds.codex.comparison.md",
+    "comparison_sha256": "df1899984b7925292fd1076680bc888d4dbe04472f80572207fc8bc2e044032e",
+    "reviewed_commit": "3ca005815b59ba58f0b2a5d386a9ab20aeeb7352",
+    "date": "2026-12-12T02:45:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2f3a5b79c165d8007699649c84c34aa6da6a141ca3b9239c849beb51de94f9b3",
+    "comparison": "reviews/Extended-Inverse-Power-Bounds.codex.comparison.md",
+    "comparison_sha256": "138d88abc03e2347f3c1a5fd73a4c9a18e5544678e2ee455f1b4b8b85c77d76b",
+    "reviewed_commit": "da0cfdf5076ac57e15a80c25557354526588f7fa",
+    "date": "2026-12-12T08:31:44+00:00"
+  }
+]

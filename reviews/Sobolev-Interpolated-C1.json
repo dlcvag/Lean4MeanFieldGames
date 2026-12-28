@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f3ed9157c5aec0b0240198129aac49d8ea5037c049fc8eb904a30cc13bec9cef",
+    "comparison": "reviews/Sobolev-Interpolated-C1.comparison.md",
+    "comparison_sha256": "32d8b33c524aaa47deb6c2bf0cc27bfd5b3234cb017ad196af6098ccb2de9d25",
+    "reviewed_commit": "dc2254ba02cf67d17d9174bac662fa7444271476",
+    "date": "2026-11-28T05:00:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f3ed9157c5aec0b0240198129aac49d8ea5037c049fc8eb904a30cc13bec9cef",
+    "comparison": "reviews/Sobolev-Interpolated-C1.claude.comparison.md",
+    "comparison_sha256": "3ec21a7abb7d708baa2bfe4bff9793446567ddf5f889347c4819a52d1adac930",
+    "reviewed_commit": "ecb40cabfafbccddf863c2737744ce59c199613d",
+    "date": "2026-11-28T21:41:41+00:00"
+  }
+]

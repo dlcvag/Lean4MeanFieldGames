@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "aba8159f84a6d14857624a6d9c6ed0452d4c8396308dce63a614ebc438e825f2",
+    "comparison": "reviews/BV-AE-Stieltjes-Measure-Invariance.comparison.md",
+    "reviewed_commit": "8e5f40e6a40bb82d8b1b0fafa415dd84f6922b08",
+    "date": "2026-11-04T15:18:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d60cbb0e306ba76e0a2dd349f669ca7b608727ddd97c06e25d15d019115861a1",
+    "comparison": "reviews/BV-AE-Stieltjes-Measure-Invariance.comparison.md",
+    "reviewed_commit": "f85c7b5ae748b94313e19b94528b15e4ed09085f",
+    "date": "2026-11-10T10:32:55+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "d60cbb0e306ba76e0a2dd349f669ca7b608727ddd97c06e25d15d019115861a1",
+    "date": "2026-11-11T04:46:00+00:00"
+  }
+]

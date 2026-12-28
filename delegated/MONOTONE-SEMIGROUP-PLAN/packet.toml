@@ -1,0 +1,7 @@
+id = "MONOTONE-SEMIGROUP-PLAN"
+assigned_to = "antigravity"
+tasks = ["MONOTONE-SEMIGROUP-PLAN"]
+allowed_paths = [
+  "docs/MONOTONE_SEMIGROUP_PLAN.md",
+  "delegated/MONOTONE-SEMIGROUP-PLAN/REPORT.md",
+]

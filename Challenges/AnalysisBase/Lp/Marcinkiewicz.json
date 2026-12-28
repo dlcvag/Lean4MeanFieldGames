@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Marcinkiewicz",
+  "solution_module": "AnalysisBase.Lp.Marcinkiewicz",
+  "theorem_names": [
+    "AnalysisBase.Lp.lp_subset_weak_lp",
+    "AnalysisBase.Lp.lp_norm_distribution_function",
+    "AnalysisBase.Lp.marcinkiewicz_interpolation"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

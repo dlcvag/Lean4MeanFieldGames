@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.MinimaxCoercive",
+  "solution_module": "AnalysisBase.Convex.MinimaxCoercive",
+  "theorem_names": [
+    "AnalysisBase.Convex.exists_isSaddlePointOn_of_coercive",
+    "AnalysisBase.Convex.minimax_min_sup_of_coercive_left",
+    "AnalysisBase.Convex.exists_isSaddlePointOn_of_weak_coercive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

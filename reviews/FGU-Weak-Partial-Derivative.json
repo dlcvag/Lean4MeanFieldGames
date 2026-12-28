@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f47b49f90561d6b7badc74a9023627f5ad769440d63e603693123d80947a61e5",
+    "comparison": "reviews/FGU-Weak-Partial-Derivative.comparison.md",
+    "reviewed_commit": "20464103de62e14954ba15a77dfadb9e954bd180",
+    "date": "2026-11-04T03:51:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fa35a428054520747b3bbd76fd9f41e16f15cbba6a08d7588ab71f079f4be0bd",
+    "comparison": "reviews/FGU-Weak-Partial-Derivative.comparison.md",
+    "comparison_sha256": "76d0ba0bd71fef8898693e385aecad8b3129ba25f8c3fb35262529f0dbc24d73",
+    "reviewed_commit": "5f544bbcd44fba75a6082563a11bee0a4b56db88",
+    "date": "2026-11-10T22:40:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e1fd1053ef84b4c13af4a0223981f4fee44d636f2da4068e702dff5d6e114523",
+    "comparison": "reviews/FGU-Weak-Partial-Derivative.antigravity.comparison.md",
+    "comparison_sha256": "1f40c32e0633a43741d7f6e2a0a0a14a9af7ea084b5a2446004b1a759de9e282",
+    "reviewed_commit": "e86080a4c4787d058be3410d7ecec645bda6a7fa",
+    "date": "2026-11-28T16:22:47+00:00"
+  }
+]

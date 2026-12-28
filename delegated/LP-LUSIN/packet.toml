@@ -1,0 +1,8 @@
+id = "LP-LUSIN"
+assigned_to = "antigravity"
+tasks = ["LP-LUSIN"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/Lusin.lean",
+  "docs/proposals/LP-LUSIN.md",
+  "delegated/LP-LUSIN/REPORT.md",
+]

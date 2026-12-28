@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e2ba302feb00f21c515f90b666850f9b2b74f16f039e0db1f16e9606e5baec34",
+    "comparison": "reviews/Ito-Exponentials-Dense.codex.comparison.md",
+    "comparison_sha256": "0d25f6979c28f1af92ff35edf35d40000b630038a49ec7c8c20e635aab9ab42b",
+    "reviewed_commit": "e6af80af2c413fa9f41498307b92641641c70e49",
+    "date": "2026-12-19T07:41:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e2ba302feb00f21c515f90b666850f9b2b74f16f039e0db1f16e9606e5baec34",
+    "comparison": "reviews/Ito-Exponentials-Dense.antigravity.comparison.md",
+    "comparison_sha256": "90c8c615a549f518de98617bbc7ccbce89ae481c43c0cb7e044136bd83e1700e",
+    "reviewed_commit": "0fb859c25820d38c264f53949eb4d81e9481b9c3",
+    "date": "2026-12-19T09:04:00+00:00"
+  }
+]

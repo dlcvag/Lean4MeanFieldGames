@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.MFG.FiniteState.Existence",
+  "solution_module": "MFG.FiniteState.Existence",
+  "theorem_names": [
+    "MFG.FiniteState.exists_probSimplex_variational_equilibrium"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

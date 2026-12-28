@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8e6ea4e730b27e1add5cba717538f45a061e525acb42020a4e83746aec19b709",
+    "comparison": "reviews/Coercive-Operator-Positive-Multiple.comparison.md",
+    "comparison_sha256": "e22be9df6c23d7f85a7698b21d733269891fa114513042964e876ab8aa4a77b1",
+    "reviewed_commit": "2a2f23fb89c11d1a6a5d5b42f5e5d34279c58791",
+    "date": "2026-11-24T08:35:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8e6ea4e730b27e1add5cba717538f45a061e525acb42020a4e83746aec19b709",
+    "comparison": "reviews/Coercive-Operator-Positive-Multiple.codex.comparison.md",
+    "comparison_sha256": "d2668fc308e0b67602dc08e06c6b4bc02ecf5d4c38e48b5f4b4fd5ff883b8189",
+    "reviewed_commit": "89b12f2730f4135cd990193851ba49a096015e8d",
+    "date": "2026-12-05T09:43:02+00:00"
+  }
+]

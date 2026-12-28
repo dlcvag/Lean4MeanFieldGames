@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "508d32820d1fbd8138fa3d87d940e85f728345a26caee2b143ca62829a91f72f",
+    "comparison": "reviews/Fenchel-Equality.comparison.md",
+    "reviewed_commit": "36dac003026ba94d155fc99d5b5cab8c7b80a524",
+    "date": "2026-11-03T11:02:24+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "508d32820d1fbd8138fa3d87d940e85f728345a26caee2b143ca62829a91f72f",
+    "date": "2026-11-03T12:41:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "508d32820d1fbd8138fa3d87d940e85f728345a26caee2b143ca62829a91f72f",
+    "comparison": "reviews/Fenchel-Equality.comparison.md",
+    "reviewed_commit": "e4bf5564f6e04089eb52f8be100fd8fea5e25008",
+    "date": "2026-11-03T18:07:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "514e034ee274742424a0f45b5a9d59f314688c17251e25d2c22f2aed331c2cbb",
+    "comparison": "reviews/Fenchel-Equality.comparison.md",
+    "reviewed_commit": "5daaacea11087dc71978aa15c7517065c381537a",
+    "date": "2026-11-10T14:09:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "514e034ee274742424a0f45b5a9d59f314688c17251e25d2c22f2aed331c2cbb",
+    "comparison": "reviews/Fenchel-Equality.codex.comparison.md",
+    "comparison_sha256": "70fb237499562cffb87758d4e83dd75daf383854d06852a9fb787abd1af34fe1",
+    "reviewed_commit": "754ca74f5174ef13140874cc7e2a40eb22fc60c9",
+    "date": "2026-11-27T07:44:11+00:00"
+  }
+]

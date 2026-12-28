@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-signed-riesz",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "87caba19bafd2960ba026794056a9fea248b851ee61fa486b36028105c8819a7",
+    "comparison": "reviews/Signed-Riesz-Norm.comparison.md",
+    "reviewed_commit": "6cb07c82c91c4364dd25a6afe313f06f7f6a2d75",
+    "date": "2026-11-04T05:26:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a12221f5e6c1ac9ab105c3f5676df33dafde604ea1f99e5e7d717b0dd5637e7b",
+    "comparison": "reviews/Signed-Riesz-Norm.comparison.md",
+    "comparison_sha256": "7773ed2aa33cbe77973ff26b09271dacad985083432f62c8d863a22d3cc586ed",
+    "reviewed_commit": "a885ddd3f3e7063b1d0b29de6c9fee08bb6cfdef",
+    "date": "2026-11-10T16:52:06+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a12221f5e6c1ac9ab105c3f5676df33dafde604ea1f99e5e7d717b0dd5637e7b",
+    "comparison": "reviews/Signed-Riesz-Norm.claude.comparison.md",
+    "comparison_sha256": "674e458bbd9dc5af224c12aa644aae9d22482f3a8717c68689bb2b2bc6816c24",
+    "reviewed_commit": "dd08454c5999a5b336cee1fc1fb9cc6f79682181",
+    "date": "2026-11-27T07:37:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a12221f5e6c1ac9ab105c3f5676df33dafde604ea1f99e5e7d717b0dd5637e7b",
+    "comparison": "reviews/Signed-Riesz-Norm.claude.comparison.md",
+    "comparison_sha256": "78c9af81461ac2ec1015a8c88ac7ae1c69d7e87e6f628f662526f1027b43cd70",
+    "reviewed_commit": "fe22f78e0edabfff4080df5b45d540b2b0ed23b9",
+    "date": "2026-11-27T18:29:26+00:00"
+  }
+]

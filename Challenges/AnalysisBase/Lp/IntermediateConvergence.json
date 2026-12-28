@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.IntermediateConvergence",
+  "solution_module": "AnalysisBase.Lp.IntermediateConvergence",
+  "theorem_names": [
+    "AnalysisBase.Lp.tendsto_eLpNorm_of_tendsto_eLpNorm_of_sub_le",
+    "AnalysisBase.Lp.tendsto_eLpNorm_of_tendsto_eLpNorm_of_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

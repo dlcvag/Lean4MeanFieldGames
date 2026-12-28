@@ -1,0 +1,13 @@
+id = "LP-MOLLIFICATION-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-MOLLIFICATION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Convolution-Support-Subset.md",
+  "vault/AnalysisBase/Lp/Convolution-Uniform-Convergence-On-Compacts.md",
+  "vault/AnalysisBase/Lp/Mollifier-Tendsto-Lp.md",
+  "vault/AnalysisBase/Lp/Smooth-Compact-Support-Dense-Lp.md",
+  "Challenges/AnalysisBase/Lp/Mollification.lean",
+  "Challenges/AnalysisBase/Lp/Mollification.json",
+  "delegated/LP-MOLLIFICATION-CONTRACT/REPORT.md",
+]

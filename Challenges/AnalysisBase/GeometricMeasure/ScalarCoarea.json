@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.ScalarCoarea",
+  "solution_module": "AnalysisBase.GeometricMeasure.ScalarCoarea",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.lintegral_enorm_fderiv_eq_lintegral_euclideanHausdorffMeasure_preimage_singleton",
+    "AnalysisBase.GeometricMeasure.integrable_levelSet_div_and_integral_superlevelSet_eq",
+    "AnalysisBase.GeometricMeasure.ae_hasDerivAt_integral_superlevelSet"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

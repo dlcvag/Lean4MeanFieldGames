@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ad677bd433676e70adfe76269352179adaf625803a9a6f840b0606cad9553d7e",
+    "comparison": "reviews/Ito-Class.codex.comparison.md",
+    "comparison_sha256": "27ff215544a30a99dbedc4b4b7ec25c33bdf9cd9c39f14a53d7cb8348fa7627e",
+    "reviewed_commit": "17c1ccb58ff77f1e8a6bd755814b539a8948a77d",
+    "date": "2026-12-19T05:39:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ad677bd433676e70adfe76269352179adaf625803a9a6f840b0606cad9553d7e",
+    "comparison": "reviews/Ito-Class.antigravity.comparison.md",
+    "comparison_sha256": "a4e1338ba3637370bfd5c2027ace1f21b5ece3a1d7e10ca630bf55f03cc22e00",
+    "reviewed_commit": "cdf6aae4f91b8dd602051b100bd2f3b71a437808",
+    "date": "2026-12-19T06:57:01+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b50895138afe0882fcb3dd93197ed8b3fe9cc5d494eb412e42cf1395d509cef4",
+    "comparison": "reviews/Ito-Class.codex.comparison.md",
+    "comparison_sha256": "7b89faf67865722f51edfc0e6eea608619ad0bfc8a1d021f50d86d8ea70b92f2",
+    "reviewed_commit": "8c533334a513ecadafb9548a6f991dae032b2c5c",
+    "date": "2026-12-19T07:25:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b50895138afe0882fcb3dd93197ed8b3fe9cc5d494eb412e42cf1395d509cef4",
+    "comparison": "reviews/Ito-Class.antigravity.comparison.md",
+    "comparison_sha256": "0e4fffe35ed9f44a66d30d04abed14d0e0a2b27f5415d3c6d0bb677779f0be88",
+    "reviewed_commit": "581666e99080b8cec61a46fa8943b62eb5929fa0",
+    "date": "2026-12-19T09:53:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b50895138afe0882fcb3dd93197ed8b3fe9cc5d494eb412e42cf1395d509cef4",
+    "comparison": "reviews/Ito-Class.codex.comparison.md",
+    "comparison_sha256": "1b413f3fb5fbaf3255589a32de743f302ca1f2b6f00292654f4131bae80c8a59",
+    "reviewed_commit": "677ad7757a2b91e5ae7a341a665a2b1503452b6e",
+    "date": "2026-12-19T17:51:55+00:00"
+  }
+]

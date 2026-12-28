@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenges.NumericsBase.Schemes.PeriodicGridPoincare",
+  "solution_module": "NumericsBase.Schemes.PeriodicGridPoincare",
+  "theorem_names": [
+    "NumericsBase.Schemes.periodicBackwardDiff_forwardDiff_comm",
+    "NumericsBase.Schemes.periodicBackwardDiff_forwardDiff_eq_periodicLaplacian",
+    "NumericsBase.Schemes.periodicGridInner_backwardDiff",
+    "NumericsBase.Schemes.periodicGridInner_forwardDiff",
+    "NumericsBase.Schemes.periodicGridInner_neg_laplacian",
+    "NumericsBase.Schemes.periodicGridInner_backwardDiff_self",
+    "NumericsBase.Schemes.periodicGridInner_forwardDiff_poincare",
+    "NumericsBase.Schemes.periodicGridGap_bounds",
+    "NumericsBase.Schemes.tendsto_periodicGridGap"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

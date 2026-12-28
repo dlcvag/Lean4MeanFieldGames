@@ -1,0 +1,12 @@
+id = "TORUS-FOURIER-SOBOLEV-CONTRACT"
+assigned_to = "codex"
+tasks = ["TORUS-FOURIER-SOBOLEV-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Torus-Fourier-Coefficient-Weak-Derivative.md",
+  "vault/AnalysisBase/Sobolev/Torus-H1-Fourier-Characterization.md",
+  "vault/AnalysisBase/Sobolev/Torus-Gradient-Parseval.md",
+  "vault/AnalysisBase/Sobolev/Torus-Poincare-Sharp-L2.md",
+  "Challenges/AnalysisBase/Sobolev/TorusFourier.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusFourier.json",
+  "delegated/TORUS-FOURIER-SOBOLEV-CONTRACT/REPORT.md",
+]

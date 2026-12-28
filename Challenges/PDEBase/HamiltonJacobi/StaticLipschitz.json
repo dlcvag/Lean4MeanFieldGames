@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.StaticLipschitz",
+  "solution_module": "PDEBase.HamiltonJacobi.StaticLipschitz",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.staticViscosity_abs_le_sup_zero",
+    "PDEBase.HamiltonJacobi.staticViscosity_lipschitzWith_of_coercive",
+    "PDEBase.HamiltonJacobi.staticViscosity_lipschitz_of_coercive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.PeriodicActionMinimizers",
+  "solution_module": "PDEBase.Control.MinimizerRegularity",
+  "theorem_names": [
+    "PDEBase.Control.equiAbsolutelyContinuous_of_action_le",
+    "PDEBase.Control.exists_subseq_lsc",
+    "PDEBase.Control.exists_minimizer_fixedEndpoints",
+    "PDEBase.Control.lowerSemicontinuous_fixedEndpointValue",
+    "PDEBase.Control.exists_minimizer_initialCost",
+    "PDEBase.Control.isActionMinimizer_of_initialCost",
+    "PDEBase.Control.minimizer_regularity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

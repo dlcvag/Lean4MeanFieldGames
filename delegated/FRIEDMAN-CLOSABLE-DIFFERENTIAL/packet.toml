@@ -1,0 +1,9 @@
+id = "FRIEDMAN-CLOSABLE-DIFFERENTIAL"
+assigned_to = "antigravity"
+priority = 62
+tasks = ["FRIEDMAN-CLOSABLE-DIFFERENTIAL"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/ClosableDifferentialOperator.lean",
+  "docs/proposals/FRIEDMAN-CLOSABLE-DIFFERENTIAL.md",
+  "delegated/FRIEDMAN-CLOSABLE-DIFFERENTIAL/REPORT.md"
+]

@@ -1,0 +1,5 @@
+id = "LINFTY-WEAKSTAR"
+assigned_to = "antigravity"
+priority = 1
+tasks = ["LINFTY-WEAK-STAR-COMPACTNESS"]
+allowed_paths = ["lean/AnalysisBase/Lp/LinftyWeakStar.lean", "delegated/LINFTY-WEAKSTAR/REPORT.md"]

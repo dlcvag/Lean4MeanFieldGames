@@ -1,0 +1,10 @@
+id = "PHO-IWANIEC-MANFREDI"
+assigned_to = "antigravity"
+priority = 167
+tasks = ["PHO-IWANIEC-MANFREDI"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/PHarmonicPlanarRegularity.lean",
+  "docs/proposals/PHO-IWANIEC-MANFREDI.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-IWANIEC-MANFREDI/REPORT.md"
+]

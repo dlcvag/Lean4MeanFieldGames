@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a2e9b21efeb4369827142ab8652057a9f04d16cdc47f18be576ccd3565d8e708",
+    "comparison": "reviews/AG-Zero-Energy-Minimizers.codex.comparison.md",
+    "comparison_sha256": "91ea95437d33f8a824e04613b6774082bdb0c24d7ec9c9e06317ca4cde825604",
+    "reviewed_commit": "71f7f733f6e3afcdf29187620293c2529e436f95",
+    "date": "2026-12-08T12:34:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a2e9b21efeb4369827142ab8652057a9f04d16cdc47f18be576ccd3565d8e708",
+    "comparison": "reviews/AG-Zero-Energy-Minimizers.antigravity.comparison.md",
+    "comparison_sha256": "282d81c837b1dec83bcd0960d669080c60261b6cf162a4dc4b55dd32a127d208",
+    "reviewed_commit": "139c5112aabcf8af6c864ba0d9f5c9fad90c2ba8",
+    "date": "2026-12-08T13:05:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c488a5982fd2289847b6b23d9110f6f07e55bdd8d1300c89e56587bade517ca5",
+    "comparison": "reviews/AG-Zero-Energy-Minimizers.antigravity.comparison.md",
+    "comparison_sha256": "2f97fe2d092b0aa05729da799fe507dfd4609da1a0c55d2a8e3795d3ad0f15cc",
+    "reviewed_commit": "20ace1510acfd1d69712a5558b4a60f11293cbf0",
+    "date": "2026-12-15T10:53:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c488a5982fd2289847b6b23d9110f6f07e55bdd8d1300c89e56587bade517ca5",
+    "comparison": "reviews/AG-Zero-Energy-Minimizers.codex.comparison.md",
+    "comparison_sha256": "5ce5208cc25b29dac2955a80906bfa161657011739eca6e31b66c54fe7489c41",
+    "reviewed_commit": "b97171409fa8cb555e267b82ac00b6f5c94d3161",
+    "date": "2026-12-15T10:57:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5aff4d99694729859587e4557605d37309c838a8c32025cec60e3d94d53dbdad",
+    "comparison": "reviews/AG-Zero-Energy-Minimizers.codex.comparison.md",
+    "comparison_sha256": "27c7dd2c110c3a42e62f6d0629f94ae5d962c9547c767aeee1d448a093352cc7",
+    "reviewed_commit": "9fbddbbc0ecd255738272446e42e3b8e56dc488b",
+    "date": "2026-12-21T17:43:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5aff4d99694729859587e4557605d37309c838a8c32025cec60e3d94d53dbdad",
+    "comparison": "reviews/AG-Zero-Energy-Minimizers.antigravity.comparison.md",
+    "comparison_sha256": "ad45d8373757901a4637f5220ba9d3ae646ab55a25a0e0543cf464d8f6a1cad3",
+    "reviewed_commit": "d8677868278db07bae408188b480ccca5fd3aa5f",
+    "date": "2026-12-21T20:26:02+00:00"
+  }
+]

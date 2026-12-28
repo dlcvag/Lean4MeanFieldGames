@@ -1,0 +1,11 @@
+id = "LP-VITALI-CONTRACT"
+assigned_to = "codex"
+tasks = ["LP-VITALI-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Egorov-Theorem.md",
+  "vault/AnalysisBase/Lp/Tendsto-In-Measure-Subsequence-AE.md",
+  "vault/AnalysisBase/Lp/Vitali-Convergence-Theorem.md",
+  "Challenges/AnalysisBase/Lp/Vitali.lean",
+  "Challenges/AnalysisBase/Lp/Vitali.json",
+  "delegated/LP-VITALI-CONTRACT/REPORT.md",
+]

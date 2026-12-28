@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-composition",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6517d9c623f881f9f535a7f1930d35cb3b2c177260fcb456ef9a4806b2886a8e",
+    "comparison": "reviews/AestronglyMeasurable-Nemytskii-Euclidean.comparison.md",
+    "reviewed_commit": "88c11b1d1a942ad2908a8939c21c8cfae2544e6b",
+    "date": "2026-11-04T05:30:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6d3c918a1272991185003e6a8c7ea1fdea85991c7837bc29a0b43ddfd1267384",
+    "comparison": "reviews/AestronglyMeasurable-Nemytskii-Euclidean.comparison.md",
+    "comparison_sha256": "3f1ebdc4f970231bf5b116e2198eee005566490cf108942bfe1dbd9b33bc5918",
+    "reviewed_commit": "afda878b9109fc00d946c9ec4a6fe3188a7fc80c",
+    "date": "2026-11-10T17:35:04+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6d3c918a1272991185003e6a8c7ea1fdea85991c7837bc29a0b43ddfd1267384",
+    "comparison": "reviews/AestronglyMeasurable-Nemytskii-Euclidean.claude.comparison.md",
+    "comparison_sha256": "689e0fb99c1ace019a5b76f872df6943d2e8d0a521ea512136e0ee8981de44b2",
+    "reviewed_commit": "a82ad33b37525e586d8250c7ed7f35baccb52d37",
+    "date": "2026-11-27T10:28:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6d3c918a1272991185003e6a8c7ea1fdea85991c7837bc29a0b43ddfd1267384",
+    "comparison": "reviews/AestronglyMeasurable-Nemytskii-Euclidean.claude.comparison.md",
+    "comparison_sha256": "490e7648af67406ef5d30378aa3845d0dc288376ed4509d41e2e9550cb3d1d15",
+    "reviewed_commit": "fe22f78e0edabfff4080df5b45d540b2b0ed23b9",
+    "date": "2026-11-27T18:29:26+00:00"
+  }
+]

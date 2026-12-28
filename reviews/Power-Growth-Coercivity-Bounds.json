@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f8440ce6570c90e73f5e614f28572ce9d89ef9a1c3777aa5a08002ac898dc8fe",
+    "comparison": "reviews/Power-Growth-Coercivity-Bounds.codex.comparison.md",
+    "comparison_sha256": "52803ccdf1194642871ed2de9f9feec041fb7a3ceea41535adb1f76d692589f4",
+    "reviewed_commit": "d8f42661c348b5332c68186ae9d7299a5605a1dd",
+    "date": "2026-12-11T08:51:51+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f8440ce6570c90e73f5e614f28572ce9d89ef9a1c3777aa5a08002ac898dc8fe",
+    "comparison": "reviews/Power-Growth-Coercivity-Bounds.antigravity.comparison.md",
+    "comparison_sha256": "d5540fbceaa3666bc3bb977503abb5ad055c68bff424ccb57499d4d7a552c3a7",
+    "reviewed_commit": "0de0dc3fe12b96bd34205c077bc883c74441e0ec",
+    "date": "2026-12-11T10:13:34+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "99c2b9976fbe6d2a783a275218fec0e81eb6c5bda725df4e51a90845bcff5002",
+    "comparison": "reviews/Power-Growth-Coercivity-Bounds.codex.comparison.md",
+    "comparison_sha256": "f45036e627e0d0002640ab510eb55a791aa4ad5b55f307c0448ffdfff8384078",
+    "reviewed_commit": "f230528c030dbf446c9544fc9e2f4bacd8be9c89",
+    "date": "2026-12-13T02:31:18+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "99c2b9976fbe6d2a783a275218fec0e81eb6c5bda725df4e51a90845bcff5002",
+    "comparison": "reviews/Power-Growth-Coercivity-Bounds.antigravity.comparison.md",
+    "comparison_sha256": "815fbe6558f0f847b1a2fb18a5f6a79bdec17d3f382b6cf8a99a746a052fa3a7",
+    "reviewed_commit": "f5b2f2b744963411f978436b766d68152e1a2c33",
+    "date": "2026-12-13T02:53:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "83355bc6c9f411ef90abe596512cdad31d9dee2f57f6ec80f81087d9131a0772",
+    "comparison": "reviews/Power-Growth-Coercivity-Bounds.codex.comparison.md",
+    "comparison_sha256": "913fdd18afd8e251637ad5aa7b4c5ca215998cc5b4c4877fb024290158bf5ef7",
+    "reviewed_commit": "fbe5383d0480661ba06f7fc27e296a62fcd8d0d2",
+    "date": "2026-12-15T02:57:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "83355bc6c9f411ef90abe596512cdad31d9dee2f57f6ec80f81087d9131a0772",
+    "comparison": "reviews/Power-Growth-Coercivity-Bounds.antigravity.comparison.md",
+    "comparison_sha256": "a89387e7fe8046147ce1d4d035a782a6ea0f0bd4c00292437245e4bd7559f152",
+    "reviewed_commit": "ad018b5a7a353df1e351fa633d842733aebe9020",
+    "date": "2026-12-15T03:17:42+00:00"
+  }
+]

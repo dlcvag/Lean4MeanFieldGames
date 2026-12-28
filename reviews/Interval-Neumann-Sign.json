@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "21e00d3d33ba7aa26754dca63b544da0c40f80450fffe474cdd1d7bdf5264416",
+    "comparison": "reviews/Interval-Neumann-Sign.comparison.md",
+    "comparison_sha256": "159e9077fd73291e3a60cb41509ecc09221922011550fc364ad115568d73ea66",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "21e00d3d33ba7aa26754dca63b544da0c40f80450fffe474cdd1d7bdf5264416",
+    "comparison": "reviews/Interval-Neumann-Sign.comparison.md",
+    "comparison_sha256": "69af83b6798cf8aec6dc05f5943e8d4d6e6dbd32382c3291fe43b64b52c18e6d",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-b",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "21e00d3d33ba7aa26754dca63b544da0c40f80450fffe474cdd1d7bdf5264416",
+    "comparison": "reviews/Interval-Neumann-Sign.claude.comparison.md",
+    "comparison_sha256": "8e2cb6907f4e3184002292996e1fb603af59c27e53d8131e409b0eaf69e7e73a",
+    "reviewed_commit": "ebf83e7b5078f4a1edd519208fda533524b798c1",
+    "date": "2026-12-05T14:23:44+00:00"
+  }
+]

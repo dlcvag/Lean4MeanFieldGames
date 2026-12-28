@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoFormulaMultidim",
+  "solution_module": "AnalysisBase.Stochastic.ItoFormulaMultidim",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isItoProcessMultidim_comp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

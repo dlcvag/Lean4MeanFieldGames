@@ -1,0 +1,10 @@
+id = "PHO-C1-WEAK-DERIVATIVE-OPEN"
+assigned_to = "antigravity"
+priority = 150
+tasks = ["PHO-C1-WEAK-DERIVATIVE-OPEN"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/OpenClassicalWeak.lean",
+  "docs/proposals/PHO-C1-WEAK-DERIVATIVE-OPEN.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-C1-WEAK-DERIVATIVE-OPEN/REPORT.md"
+]

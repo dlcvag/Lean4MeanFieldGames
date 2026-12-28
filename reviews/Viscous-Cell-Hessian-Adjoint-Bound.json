@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "334c427801a69de78fc3599f593d5c43b389e65c960661c4372d6535e584f831",
+    "comparison": "reviews/Viscous-Cell-Hessian-Adjoint-Bound.codex.comparison.md",
+    "comparison_sha256": "462148fc2611dfd8f9148867239de8f2b322fac4aa1fce7d67cf38334dee2caa",
+    "reviewed_commit": "1224da9f3b8250f13f2a86b5cff857de0c1a60d7",
+    "date": "2026-12-13T11:18:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "334c427801a69de78fc3599f593d5c43b389e65c960661c4372d6535e584f831",
+    "comparison": "reviews/Viscous-Cell-Hessian-Adjoint-Bound.antigravity.comparison.md",
+    "comparison_sha256": "10fc534577bcf5eb94e50b3131e34547f308911ae01727408c192ce8d9d540aa",
+    "reviewed_commit": "310405153ab448ac28df0caa638c63f229b51f17",
+    "date": "2026-12-13T12:46:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "705cd58e2484f673b83d1e42464a612e9970a48c073a97fae373e384cc8fc41b",
+    "comparison": "reviews/Viscous-Cell-Hessian-Adjoint-Bound.antigravity.comparison.md",
+    "comparison_sha256": "a8bdbdd47d4554ad88163fe4d0780c333b9faec6d249e9bf151cbfe1cc6cad19",
+    "reviewed_commit": "a92a9f4a926e8f30e992015689d757af7f8029f7",
+    "date": "2026-12-15T03:52:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "705cd58e2484f673b83d1e42464a612e9970a48c073a97fae373e384cc8fc41b",
+    "comparison": "reviews/Viscous-Cell-Hessian-Adjoint-Bound.codex.comparison.md",
+    "comparison_sha256": "5ac5898e4acaca4fea81383579f1c99f0838835d5391bdef1cbb925b53da08a1",
+    "reviewed_commit": "edfee9bbbee5669ea9b36d2bbe89aa49e2982354",
+    "date": "2026-12-15T03:56:42+00:00"
+  }
+]

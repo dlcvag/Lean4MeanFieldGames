@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9a346fd97393bcce6a6e8a8c6793ea94b353286d7268208c97731829dc775c4d",
+    "comparison": "reviews/Torus-Poincare-Sharp-L2.comparison.md",
+    "comparison_sha256": "6d1aa225f31efb7ef1a7208afeb6edad8235c2f6e9e3d30e0d41c6b54b04ac1f",
+    "reviewed_commit": "8741aae3c25a0936a08c9826cce4bd534e144ee8",
+    "date": "2026-11-28T06:09:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9a346fd97393bcce6a6e8a8c6793ea94b353286d7268208c97731829dc775c4d",
+    "comparison": "reviews/Torus-Poincare-Sharp-L2.claude.comparison.md",
+    "comparison_sha256": "3360db85850426a704b1b190e1edffa10c444de903b753c09d8f903d9e924ef4",
+    "reviewed_commit": "87ce2cf9b5dbd5b6522a83bdc90dba3e4a699646",
+    "date": "2026-11-28T20:21:14+00:00"
+  }
+]

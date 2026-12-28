@@ -1,0 +1,13 @@
+id = "LAPLACE-TAUCETI-INTERFACE"
+assigned_to = "antigravity"
+priority = 39
+tasks = ["LAPLACE-TAUCETI-INTERFACE"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's theory of harmonic functions and potentials (Evans, Section 2.2) in the interface layer, in `Interface/Harmonic.lean` and `Interface/Potential.lean`, so that statements can refer to it."
+allowed_paths = [
+  "lean/PDEBase/Interface/Harmonic.lean",
+  "lean/PDEBase/Interface/Potential.lean",
+  "docs/SPEC_CHANGES.md",
+  "docs/proposals/LAPLACE-TAUCETI-INTERFACE.md",
+  "delegated/LAPLACE-TAUCETI-INTERFACE/REPORT.md"
+]

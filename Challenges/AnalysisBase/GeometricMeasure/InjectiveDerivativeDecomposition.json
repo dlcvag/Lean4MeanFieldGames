@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.InjectiveDerivativeDecomposition",
+  "solution_module": "AnalysisBase.GeometricMeasure.InjectiveDerivativeDecomposition",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.exists_borel_decomposition_injective_deriv"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

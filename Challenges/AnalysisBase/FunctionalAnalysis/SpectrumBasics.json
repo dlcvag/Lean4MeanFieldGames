@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.SpectrumBasics",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.SpectrumBasics",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.eigenvalues_aeval_eq",
+    "AnalysisBase.FunctionalAnalysis.spectrum_aeval_eq",
+    "AnalysisBase.FunctionalAnalysis.eigenvalues_subset_sphere_of_isometry",
+    "AnalysisBase.FunctionalAnalysis.spectrum_subset_sphere_of_unitary",
+    "AnalysisBase.FunctionalAnalysis.spectrum_eq_closedBall_of_isometry"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

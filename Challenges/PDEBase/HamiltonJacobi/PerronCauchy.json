@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.PerronCauchy",
+  "solution_module": "PDEBase.HamiltonJacobi.PerronCauchy",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.perronSupremum_isViscositySolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

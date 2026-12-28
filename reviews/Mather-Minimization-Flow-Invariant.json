@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2f3946816f667c7dcb021423ece1d8a75c3741bd7617b4f79cda4deeac184419",
+    "comparison": "reviews/Mather-Minimization-Flow-Invariant.codex.comparison.md",
+    "comparison_sha256": "c8840797c729cc21d1fe5ffecd92459f6cfd41350fa0e1393054a61b0c3d59f5",
+    "reviewed_commit": "ab8cb97bb933ae996ee4b6bef52e4f2e0b5e4c56",
+    "date": "2026-12-13T11:23:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2f3946816f667c7dcb021423ece1d8a75c3741bd7617b4f79cda4deeac184419",
+    "comparison": "reviews/Mather-Minimization-Flow-Invariant.antigravity.comparison.md",
+    "comparison_sha256": "bf374c04f0738b10ca1a54dd65857c700e57acd3ad62e47c6aa0989290200c6c",
+    "reviewed_commit": "eb98fd6296c200ac33b8188938bd3b11fa5892ca",
+    "date": "2026-12-13T17:33:43+00:00"
+  }
+]

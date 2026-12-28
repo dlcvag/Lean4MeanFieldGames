@@ -1,0 +1,8 @@
+id = "RELEASE-CLEAN-BUILD-GUIDE"
+assigned_to = "codex"
+priority = 63
+tasks = ["RELEASE-CLEAN-BUILD-GUIDE"]
+allowed_paths = [
+  "docs/release/CLEAN_BUILD.md",
+  "delegated/RELEASE-CLEAN-BUILD-GUIDE/REPORT.md"
+]

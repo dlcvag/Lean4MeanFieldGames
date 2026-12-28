@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "72c00894ad2a5e60254293ac0edf505cc9fa967fd23967f3c1a4af0d8c2b7f9c",
+    "comparison": "reviews/VI-Whole-Space-Iff-Zero.codex.comparison.md",
+    "comparison_sha256": "89c94e0610bc118ba246688012fc883663f70834013eab729eb38def7c2ff226",
+    "reviewed_commit": "3ca005815b59ba58f0b2a5d386a9ab20aeeb7352",
+    "date": "2026-12-12T02:45:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "72c00894ad2a5e60254293ac0edf505cc9fa967fd23967f3c1a4af0d8c2b7f9c",
+    "comparison": "reviews/VI-Whole-Space-Iff-Zero.codex.comparison.md",
+    "comparison_sha256": "c88b3da3771695f316f3dea3dc49a35e9cbda7ab072f9cf8a024c238c4696b67",
+    "reviewed_commit": "da0cfdf5076ac57e15a80c25557354526588f7fa",
+    "date": "2026-12-12T08:31:44+00:00"
+  }
+]

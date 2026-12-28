@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5ebb7b59065ecd9035f3d50533db5fb8e92821002da9637c9b4f9c4c65ce3b79",
+    "comparison": "reviews/Cylinder-Shift-Time-Jensen.codex.comparison.md",
+    "comparison_sha256": "06d33a53638be43ae902ce1041d902ee7dc4df84230cea3a04155e1830689c6f",
+    "reviewed_commit": "f2ea567afc191909d5d4a3b9b6a224d94326ac3a",
+    "date": "2026-12-14T06:32:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4b4a20348b2ad0a60eca7a853e73d11073ebf3e73ea26266928d78177f7be46e",
+    "comparison": "reviews/Cylinder-Shift-Time-Jensen.codex.comparison.md",
+    "comparison_sha256": "89faf4cfb06bdf002c19121605418661fde98d406f5dbec2d043202cef87bc3d",
+    "reviewed_commit": "a9d1946d3b623ef657442aa26ef2502f64b9f245",
+    "date": "2026-12-14T18:08:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4b4a20348b2ad0a60eca7a853e73d11073ebf3e73ea26266928d78177f7be46e",
+    "comparison": "reviews/Cylinder-Shift-Time-Jensen.antigravity.comparison.md",
+    "comparison_sha256": "0ac73d18504053a29fb0d1ffa37cf95fd693f39d231be6ff9b652c5a30c5fb6f",
+    "reviewed_commit": "594364b900a611fdcdcf9f91f8e1db59c3f39325",
+    "date": "2026-12-15T07:17:08+00:00"
+  }
+]

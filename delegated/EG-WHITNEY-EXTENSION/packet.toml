@@ -1,0 +1,10 @@
+id = "EG-WHITNEY-EXTENSION"
+assigned_to = "antigravity"
+priority = 56
+tasks = ["EG-WHITNEY-EXTENSION"]
+allowed_paths = [
+  "lean/AnalysisBase/GeometricMeasure/WhitneyCover.lean",
+  "lean/AnalysisBase/GeometricMeasure/WhitneyExtension.lean",
+  "docs/proposals/EG-WHITNEY-EXTENSION.md",
+  "delegated/EG-WHITNEY-EXTENSION/REPORT.md"
+]

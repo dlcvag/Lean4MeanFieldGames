@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.Extragradient",
+  "solution_module": "AnalysisBase.Monotone.Extragradient",
+  "theorem_names": [
+    "AnalysisBase.Monotone.Extragradient.dual_extrapolation",
+    "AnalysisBase.Monotone.Extragradient.ergodic_sum_le",
+    "AnalysisBase.Monotone.Extragradient.ergodic_rate",
+    "AnalysisBase.Monotone.Extragradient.linear_convergence",
+    "AnalysisBase.Monotone.Extragradient.boundary_step_no_last_iterate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

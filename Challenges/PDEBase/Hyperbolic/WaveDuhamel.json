@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.Hyperbolic.WaveDuhamel",
+  "solution_module": "PDEBase.Hyperbolic.WaveDuhamel",
+  "theorem_names": [
+    "PDEBase.Hyperbolic.waveDuhamel_intervalIntegrable",
+    "PDEBase.Hyperbolic.waveDuhamel_contDiffOn",
+    "PDEBase.Hyperbolic.waveDuhamel_wave",
+    "PDEBase.Hyperbolic.waveDuhamel_tendsto",
+    "PDEBase.Hyperbolic.waveDuhamel_tendsto_deriv"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

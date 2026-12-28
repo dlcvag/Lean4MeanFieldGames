@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.ConeConstraints",
+  "solution_module": "AnalysisBase.Convex.ConeConstraints",
+  "theorem_names": [
+    "AnalysisBase.Convex.isClosed_convex_coneConstraint_sets",
+    "AnalysisBase.Convex.conePerturbation_proper_lsc_convexOn",
+    "AnalysisBase.Convex.coneValueFunction_proper_convex_supported_of_slater",
+    "AnalysisBase.Convex.cone_strong_duality_of_reflexive_coercive",
+    "AnalysisBase.Convex.kuhn_tucker"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

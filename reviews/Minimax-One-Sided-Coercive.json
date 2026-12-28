@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "baf5774f4addef48eb74b1852893d6b5d147305987164423ef3bb5c49099f4d1",
+    "comparison": "reviews/Minimax-One-Sided-Coercive.comparison.md",
+    "comparison_sha256": "5e24a5affbf66c3a51acbb3a461486530bce0cde0ff6ecedea414b9cce2d7185",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "baf5774f4addef48eb74b1852893d6b5d147305987164423ef3bb5c49099f4d1",
+    "comparison": "reviews/Minimax-One-Sided-Coercive.codex.comparison.md",
+    "comparison_sha256": "f999e388c2e982290f4903058f5185a4bc8dc0667b289bb80420098658190497",
+    "reviewed_commit": "e95341592b3bc9aca10af9f0a65eba0245c34741",
+    "date": "2026-11-23T05:40:56+00:00"
+  }
+]

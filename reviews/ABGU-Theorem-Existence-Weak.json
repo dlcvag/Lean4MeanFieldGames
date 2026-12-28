@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "210324b372d5588e64a13a112576a19ca3141d4a738aaf2df3313f00dec1b968",
+    "comparison": "reviews/ABGU-Theorem-Existence-Weak.comparison.md",
+    "comparison_sha256": "6606fdf68d702f95b95965126bfa8157e0c3c3272cecc3bb207fdd92bb2d7a08",
+    "reviewed_commit": "73601160f21624e077aca1626946f0db05b34edb",
+    "date": "2026-11-23T09:18:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "210324b372d5588e64a13a112576a19ca3141d4a738aaf2df3313f00dec1b968",
+    "comparison": "reviews/ABGU-Theorem-Existence-Weak.antigravity.comparison.md",
+    "comparison_sha256": "2ed230e6ba15b75c10548c0d89cbb72f0a819d0f14096bf9924fd01b6025c064",
+    "reviewed_commit": "ad33a806676050d847be7ace96c1de3508097053",
+    "date": "2026-11-27T21:42:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "02d2d8e9ed02184f192a65cd16036c802079579042ee6aeacc2e8b6dc94de458",
+    "comparison": "reviews/ABGU-Theorem-Existence-Weak.antigravity.comparison.md",
+    "comparison_sha256": "b820af53c367e26d1c4298d42bb0ab87908dd303aa8fd30d301f2f8b74f24551",
+    "reviewed_commit": "a4aca6731cdd6d49322da99739b98f1f3d90d03a",
+    "date": "2026-12-15T10:42:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "02d2d8e9ed02184f192a65cd16036c802079579042ee6aeacc2e8b6dc94de458",
+    "comparison": "reviews/ABGU-Theorem-Existence-Weak.codex.comparison.md",
+    "comparison_sha256": "abd4fc7dc98efc3c32c744cff9a639dfb8ef3b5e22f8f96d164db3927734ea41",
+    "reviewed_commit": "cdad3a7c2468cbb0ae39f588fb8930db4f430468",
+    "date": "2026-12-15T10:48:47+00:00"
+  }
+]

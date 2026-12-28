@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.KolmogorovExtension",
+  "solution_module": "AnalysisBase.Stochastic.KolmogorovExtension",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_isProjectiveLimit",
+    "AnalysisBase.Stochastic.exists_process_of_consistent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

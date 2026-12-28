@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5ebbe2c9d7f26d2e42d9d48e981b1915ea33265fbf679bb2f9646e0c5e2f8eaf",
+    "comparison": "reviews/Box-Green-Laplacian-Flux.comparison.md",
+    "comparison_sha256": "45cef9d76f079c609cf8e92f416b9208af8a8faee7f9d850ba2cd32a8b0df372",
+    "reviewed_commit": "facaf0b3a4acaec3d24f20cd30b0c1cbca8021a1",
+    "date": "2026-11-28T01:06:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5ebbe2c9d7f26d2e42d9d48e981b1915ea33265fbf679bb2f9646e0c5e2f8eaf",
+    "comparison": "reviews/Box-Green-Laplacian-Flux.claude.comparison.md",
+    "comparison_sha256": "28db72433c1724b99ab537fe4045c155bb5c400107885407f4e868b8cd438d28",
+    "reviewed_commit": "64d3c317bc6cf163c194c0898c50b3ae1f4c0b7a",
+    "date": "2026-11-28T20:28:30+00:00"
+  }
+]

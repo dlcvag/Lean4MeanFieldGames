@@ -1,0 +1,308 @@
+slug = "AshrafyanGomes2026"
+kind = "paper"
+citekey = "ashrafyanQuantifyingMinimizingCollision2026"
+title = "Quantifying and minimizing collision intensity in stationary crowd flow"
+arxiv = "2611.07837"
+source_file = "literature/papers/AshrafyanGomes2026/main_lipschitz_final.tex"
+source_sha256 = "c493b0e2e0f7fea4b3a20808b763f4057cdd44aeb08636cffef443bddb5fecf2"
+inventory_file = ""
+reading_note = ""
+inventory_reviewed_at_sha = ""
+status = "partly-proved"
+notes = "Ashrafyan and Gomes. Formalized from 29 November 2026 to 8 December 2026 in a private package, then moved here. The source is the authors' file main_lipschitz_final.tex of 29 November 2026, which is later than arXiv v1 (5 November 2026); the owner ruled on 7 December 2026 to formalize this version and to post the corrections the formalization finds as a new arXiv version. Line numbers are of this file. The inventory below was written by an agent and is not reviewed. Section 5 and Proposition 4.4 were stated as targets on 10 December 2026. Proposition 5.8 is stated with the outer normal and arclength on a Lipschitz boundary, and proved on 11 December 2026 with the library's BD trace and Gauss–Green formula; Proposition 4.4, Proposition 5.2, Corollary 5.3 and Theorem 5.4 are proved (11 December 2026), through the library's BD compact embedding. The minimality claims of Propositions 6.1 and 6.3 are not yet stated. The package's CONVENTIONS.md lists every reading, and FINDINGS.md every departure from the paper's proofs. On 15 December 2026 the status was changed from candidate to partly-proved: all 24 theorem notes are proved and approved, and the required rows of Theorem 5.4 and Proposition 5.8 are exact. The twelve rows that named a proved theorem and read not-stated were corrected the same day, on the owner's instruction, from each note's Fidelity section: exact where the note records no difference or one of presentation only, generalized where the Lean assumes less or concludes more, and restricted where part of the paper's claim is not stated (minimality in Propositions 6.1 and 6.3, non-minimality in Section 6.4, and the disk alone for (4.16)). On 17 December 2026 the minimality claims of Propositions 6.1 and 6.3 and the non-minimality of Section 6.4 were stated and proved (sectorStream_isMin, squareFamily_isMin, diskSaddle_not_minimizer), so the sentence above that they are not yet stated no longer holds. On 20 December 2026 the two remaining restrictions were removed: the projection assertion of Proposition 4.4 and equation (4.16) on any domain are stated and proved. On 21 December 2026, after a claim-by-claim comparison with the paper, the claims made in its text and not yet stated were stated and proved: the reduction of the total collision functional to J (Section 4.2), the inclusion of A in B and the Lebesgue decomposition of the relaxed energy (Section 5.1), Proposition 6.1 for kappa < 0, and the attainment of the minimum and P_0 psi_t = 0 in Section 6.4. The correspondence of every theorem note is now recorded. The authors' revision of 21 December 2026 (file main_lipschitz_final.tex of that date, to be posted to arXiv) was compared with the formalization the same day: it adds three claims, the L^1_loc form of Lemma 4.1, the limit of Lemma 3.1 for D^perp psi without A1 (Section 4.2) and the claim cl:fixed_trace_compactness, which were stated and proved (eq_kernelPoly_of_TD2VanishesOn_loc, tendsto_influx_div_perpGrad, fixedTrace_compactness); its other changes are to proofs and wording, or bring the statements to what the Lean already proved (Example 4.3 and Corollary 5.3 in L^1, Corollary 6.2 without simple connectivity, W^{1,1}_0 as the closure of C_c^infinity). Line numbers elsewhere in this record are still those of the version of 29 November 2026. On 21 December 2026, on the owner's instruction, the challenge was narrowed to the paper's headline results, one target each (MainTheorems: Lemmas 3.1 and 4.1, Propositions 3.2, 4.2, 4.4, 5.7, 5.8, 6.1 and 6.3, Theorems 5.4–5.6, Corollary 6.2); the further results the formalization checks are the supplementary challenge, Supplementary, and the proof steps of Section 6 are lemmas of the solution. The authors posted the revision as arXiv:2611.07837v2 on 21 December 2026. Checked on 23 December 2026: the text of arXiv's main.tex (SHA-256 beginning 731099dc9014) is that of the authors' marked file main_lipschitz_final.tex of 21 December 2026 (SHA-256 beginning e337c31edf81) with the revision marks and comments removed, the bibliography typed in and the line-numbering package dropped. Where a row cites the revision of 21 December 2026, its line numbers are those of the marked file. The fields source_file and source_sha256 still name the file of 29 November 2026: a theorem note's fingerprint covers them (section 7 of plan.md), so changing them calls for new audits of the theorem notes. The owner decided on 23 December 2026 to leave them on the file of 29 November 2026 for v0.1."
+
+[[finding]]
+id = "AG-EXTERIOR-CONDITION"
+kind = "deviation"
+status = "open"
+where = "prop:dense_kernel_geometry and cor:zero_collision_minimizers"
+summary = "The paper assumes a bounded, simply connected Lipschitz domain. The formal statements assume an open, bounded, connected set whose every boundary point is a limit of interior points of the complement, which a Lipschitz domain satisfies; simple connectivity is not used. A punctured disk shows that some such condition is needed."
+evidence = "The Fidelity sections of the notes AG-Kernel-Geometry and AG-Zero-Energy-Minimizers, and CONVENTIONS.md in the package."
+
+[[finding]]
+id = "AG-W110-CLOSURE"
+kind = "deviation"
+status = "confirmed-by-author"
+where = "line 199, the space of functions with zero trace"
+summary = "The paper takes the subspace of zero trace. The formal statements take the closure of smooth compactly supported functions in the Sobolev norm, which agrees with it on Lipschitz domains; the author ruled so on 29 November 2026."
+evidence = "The note AG-W110."
+
+[[theorem]]
+label = "ass:local_regularity"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "A1, lines 424–434: `v ∈ C^{1,α}_loc`, `m ∈ C^{0,1}_loc`, `m ≥ 0`"
+
+[[theorem]]
+label = "lem:Fr_asymptotics"
+required = true
+note = "AG-Influx-Asymptotics"
+correspondence = "generalized"
+derivation = "Stated for every radius whose closed sup-norm neighbourhood of K lies in the domain, which includes the paper's range; A1 is read on compact subsets, and the limit in the paper's displayed consequence is a second part."
+informal_note = "L3.1, lines 443–484: `F_r(x) = r² m(x) ∫(eᵀDv e)⁻ + O(r^{2+α})`, uniform on compacts"
+
+[[theorem]]
+label = "prop:collision_integral"
+required = true
+note = "AG-Collision-Integral-Closed-Form"
+correspondence = "exact"
+derivation = ""
+informal_note = "P3.2, lines 510–577: Closed form of `I(A) = ∫₀^{2π}(eᵀAe)⁻` by eigenvalues"
+
+[[theorem]]
+label = "rem:traceless_collision_integral"
+required = false
+note = "AG-Traceless-Collision-Integral"
+correspondence = "exact"
+derivation = ""
+informal_note = "R3.3, lines 579–581: `tr A = 0 ⇒ I(A) = 2√(−det A)`"
+
+[[theorem]]
+label = "eq:dense_energy_*"
+required = false
+note = "AG-Dense-Energy-Density"
+correspondence = "exact"
+derivation = "The identities at one point, for numbers. For a C^2 stream function, the symmetric velocity gradient, the reduction of the total collision functional to J and the form (sqrt 2/pi) int |E(D^perp psi)| are AG-Dense-Energy-Reduction."
+informal_note = "(4.3)–(4.6), lines 641–725: `I(A[ψ]) ="
+
+[[theorem]]
+label = "ass:dense_boundary"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "A2, lines 611–620: `Ω` bounded, simply connected, Lipschitz; `∫_Γ j = 0`"
+
+[[theorem]]
+label = "ass:dense_lifting"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "A3, lines 726–740: Lifting `ψ_b ∈ W^{1,1}`, `TD²ψ_b ∈ L¹`, trace `j̄`"
+
+[[theorem]]
+label = "prop:dense_kernel_geometry"
+required = true
+note = "AG-Kernel-Geometry"
+correspondence = "generalized"
+derivation = "The Lipschitz boundary is replaced by the weaker condition that the boundary lies in the closure of the interior of the complement, and simple connectivity is not assumed."
+informal_note = "P4.2, lines 844–901: `K₀ = {0}` unless `Ω` is a disk; on a disk `K₀ = span{q₀}`"
+
+[[theorem]]
+label = "ex:dense_disk_kernel"
+required = false
+note = "AG-Disk-Coercivity-Failure"
+correspondence = "exact"
+derivation = "The L^1 norm tends to infinity, as the revision of 21 December 2026 states (the version of 29 November said W^{1,1}); membership in the admissible class and equality of the energies are part of the statement."
+informal_note = "E4.3, lines 926–942: On a disk `ψ_b + n q₀ ∈ 𝒜`, same energy, norm → ∞"
+
+[[theorem]]
+label = "prop:dense_coercivity"
+required = true
+note = "AG-Coercivity"
+correspondence = "exact"
+derivation = "Both estimates are stated in AG-Coercivity, with the Euclidean norm of the gradient and |TD2 u|(Omega) < infinity for the measure reading. The assertion that P_0 is a continuous linear projection onto K_0 is item 1 of AG-Coercivity, whose one target dense_coercivity joins kernelProj_isProjection (also the supplementary note AG-Kernel-Projection-Properties) and coercivity. The proof uses the library's BD compact embedding."
+informal_note = "P4.4, lines 944–1033: `‖u − P₀u‖_{W^{1,1}} ≤ C₀|TD²u|(Ω)` for `u ∈ W^{1,1}_0`; `‖ψ − P₀ψ‖ ≤ C(1 + |TD²ψ|(Ω))` with trace `ψ_b`"
+
+[[theorem]]
+label = "eq:dense_normalization_invariance"
+required = false
+note = "AG-Normalization-Invariance"
+correspondence = "generalized"
+derivation = "AG-Normalization-Invariance states it on a disk. AG-Normalization-Invariance-Domains (normalization_invariance and normalization_energy, added on 20 December 2026) states it for the projection of any set, with the paper's remark that off disks the normalization is the identity; no boundedness, connectedness or Lipschitz boundary is assumed."
+informal_note = "(4.16), lines 1045–1052: `ψ̂ = ψ − P₀ψ` keeps trace and `TD²ψ`"
+
+[[theorem]]
+label = "rem:dense_normalization_interpretation"
+required = false
+note = "AG-Normalization-Interpretation"
+correspondence = "generalized"
+derivation = "Stated for psi in L^1, where the paper assumes W^{1,1}; uniqueness is equality almost everywhere."
+informal_note = "R4.5, lines 1054–1074: `ψ̂` unique in `ψ + K₀` with `∫ψ̂q₀ = 0`"
+
+[[theorem]]
+label = "lem:relaxed_dense_closedness"
+required = false
+note = "AG-Relaxed-Closedness"
+correspondence = "generalized"
+derivation = "Stated on any open set and any psi_b, since the proof uses only openness. Weak-* convergence is tested against continuous compactly supported fields through representing measures."
+informal_note = "L5.1, lines 1177–1231: `W^{1,1}` limits with bounded energy: in `ℬ`, weak-* convergence, lsc"
+
+[[theorem]]
+label = "prop:relaxed_dense_compactness"
+required = false
+note = "AG-Relaxed-Compactness"
+correspondence = "exact"
+derivation = "Under A2-A3 as formalized by DenseAssumptions, with the boundary datum given by its lifting. Weak-* convergence as in L5.1; off disks P_0 = 0 by definition. Depends on the library's BD compact embedding."
+informal_note = "P5.2, lines 1248–1308: Compactness after normalization"
+
+[[theorem]]
+label = "cor:relaxed_sublevels"
+required = false
+note = "AG-Relaxed-Sublevels"
+correspondence = "generalized"
+derivation = "The unboundedness on a disk is proved in L^1, as the revision of 21 December 2026 states, and M is any finite value in [0, infinity). Compactness is sequential compactness. Depends on the library's BD compact embedding."
+informal_note = "C5.3, lines 1310–1354: `ℬ̂_M` compact; `= ℬ_M` off disks; `ℬ_M` unbounded on a disk"
+
+[[theorem]]
+label = "thm:relaxed_dense_existence"
+required = true
+note = "AG-Relaxed-Existence"
+correspondence = "exact"
+derivation = "Under A2-A3 as formalized by DenseAssumptions: J attains its minimum on B. The equality of the infima over B and A is Theorem 5.6, a separate target. Depends on the library's BD compact embedding."
+informal_note = "T5.4, lines 1356–1385: `𝒥` attains its minimum on `ℬ`"
+
+[[theorem]]
+label = "thm:TD_strict_recovery"
+required = false
+note = "AG-Strict-Recovery"
+correspondence = "generalized"
+derivation = "Stated on any open set, as the paper remarks that the proof uses only that Omega is open (line 1647). Weak-* convergence through representing measures; smoothness is on Omega."
+informal_note = "T5.5, lines 1398–1645: Strict recovery by `𝒜 ∩ C^∞(Ω)` with the same trace"
+
+[[theorem]]
+label = "thm:relaxed_dense_relaxation_identity"
+required = true
+note = "AG-Relaxation-Identity"
+correspondence = "generalized"
+derivation = "Both equalities are stated on any open set and any psi_b. The paper writes min over B; the formal target states the equality of the infima, and attainment is Theorem 5.4."
+informal_note = "T5.6, lines 1692–1783: `J_rel = 𝒥̄` on `W^{1,1}`; `min_ℬ 𝒥 = inf_𝒜 J`"
+
+[[theorem]]
+label = "prop:dense_duality"
+required = true
+note = "AG-Dense-Duality"
+correspondence = "generalized"
+derivation = "The three assertions, joined in the one target dense_duality_optimality, are stated on any open set, for the lifting psi_b in A. The equality of min over B with the other two values is not repeated, since it is Theorems 5.4 and 5.6."
+informal_note = "P5.7, lines 1821–1924: `π inf J = max_{Z∈𝒵} ∫Z·TD²ψ_b`; certificate characterization"
+
+[[theorem]]
+label = "prop:dense_smooth_optimality"
+required = true
+note = "AG-Smooth-Optimality"
+correspondence = "exact"
+derivation = ""
+informal_note = "P5.8, lines 1942–2047: Smooth `Z` with interior equation and natural BC certifies minimality in `ℬ`"
+
+[[theorem]]
+label = "prop:radial_sector_minimum"
+required = true
+note = "AG-Sector-Radial-Flow"
+correspondence = "exact"
+derivation = ""
+informal_note = "P6.1, lines 2197–2283: Annular sector: `ψ_* = κθ` minimizes, value `2κα/π · log(R/ρ)`"
+
+[[theorem]]
+label = "cor:zero_collision_minimizers"
+required = true
+note = "AG-Zero-Energy-Minimizers"
+correspondence = "generalized"
+derivation = "Part (i) is stated on any bounded open set, and part (ii) for a connected one under the boundary condition of AG-Kernel-Geometry in place of a Lipschitz boundary (the revision of 21 December 2026 drops simple connectivity, as the Lean does); the minima are stated as characterizations that imply the paper's equalities."
+informal_note = "C6.2, lines 2343–2370: Kernel traces: minimum 0, minimizers `q + K₀`"
+
+[[theorem]]
+label = "prop:nonuniqueness"
+required = true
+note = "AG-Square-Nonuniqueness"
+correspondence = "exact"
+derivation = ""
+informal_note = "P6.3, lines 2406–2472: Square, trace `xy`: `ψ_a`, `0 ≤ a ≤ π⁻²`, all minimize, value `2/π`"
+
+[[theorem]]
+label = "sec:disk_saddle"
+required = true
+note = "AG-Disk-Saddle"
+correspondence = "exact"
+derivation = ""
+informal_note = "§6.4, lines 2507–2647: Disk, trace `κxy`: `J[ψ_{t_c}] = 53/36 κR² < J[ψ₀] = 2κR²`; `P₀ψ_t = 0`"
+
+[[theorem]]
+label = "eq:total_collision"
+required = false
+note = "AG-Dense-Energy-Reduction"
+correspondence = "exact"
+derivation = "For a bounded Omega and psi C^2 on a neighbourhood of its closure, as line 641 assumes, with the integrability of the intensity stated, so that both sides are finite (restated on 21 December 2026 after a Codex objection). The local intensity is written as m(x)^2/pi times the influx density, the paper's second expression; m = 1 on Omega."
+informal_note = "Lines 486-503 and 641-716: C_Omega = J[psi] for v = D^perp psi, m = 1; A[psi] is the symmetric part of Dv; J = (sqrt 2/pi) int |E(D^perp psi)|"
+
+[[theorem]]
+label = "eq:dense_BD_norm"
+required = false
+note = "AG-BD-Norm-Identity"
+correspondence = "generalized"
+derivation = "The identity is stated in [0, infinity] for every integrable psi with an integrable weak gradient, without assuming that TD^2 psi is a measure."
+informal_note = "(4.12), line 919: ||D^perp psi||_BD = ||D psi||_L1 + 2^(-1/2) |TD^2 psi|(Omega)"
+
+[[theorem]]
+label = "lem:dense_distributional_kernel"
+required = false
+note = "AG-Kernel-Lemma"
+correspondence = "exact"
+derivation = "Omega is assumed open, as a domain is. The revision of 21 December 2026 assumes u in L^1_loc; eq_kernelPoly_of_TD2VanishesOn_loc states that, and is the target; the W^{1,1} form of 29 November 2026, eq_kernelPoly_of_TD2VanishesOn, is a lemma of the solution."
+informal_note = "L4.1, lines 773-842: TD^2 u = 0 in distributions on a connected open set gives u = alpha/2 (x^2 + y^2) + beta x + gamma y + delta a.e."
+
+[[theorem]]
+label = "prop:dense_coercivity"
+required = false
+note = "AG-Kernel-Projection-Properties"
+correspondence = "generalized"
+derivation = "P_0 is linear, maps into K_0 and fixes K_0 a.e.; continuity is stated as a bound of the W^{1,1} norm of P_0 u by the L^1 norm of u, which implies continuity on W^{1,1}."
+informal_note = "P4.4, line 961: P_0 : W^{1,1} -> K_0 is a continuous linear projection"
+
+[[theorem]]
+label = "eq:dense_normalization_invariance"
+required = false
+note = "AG-Normalization-Invariance-Domains"
+correspondence = "generalized"
+derivation = "For the projection of any set, with no boundedness, connectedness or Lipschitz boundary assumed; off disks the normalization is the identity."
+informal_note = "(4.16), lines 1045-1052, on any domain"
+
+[[theorem]]
+label = "eq:relaxed_class_B"
+required = false
+note = "AG-Energy-Reading"
+correspondence = "exact"
+derivation = "The reading lemmas: J = 𝒥 on A (line 1160), and |TD^2 psi|(Omega) < infinity exactly when a finite vector measure represents TD^2 psi, with variation |TD^2 psi|(Omega) (the Riesz theorem)."
+informal_note = "Section 5.1, lines 1099-1166"
+
+[[theorem]]
+label = "eq:relaxed_class_B"
+required = false
+note = "AG-Class-Inclusion"
+correspondence = "generalized"
+derivation = "On every open set and for every lifting; the paper states it under A2-A3."
+informal_note = "Line 1137: A is contained in B"
+
+[[theorem]]
+label = "eq:relaxed_class_B"
+required = false
+note = "AG-Relaxed-Energy-Lebesgue"
+correspondence = "exact"
+derivation = "The decomposition is a hypothesis, as in the paper's 'if': an integrable density on Omega plus a part whose variation is singular with respect to Lebesgue measure. Its existence is not stated."
+informal_note = "Lines 1146-1155: 𝒥[psi] = pi^-1 int |g_psi| + pi^-1 |mu^s_psi|(Omega)"
+
+[[theorem]]
+label = "prop:radial_sector_minimum"
+required = false
+note = "AG-Sector-Radial-Flow-Sign"
+correspondence = "exact"
+derivation = "For every kappa != 0, with minimum (2|kappa| alpha/pi) log(R/rho); the case alpha = pi/2 is not stated separately."
+informal_note = "Lines 2284-2297: the same conclusion for kappa < 0"
+
+[[theorem]]
+label = "sec:disk_saddle"
+required = false
+note = "AG-Disk-Saddle-Attained"
+correspondence = "exact"
+derivation = "A2-A3 are checked on the disk, which the paper does not do, so that Theorem 5.4 gives the minimum; P_0 psi_t = 0 is stated as an equality of functions."
+informal_note = "Lines 2598-2617: min over B is attained and at most 53/36 kappa R^2; P_0 psi_t = 0"
+
+[[theorem]]
+label = "cl:fixed_trace_compactness"
+required = false
+note = "AG-Fixed-Trace-Compactness"
+correspondence = "exact"
+derivation = "Added by the revision of 21 December 2026. The bound on ||Du_n|| + |TD^2 u_n|(Omega) is written as two bounds; connectedness is not used."
+informal_note = "Claim, revision lines 954-962: same trace, bounded ||Du_n||_L1 + |TD^2 u_n|(Omega) gives a W^{1,1}-convergent subsequence"

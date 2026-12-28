@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.CylinderPoincare",
+  "solution_module": "AnalysisBase.Sobolev.CylinderPoincare",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.cylinder_spatial_poincare_wirtinger",
+    "AnalysisBase.Sobolev.cylinder_poincare_wirtinger"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "74eeb34d5630ad059553542bbe1872e16e4813e2ba98de47083535f0edf40a8f",
+    "comparison": "reviews/Torus-Difference-Quotient-Criterion.comparison.md",
+    "comparison_sha256": "a8655e296add82e5918aefe85a0e397d64835faba087b1b5ecff2bfc37c3aebe",
+    "reviewed_commit": "4f11d787b7c18eaf920482d917c31f42916bd3dd",
+    "date": "2026-11-28T05:23:21+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "74eeb34d5630ad059553542bbe1872e16e4813e2ba98de47083535f0edf40a8f",
+    "comparison": "reviews/Torus-Difference-Quotient-Criterion.claude.comparison.md",
+    "comparison_sha256": "afd848d94d83e44a35ed12c85d61215679bcf398f1f1f76d110feef997eb2362",
+    "reviewed_commit": "0b56328a16484034e87378783ba601f47c935bbc",
+    "date": "2026-12-06T07:29:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "20fc154315f7b4a75fa77bbfd66d0117544f7dac6a745ae1f493b256580a24eb",
+    "comparison": "reviews/Torus-Difference-Quotient-Criterion.claude.comparison.md",
+    "comparison_sha256": "9c942f29ecbbd26de39d462e26514c0d275c3e438915dda605b3d2245159647e",
+    "reviewed_commit": "dd5d3913df9691cbaa68fd20aab468443e796a53",
+    "date": "2026-12-06T21:23:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "20fc154315f7b4a75fa77bbfd66d0117544f7dac6a745ae1f493b256580a24eb",
+    "comparison": "reviews/Torus-Difference-Quotient-Criterion.comparison.md",
+    "comparison_sha256": "f9dab9ff5081ba3ada4f6ac55a240c254606f1459a81d2ecc43a1c4da184d2a8",
+    "reviewed_commit": "0fdab6f5df4beddc72d89d829cba0737881274a3",
+    "date": "2026-12-07T03:34:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "20fc154315f7b4a75fa77bbfd66d0117544f7dac6a745ae1f493b256580a24eb",
+    "comparison": "reviews/Torus-Difference-Quotient-Criterion.comparison.md",
+    "comparison_sha256": "f195ff9106552a4603b86a6d09ae71c5bb59e1eae1afad97b2103276b3211017",
+    "reviewed_commit": "7730214e1fc0d66b6dd9964e89ebcc583c3c9558",
+    "date": "2026-12-09T17:31:59+00:00"
+  }
+]

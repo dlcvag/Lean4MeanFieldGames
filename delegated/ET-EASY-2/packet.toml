@@ -1,0 +1,9 @@
+id = "ET-EASY-2"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["ET-EASY-2"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/EkelandTemamComplements.lean",
+  "docs/proposals/ET-EASY-2.md",
+  "delegated/ET-EASY-2/REPORT.md",
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dc3ba1d46f1f51b6d21024fa0414180f968e64dc168a9f2995e708a370c4a112",
+    "comparison": "reviews/BD-Compact-Embedding.codex.comparison.md",
+    "comparison_sha256": "c41063afd596918031f04d56e6c5d6bd4bca301101836e637c2a7fd3a951b565",
+    "reviewed_commit": "14f79003611458e9656eb9f1fb4e525f9c8667e4",
+    "date": "2026-12-07T11:39:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "dc3ba1d46f1f51b6d21024fa0414180f968e64dc168a9f2995e708a370c4a112",
+    "comparison": "reviews/BD-Compact-Embedding.antigravity.comparison.md",
+    "comparison_sha256": "97f7ec9cefca1c5e722471641b5b71be68de6ec2941bd6e9f31c6e95cee51a4d",
+    "reviewed_commit": "b9533ca38c0d742b827fa042c11240ce9d612e14",
+    "date": "2026-12-07T11:44:04+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cdf785154f391594a816b0315fe4d4705270a4c220491439e50ab312161fa372",
+    "comparison": "reviews/BD-Compact-Embedding.codex.comparison.md",
+    "comparison_sha256": "c81363e3fac3224e11df072710b9307a0c85fcea3e64662aa6ee033c5161813e",
+    "reviewed_commit": "d96f722fd20d325f6e2b6d488a6d04eac90b77c4",
+    "date": "2026-12-09T20:23:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cdf785154f391594a816b0315fe4d4705270a4c220491439e50ab312161fa372",
+    "comparison": "reviews/BD-Compact-Embedding.codex.comparison.md",
+    "comparison_sha256": "5d402e79083ad5bd18710b617bf4edccbe840b3d91d25761fcf8c524db146e6b",
+    "reviewed_commit": "bea1e8a85318c3e61cf931265ff7f25d532e30a6",
+    "date": "2026-12-10T10:15:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cdf785154f391594a816b0315fe4d4705270a4c220491439e50ab312161fa372",
+    "comparison": "reviews/BD-Compact-Embedding.antigravity.comparison.md",
+    "comparison_sha256": "79e3547703f5e70e10524f7216e31804fa7e88eb6a55cb8100616a5559a38a64",
+    "reviewed_commit": "2ba6ea0de1a8d90af8937cd9ce3f117b02b7506f",
+    "date": "2026-12-10T14:35:04+00:00"
+  }
+]

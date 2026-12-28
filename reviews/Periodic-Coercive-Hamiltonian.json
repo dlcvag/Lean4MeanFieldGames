@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "66140b87fd3ba2c4601525983da029eaf93fad47602112ba7bafcc08f425f636",
+    "comparison": "reviews/Periodic-Coercive-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "6852ce1eafbaf60c4abb4b8f5b7271803ae987e2f65a2c7ce690063e44dcbea3",
+    "reviewed_commit": "32af86b094370edbcc8902981a6f07631fca6b55",
+    "date": "2026-12-11T09:12:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "66140b87fd3ba2c4601525983da029eaf93fad47602112ba7bafcc08f425f636",
+    "comparison": "reviews/Periodic-Coercive-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "7f2e4e74df10011a7e167b222c13d9f88560fc95a2fc6c46c6a178dcce3d21f4",
+    "reviewed_commit": "c1dbdf24283395ece1d9b339c992b3648cc68ae5",
+    "date": "2026-12-11T12:18:59+00:00"
+  }
+]

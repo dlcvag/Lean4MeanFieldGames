@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9ab6dcd7e28365ad31f94462d322b29bb45ced4192a4889cbb96c52b92a595b4",
+    "comparison": "reviews/Fokker-Planck-Power-Gradient-Bound.codex.comparison.md",
+    "comparison_sha256": "c35a08efe9e718277f8972177066e8e3c6f91e45fbf64290c07291e0dd7af040",
+    "reviewed_commit": "b87c66faa58766b964a9a1aef85d2ddcfb6d6418",
+    "date": "2026-12-11T19:53:18+00:00"
+  }
+]

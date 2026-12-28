@@ -1,0 +1,14 @@
+id = "EG-HAUSDORFF-LEBESGUE-POLAR-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["EG-HAUSDORFF-LEBESGUE-POLAR-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Hausdorff-Normalized-Eq-Volume.md",
+  "vault/AnalysisBase/Lp/Polar-Coordinates-Integral.md",
+  "vault/AnalysisBase/Lp/Polar-Coordinates-Ball-AE-Deriv.md",
+  "Challenges/AnalysisBase/Lp/HausdorffLebesgue.lean",
+  "Challenges/AnalysisBase/Lp/HausdorffLebesgue.json",
+  "Challenges/AnalysisBase/Lp/PolarCoordinates.lean",
+  "Challenges/AnalysisBase/Lp/PolarCoordinates.json",
+  "delegated/EG-HAUSDORFF-LEBESGUE-POLAR-CONTRACT/REPORT.md",
+]

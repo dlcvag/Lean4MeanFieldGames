@@ -1,0 +1,8 @@
+id = "BV-CYLINDER-SPEC-PLAN"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["BV-CYLINDER-SPEC-PLAN"]
+allowed_paths = [
+  "docs/BV_CYLINDER_SPEC_PLAN.md",
+  "delegated/BV-CYLINDER-SPEC-PLAN/REPORT.md",
+]

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.SelfMapDecomposition",
+  "solution_module": "AnalysisBase.GeometricMeasure.SelfMapDecomposition",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.exists_borel_decomposition_lipschitz_self"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

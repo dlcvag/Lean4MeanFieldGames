@@ -1,0 +1,21 @@
+id = "MONO-OPERATOR-CALCULUS-CONTRACT"
+assigned_to = "antigravity"
+priority = 1
+tasks = ["MONO-OPERATOR-CALCULUS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Monotone/Monotone-Operator-Restriction.md",
+  "vault/AnalysisBase/Monotone/Monotone-Operator-Sum.md",
+  "vault/AnalysisBase/Monotone/Monotone-Operator-Nonnegative-Multiple.md",
+  "vault/AnalysisBase/Monotone/Hemicontinuous-Operator-Restriction.md",
+  "vault/AnalysisBase/Monotone/Hemicontinuous-Operator-Sum.md",
+  "vault/AnalysisBase/Monotone/Hemicontinuous-Operator-Scalar-Multiple.md",
+  "vault/AnalysisBase/Monotone/Norm-Continuity-Implies-Hemicontinuity.md",
+  "vault/AnalysisBase/Monotone/Coercive-Operator-Plus-Monotone.md",
+  "vault/AnalysisBase/Monotone/Coercive-Operator-Positive-Multiple.md",
+  "vault/AnalysisBase/Monotone/Coercive-Operator-On-Bounded-Set.md",
+  "vault/AnalysisBase/Monotone/Monotone-Operator-Coercive-Regularization.md",
+  "vault/AnalysisBase/Monotone/Regularized-Strong-Variational-Inequality.md",
+  "Challenges/AnalysisBase/Monotone/OperatorCalculus.lean",
+  "Challenges/AnalysisBase/Monotone/OperatorCalculus.json",
+  "delegated/MONO-OPERATOR-CALCULUS-CONTRACT/REPORT.md",
+]

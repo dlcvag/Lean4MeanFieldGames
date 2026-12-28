@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "16ed0a0df6242a31721d6236e6cb966ac69a85efeb981bac47c0f1a972bdea06",
+    "comparison": "reviews/Viscosity-Solution.comparison.md",
+    "comparison_sha256": "bbf17470c15604c2ac716d3eb3028fc72c2b36fca35db4fdcb5235a335e77040",
+    "reviewed_commit": "4eb7b3749afb0dc91b0b78eb27ba21ea71fbae74",
+    "date": "2026-11-29T03:32:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e6890353722900f0312d435ba19ea9f646fcee91448a459f68c4f12536eeb13e",
+    "comparison": "reviews/Viscosity-Solution.comparison.md",
+    "comparison_sha256": "6dfaf055c80584c737e20c02abd3c1c561d1cabf27aa42d85f7303509891d860",
+    "reviewed_commit": "3ad09e44915bc26af7a4db9077b00d4a925fadf8",
+    "date": "2026-12-03T22:40:29+00:00"
+  }
+]

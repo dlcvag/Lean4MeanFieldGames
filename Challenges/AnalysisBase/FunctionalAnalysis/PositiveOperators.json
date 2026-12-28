@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.PositiveOperators",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.PositiveOperators",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_real_polynomial_tendsto_sum_sq",
+    "AnalysisBase.FunctionalAnalysis.isPositive_mul_of_commute",
+    "AnalysisBase.FunctionalAnalysis.exists_isSelfAdjoint_tendsto_of_monotone_commute"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

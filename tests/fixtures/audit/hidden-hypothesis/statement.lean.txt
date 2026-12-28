@@ -1,0 +1,26 @@
+-- Not compiled. A seeded fixture for testing auditors.
+
+/-- Assumptions A and B on a Hamiltonian `H x p m`, with its momentum derivative `DpH`. -/
+structure AdmissibleHamiltonian (d : ℕ) (H : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → ℝ)
+    (DpH : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → Fin d → ℝ) : Prop where
+  measurable : ∀ p m, Measurable fun x => H x p m
+  continuous : ∀ x, ContinuousOn (fun q : (Fin d → ℝ) × ℝ => H x q.1 q.2) {q | 0 < q.2}
+  hasDeriv : ∀ x p m, 0 < m → HasFDerivAt (fun q => H x q m)
+    (∑ i, DpH x p m i • ContinuousLinearMap.proj i) p
+  growth : ∃ C > 0, ∃ α > 1, ∃ β > 0, ∀ x p m, 0 < m →
+    ‖p‖ ^ α / C - C * (m ^ β + 1) ≤ H x p m ∧ H x p m ≤ C * (‖p‖ ^ α + 1) - m ^ β / C
+  smooth_in_x : ∀ p m, ContDiff ℝ 2 fun x => H x p m
+  monotone : ∀ x p₁ m₁ p₂ m₂, 0 < m₁ → 0 < m₂ →
+    0 ≤ (H x p₂ m₂ - H x p₁ m₁) * (m₁ - m₂) +
+      ∑ i, (m₁ * DpH x p₁ m₁ i - m₂ * DpH x p₂ m₂ i) * (p₁ i - p₂ i)
+
+/-- A strong solution of the stationary system, as in the paper's Definition 2.3. Its body is
+given in full in the project, and isn't relevant to this fixture's fault. -/
+opaque IsStrongSolution (d : ℕ) (H : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → ℝ)
+  (DpH : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → Fin d → ℝ) (V m u : (Fin d → ℝ) → ℝ) : Prop
+
+theorem exists_strong_solution (d : ℕ) (H : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → ℝ)
+    (DpH : (Fin d → ℝ) → (Fin d → ℝ) → ℝ → Fin d → ℝ) (hH : AdmissibleHamiltonian d H DpH)
+    (β : ℝ) (V : (Fin d → ℝ) → ℝ) (hV : MemLp V (ENNReal.ofReal (β + 1)) volume) :
+    ∃ m u, IsStrongSolution d H DpH V m u := by
+  sorry

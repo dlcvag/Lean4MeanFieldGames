@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "278e525b74fb19b5fd16ac9ef515e8769b3349c2b69e580443ce69245e2a2acb",
+    "comparison": "reviews/Frechet-Subdifferential-Within.codex.comparison.md",
+    "comparison_sha256": "0d0674d1b77b55eb309929ea8258f17bf77e2f952250061417904fa4f3bbe0a8",
+    "reviewed_commit": "d09c5a92d95206530616293ec112baed8a322ee7",
+    "date": "2026-12-05T19:02:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "278e525b74fb19b5fd16ac9ef515e8769b3349c2b69e580443ce69245e2a2acb",
+    "comparison": "reviews/Frechet-Subdifferential-Within.antigravity.comparison.md",
+    "comparison_sha256": "062d507c1787f7c23ecd2937e676bafc01dd87a427e49ee3f74fa8baa99ba03d",
+    "reviewed_commit": "5adf348787e3cc9d27f31acb9fa1753031f580d9",
+    "date": "2026-12-06T04:02:27+00:00"
+  }
+]

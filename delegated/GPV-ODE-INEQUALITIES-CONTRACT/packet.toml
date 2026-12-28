@@ -1,0 +1,12 @@
+id = "GPV-ODE-INEQUALITIES-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GPV-ODE-INEQUALITIES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/TimeSpaces/Non-autonomous.md",
+  "vault/AnalysisBase/TimeSpaces/Single-step.md",
+  "vault/AnalysisBase/TimeSpaces/Short-time.md",
+  "Challenges/AnalysisBase/TimeSpaces/DifferentialInequalities.lean",
+  "Challenges/AnalysisBase/TimeSpaces/DifferentialInequalities.json",
+  "delegated/GPV-ODE-INEQUALITIES-CONTRACT/REPORT.md",
+]

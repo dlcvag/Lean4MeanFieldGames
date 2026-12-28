@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ead4c7034d03a466d512e9e6e9d404f2175d27675a631b3d3cf0dfd4b1ae4cd5",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Boundary-Inequality.comparison.md",
+    "comparison_sha256": "d0343b3d075b3d0ffa0875682fa4c45c4ec046ede770c6d6347e14339f75bdf2",
+    "reviewed_commit": "82817f034905917e6e80e6c3021ebf76f9f61379",
+    "date": "2026-12-01T10:44:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ead4c7034d03a466d512e9e6e9d404f2175d27675a631b3d3cf0dfd4b1ae4cd5",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Boundary-Inequality.comparison.md",
+    "comparison_sha256": "1f1737279fb15d981573492c08a612cb66039447da718f23415f26ac83b37a1c",
+    "reviewed_commit": "b45e1d29d2db0bd4f3d5d1222d57c4979eafacbe",
+    "date": "2026-12-02T15:18:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "956da18b0c6d265bea96560b1534ab1fbc437eae9400fc7929e34513370cac8c",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Boundary-Inequality.antigravity.comparison.md",
+    "comparison_sha256": "c63feff5fb1be9ece5736b2132cb8b372a57c5fc228c603ab7440fe6dc40aad0",
+    "reviewed_commit": "0b457b6ef7978ddfbb833c78eef602bd2419f1dc",
+    "date": "2026-12-03T05:04:26+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "956da18b0c6d265bea96560b1534ab1fbc437eae9400fc7929e34513370cac8c",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Boundary-Inequality.comparison.md",
+    "comparison_sha256": "4f981e088b75e64769625028cb70deac5a797b73a1cbfd71563a257792234241",
+    "reviewed_commit": "6663dec6ff82790925d57e859ec9c3c5793f242d",
+    "date": "2026-12-03T12:48:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "956da18b0c6d265bea96560b1534ab1fbc437eae9400fc7929e34513370cac8c",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Boundary-Inequality.comparison.md",
+    "comparison_sha256": "f8994693753079979d4500ededdcd91f24443a4ce0e523eae9ece1792841a969",
+    "reviewed_commit": "9d44978409c4d649062644c30cec9a65c5915077",
+    "date": "2026-12-03T17:26:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2dd1dd2e34a2372b9b6aa78901eb46088df3748df119631ec8ad93cef0046cec",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Boundary-Inequality.antigravity.comparison.md",
+    "comparison_sha256": "18d554630103c0cf89c402f99cb1b936983a4e06ed997ecad4b81478f9cd2733",
+    "reviewed_commit": "bf2dcebbbf2a227f6ed4279d47765289e2637d5c",
+    "date": "2026-12-03T18:39:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2dd1dd2e34a2372b9b6aa78901eb46088df3748df119631ec8ad93cef0046cec",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Boundary-Inequality.comparison.md",
+    "comparison_sha256": "2cf22c4d7009e6279c007a8d3ca1328eb309c6b19a37bfb18e33e3a43aeb88e2",
+    "reviewed_commit": "5a4065b7d4c8b3c78b8f8447e35869511a286d52",
+    "date": "2026-12-03T21:13:38+00:00"
+  }
+]

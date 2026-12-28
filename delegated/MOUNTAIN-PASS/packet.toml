@@ -1,0 +1,10 @@
+id = "MOUNTAIN-PASS"
+assigned_to = "antigravity"
+priority = 109
+tasks = ["MOUNTAIN-PASS"]
+allowed_paths = [
+  "lean/AnalysisBase/FixedPoints/Deformation.lean",
+  "lean/AnalysisBase/FixedPoints/MountainPass.lean",
+  "docs/proposals/MOUNTAIN-PASS.md",
+  "delegated/MOUNTAIN-PASS/REPORT.md"
+]

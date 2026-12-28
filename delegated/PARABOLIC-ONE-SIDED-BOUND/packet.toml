@@ -1,0 +1,10 @@
+id = "PARABOLIC-ONE-SIDED-BOUND"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["PARABOLIC-WHOLE-SPACE-ONE-SIDED-BOUND"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/WholeSpaceOneSidedBound.lean",
+  "docs/proposals/PARABOLIC-ONE-SIDED-BOUND.md",
+  "bibliography/proposed.bib",
+  "delegated/PARABOLIC-ONE-SIDED-BOUND/REPORT.md",
+]

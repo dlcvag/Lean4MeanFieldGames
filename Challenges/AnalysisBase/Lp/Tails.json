@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Tails",
+  "solution_module": "AnalysisBase.Lp.Tails",
+  "theorem_names": ["AnalysisBase.Lp.hasUniformLpTails_of_finite"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.CompactComplements",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.CompactComplements",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.tendsto_of_isCompactOperator_of_weakly_tendsto",
+    "AnalysisBase.FunctionalAnalysis.isCompactOperator_iff_isCompactOperator_precomp",
+    "AnalysisBase.FunctionalAnalysis.range_smul_id_sub_eq_orthogonalBilin_ker",
+    "AnalysisBase.FunctionalAnalysis.finiteDimensional_and_finrank_ker_smul_id_sub_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

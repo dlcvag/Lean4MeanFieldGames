@@ -1,0 +1,9 @@
+id = "TRAN-METRIC-SUBSOLUTIONS"
+assigned_to = "antigravity"
+priority = 122
+tasks = ["TRAN-METRIC-SUBSOLUTIONS"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/MetricSubsolutions.lean",
+  "docs/proposals/TRAN-METRIC-SUBSOLUTIONS.md",
+  "delegated/TRAN-METRIC-SUBSOLUTIONS/REPORT.md"
+]

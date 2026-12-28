@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "08c9f3674e6d632d412a7175879d0b6251c575e77fcd1c9940b5e1cce143986e",
+    "comparison": "reviews/Maximal-Subsolution-On-Set-Action-Formula.codex.comparison.md",
+    "comparison_sha256": "3ec340d40271aab99204949334cd74f6059683d09b423ad549c58f1a04c985d4",
+    "reviewed_commit": "07ef34666e218d2a0cc5e6be59c7aee3fb118941",
+    "date": "2026-12-13T04:34:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "08c9f3674e6d632d412a7175879d0b6251c575e77fcd1c9940b5e1cce143986e",
+    "comparison": "reviews/Maximal-Subsolution-On-Set-Action-Formula.antigravity.comparison.md",
+    "comparison_sha256": "62dba055454d92fd759500615a51177584a05c534c4fb162b62c4079aa3cdba9",
+    "reviewed_commit": "8e4281cf9d454e7e7e6e954b0256bdc45e88417d",
+    "date": "2026-12-13T04:36:21+00:00"
+  }
+]

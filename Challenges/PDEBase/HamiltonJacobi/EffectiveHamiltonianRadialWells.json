@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianRadialWells",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianRadialWells",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_eq_of_radialWells",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_neg_of_radialWells",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_eq_max_of_radialWells_large_oscillation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

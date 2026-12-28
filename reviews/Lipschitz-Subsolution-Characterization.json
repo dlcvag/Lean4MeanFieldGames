@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b7de7c807860fa33899b9a16c1a4d05b766c7922df09800cbac3eaf4f92bd0d4",
+    "comparison": "reviews/Lipschitz-Subsolution-Characterization.codex.comparison.md",
+    "comparison_sha256": "891c50c505fa0e9ea124bcd0b51d5295c41c3ef8845572717827ad175084ea5b",
+    "reviewed_commit": "b97b78a39e800ecf0eb0f1a7abd18d48ff01bf9d",
+    "date": "2026-12-11T09:25:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b7de7c807860fa33899b9a16c1a4d05b766c7922df09800cbac3eaf4f92bd0d4",
+    "comparison": "reviews/Lipschitz-Subsolution-Characterization.antigravity.comparison.md",
+    "comparison_sha256": "8093d114bac4427f680024abf119de712bf6fc61335815b8780a9a7c20eb887f",
+    "reviewed_commit": "6cfb4fab7362ad420960a0b22199882c2050d7ff",
+    "date": "2026-12-11T12:35:14+00:00"
+  }
+]

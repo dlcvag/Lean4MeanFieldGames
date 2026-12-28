@@ -1,0 +1,12 @@
+id = "C1-SOBOLEV-INEQUALITIES-CONTRACT"
+assigned_to = "codex"
+tasks = ["C1-SOBOLEV-INEQUALITIES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Gagliardo-Nirenberg-Sobolev-C1.md",
+  "vault/AnalysisBase/Sobolev/Sobolev-Bounded-Support-C1.md",
+  "vault/AnalysisBase/Sobolev/Sobolev-Interpolated-C1.md",
+  "vault/AnalysisBase/Sobolev/Poincare-Bounded-Support-C1.md",
+  "Challenges/AnalysisBase/Sobolev/SobolevInequalitiesC1.lean",
+  "Challenges/AnalysisBase/Sobolev/SobolevInequalitiesC1.json",
+  "delegated/C1-SOBOLEV-INEQUALITIES-CONTRACT/REPORT.md",
+]

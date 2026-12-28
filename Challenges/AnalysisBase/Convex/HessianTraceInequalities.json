@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.HessianTraceInequalities",
+  "solution_module": "AnalysisBase.Convex.HessianTraceInequalities",
+  "theorem_names": [
+    "AnalysisBase.Convex.opNorm_le_trace_of_isPositive",
+    "AnalysisBase.Convex.trace_comp_nonpos_of_isPositive_neg",
+    "AnalysisBase.Convex.fderiv_fderiv_nonneg_of_convexOn_isOpen",
+    "AnalysisBase.Convex.fderiv_fderiv_nonneg_of_convexOn_closedBall"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

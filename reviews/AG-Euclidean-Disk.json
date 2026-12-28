@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "744350e23ec595cd56b88e62277626262133e0b5cf72dfdc35d30758d8f26169",
+    "comparison": "reviews/AG-Euclidean-Disk.codex.comparison.md",
+    "comparison_sha256": "c6c9d51e9ed78e24880e90e50ab5f832759e47c9b94948a3762abce433d0eb8f",
+    "reviewed_commit": "df251973ad463a2fea0b0ce2be8b1f2665954e6a",
+    "date": "2026-12-08T12:42:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "744350e23ec595cd56b88e62277626262133e0b5cf72dfdc35d30758d8f26169",
+    "comparison": "reviews/AG-Euclidean-Disk.antigravity.comparison.md",
+    "comparison_sha256": "0ba5f06654e2b9dc203477fd575be9e04a16df04fe9c0160fa2d4e1808dcac9f",
+    "reviewed_commit": "2369d7cdf52e86736d022dd764f0eff00385fe25",
+    "date": "2026-12-08T13:11:11+00:00"
+  }
+]

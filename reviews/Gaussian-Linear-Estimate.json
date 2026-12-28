@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "18f780b584364b5a0727ff8b16ac494565f7e54cccf8ea9a03ef7f678aa25f98",
+    "comparison": "reviews/Gaussian-Linear-Estimate.codex.comparison.md",
+    "comparison_sha256": "5e61ad34758b7bf8cad8b90dc99810c4b15fcd357b6809c7659c772a5c7d918e",
+    "reviewed_commit": "adb5e69bd2de844136cc8bae518dd4fe7b3cc38a",
+    "date": "2026-12-19T06:47:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "18f780b584364b5a0727ff8b16ac494565f7e54cccf8ea9a03ef7f678aa25f98",
+    "comparison": "reviews/Gaussian-Linear-Estimate.antigravity.comparison.md",
+    "comparison_sha256": "86728a45725bb97f66ba960485faecd3ecc825c348cbaef95176403fac83d20f",
+    "reviewed_commit": "bba7c57e70faa7ff95b2531994891c05a37081e7",
+    "date": "2026-12-19T08:49:18+00:00"
+  }
+]

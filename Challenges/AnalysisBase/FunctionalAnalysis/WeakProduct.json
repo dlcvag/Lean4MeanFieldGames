@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.WeakProduct",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.WeakProduct",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.weakly_tendsto_prod_iff",
+    "AnalysisBase.FunctionalAnalysis.weakly_tendsto_pi_iff",
+    "AnalysisBase.FunctionalAnalysis.exists_subseq_weakly_tendsto_prod",
+    "AnalysisBase.FunctionalAnalysis.mem_of_weakly_tendsto"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

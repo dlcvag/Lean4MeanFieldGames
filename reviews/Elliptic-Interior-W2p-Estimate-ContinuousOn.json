@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "48e4a9b8ccd13f8f59cf1809d1359afe2eb131a1361421c0c2f9d7e1047c11ae",
+    "comparison": "reviews/Elliptic-Interior-W2p-Estimate-ContinuousOn.codex.comparison.md",
+    "comparison_sha256": "0a25c9482a223d2f5944b05bfe9af8d24bb1ffd953e533dfcfce2338f3004efd",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  }
+]

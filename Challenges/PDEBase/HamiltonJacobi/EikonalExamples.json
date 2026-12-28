@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EikonalExamples",
+  "solution_module": "PDEBase.HamiltonJacobi.EikonalExamples",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_neg_iff",
+    "PDEBase.HamiltonJacobi.isStaticViscositySupersolution_neg_iff",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_neg_iff",
+    "PDEBase.HamiltonJacobi.frechetSubdiff_norm_zero",
+    "PDEBase.HamiltonJacobi.frechetSuperdiff_norm_zero",
+    "PDEBase.HamiltonJacobi.frechetDifferentials_norm_of_ne_zero",
+    "PDEBase.HamiltonJacobi.norm_isStaticViscositySubsolution_eikonal",
+    "PDEBase.HamiltonJacobi.norm_not_isStaticViscositySupersolution_eikonal",
+    "PDEBase.HamiltonJacobi.norm_not_isStaticViscositySolution_eikonal",
+    "PDEBase.HamiltonJacobi.neg_norm_isStaticViscositySolution_eikonal",
+    "PDEBase.HamiltonJacobi.not_exists_classical_eikonal_1d",
+    "PDEBase.HamiltonJacobi.one_sub_abs_isStaticViscositySolution_eikonal_1d",
+    "PDEBase.HamiltonJacobi.abs_sub_one_isStaticViscositySubsolution_eikonal_1d",
+    "PDEBase.HamiltonJacobi.abs_sub_one_not_isStaticViscositySupersolution_eikonal_1d"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

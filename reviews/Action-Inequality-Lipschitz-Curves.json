@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ef49d5cfd827f75913adb7a16eb6ff71fd85a241484cf36bff9f271c4e28ede3",
+    "comparison": "reviews/Action-Inequality-Lipschitz-Curves.codex.comparison.md",
+    "comparison_sha256": "bcfb3225d7e41da37211abd4351289e8a9c7deed8d1797ecc06f613ca5aaf2f5",
+    "reviewed_commit": "b97b78a39e800ecf0eb0f1a7abd18d48ff01bf9d",
+    "date": "2026-12-11T09:25:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ef49d5cfd827f75913adb7a16eb6ff71fd85a241484cf36bff9f271c4e28ede3",
+    "comparison": "reviews/Action-Inequality-Lipschitz-Curves.antigravity.comparison.md",
+    "comparison_sha256": "1a2b0d3755019dcd317993147b4c0dbcfd3ad90d2e8441e1a5234f3e4935317a",
+    "reviewed_commit": "b7cc669d918b72d939e94b858d2ef47c49bff4f9",
+    "date": "2026-12-11T12:26:36+00:00"
+  }
+]

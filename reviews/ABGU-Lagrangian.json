@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6e273d282ee6cfd1e0a36519a452ba1c196a2a564ea370c19fb1ef5586377a9b",
+    "comparison": "reviews/ABGU-Lagrangian.comparison.md",
+    "comparison_sha256": "e9c067236f384aa6a3f52d613b6a7e8126c5bd7be49ead288e45de4f8eaa71b6",
+    "reviewed_commit": "422ebeb77b44426772b50a3747b75cb16ccb0d6b",
+    "date": "2026-11-21T20:34:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6e273d282ee6cfd1e0a36519a452ba1c196a2a564ea370c19fb1ef5586377a9b",
+    "comparison": "reviews/ABGU-Lagrangian.comparison.md",
+    "comparison_sha256": "0ab01fe9ec31b17f45cb4f5eef8fb3b680fd6671a6ece756379869dee478ea41",
+    "reviewed_commit": "73601160f21624e077aca1626946f0db05b34edb",
+    "date": "2026-11-23T09:18:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6e273d282ee6cfd1e0a36519a452ba1c196a2a564ea370c19fb1ef5586377a9b",
+    "comparison": "reviews/ABGU-Lagrangian.antigravity.comparison.md",
+    "comparison_sha256": "de1cc3c824d5857aaba63d09d677bb3e38b80d41be661a9773f4b6f25664d7de",
+    "reviewed_commit": "4d19d6f49c82d34a1b642b279e6f4437a44b5a62",
+    "date": "2026-11-27T18:45:41+00:00"
+  }
+]

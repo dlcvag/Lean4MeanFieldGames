@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b5f798662bc68fc73598cab79a9a061277f652f4107a096d93a6742e5c2b754c",
+    "comparison": "reviews/Lagrangian-Inherited-Properties.codex.comparison.md",
+    "comparison_sha256": "6b05c109131cf97c4e9d21a6eed4cbd25a9a96fde5508499904db7a989483708",
+    "reviewed_commit": "522c01579ee2a18f0ae9e2e5bddb3a8e139dab3e",
+    "date": "2026-12-10T16:22:32+00:00"
+  }
+]

@@ -1,0 +1,11 @@
+id = "BOX-INTEGRATION-BY-PARTS-CONTRACT"
+assigned_to = "codex"
+tasks = ["BOX-INTEGRATION-BY-PARTS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Domains/Box-Gauss-Green.md",
+  "vault/AnalysisBase/Domains/Box-Integration-By-Parts.md",
+  "vault/AnalysisBase/Domains/Box-Integration-By-Parts-Zero-Boundary.md",
+  "Challenges/AnalysisBase/Domains/BoxIntegrationByParts.lean",
+  "Challenges/AnalysisBase/Domains/BoxIntegrationByParts.json",
+  "delegated/BOX-INTEGRATION-BY-PARTS-CONTRACT/REPORT.md",
+]

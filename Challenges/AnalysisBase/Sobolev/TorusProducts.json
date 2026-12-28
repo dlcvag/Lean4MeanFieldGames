@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusProducts",
+  "solution_module": "AnalysisBase.Sobolev.TorusProducts",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.torus_sobolev_smooth_multiplier",
+    "AnalysisBase.Sobolev.torus_sobolev_bounded_product",
+    "AnalysisBase.Sobolev.torus_sobolev_max"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

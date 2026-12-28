@@ -1,0 +1,9 @@
+id = "TRAN-AFFINE-COLLINEATION"
+assigned_to = "antigravity"
+priority = 84
+tasks = ["TRAN-AFFINE-COLLINEATION"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/AffineCollineation.lean",
+  "docs/proposals/TRAN-AFFINE-COLLINEATION.md",
+  "delegated/TRAN-AFFINE-COLLINEATION/REPORT.md"
+]

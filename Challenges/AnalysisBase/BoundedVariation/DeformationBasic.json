@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.DeformationBasic",
+  "solution_module": "AnalysisBase.BoundedVariation.DeformationBasic",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.deformationVariation_congr_ae",
+    "AnalysisBase.BoundedVariation.deformationVariation_lowerSemicontinuous",
+    "AnalysisBase.BoundedVariation.deformationVariation_le_lintegral_sym",
+    "AnalysisBase.BoundedVariation.deformationVariation_le_lintegral_grad",
+    "AnalysisBase.BoundedVariation.memBD_of_weakGradient",
+    "AnalysisBase.BoundedVariation.deformationVariation_le_sum_variation",
+    "AnalysisBase.BoundedVariation.memBD_of_memBV",
+    "AnalysisBase.BoundedVariation.deformationVariation_rigid"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

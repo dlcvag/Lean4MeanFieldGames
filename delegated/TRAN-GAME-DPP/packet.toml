@@ -1,0 +1,9 @@
+id = "TRAN-GAME-DPP"
+assigned_to = "claude"
+priority = 137
+tasks = ["TRAN-GAME-DPP"]
+allowed_paths = [
+  "lean/PDEBase/Control/DifferentialGameDPP.lean",
+  "docs/proposals/TRAN-GAME-DPP.md",
+  "delegated/TRAN-GAME-DPP/REPORT.md"
+]

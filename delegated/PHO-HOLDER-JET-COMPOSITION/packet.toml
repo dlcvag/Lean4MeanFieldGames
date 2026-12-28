@@ -1,0 +1,10 @@
+id = "PHO-HOLDER-JET-COMPOSITION"
+assigned_to = "antigravity"
+priority = 154
+tasks = ["PHO-HOLDER-JET-COMPOSITION"]
+allowed_paths = [
+  "lean/AnalysisBase/Holder/JetComposition.lean",
+  "docs/proposals/PHO-HOLDER-JET-COMPOSITION.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-HOLDER-JET-COMPOSITION/REPORT.md"
+]

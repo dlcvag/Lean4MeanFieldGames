@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e3b6718690e658f534ccafdda792a76937ba1b60bdf0c4bb036067e4ed467112",
+    "comparison": "reviews/Sobolev-Restricted-To-Lines.comparison.md",
+    "comparison_sha256": "a46d3b50c788c74b2123e6a376de39fdc502fa0e3e3d7ff4e0579fa27b3fa833",
+    "reviewed_commit": "6b8f41e5baea106d7c96b3bd4a9163074344af46",
+    "date": "2026-11-28T05:16:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e9c91271ca44cbff1647a294cd245b55fa386ef26e82b3d164ea5bcb3eb4c040",
+    "comparison": "reviews/Sobolev-Restricted-To-Lines.comparison.md",
+    "comparison_sha256": "71f752e9d906780c0ecb7aca21ecc11845a7fd92fb3fa23de6e2b97bf9afab5b",
+    "reviewed_commit": "90fd3c7426412cb71a565a2bf3bbe0ae69449d0f",
+    "date": "2026-12-06T18:36:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2a6e09c2058d429201e2dede0d809d9f6a7b1455decebf9f324277909508f29b",
+    "comparison": "reviews/Sobolev-Restricted-To-Lines.comparison.md",
+    "comparison_sha256": "84aca4dd097ce7b8b6b0134ea471c4e130edfabb39e8d8762fc332e81702a3e8",
+    "reviewed_commit": "922366c8ac0651b1de4197324c675c5fd929b7a8",
+    "date": "2026-12-11T05:19:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2a6e09c2058d429201e2dede0d809d9f6a7b1455decebf9f324277909508f29b",
+    "comparison": "reviews/Sobolev-Restricted-To-Lines.claude.comparison.md",
+    "comparison_sha256": "1e0ff9a64e56243b8a61ff932c46ed850f62799abea0d09c2f5aa595b8df8fe5",
+    "reviewed_commit": "46accc00938c6d09d3de3881174b3ef2f69ecf46",
+    "date": "2026-12-15T04:18:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2a6e09c2058d429201e2dede0d809d9f6a7b1455decebf9f324277909508f29b",
+    "comparison": "reviews/Sobolev-Restricted-To-Lines.codex.comparison.md",
+    "comparison_sha256": "64d350b40173fac242f53c843b0a37f0d68e1087bdf4997ac194b2fe160a0023",
+    "reviewed_commit": "2f07165420450659465a71296cf5493423b955fe",
+    "date": "2026-12-15T04:25:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2a6e09c2058d429201e2dede0d809d9f6a7b1455decebf9f324277909508f29b",
+    "comparison": "reviews/Sobolev-Restricted-To-Lines.comparison.md",
+    "comparison_sha256": "c7763f8d93ad27834126420b320fe74e95bd4833e0c43f8e7435e6822221e941",
+    "reviewed_commit": "863a472eade3db491def76b6494b2d869087006a",
+    "date": "2026-12-15T06:41:47+00:00"
+  }
+]

@@ -1,0 +1,11 @@
+id = "BOOK-MAPS-REFRESH"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["BOOK-MAPS-REFRESH"]
+allowed_paths = [
+  "paper_registry/inventory/EvansGariepy2015-map.csv",
+  "paper_registry/inventory/Brezis2011-map.csv",
+  "paper_registry/inventory/EkelandTemam1999-classified.csv",
+  "docs/BOOK_COVERAGE.md",
+  "delegated/BOOK-MAPS-REFRESH/REPORT.md",
+]

@@ -1,0 +1,4 @@
+id = "LP-DUALITY-FINITE"
+assigned_to = "codex"
+tasks = ["LP-DUALITY-FINITE"]
+allowed_paths = ["lean/AnalysisBase/Lp/Duality.lean", "lean/AnalysisBase/Lp/DualityConstruction.lean", "lean/AnalysisBase/Lp/DualitySaturation.lean", "delegated/LP-DUALITY-FINITE/REPORT.md"]

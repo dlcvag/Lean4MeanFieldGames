@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BoxTrace",
+  "solution_module": "AnalysisBase.Sobolev.BoxTrace",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.interval_c1_endpoint_bound",
+    "AnalysisBase.Sobolev.box_c1_slice_holder",
+    "AnalysisBase.Sobolev.box_c1_face_trace_le",
+    "AnalysisBase.Sobolev.box_c1_slice_holder_top",
+    "AnalysisBase.Sobolev.box_c1_face_trace_le_top"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

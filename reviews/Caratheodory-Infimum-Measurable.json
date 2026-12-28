@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f76d77c2563e8bee8392bdada7d5ae81aba8df44b92a9c1959dcc6656727ac7a",
+    "comparison": "reviews/Caratheodory-Infimum-Measurable.comparison.md",
+    "comparison_sha256": "7b5fb4a8ca73bcfd4e50839f5050c952580488ff333e941ed42ea0d238d25b37",
+    "reviewed_commit": "6747af2e8af48fcd72d93bd8e1de5a48f12e693c",
+    "date": "2026-11-28T01:59:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f76d77c2563e8bee8392bdada7d5ae81aba8df44b92a9c1959dcc6656727ac7a",
+    "comparison": "reviews/Caratheodory-Infimum-Measurable.claude.comparison.md",
+    "comparison_sha256": "f4102a5b93a39dcc04186b50e7d666cf401cfe68f33e2b3069675920bab54c9f",
+    "reviewed_commit": "075702b8511d9c84c9cfaefffd97fefc05a3d572",
+    "date": "2026-11-28T23:27:44+00:00"
+  }
+]

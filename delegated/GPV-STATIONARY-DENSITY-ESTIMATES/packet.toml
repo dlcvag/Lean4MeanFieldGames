@@ -1,0 +1,10 @@
+id = "GPV-STATIONARY-DENSITY-ESTIMATES"
+assigned_to = "antigravity"
+priority = 103
+tasks = ["GPV-STATIONARY-DENSITY-ESTIMATES"]
+allowed_paths = [
+  "lean/MFG/StationaryExistence/CongestionDensityBounds.lean",
+  "lean/MFG/StationaryExistence/LogarithmicDensityBound.lean",
+  "docs/proposals/GPV-STATIONARY-DENSITY-ESTIMATES.md",
+  "delegated/GPV-STATIONARY-DENSITY-ESTIMATES/REPORT.md"
+]

@@ -1,0 +1,11 @@
+id = "EVANS-VECTOR-FIELD-ZEROS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["EVANS-VECTOR-FIELD-ZEROS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FixedPoints/Vector-Field-Zeros-Inner-Product.md",
+  "vault/AnalysisBase/FixedPoints/Vector-Field-Zeros.md",
+  "Challenges/AnalysisBase/FixedPoints/VectorFieldZeros.lean",
+  "Challenges/AnalysisBase/FixedPoints/VectorFieldZeros.json",
+  "delegated/EVANS-VECTOR-FIELD-ZEROS-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e9cccd90fe011d811be725cedc30080e790a941cac50d459cf55452fe49d6f21",
+    "comparison": "reviews/Order-Reversing-Involution-Lattice-Identities.codex.comparison.md",
+    "comparison_sha256": "416a30128a0be92bbfa48a33fc67f3a64c81fb3a586d1c5adf3e38326fb210b8",
+    "reviewed_commit": "4f13021ecb6dfaa10f19af269c549410f1093425",
+    "date": "2026-12-11T09:55:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e9cccd90fe011d811be725cedc30080e790a941cac50d459cf55452fe49d6f21",
+    "comparison": "reviews/Order-Reversing-Involution-Lattice-Identities.antigravity.comparison.md",
+    "comparison_sha256": "3541954e8ef903732f600b97e327e6be269d3378f02ce4237c87748ec6156027",
+    "reviewed_commit": "4e6dc2a1a0924ff0770e1ed4ae243e3145414c49",
+    "date": "2026-12-11T13:24:15+00:00"
+  }
+]

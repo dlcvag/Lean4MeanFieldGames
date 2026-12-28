@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d23235ebb32343c550387099d45d62c720c80ce1c8e2d16f0437daefcdcc6d63",
+    "comparison": "reviews/Isoperimetric-Inequality.comparison.md",
+    "comparison_sha256": "319194412e987ea0ef23b23684bf4625a6edc43506dafa59e7f9ccf1953da030",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d23235ebb32343c550387099d45d62c720c80ce1c8e2d16f0437daefcdcc6d63",
+    "comparison": "reviews/Isoperimetric-Inequality.claude.comparison.md",
+    "comparison_sha256": "a986ea326b41d8167112cee364627df98530771b040079100bcbb69bc45eee1a",
+    "reviewed_commit": "586e89b00cca6cda997666ad0212104089048cf6",
+    "date": "2026-11-27T08:13:03+00:00"
+  }
+]

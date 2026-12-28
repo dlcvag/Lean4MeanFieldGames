@@ -1,0 +1,11 @@
+id = "WAVE-ENERGY-1D-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["WAVE-ENERGY-1D-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Hyperbolic/Wave-Uniqueness-Interval.md",
+  "vault/PDEBase/Hyperbolic/Wave-Finite-Propagation-One-Dimensional.md",
+  "Challenges/PDEBase/Hyperbolic/WaveEnergy.lean",
+  "Challenges/PDEBase/Hyperbolic/WaveEnergy.json",
+  "delegated/WAVE-ENERGY-1D-CONTRACT/REPORT.md",
+]

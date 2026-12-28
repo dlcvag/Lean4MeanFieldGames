@@ -1,0 +1,14 @@
+id = "ELLIPTIC-W2P"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["TAUCETI-HESSIAN-LP-INTERFACE", "TAUCETI-GRADIENT-INTERPOLATION-INTERFACE", "ELLIPTIC-W2P-CONTINUOUS-COEFFICIENTS"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's L^p Hessian estimates and its gradient interpolation inequality in the interface layer, in `PDEBase/Interface/HessianLp.lean` and `AnalysisBase/Interface/Sobolev/Interpolation.lean`, so that the W^{2,p} estimate with continuous coefficients can refer to them."
+allowed_paths = [
+  "lean/PDEBase/Interface/HessianLp.lean",
+  "lean/AnalysisBase/Interface/Sobolev/Interpolation.lean",
+  "lean/PDEBase/Elliptic/W2pContinuousCoefficients.lean",
+  "docs/proposals/ELLIPTIC-W2P.md",
+  "bibliography/proposed.bib",
+  "delegated/ELLIPTIC-W2P/REPORT.md",
+]

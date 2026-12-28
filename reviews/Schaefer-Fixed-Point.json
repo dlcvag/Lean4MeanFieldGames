@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b0bb53fb684ce2760c5877490c7fa74b00a965f08238ddf242a48ef062157f31",
+    "comparison": "reviews/Schaefer-Fixed-Point.comparison.md",
+    "comparison_sha256": "0a6b231961dc6071ff7d4148747dff84b21ed06cda48da4786a436acd553c2fa",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b0bb53fb684ce2760c5877490c7fa74b00a965f08238ddf242a48ef062157f31",
+    "comparison": "reviews/Schaefer-Fixed-Point.claude.comparison.md",
+    "comparison_sha256": "c4000af16c97ad9d395813d50021bcf95d01d7f3307bfef26e38a65a24c6ad0f",
+    "reviewed_commit": "4d50a42c46ee03f1b34fd4660f4802356e23fd8c",
+    "date": "2026-11-28T22:33:34+00:00"
+  }
+]

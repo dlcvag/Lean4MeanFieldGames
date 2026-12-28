@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3c7a3b5836b6e2115fbaddbe41f9215b3f0dd059c0ca9baad619ee1553da50dd",
+    "comparison": "reviews/Gateaux-Convex-Iff-Tangent-Lower-Bound.comparison.md",
+    "comparison_sha256": "17806b6cb2fc86e82729680dd91f52d6781a6dbb62121a9d46236ec719e5290a",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3c7a3b5836b6e2115fbaddbe41f9215b3f0dd059c0ca9baad619ee1553da50dd",
+    "comparison": "reviews/Gateaux-Convex-Iff-Tangent-Lower-Bound.codex.comparison.md",
+    "comparison_sha256": "4cdccc3569c131e37fdb3d59277d469c49cd1caa227ecbac1ce1d78f58924db6",
+    "reviewed_commit": "ef0bd7f7295bba7f62640f4327cf20273e30100e",
+    "date": "2026-11-23T03:03:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3c7a3b5836b6e2115fbaddbe41f9215b3f0dd059c0ca9baad619ee1553da50dd",
+    "comparison": "reviews/Gateaux-Convex-Iff-Tangent-Lower-Bound.codex.comparison.md",
+    "comparison_sha256": "1df5e7477e93fc16c80edc9185ab7cae4ac5e8d05c0b89ea37f83674bdbdd692",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  }
+]

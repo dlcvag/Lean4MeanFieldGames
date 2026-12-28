@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "52a4655cbe8213f7c5624316ad8e7b2ce68f87adecf3e21d044a454c7e9e970d",
+    "comparison": "reviews/Perspective-Legendre-Representation.codex.comparison.md",
+    "comparison_sha256": "ddc5dbbee73122beab9d362be547595d64d7403dfc51bc03803194a212ff8963",
+    "reviewed_commit": "099c02e21e35d00aa915bb294e51e4edb1835939",
+    "date": "2026-12-11T19:40:28+00:00"
+  }
+]

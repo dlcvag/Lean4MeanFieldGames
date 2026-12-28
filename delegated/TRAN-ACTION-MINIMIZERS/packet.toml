@@ -1,0 +1,10 @@
+id = "TRAN-ACTION-MINIMIZERS"
+assigned_to = "claude"
+priority = 61
+tasks = ["TRAN-ACTION-MINIMIZERS"]
+allowed_paths = [
+  "lean/PDEBase/Control/PeriodicActionCompactness.lean",
+  "lean/PDEBase/Control/PeriodicActionMinimizers.lean",
+  "docs/proposals/TRAN-ACTION-MINIMIZERS.md",
+  "delegated/TRAN-ACTION-MINIMIZERS/REPORT.md"
+]

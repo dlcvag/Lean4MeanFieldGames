@@ -1,0 +1,8 @@
+id = "GPV-RESULT-MAP"
+assigned_to = "codex"
+priority = 74
+tasks = ["GPV-RESULT-MAP"]
+allowed_paths = [
+  "paper_registry/inventory/GomesPimentelVoskanyan2016-map.csv",
+  "delegated/GPV-RESULT-MAP/REPORT.md"
+]

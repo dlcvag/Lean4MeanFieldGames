@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.SeparableHilbert",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.SeparableHilbert",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.hilbert_reflexive_and_weakly_seqCompact_iff",
+    "AnalysisBase.FunctionalAnalysis.existsUnique_sesquilinear_lax_milgram",
+    "AnalysisBase.FunctionalAnalysis.nonempty_linearIsometryEquiv_L2_Ioo"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

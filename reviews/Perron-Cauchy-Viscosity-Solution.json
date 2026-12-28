@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c8b87c55b59434bbd3b8f2b00359e19184748627ac197621a3720792c0d6e122",
+    "comparison": "reviews/Perron-Cauchy-Viscosity-Solution.comparison.md",
+    "comparison_sha256": "ddc15c0fe608556436e758cd17c8e71e7f81cca0693921b1a241ddc454db1dc1",
+    "reviewed_commit": "4e0b3c2a112bdcb7765379f1c3df9740f2e8977e",
+    "date": "2026-11-30T15:24:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "adca6673c056029b2ad0c59965fe34adc7626f47e3b8d0909193175be8d3ac4d",
+    "comparison": "reviews/Perron-Cauchy-Viscosity-Solution.comparison.md",
+    "comparison_sha256": "ac3ce04641e1d167163ad7f389dbdacf9f010eb03aec1ec8b28e05417d028281",
+    "reviewed_commit": "6f9240a6bbf0a8346c6ab095c8955c13b4cd4ae6",
+    "date": "2026-12-03T22:35:54+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "adca6673c056029b2ad0c59965fe34adc7626f47e3b8d0909193175be8d3ac4d",
+    "comparison": "reviews/Perron-Cauchy-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "741e0a97c211b10a0aa990545421a51186d0f1266c675e3fa497ff40249a78d0",
+    "reviewed_commit": "f3e3666170c610d0ce6ef48797f7f6b9aa1b66d2",
+    "date": "2026-12-03T22:38:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "adca6673c056029b2ad0c59965fe34adc7626f47e3b8d0909193175be8d3ac4d",
+    "comparison": "reviews/Perron-Cauchy-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "32d99d7f38c6f228858ff8d136da2e1b6e2458e794adbab86bafb35ddaa1f15f",
+    "reviewed_commit": "c9f51b21f333359c09987a3da60aeaa2d3db8ade",
+    "date": "2026-12-04T13:09:47+00:00"
+  }
+]

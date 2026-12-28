@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dca1704d86e461353fd167dd0d979879131e6906d26669e19dd83b5d93fbdf8a",
+    "comparison": "reviews/Lipschitz-Graph-Area-Formula.codex.comparison.md",
+    "comparison_sha256": "059532ee3ae636c15d9389af07ee0ad8ee9694fe9b306f21e67c55e87ee8b9f5",
+    "reviewed_commit": "8fa8042296fa8aa7c3313abb466246d04fec2afc",
+    "date": "2026-12-06T10:26:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "dca1704d86e461353fd167dd0d979879131e6906d26669e19dd83b5d93fbdf8a",
+    "comparison": "reviews/Lipschitz-Graph-Area-Formula.antigravity.comparison.md",
+    "comparison_sha256": "ec2a290275fc91ff13414f4b583a064847c42b0bbf28bcf496f3d22d3fd5b12e",
+    "reviewed_commit": "09a378a595d6402045cad054fadf99353032b20d",
+    "date": "2026-12-06T15:46:21+00:00"
+  }
+]

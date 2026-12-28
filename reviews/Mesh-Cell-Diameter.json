@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0c0c8d9392e0bd9a0c9359be791e4d99df4a4916bab04dca1d3c7116bd161a05",
+    "comparison": "reviews/Mesh-Cell-Diameter.comparison.md",
+    "comparison_sha256": "43311ae1df940c08c07d975a1d3f24389defde0085926ef9c9defa31e42ec1d2",
+    "reviewed_commit": "ca183f58c546c9a952ba25e3f07eed9468d4db6c",
+    "date": "2026-11-28T21:52:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0c0c8d9392e0bd9a0c9359be791e4d99df4a4916bab04dca1d3c7116bd161a05",
+    "comparison": "reviews/Mesh-Cell-Diameter.claude.comparison.md",
+    "comparison_sha256": "de6fd6d1ad0c46c582952f4c39633aa330cfc845ab569a989c9bc4b341aa97e9",
+    "reviewed_commit": "0af025a2f5f2d155d96598a4433ec7922edbe5eb",
+    "date": "2026-11-29T14:11:23+00:00"
+  }
+]

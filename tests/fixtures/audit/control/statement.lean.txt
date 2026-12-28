@@ -1,0 +1,11 @@
+-- Not compiled. A seeded fixture for testing auditors.
+
+/-- The unit cube, standing for the torus. -/
+def Cube (d : ℕ) : Set (Fin d → ℝ) := Set.pi Set.univ fun _ => Set.Ico 0 1
+
+theorem integrable_mul_of_memLp_top (d : ℕ) {μ f : (Fin d → ℝ) → ℝ}
+    (hμ : MemLp μ ⊤ (volume.restrict (Cube d))) (hf : Integrable f (volume.restrict (Cube d))) :
+    Integrable (fun x => μ x * f x) (volume.restrict (Cube d)) ∧
+      |∫ x in Cube d, μ x * f x| ≤
+        (eLpNorm μ ⊤ (volume.restrict (Cube d))).toReal * ∫ x in Cube d, |f x| := by
+  sorry

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9c084b904c6f6f66717d95525c989900fe2d95186ef9fe6a2ad87c97f21f71e5",
+    "comparison": "reviews/AG-Partial-Derivatives.codex.comparison.md",
+    "comparison_sha256": "d375652367c2333c24055378ae0d2af9a06554d4fd867f94623e88a705791e1b",
+    "reviewed_commit": "df251973ad463a2fea0b0ce2be8b1f2665954e6a",
+    "date": "2026-12-08T12:42:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9c084b904c6f6f66717d95525c989900fe2d95186ef9fe6a2ad87c97f21f71e5",
+    "comparison": "reviews/AG-Partial-Derivatives.antigravity.comparison.md",
+    "comparison_sha256": "86ce2b7b56a98e6b509a323fef7b79731bf54365805ce3fdf79632eca522fcb0",
+    "reviewed_commit": "1d8f31ea160dbdbb074b9a95011dffef924b26b9",
+    "date": "2026-12-08T13:17:27+00:00"
+  }
+]

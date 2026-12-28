@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenges.NumericsBase.FiniteElements.MeshGeometry",
+  "solution_module": "NumericsBase.FiniteElements.MeshGeometry",
+  "theorem_names": [
+    "NumericsBase.FiniteElements.Mesh.isCompact_cell",
+    "NumericsBase.FiniteElements.Mesh.convex_cell",
+    "NumericsBase.FiniteElements.Mesh.measurableSet_cell",
+    "NumericsBase.FiniteElements.Mesh.interior_cell_nonempty",
+    "NumericsBase.FiniteElements.Mesh.volume_cell_pos",
+    "NumericsBase.FiniteElements.Mesh.volume_cell_lt_top",
+    "NumericsBase.FiniteElements.Mesh.volume_frontier_cell",
+    "NumericsBase.FiniteElements.Mesh.ae_existsUnique_mem_interior_cell",
+    "NumericsBase.FiniteElements.Mesh.setLIntegral_Icc_eq_sum_cell",
+    "NumericsBase.FiniteElements.Mesh.setIntegral_Icc_eq_sum_cell",
+    "NumericsBase.FiniteElements.volume_restrict_unitCube_Ico_eq_Icc",
+    "NumericsBase.FiniteElements.Mesh.cell_inter_cell_eq_frontier_inter",
+    "NumericsBase.FiniteElements.Mesh.cell_inter_shift_cell_eq_frontier_inter",
+    "NumericsBase.FiniteElements.extremePoints_simplexHull",
+    "NumericsBase.FiniteElements.Mesh.cell_inter_shift_cell_eq_convexHull",
+    "NumericsBase.FiniteElements.Mesh.cell_inter_cell_eq_convexHull",
+    "NumericsBase.FiniteElements.Mesh.euclideanNorm_sub_le_diam",
+    "NumericsBase.FiniteElements.Mesh.diam_le_size",
+    "NumericsBase.FiniteElements.Mesh.one_le_card",
+    "NumericsBase.FiniteElements.Mesh.size_pos",
+    "NumericsBase.FiniteElements.Mesh.card_eq_one_of_zero",
+    "NumericsBase.FiniteElements.Mesh.size_eq_zero_of_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

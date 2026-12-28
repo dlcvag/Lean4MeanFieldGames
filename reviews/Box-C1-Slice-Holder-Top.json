@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7ae468753363654bb47905d02c68111a82e53a6e95867556e73a0a5e91c4f327",
+    "comparison": "reviews/Box-C1-Slice-Holder-Top.comparison.md",
+    "comparison_sha256": "d65a1aff87a6ac26ce6be6c022eb060a74442dae277430b8911e8446e86129c4",
+    "reviewed_commit": "94240101887b06694e4346e3ebb2dc03673f8dd2",
+    "date": "2026-11-28T15:35:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7ae468753363654bb47905d02c68111a82e53a6e95867556e73a0a5e91c4f327",
+    "comparison": "reviews/Box-C1-Slice-Holder-Top.comparison.md",
+    "comparison_sha256": "b106e50524daaacb853106dc7c950ceef8c9bccd0dabd145fae57d04856f0bd7",
+    "reviewed_commit": "87c6dd052a630254591c7a921c14904cc5e58120",
+    "date": "2026-11-28T15:38:44+00:00"
+  }
+]

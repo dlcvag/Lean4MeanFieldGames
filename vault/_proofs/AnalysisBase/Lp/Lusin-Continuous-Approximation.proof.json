@@ -1,0 +1,522 @@
+{
+  "note": "Lusin-Continuous-Approximation",
+  "lean": [
+    {
+      "name": "AnalysisBase.Lp.lusin_continuous_approximation",
+      "module": "AnalysisBase.Lp.Lusin",
+      "statement": "sha256:0530d35543e98f6175a5fec4d5330b136106e97b693aad6f48804aac19dac6b7",
+      "proof_digest": "sha256:7b5b685fb7729ba5837aabff7e7b2b42ae4add9f7c175574b136d815037d49fe"
+    }
+  ],
+  "lean_digest": "sha256:7b5b685fb7729ba5837aabff7e7b2b42ae4add9f7c175574b136d815037d49fe",
+  "written_from": "sha256:7b5b685fb7729ba5837aabff7e7b2b42ae4add9f7c175574b136d815037d49fe",
+  "statement_needs": [],
+  "proof_needs": [
+    "Notation"
+  ],
+  "theorems_used": [
+    "Lusin-Theorem"
+  ],
+  "references": [
+    {
+      "key": "evansgariepy2015",
+      "locus": "Theorem 1.15, p. 22",
+      "pages": [
+        22,
+        22
+      ],
+      "relation": "restricted",
+      "deviations": "the book's measure is Borel regular, and $f$ and $A$ are $\\mu$-measurable. Here $\\mu$ is a locally finite Borel measure, a hypothesis the book doesn't make, and $f$ and $A$ are Borel measurable, which is stronger than $\\mu$-measurable. The tolerance may also be $\\varepsilon = \\infty$, where the conclusion is trivial.",
+      "anchor": "Approximation by continuous functions"
+    }
+  ],
+  "statement_upstream": [
+    "Continuous",
+    "ENNReal",
+    "EuclideanSpace",
+    "Measurable",
+    "MeasurableSet",
+    "MeasureTheory.Measure",
+    "Real",
+    "Set"
+  ],
+  "helpers": [],
+  "lemma_pages": [],
+  "proof_upstream": [
+    {
+      "name": "AddCommGroup.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "And",
+      "module": "Init.Prelude",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "ContinuousLinearEquiv.toHomeomorph",
+      "module": "Mathlib.Topology.Algebra.Module.Equiv.Basic",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "ContinuousMap.continuous",
+      "module": "Mathlib.Topology.ContinuousMap.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ContinuousMap.exists_restrict_eq",
+      "module": "Mathlib.Topology.TietzeExtension",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ContinuousMap.instFunLike",
+      "module": "Mathlib.Topology.ContinuousMap.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ContinuousMap.restrict",
+      "module": "Mathlib.Topology.ContinuousMap.Basic",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "ContinuousOn.domRestrict",
+      "module": "Mathlib.Topology.ContinuousOn",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "EMetricSpace.metrizableSpace",
+      "module": "Mathlib.Topology.Metrizable.Uniformity",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instAddCommMonoidWithOne",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instPartialOrder",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instTop",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instZero",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Eq",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "EuclideanSpace.equiv",
+      "module": "Mathlib.Analysis.InnerProductSpace.PiL2",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Exists",
+      "module": "Init.Core",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "Field.toDivisionRing",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Field.toSemifield",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Fin",
+      "module": "Init.Prelude",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "Fin.fintype",
+      "module": "Mathlib.Data.Fintype.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "IsCompact.isClosed",
+      "module": "Mathlib.Topology.Separation.Hausdorff",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "LE.le.trans_lt",
+      "module": "Mathlib.Order.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasurableSpace.pi",
+      "module": "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.IsLocallyFiniteMeasure",
+      "module": "Mathlib.MeasureTheory.Measure.Typeclasses.Finite",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.Measure.instFunLike",
+      "module": "Mathlib.MeasureTheory.Measure.MeasureSpaceDef",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.Measure.instOuterMeasureClass",
+      "module": "Mathlib.MeasureTheory.Measure.MeasureSpaceDef",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.measure_mono",
+      "module": "Mathlib.MeasureTheory.OuterMeasure.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MetricSpace.toEMetricSpace",
+      "module": "Mathlib.Topology.MetricSpace.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Nat",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "Ne",
+      "module": "Init.Core",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "NormedCommRing.toSeminormedCommRing",
+      "module": "Mathlib.Analysis.Normed.Ring.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NormedField.toNormedCommRing",
+      "module": "Mathlib.Analysis.Normed.Field.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Not",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Pi.Function.module",
+      "module": "Mathlib.Algebra.Module.Pi",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Pi.addCommGroup",
+      "module": "Mathlib.Algebra.Group.Pi.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Pi.addCommMonoid",
+      "module": "Mathlib.Algebra.Group.Pi.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Pi.instTietzeExtension",
+      "module": "Mathlib.Topology.TietzeExtension",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Pi.topologicalSpace",
+      "module": "Mathlib.Topology.Constructions",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "PiLp.instEMetricSpace",
+      "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "PiLp.topologicalSpace",
+      "module": "Mathlib.Analysis.Normed.Lp.PiLp",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instRCLike",
+      "module": "Mathlib.Analysis.RCLike.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instTietzeExtension",
+      "module": "Mathlib.Topology.TietzeExtension",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Real.measurableSpace",
+      "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.metricSpace",
+      "module": "Mathlib.Topology.MetricSpace.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.pseudoMetricSpace",
+      "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Ring.toAddCommGroup",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "RingHomInvPair.ids",
+      "module": "Mathlib.Algebra.Ring.CompTypeclasses",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Semiring.toModule",
+      "module": "Mathlib.Algebra.Module.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Semiring.toNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Set.Elem",
+      "module": "Mathlib.Data.Set.CoeSort",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Set.domRestrict",
+      "module": "Mathlib.Data.Set.Restrict",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Set.instLE",
+      "module": "Mathlib.Data.Set.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Set.instMembership",
+      "module": "Mathlib.Data.Set.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Set.instSDiff",
+      "module": "Mathlib.Data.Set.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "TietzeExtension",
+      "module": "Mathlib.Topology.TietzeExtension",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "TietzeExtension.of_homeo",
+      "module": "Mathlib.Topology.TietzeExtension",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "TopologicalSpace.t2Space_of_metrizableSpace",
+      "module": "Mathlib.Topology.Metrizable.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "WithLp.instAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Lp.WithLp",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "WithLp.instModule",
+      "module": "Mathlib.Analysis.Normed.Lp.WithLp",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "WithLp.measurableSpace",
+      "module": "Mathlib.Analysis.Normed.Lp.MeasurableSpace",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Zero.toOfNat0",
+      "module": "Init.Data.Zero",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "congr_arg",
+      "module": "Batteries.Logic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "congr_fun",
+      "module": "Batteries.Logic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "fact_one_le_two_ennreal",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "instOfNatAtLeastTwo",
+      "module": "Mathlib.Data.Nat.Cast.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instT6SpaceOfMetrizableSpace",
+      "module": "Mathlib.Topology.GDelta.MetrizableSpace",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "instTopologicalSpaceSubtype",
+      "module": "Mathlib.Topology.Defs.Induced",
+      "kind": "def",
+      "instance": true
+    }
+  ],
+  "citations": [
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "ContinuousMap.exists_restrict_eq",
+      "resolves_to": [
+        {
+          "name": "ContinuousMap.exists_restrict_eq",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "TietzeExtension.of_homeo",
+      "resolves_to": [
+        {
+          "name": "TietzeExtension.of_homeo",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "EuclideanSpace.equiv",
+      "resolves_to": [
+        {
+          "name": "EuclideanSpace.equiv",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "IsCompact.isClosed",
+      "resolves_to": [
+        {
+          "name": "IsCompact.isClosed",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "measure_mono",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.measure_mono",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Proof",
+      "kind": "note",
+      "target": "Lusin-Theorem",
+      "verified": true
+    }
+  ],
+  "unmentioned": [
+    "ContinuousMap.continuous",
+    "ContinuousOn.domRestrict",
+    "LE.le.trans_lt"
+  ]
+}

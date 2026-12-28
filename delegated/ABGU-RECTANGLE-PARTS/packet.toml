@@ -1,0 +1,9 @@
+id = "ABGU-RECTANGLE-PARTS"
+assigned_to = "antigravity"
+priority = 2
+tasks = ["ABGU-RECTANGLE-PARTS"]
+allowed_paths = [
+  "lean/AnalysisBase/Domains/RectangleParts.lean",
+  "docs/proposals/ABGU-RECTANGLE-PARTS.md",
+  "delegated/ABGU-RECTANGLE-PARTS/REPORT.md",
+]

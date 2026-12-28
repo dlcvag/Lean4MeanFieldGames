@@ -1,0 +1,12 @@
+id = "TAUCETI-DIRICHLET-PROBLEM-INTERFACE"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["TAUCETI-DIRICHLET-PROBLEM-INTERFACE"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's existence theory for weak solutions of the Dirichlet problem (Evans, Section 6.2) in the new interface module `Interface/DirichletProblem.lean`."
+allowed_paths = [
+  "lean/PDEBase/Interface/DirichletProblem.lean",
+  "docs/SPEC_CHANGES.md",
+  "docs/proposals/TAUCETI-DIRICHLET-PROBLEM-INTERFACE.md",
+  "delegated/TAUCETI-DIRICHLET-PROBLEM-INTERFACE/REPORT.md"
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0855894c8ddddb671ffd526bdb0397ccb7475e36587f3c11b18127222abfc2c8",
+    "comparison": "reviews/Bounded-Deformation.antigravity.comparison.md",
+    "comparison_sha256": "067379cdca9defb03d1d98844b5c398a86c878159a7b17f2a2cf1f4c05f79b55",
+    "reviewed_commit": "ce4544f660a09c74f0facecf5b4070c3561746b1",
+    "date": "2026-12-06T15:38:36+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0855894c8ddddb671ffd526bdb0397ccb7475e36587f3c11b18127222abfc2c8",
+    "comparison": "reviews/Bounded-Deformation.codex.comparison.md",
+    "comparison_sha256": "fc7c6f6abb0efce6c97396c59361f555d8aa19e91eec6e403a1525f58943a210",
+    "reviewed_commit": "5e3419fdaa9001f29054e3261466b738470f3952",
+    "date": "2026-12-06T15:38:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b7739be6aa0cc8ff0520e44b67140c1cd318987a2a41b95fb8fdcfbed9398220",
+    "comparison": "reviews/Bounded-Deformation.codex.comparison.md",
+    "comparison_sha256": "73512bfabd11e1ab7164342b1f1eb686c9be14a7cf4ff312c7fd7a23d976e297",
+    "reviewed_commit": "8fda72f5b11c43dfea039064b0ca33b7543776f0",
+    "date": "2026-12-07T04:54:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b7739be6aa0cc8ff0520e44b67140c1cd318987a2a41b95fb8fdcfbed9398220",
+    "comparison": "reviews/Bounded-Deformation.antigravity.comparison.md",
+    "comparison_sha256": "273fbe270d7824f20a5a3b70e254b5a28c278d50e5c58bdcc261be2af5b370c8",
+    "reviewed_commit": "74a04bf1a0cbe50afbd796b067155701b94380ef",
+    "date": "2026-12-07T05:05:07+00:00"
+  }
+]

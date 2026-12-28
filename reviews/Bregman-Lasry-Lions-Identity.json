@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c7eacd59e9eaa992a3c5519ef7abeba722e836a2ae2b9f40357452ada0fc854a",
+    "comparison": "reviews/Bregman-Lasry-Lions-Identity.comparison.md",
+    "comparison_sha256": "749af5a442e790c694ac53efe7b43776a0b6bb1a93e08d80485b6982ed8334ea",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c7eacd59e9eaa992a3c5519ef7abeba722e836a2ae2b9f40357452ada0fc854a",
+    "comparison": "reviews/Bregman-Lasry-Lions-Identity.claude.comparison.md",
+    "comparison_sha256": "c95d7d2e59e4b1712fe1d995692732c64c1977d3e1b7541747f2132b7083fd2d",
+    "reviewed_commit": "9ee683ed063457eeccac9db06f79c6b26e8ec462",
+    "date": "2026-11-27T08:16:07+00:00"
+  }
+]

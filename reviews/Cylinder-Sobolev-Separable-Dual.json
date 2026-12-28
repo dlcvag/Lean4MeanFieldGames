@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-cylinder",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2375fab5e9ef9ca1e00f9bb21c68565014f6af001ff03192a8fd2ef65de26409",
+    "comparison": "reviews/Cylinder-Sobolev-Separable-Dual.comparison.md",
+    "reviewed_commit": "9b5b6451e2904369882f5980bfd137119e4e7cc6",
+    "date": "2026-11-04T14:55:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3c67794dec8360263c0950bcdb4e6cf04347417ddcadea93f1b942c0457148aa",
+    "comparison": "reviews/Cylinder-Sobolev-Separable-Dual.comparison.md",
+    "comparison_sha256": "7606df2ce55392c99cf12d2ece8168b11f501e8c0acbb6b7963bee32035cd164",
+    "reviewed_commit": "6a6bbe9b3f5ca7756c59eff66b23a3f908f64dc1",
+    "date": "2026-11-10T20:24:11+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "3c67794dec8360263c0950bcdb4e6cf04347417ddcadea93f1b942c0457148aa",
+    "date": "2026-11-19T10:29:27+00:00"
+  }
+]

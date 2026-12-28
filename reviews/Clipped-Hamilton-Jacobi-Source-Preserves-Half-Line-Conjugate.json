@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "709d19d4ab852f68598c7d207bec8ee5546bb24488e55dd20cbf97cf016447d0",
+    "comparison": "reviews/Clipped-Hamilton-Jacobi-Source-Preserves-Half-Line-Conjugate.comparison.md",
+    "comparison_sha256": "b84a515e95ae36f09c3b9061c41be86e25611ce77771bbbd3383efac04fcd2b1",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "709d19d4ab852f68598c7d207bec8ee5546bb24488e55dd20cbf97cf016447d0",
+    "comparison": "reviews/Clipped-Hamilton-Jacobi-Source-Preserves-Half-Line-Conjugate.claude.comparison.md",
+    "comparison_sha256": "81bb7dd33637975af6071f560949e0aa2febaf0b570f65e86e72e7d72869de31",
+    "reviewed_commit": "03879c71bdf428a93c3322ecae5cd2f46fc671f0",
+    "date": "2026-11-27T08:31:48+00:00"
+  }
+]

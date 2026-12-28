@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ac2ffcc7d3c7b6601035e806129ebee4a441992ab46d04bb89827d7e14286cbf",
+    "comparison": "reviews/Markov-Transition-Rate-Matrix.comparison.md",
+    "comparison_sha256": "9ad31109631cf6ec600b2148883ea3fc6b9d5b46f4f51c8df8c2661a21058f4b",
+    "reviewed_commit": "ca183f58c546c9a952ba25e3f07eed9468d4db6c",
+    "date": "2026-11-28T21:52:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ac2ffcc7d3c7b6601035e806129ebee4a441992ab46d04bb89827d7e14286cbf",
+    "comparison": "reviews/Markov-Transition-Rate-Matrix.claude.comparison.md",
+    "comparison_sha256": "011e481e63f22f684674c4763384aa20913eaf1eb5f153826b01ee136a38d126",
+    "reviewed_commit": "cf53ffc185422d50867599de8c26d4293ac2842c",
+    "date": "2026-11-29T14:08:29+00:00"
+  }
+]

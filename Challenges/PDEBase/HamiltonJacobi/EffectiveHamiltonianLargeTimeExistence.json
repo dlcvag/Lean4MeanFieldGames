@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianLargeTimeExistence",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianLargeTimeExistence",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.exists_unique_tendstoUniformly_effectiveHamiltonian",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.periodic_of_shifted_solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

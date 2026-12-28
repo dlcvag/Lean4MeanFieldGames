@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c06998e42d96118ab41a0d96b628965cddcba25a06f2f3e3d75b6044dfbf940e",
+    "comparison": "reviews/AG-Disk-Projection.codex.comparison.md",
+    "comparison_sha256": "4eadc62f5622cc9d412a4e77c520ea0aa7a7a82736df933c7c2e8fafe961852e",
+    "reviewed_commit": "df251973ad463a2fea0b0ce2be8b1f2665954e6a",
+    "date": "2026-12-08T12:42:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c06998e42d96118ab41a0d96b628965cddcba25a06f2f3e3d75b6044dfbf940e",
+    "comparison": "reviews/AG-Disk-Projection.antigravity.comparison.md",
+    "comparison_sha256": "6b419b231e7363c266c20af6c3aaa8b54edec1766eddbb0ec174181a8a075a8e",
+    "reviewed_commit": "0f6cc517942058a0a9c9ecdc2170418f916fbe26",
+    "date": "2026-12-08T13:11:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1e8352d41d9ef8c47eb2e92ea07935ec617747c83d5dbe69a23f35cce9cc6e84",
+    "comparison": "reviews/AG-Disk-Projection.antigravity.comparison.md",
+    "comparison_sha256": "c3b9615a31d0827f6151f00040eba12ace09826d2e0c71a332f39f9762ff6c83",
+    "reviewed_commit": "7b72666a3dc484a045220d87b9da31576fc8dda6",
+    "date": "2026-12-09T17:41:04+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1e8352d41d9ef8c47eb2e92ea07935ec617747c83d5dbe69a23f35cce9cc6e84",
+    "comparison": "reviews/AG-Disk-Projection.codex.comparison.md",
+    "comparison_sha256": "9aa62d447a56d0a3a7ea57b8289f70c1b27267c5873e19fed25c0aeef7721b8a",
+    "reviewed_commit": "7b25b64d617dd61f74e4b9fb00074d6441a1542a",
+    "date": "2026-12-09T19:30:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cff38964f3d49e53463f850d292687c89136d90b09843fae80de193617244b8a",
+    "comparison": "reviews/AG-Disk-Projection.antigravity.comparison.md",
+    "comparison_sha256": "376d66465c70798b7780cb1879e039a7234d68dae3310b9b47bad7d02c86f416",
+    "reviewed_commit": "c0f7aabebc2a78205ea39f3441c7247f760666f5",
+    "date": "2026-12-10T06:29:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cff38964f3d49e53463f850d292687c89136d90b09843fae80de193617244b8a",
+    "comparison": "reviews/AG-Disk-Projection.codex.comparison.md",
+    "comparison_sha256": "71668a1def73b3091eb4d1690885ffccdec1328999650aedc68eea733c73dd8e",
+    "reviewed_commit": "03515f3a174657a5b7443184be10cf70df01df6f",
+    "date": "2026-12-10T06:31:13+00:00"
+  }
+]

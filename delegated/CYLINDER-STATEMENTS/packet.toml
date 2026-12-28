@@ -1,0 +1,7 @@
+id = "CYLINDER-STATEMENTS"
+assigned_to = "codex"
+tasks = ["CYLINDER-STATEMENTS"]
+allowed_paths = [
+  "docs/proposals/CYLINDER-STATEMENTS.md",
+  "delegated/CYLINDER-STATEMENTS/REPORT.md",
+]

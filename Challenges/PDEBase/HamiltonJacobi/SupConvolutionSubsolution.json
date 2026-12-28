@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.SupConvolutionSubsolution",
+  "solution_module": "PDEBase.HamiltonJacobi.SupConvolutionSubsolution",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.quadraticSupConvolution_isStaticViscositySubsolution_shift",
+    "PDEBase.HamiltonJacobi.quadraticSupConvolution_isStaticViscositySubsolution_norm_le",
+    "PDEBase.HamiltonJacobi.lipschitzWith_quadraticSupConvolution",
+    "PDEBase.HamiltonJacobi.quadraticSupConvolution_isStaticViscositySubsolution_min"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

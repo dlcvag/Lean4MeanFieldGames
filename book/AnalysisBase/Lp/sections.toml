@@ -1,0 +1,43 @@
+# Sections of the chapter "Measure theory and $L^p$ spaces", in order. Each lists the Lean files whose
+# notes it holds, named from the chapter's folder; `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Complements of measure and integration"
+files = ["MeasureComplements", "DecompositionNonnegative", "RegionUnderGraph", "VitaliSet",
+  "EssentialEnvelope", "Lusin", "RiemannLebesgue"]
+
+[[section]]
+title = "Inequalities in $L^p$"
+files = ["Holder", "Lyapunov", "MinkowskiIntegral", "MinkowskiIntegralTop", "ExponentTop", "Young",
+  "Clarkson", "ClarksonSecond", "VectorPairing", "RegularityInequalities"]
+
+[[section]]
+title = "Convergence theorems"
+files = ["ConvergenceTheorems", "DominatedSubsequence", "Vitali", "IntermediateConvergence",
+  "AeLimits", "ValleePoussin", "DunfordPettis"]
+
+[[section]]
+title = "Duality, reflexivity and weak compactness"
+files = ["Duality", "DualitySigmaFinite", "Reflexive", "LinftyWeakStar", "NormingField",
+  "NonnegCone", "L1NotReflexive", "SequenceSpaces"]
+
+[[section]]
+title = "Convolution, mollification and compactness"
+files = ["Mollification", "ConvolutionSupport", "Spec.Tails", "Tails", "KolmogorovRiesz",
+  "KolmogorovRieszCorollaries"]
+
+[[section]]
+title = "Interpolation and maximal functions"
+files = ["Marcinkiewicz", "MarcinkiewiczFull", "RieszThorin", "MaximalFunction",
+  "LebesgueBesicovitch"]
+
+[[section]]
+title = "Carathéodory functions and Nemytskii operators"
+files = ["CaratheodoryFunctions", "CaratheodoryVersion", "CaratheodoryComposition", "Nemytskii",
+  "NemytskiiMixed", "NemytskiiTop", "GrowthExponents"]
+
+[[section]]
+title = "Hausdorff measure, approximate differentiability and coarea"
+files = ["HausdorffBasics", "MetricOuterMeasureCoincidence", "Spec.Approximate",
+  "ApproximateDifferentiability", "LipschitzExtension", "LipschitzLevelSets", "JacobianAdjoint",
+  "LinearCoarea"]

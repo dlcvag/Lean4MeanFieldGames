@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianMotionBall",
+  "solution_module": "AnalysisBase.Stochastic.BrownianMotionBall",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.ae_firstExitTime_ball_add_brownian_ne_top",
+    "AnalysisBase.Stochastic.lintegral_firstExitTime_ball_add_brownian",
+    "AnalysisBase.Stochastic.ae_exists_add_brownian_mem_ball",
+    "AnalysisBase.Stochastic.measure_exists_add_brownian_mem_ball"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

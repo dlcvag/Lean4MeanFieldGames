@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bf2c9476da5b42bf37bbf0a85f1a41d48b7e3305d714e04efa46af94aabf4b84",
+    "comparison": "reviews/Strongly-Monotone-Inverse-Lipschitz.comparison.md",
+    "comparison_sha256": "ea16344bce8668f861f2ee0200dfc8088a93d77f324297924c7e786a7aab4dc3",
+    "reviewed_commit": "3e70c1f986ee6f1dfd85b48f7ab5ea8d558639af",
+    "date": "2026-11-28T03:24:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "bf2c9476da5b42bf37bbf0a85f1a41d48b7e3305d714e04efa46af94aabf4b84",
+    "comparison": "reviews/Strongly-Monotone-Inverse-Lipschitz.claude.comparison.md",
+    "comparison_sha256": "cb68a2b90fdfe9c7affa2e8c0bc9634f5e9c8987927e519e315f9c0e0180ee61",
+    "reviewed_commit": "1d4169a1a4e6589515404609fa57d6d8d889f9f9",
+    "date": "2026-11-29T00:21:23+00:00"
+  }
+]

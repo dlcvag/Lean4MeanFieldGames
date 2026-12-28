@@ -1,0 +1,11 @@
+id = "PARABOLIC-SCHAUDER-CONSTANT-COEFFICIENTS"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["PARABOLIC-SCHAUDER-CONSTANT-COEFFICIENTS"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/SchauderConstantCoefficients.lean",
+  "lean/PDEBase/Parabolic/HeatPotentialsHessianHolder.lean",
+  "docs/proposals/PARABOLIC-SCHAUDER-CONSTANT-COEFFICIENTS.md",
+  "bibliography/proposed.bib",
+  "delegated/PARABOLIC-SCHAUDER-CONSTANT-COEFFICIENTS/REPORT.md",
+]

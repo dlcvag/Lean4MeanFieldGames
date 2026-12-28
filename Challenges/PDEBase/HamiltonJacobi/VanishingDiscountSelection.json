@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.VanishingDiscountSelection",
+  "solution_module": "PDEBase.HamiltonJacobi.VanishingDiscountSelection",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.nonneg_on_evalConeZero_of_weak_limit",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.exists_tendstoUniformly_discounted_add_effective",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.tendstoUniformly_discounted_add_effective_sSup"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

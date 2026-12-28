@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "864524fefacda62f19be8e169b7aae4ccd421197fe821cd804cef3efcd894974",
+    "comparison": "reviews/Almost-Periodic-Function.codex.comparison.md",
+    "comparison_sha256": "ed4c7bf5055a99556b5f69cd1e9ed576ceb684e4831b30c0902c11edfe621e31",
+    "reviewed_commit": "1bfe86131f35cd36d3a0b623c6de0f5c50490a68",
+    "date": "2026-12-11T09:27:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "864524fefacda62f19be8e169b7aae4ccd421197fe821cd804cef3efcd894974",
+    "comparison": "reviews/Almost-Periodic-Function.antigravity.comparison.md",
+    "comparison_sha256": "f7da0fc492c1bfb911a62147e34bcb76285b1398a3a3997045d753fb5d1a8a3b",
+    "reviewed_commit": "555256fa16e9019f82ed91a1dc806ffad4e0727b",
+    "date": "2026-12-11T12:38:57+00:00"
+  }
+]

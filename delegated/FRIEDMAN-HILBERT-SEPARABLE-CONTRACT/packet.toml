@@ -1,0 +1,12 @@
+id = "FRIEDMAN-HILBERT-SEPARABLE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-HILBERT-SEPARABLE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Reflexive-Weakly-SeqCompact.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Sesquilinear-Lax-Milgram.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Separable-Hilbert-Isometric-L2-Ioo.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SeparableHilbert.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SeparableHilbert.json",
+  "delegated/FRIEDMAN-HILBERT-SEPARABLE-CONTRACT/REPORT.md",
+]

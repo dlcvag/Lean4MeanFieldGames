@@ -1,0 +1,101 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ffbc70564ea07ccf7f6d41e47e278924e96ca61774bcda4b2ac1d4f65f8e7c65",
+    "comparison": "reviews/AG-Relaxed-Sublevels.codex.comparison.md",
+    "comparison_sha256": "dd6ca099afdbc9399f93351014973f2e04f301a57c5c4c7d22ed6b0d48fcca4b",
+    "reviewed_commit": "d738e54c32030ac2bdc42692eaba3f8c9fea7fad",
+    "date": "2026-12-10T18:26:49+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ffbc70564ea07ccf7f6d41e47e278924e96ca61774bcda4b2ac1d4f65f8e7c65",
+    "comparison": "reviews/AG-Relaxed-Sublevels.antigravity.comparison.md",
+    "comparison_sha256": "fbfd020ba23a976f8abc3b571dff05d4dacaea9f3a9c91e98d3cf29893806394",
+    "reviewed_commit": "4575e37d2f461c877a5237fa5448bc2676be2533",
+    "date": "2026-12-11T04:13:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8c8813954747df2f52ceb842f064cdfeeadde7d8b1c4edc5cac4ad89cca2b7b5",
+    "comparison": "reviews/AG-Relaxed-Sublevels.codex.comparison.md",
+    "comparison_sha256": "3f01ccb9cf44a5e5d9834cfec0e939fada57517b1221b3c41f2839c381710430",
+    "reviewed_commit": "d59c62659f3b999ad7a273f6b4729a624de399d9",
+    "date": "2026-12-11T08:06:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8c8813954747df2f52ceb842f064cdfeeadde7d8b1c4edc5cac4ad89cca2b7b5",
+    "comparison": "reviews/AG-Relaxed-Sublevels.antigravity.comparison.md",
+    "comparison_sha256": "0001ec3f12edd5e69f148a749447d8fe4b72d313009b042726eb177be8f8b554",
+    "reviewed_commit": "efda985cdbc1305f6875a09c52261ec1775f63d4",
+    "date": "2026-12-11T11:24:45+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "673216b847c6fbe6883e46c4e02e773af65b0d24f375d5a6a1dbb7276e819058",
+    "comparison": "reviews/AG-Relaxed-Sublevels.codex.comparison.md",
+    "comparison_sha256": "931a96c0751a25229d5f1d1b3bc72f58c513bf589f5bbd36480520b0c394000e",
+    "reviewed_commit": "4712de43a508ac9d85a5f75a1b62f9ae715b6e60",
+    "date": "2026-12-11T09:03:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "673216b847c6fbe6883e46c4e02e773af65b0d24f375d5a6a1dbb7276e819058",
+    "comparison": "reviews/AG-Relaxed-Sublevels.antigravity.comparison.md",
+    "comparison_sha256": "a9cac5214a8eedc7250ff2e642d9b5f560512ed1a7e68dd847b568ad4054d4fe",
+    "reviewed_commit": "84505028d6fa8d2d3bb5885f80540c7246467119",
+    "date": "2026-12-11T11:31:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "673216b847c6fbe6883e46c4e02e773af65b0d24f375d5a6a1dbb7276e819058",
+    "comparison": "reviews/AG-Relaxed-Sublevels.codex.comparison.md",
+    "comparison_sha256": "570e5660a89d5649e5082c96714a1f5c5bba4e630ffb39e081d2f6de4d84020b",
+    "reviewed_commit": "8114429f923e1076b848c46f31ebe8668d054d6f",
+    "date": "2026-12-11T19:36:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0ec7a6f9a8cc9cce64fe431c1e3e4b74ff012127ceacc282cccbb227bf69f14a",
+    "comparison": "reviews/AG-Relaxed-Sublevels.codex.comparison.md",
+    "comparison_sha256": "c471d23303b2a0ea7c2f6d34a2a83d44c2ad6598566e7ed636b0bc8b7bf0f149",
+    "reviewed_commit": "05e547828b81fb56fd5178b8361a63bde9a80b49",
+    "date": "2026-12-21T20:33:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0ec7a6f9a8cc9cce64fe431c1e3e4b74ff012127ceacc282cccbb227bf69f14a",
+    "comparison": "reviews/AG-Relaxed-Sublevels.antigravity.comparison.md",
+    "comparison_sha256": "54db335b2ef1506526c2f2190f94e67842d9ae629def4c7c05d5cd845f85ec3c",
+    "reviewed_commit": "e80fada310a63a879bccada4739ce2f270422463",
+    "date": "2026-12-21T20:36:39+00:00"
+  }
+]

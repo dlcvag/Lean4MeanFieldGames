@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2441c1a9ca524379c6c7063dd61eae161b1b8413cdd1812e59c31a231cf3d10e",
+    "comparison": "reviews/Riemann-Problem-Shock-Solution.comparison.md",
+    "comparison_sha256": "735d9ce94ad2df64f3cfed2b77b92e1d8e57b427c8899d366b069e74329a285d",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2441c1a9ca524379c6c7063dd61eae161b1b8413cdd1812e59c31a231cf3d10e",
+    "comparison": "reviews/Riemann-Problem-Shock-Solution.claude.comparison.md",
+    "comparison_sha256": "1ca5ffe19854776f36e27bfd47ee485e2e559f679039a8902dd6c8c52e2824e5",
+    "reviewed_commit": "8e5641c30edb9a8fb4c66bdd33490246b1bbc4f9",
+    "date": "2026-11-29T15:45:18+00:00"
+  }
+]

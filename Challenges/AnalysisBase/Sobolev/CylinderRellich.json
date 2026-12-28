@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.CylinderRellich",
+  "solution_module": "AnalysisBase.Sobolev.CylinderRellich",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.cylinder_rellich_subsequence",
+    "AnalysisBase.Sobolev.cylinder_rellich_strong_weak_limit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

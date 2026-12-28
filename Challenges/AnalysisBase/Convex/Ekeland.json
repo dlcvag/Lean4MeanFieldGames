@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Ekeland",
+  "solution_module": "AnalysisBase.Convex.Ekeland",
+  "theorem_names": [
+    "AnalysisBase.Convex.ekeland_variational_principle_real",
+    "AnalysisBase.Convex.ekeland_variational_principle",
+    "AnalysisBase.Convex.caristi_fixed_point",
+    "AnalysisBase.Convex.almost_critical_minimizing_sequence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

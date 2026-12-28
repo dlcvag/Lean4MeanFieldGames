@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c2441d0f1f550b13c572865f15041f87d40e585d3a7925b46ec2207f1b2030ff",
+    "comparison": "reviews/BV-Poincare-Ball-Zero-Set.comparison.md",
+    "comparison_sha256": "652fbc3681aaee21b022c1c0535be7f8e4292333e316a4ae070441e93363b743",
+    "reviewed_commit": "9d4dfdbe3dcc1eaf5a8028d299a8a410183236ba",
+    "date": "2026-11-27T23:37:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c2441d0f1f550b13c572865f15041f87d40e585d3a7925b46ec2207f1b2030ff",
+    "comparison": "reviews/BV-Poincare-Ball-Zero-Set.claude.comparison.md",
+    "comparison_sha256": "26ea6e389f4224b288c6d37aa278ac90d38b010e12cb8f01009284845f84fdfd",
+    "reviewed_commit": "0e1dc8270b81c95c7aae420f72c9324e6a26a7d7",
+    "date": "2026-11-28T21:29:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c2441d0f1f550b13c572865f15041f87d40e585d3a7925b46ec2207f1b2030ff",
+    "comparison": "reviews/BV-Poincare-Ball-Zero-Set.comparison.md",
+    "comparison_sha256": "2285cd104419df1f99e152de767a321fb2084fd2279be62c08569952cc07b09b",
+    "reviewed_commit": "83d98fb9277f6e8ea627b3acfeea79d9db044afb",
+    "date": "2026-12-09T17:30:12+00:00"
+  }
+]

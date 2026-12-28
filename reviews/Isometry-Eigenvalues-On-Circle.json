@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "99b667f3325c9e9378f48a8d623d455d7fe580bc7db6104d463cec8dbfe10daf",
+    "comparison": "reviews/Isometry-Eigenvalues-On-Circle.comparison.md",
+    "comparison_sha256": "91bb20b84a2bb140a9844c76dbda225cee95e9cd645bf3b621571d23457db5dd",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "99b667f3325c9e9378f48a8d623d455d7fe580bc7db6104d463cec8dbfe10daf",
+    "comparison": "reviews/Isometry-Eigenvalues-On-Circle.codex.comparison.md",
+    "comparison_sha256": "57fe23475010499c60ea4b708f63e64858723cf6b0a16a5802d1d53da9b60b28",
+    "reviewed_commit": "1dcd1df4b168c32c2120165a56c9fbf31d68138c",
+    "date": "2026-11-23T04:30:15+00:00"
+  }
+]

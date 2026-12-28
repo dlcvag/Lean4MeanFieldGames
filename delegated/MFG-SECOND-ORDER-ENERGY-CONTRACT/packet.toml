@@ -1,0 +1,13 @@
+id = "MFG-SECOND-ORDER-ENERGY-CONTRACT"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["MFG-SECOND-ORDER-ENERGY-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/TimeDependentExistence/Time-Dependent-Second-Order-Energy-Bound.md",
+  "vault/MFG/Potential/Hamiltonian-Energy-Conservation.md",
+  "Challenges/MFG/TimeDependentExistence/SecondOrderEnergy.lean",
+  "Challenges/MFG/TimeDependentExistence/SecondOrderEnergy.json",
+  "Challenges/MFG/Potential/EnergyConservation.lean",
+  "Challenges/MFG/Potential/EnergyConservation.json",
+  "delegated/MFG-SECOND-ORDER-ENERGY-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,15 @@
+id = "FRIEDMAN-STURM-LIOUVILLE-EXPANSION-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-STURM-LIOUVILLE-EXPANSION-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/Interval-Sturm-Liouville-Green-Kernel.md",
+  "vault/PDEBase/Elliptic/Interval-Sturm-Liouville-Eigenfunction-Expansion.md",
+  "vault/PDEBase/Elliptic/Interval-Sturm-Liouville-Eigenfunctions-Complete.md",
+  "vault/PDEBase/Elliptic/Interval-Sturm-Liouville-Infinite-Eigenvalues.md",
+  "Challenges/PDEBase/Elliptic/IntervalGreenKernel.lean",
+  "Challenges/PDEBase/Elliptic/IntervalGreenKernel.json",
+  "Challenges/PDEBase/Elliptic/IntervalEigenfunctionExpansion.lean",
+  "Challenges/PDEBase/Elliptic/IntervalEigenfunctionExpansion.json",
+  "delegated/FRIEDMAN-STURM-LIOUVILLE-EXPANSION-CONTRACT/REPORT.md",
+]

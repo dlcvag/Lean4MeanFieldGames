@@ -1,0 +1,11 @@
+id = "WAVE-SPHERICAL-MEANS"
+assigned_to = "antigravity"
+priority = 46
+tasks = ["WAVE-SPHERICAL-MEANS"]
+allowed_paths = [
+  "lean/PDEBase/Hyperbolic/RadialIdentities.lean",
+  "lean/PDEBase/Hyperbolic/SphericalMeans.lean",
+  "lean/PDEBase/Hyperbolic/Kirchhoff.lean",
+  "docs/proposals/WAVE-SPHERICAL-MEANS.md",
+  "delegated/WAVE-SPHERICAL-MEANS/REPORT.md"
+]

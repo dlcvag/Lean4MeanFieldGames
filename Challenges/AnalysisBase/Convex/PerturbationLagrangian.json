@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.PerturbationLagrangian",
+  "solution_module": "AnalysisBase.Convex.PerturbationLagrangian",
+  "theorem_names": [
+    "AnalysisBase.Convex.cone_constrained_lagrangian_strong_duality",
+    "AnalysisBase.Convex.slater_iff_polar_anticoercive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

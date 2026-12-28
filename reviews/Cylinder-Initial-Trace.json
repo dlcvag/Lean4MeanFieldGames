@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e57c2f4b9ad80d891ae13e15b8d4de685225a444df83c4d169cb5227139a96fd",
+    "comparison": "reviews/Cylinder-Initial-Trace.codex.comparison.md",
+    "comparison_sha256": "c080ca19d001edf0a06bdba09f084395bae1b153c4c24d02e171989417463459",
+    "reviewed_commit": "904a15b1709aa6d269f95ab8a2c94c5dde5848e9",
+    "date": "2026-12-05T09:13:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e57c2f4b9ad80d891ae13e15b8d4de685225a444df83c4d169cb5227139a96fd",
+    "comparison": "reviews/Cylinder-Initial-Trace.antigravity.comparison.md",
+    "comparison_sha256": "1b89ff32e9d6e10353e6fd57c8d3848576191fbf2a9ffd4ab9793c94168f3ecb",
+    "reviewed_commit": "099c846258935bf362ee378d5583dceedbb83943",
+    "date": "2026-12-05T12:56:23+00:00"
+  }
+]

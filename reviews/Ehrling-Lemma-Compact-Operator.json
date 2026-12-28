@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9aa49fa0e6d1cf2edefcd5c4ca1706b643fe709839cbce02c64a573f06e9fde2",
+    "comparison": "reviews/Ehrling-Lemma-Compact-Operator.comparison.md",
+    "comparison_sha256": "44a5da9f7e3e7da1fcc8eee7eb168f0543fdf0e36b798e4b91f4da69252bcbe0",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:13:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9aa49fa0e6d1cf2edefcd5c4ca1706b643fe709839cbce02c64a573f06e9fde2",
+    "comparison": "reviews/Ehrling-Lemma-Compact-Operator.comparison.md",
+    "comparison_sha256": "44a5da9f7e3e7da1fcc8eee7eb168f0543fdf0e36b798e4b91f4da69252bcbe0",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:24:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "22a59cc2698d087338868462452e9edb300f83d4413494b874b5fca22f2e60b0",
+    "comparison": "reviews/Ehrling-Lemma-Compact-Operator.antigravity.comparison.md",
+    "comparison_sha256": "ebd2993ebe1331f2cd12e8f393ee94c323c1191892b5c8794c50aa7392afd3ec",
+    "reviewed_commit": "f3f526760bafabb3bc2862bd7a2ad5c7e8bb7c55",
+    "date": "2026-12-03T04:46:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "22a59cc2698d087338868462452e9edb300f83d4413494b874b5fca22f2e60b0",
+    "comparison": "reviews/Ehrling-Lemma-Compact-Operator.comparison.md",
+    "comparison_sha256": "ce2869c1b754b902359ce792e8ada094bc9953a762cfbab88ad2c0f4e542db95",
+    "reviewed_commit": "5a4065b7d4c8b3c78b8f8447e35869511a286d52",
+    "date": "2026-12-03T21:13:38+00:00"
+  }
+]

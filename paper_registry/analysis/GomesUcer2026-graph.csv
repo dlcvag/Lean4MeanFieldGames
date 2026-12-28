@@ -1,0 +1,837 @@
+from,to,kind,where,note
+standing:domain,prob.mfg,and,main.tex:204–208,Problem setting.
+standing:data,prob.mfg,and,main.tex:204–208,Problem setting.
+standing:BV,def.strong.sol,and,main.tex:243–275,Interior trace and derivative conventions apply.
+prob.mfg,def.strong.sol,and,main.tex:243–280,Definition components.
+basic-integrability,def.strong.sol,and,main.tex:243–280,Definition components.
+def:hjb-strong,def.strong.sol,and,main.tex:243–280,Definition components.
+def:transport-strong,def.strong.sol,and,main.tex:243–280,Definition components.
+def:singular-and-terminal,def.strong.sol,and,main.tex:243–280,Definition components.
+prob.mfg,mfg,and,main.tex:210–217,System data.
+standing:BV,def.weak.sol,and,main.tex:328–345,Definition and integral convention.
+standing:extended-integral,def.weak.sol,and,main.tex:328–345,Definition and integral convention.
+weak-sol,def.weak.sol,and,main.tex:328–345,Definition and integral convention.
+prob.mfg,prob.vi,and,main.tex:322–325,Problem setting.
+prob.vi,weak-sol,and,main.tex:329–339,"VI formula schema, not an existence proof."
+onH.monotone,hmon,and,main.tex:540–548,Assumption formula.
+standing:data,rmk:cxty,and,main.tex:557–558,"Fix density or momentum, then use continuity at zero density."
+hmon,rmk:cxty,and,main.tex:557–558,"Fix density or momentum, then use continuity at zero density."
+standing:exponents,eq:alpha.beta,and,main.tex:605–607,Exponent convention.
+eq:alpha.beta,onH.powergrowth,and,main.tex:610–621,Growth setting.
+eq:assH.potential,onH.powergrowth,and,main.tex:610–621,Growth setting.
+onH.powergrowth,eq:assH.upper.simple,and,main.tex:614,First growth bound.
+onH.powergrowth,eq:assH.DpH.upper.simple,and,main.tex:615,Derivative growth bound.
+onH.powergrowth,eq:assH.lower.simple,and,main.tex:616,Coercivity bound.
+standing:exponents,eq:assH.potential,and,main.tex:619–621,Potential convention.
+hmon,strong.is.weak,and,main.tex:567–592,Monotonicity and MFG equations yield VI; no existence input.
+basic-integrability,strong.is.weak,and,main.tex:567–592,Monotonicity and MFG equations yield VI; no existence input.
+def:hjb-strong,strong.is.weak,and,main.tex:567–592,Monotonicity and MFG equations yield VI; no existence input.
+def:transport-strong,strong.is.weak,and,main.tex:567–592,Monotonicity and MFG equations yield VI; no existence input.
+def:singular-and-terminal,strong.is.weak,and,main.tex:567–592,Monotonicity and MFG equations yield VI; no existence input.
+gap:bv-trace-green,strong.is.weak,and,main.tex:578–592,Trace/measure integration in the converse.
+eq:assH.upper.simple,res:H.upper.simple,and,main.tex:626–634,Cited FTC and Young growth calculation.
+eq:assH.DpH.upper.simple,res:H.upper.simple,and,main.tex:626–634,Cited FTC and Young growth calculation.
+ext:FGU-growth,res:H.upper.simple,and,main.tex:626–634,Cited FTC and Young growth calculation.
+onH.monotone,dphdotp-minus-h.lower.bound,and,main.tex:630–634,Cited Legendre-energy lower bound.
+onH.powergrowth,dphdotp-minus-h.lower.bound,and,main.tex:630–634,Cited Legendre-energy lower bound.
+ext:FGU-growth,dphdotp-minus-h.lower.bound,and,main.tex:630–634,Cited Legendre-energy lower bound.
+S.hamiltonian,ext:FGU-growth,and,main.tex:634,Existing sibling pointwise proof candidates; port equivalence not checked.
+onH.high-order-p.has-no-m,eq:high-order-p.has-no-m,and,main.tex:642–646,Assumption formula.
+onH.remedy-bound,remedy-bound,and,main.tex:651–655,Assumption formula.
+onH.highest-order-p.has-no-txm,eq:devH-at-fixed.p-bound,and,main.tex:661–667,Assumption formula.
+eq:devH-at-fixed.p-bound,eq:devH-at-fixed.p-assumption-used,and,main.tex:682–694,Use fixed-momentum deviation twice.
+standing:data,devH.DpH.FTC+estimate,and,main.tex:697–703,Integrate DpH along a momentum segment.
+eq:assH.DpH.upper.simple,devH.DpH.FTC+estimate,and,main.tex:697–703,Integrate DpH along a momentum segment.
+ext:FTC,devH.DpH.FTC+estimate,and,main.tex:697–703,Integrate DpH along a momentum segment.
+eq:devH-at-fixed.p-assumption-used,eq:devH-quadruple,and,main.tex:705,Choose a low-potential reference point and increase constants.
+devH.DpH.FTC+estimate,eq:devH-quadruple,and,main.tex:705,Choose a low-potential reference point and increase constants.
+eq:assH.potential,eq:devH-quadruple,and,main.tex:705,Choose a low-potential reference point and increase constants.
+eq:devH-quadruple,lem:deviation-bound,and,main.tex:705,Collect the deviation estimate.
+onH.high-order-pm.has-no-tx,eq:H.triple-deviation,and,main.tex:714–721,Assumption formula.
+eq:H.triple-deviation,eq:deviation-at-fixed-pm-improved-to-m1m2:tilde-variables,and,main.tex:741–754,Apply triple deviation with auxiliary base variables.
+eq:deviation-at-fixed-pm-improved-to-m1m2:tilde-variables,lem:highest-order-m.separated,and,main.tex:755,Freeze a low-potential point and define the extracted density term.
+standing:data,lem:highest-order-m.separated,and,main.tex:755,Freeze a low-potential point and define the extracted density term.
+eq:assH.upper.simple,lem:highest-order-m.separated,and,main.tex:755,Freeze a low-potential point and define the extracted density term.
+eq:assH.lower.simple,lem:highest-order-m.separated,and,main.tex:755,Freeze a low-potential point and define the extracted density term.
+eq:assH.upper.simple,eq:highest-order-m.separated,and,main.tex:755,Growth of the extracted density term.
+eq:assH.lower.simple,eq:highest-order-m.separated,and,main.tex:755,Growth of the extracted density term.
+standing:data,eq:highest-order-m.separated,and,main.tex:755,Growth of the extracted density term.
+eq:deviation-at-fixed-pm-improved-to-m1m2:tilde-variables,eq:deviation-at-fixed-pm-improved-to-m1m2,and,main.tex:755,Freeze auxiliary momentum and density.
+eq:H.triple-deviation,rmk:last-deviation-implies-the-earlier-two,and,main.tex:764–836,Derive the three weaker deviation conditions from the stronger one.
+eq:assH.potential,rmk:last-deviation-implies-the-earlier-two,and,main.tex:764–836,Derive the three weaker deviation conditions from the stronger one.
+eq:assH.upper.simple,rmk:last-deviation-implies-the-earlier-two,and,main.tex:764–836,Derive the three weaker deviation conditions from the stronger one.
+eq:assH.lower.simple,rmk:last-deviation-implies-the-earlier-two,and,main.tex:764–836,Derive the three weaker deviation conditions from the stronger one.
+lem:highest-order-m.separated,rmk:last-deviation-implies-the-earlier-two,and,main.tex:764–836,Derive the three weaker deviation conditions from the stronger one.
+onH.Lagrangianlowerbound,step:lagrangian-lower,and,main.tex:850–854,Convexity and monotonicity provide the global lower energy bound.
+rmk:cxty,step:lagrangian-lower,and,main.tex:850–854,Convexity and monotonicity provide the global lower energy bound.
+onm0.lowerbound,step:initial-positive,and,main.tex:867–869,Positive minimum on the compact torus.
+standing:data,step:initial-positive,and,main.tex:867–869,Positive minimum on the compact torus.
+ext:extreme-value,step:initial-positive,and,main.tex:867–869,Positive minimum on the compact torus.
+Hamiltonian-split-form,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+exH0,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+exf,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+gmon,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+onf.growth,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+ong-upper-growth,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+onH0.growth,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+onDpg-upper-growth,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+ext:Young,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+rmk:last-deviation-implies-the-earlier-two,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+gLagrange-bound,lem:H0fg-implies,and,main.tex:920–956,Verify each structural assumption for the split form.
+onH0.growth,exH0,and,main.tex:879–887,Principal-Hamiltonian condition.
+onf.growth,exf,and,main.tex:890–894,Coupling condition.
+gmon,exg,and,main.tex:896–913,Perturbation conditions.
+ong-upper-growth,exg,and,main.tex:896–913,Perturbation conditions.
+onDpg-upper-growth,exg,and,main.tex:896–913,Perturbation conditions.
+gLagrange-bound,exg,and,main.tex:896–913,Perturbation conditions.
+lem:H0fg-implies,exm:sep,and,main.tex:970–986,Verify explicit negative density powers and potential.
+radial-eigenvalue,sym-jac-positive,and,main.tex:1038–1058,Block positivity from a positive Schur complement.
+ext:Schur,sym-jac-positive,and,main.tex:1038–1058,Block positivity from a positive Schur complement.
+sym-jac-positive,gmon-verify,and,main.tex:1032,Integrate a nonnegative Jacobian pairing.
+gmon-ftc,gmon-verify,and,main.tex:1032,Integrate a nonnegative Jacobian pairing.
+ext:FTC,gmon-ftc,and,main.tex:1032,FTC also across a possible zero of the momentum segment.
+gap:nonsep-FTC,gmon-ftc,and,main.tex:1032,FTC also across a possible zero of the momentum segment.
+ext:Young,step:nonsep-growth,and,main.tex:1060–1068,Exponent identity and Young estimate.
+ext:Young,step:nonsep-gradient,and,main.tex:1071–1119,Compare powers and absorb with Young.
+gmon-verify,exm:nonsep,and,main.tex:1000–1119,Check monotonicity and growth for the explicit example.
+step:nonsep-growth,exm:nonsep,and,main.tex:1000–1119,Check monotonicity and growth for the explicit example.
+step:nonsep-gradient,exm:nonsep,and,main.tex:1000–1119,Check monotonicity and growth for the explicit example.
+lem:H0fg-implies,exm:nonsep,and,main.tex:1000–1119,Check monotonicity and growth for the explicit example.
+P.vi-defs,def:prelim,and,main.tex:1130–1141,Reuse linear definitions after affine identification.
+P.vi-defs,defitem:coercive,and,main.tex:1134,Existing core definition with affine base-point adapter.
+P.vi-defs,defitem:hemicont,and,main.tex:1136–1141,Existing core definition with affine segment adapter.
+P.vi-defs,def:abstract-vi,and,main.tex:1145–1156,Reuse native weak/strong VI predicates after translation.
+def:abstract-vi,eq:weakIneqA,and,main.tex:1148,Weak VI formula.
+def:abstract-vi,eq:strongVI.IneqA,and,main.tex:1153,Strong VI formula.
+defitem:hemicont,rmk:hemicontinuous-upgrade,and,main.tex:1160–1161,Segment argument gives strong VI.
+eq:weakIneqA,rmk:hemicontinuous-upgrade,and,main.tex:1160–1161,Segment argument gives strong VI.
+P.vi,rmk:hemicontinuous-upgrade,and,main.tex:1160–1161,Segment argument gives strong VI.
+P.vi,ext:FGU-VI,and,main.tex:1184,Project contains the vector-space core cited by the source.
+def:prelim,step:affine-translation,and,main.tex:1184,Translate set and operator by z0.
+def:abstract-vi,step:affine-translation,and,main.tex:1184,Translate set and operator by z0.
+ext:FGU-VI,thm:monotone.abstract-weak,and,main.tex:1184,Affine existence and strong conclusion.
+step:affine-translation,thm:monotone.abstract-weak,and,main.tex:1184,Affine existence and strong conclusion.
+rmk:hemicontinuous-upgrade,thm:monotone.abstract-weak,and,main.tex:1184,Affine existence and strong conclusion.
+ext:Radon,lem:dense.restr-cont,and,main.tex:1205–1230,Regular approximation followed by bounded truncation and fixed-set extension.
+ext:Urysohn,lem:dense.restr-cont,and,main.tex:1205–1230,Regular approximation followed by bounded truncation and fixed-set extension.
+ext:Tietze,lem:dense.restr-cont,and,main.tex:1205–1230,Regular approximation followed by bounded truncation and fixed-set extension.
+ext:simple-approx,lem:dense.restr-cont,and,main.tex:1205–1230,Regular approximation followed by bounded truncation and fixed-set extension.
+ext:ae-subsequence,lem:dense.restr-cont,and,main.tex:1205–1230,Regular approximation followed by bounded truncation and fixed-set extension.
+gap:torus-kernel,kernel-mollification,and,main.tex:1238–1240,Small-scale periodic realization is implicit.
+kernel-mollification,K-int-C-vol:formula,and,main.tex:1248,Mass and local-volume calculation.
+eq:cylinders,K-int-C-vol:formula,and,main.tex:1248,Mass and local-volume calculation.
+eq:cylinders,step:ordered-cover,and,main.tex:1270–1282,Nested scales permit a disjoint cover with bounded enlargement.
+gap:cylinder-cover,step:ordered-cover,and,main.tex:1270–1282,Nested scales permit a disjoint cover with bounded enlargement.
+step:ordered-cover,HL-max-analogue-weak-1-1,and,main.tex:1278–1282,Sum disjoint-cylinder integrals.
+HL-max-analogue-weak-1-1,lem:HL-max-analogue-weak-1-1,and,main.tex:1282,Weak-type conclusion.
+lem:HL-max-analogue-weak-1-1,lim-neq-zero-means-limsup-geq-delta,and,main.tex:1312–1318,Reduce oscillation to arbitrarily small continuous approximation error.
+ext:continuous-density,lim-neq-zero-means-limsup-geq-delta,and,main.tex:1312–1318,Reduce oscillation to arbitrarily small continuous approximation error.
+ext:Minkowski-Markov,lim-neq-zero-means-limsup-geq-delta,and,main.tex:1312–1318,Reduce oscillation to arbitrarily small continuous approximation error.
+lim-neq-zero-means-limsup-geq-delta,xi-tau-n.adapted.Lebesgue,and,main.tex:1306–1318,Null oscillation superlevels imply differentiation.
+adapted.lebesgue-caratheodory,lebesgue-point-at-composition,and,main.tex:1320–1323,Truncate the polynomial-growth composition.
+xi-tau-n.adapted.Lebesgue,lebesgue-point-at-composition,and,main.tex:1320–1323,Truncate the polynomial-growth composition.
+gap:composition-truncation,lebesgue-point-at-composition,and,main.tex:1320–1323,Truncate the polynomial-growth composition.
+lebesgue-point-at-composition,half-convolution-lebesgue-point-approximation,and,main.tex:1325–1332,Bound the kernel by the cylinder average.
+K-int-C-vol:formula,half-convolution-lebesgue-point-approximation,and,main.tex:1325–1332,Bound the kernel by the cylinder average.
+kernel-mollification,half-convolution-lebesgue-point-approximation,and,main.tex:1325–1332,Bound the kernel by the cylinder average.
+half-convolution-lebesgue-point-approximation,lem:mollification-convergence-with-adapted.Lebesgue,and,main.tex:1332,Conclude the composition approximation.
+ext:Bogachev,lub-lemma,and,main.tex:1335–1344,Adapt countable essential supremum; codomain needs clarification.
+gap:envelope-finite,lub-lemma,and,main.tex:1335–1344,Adapt countable essential supremum; codomain needs clarification.
+ext:AFP-chain,lem:bv-chain,and,main.tex:1347–1395,Use full derivative locally in this subsection as explicitly stated at 1370.
+standing:BV,lem:bv-chain,and,main.tex:1347–1395,Use full derivative locally in this subsection as explicitly stated at 1370.
+lem:bv-chain,cor:bv-chain,and,main.tex:1420–1439,Apply absolute-value chain rule and choose signs on the negligible derivative set.
+ext:BV-jump-null,cor:bv-chain,and,main.tex:1420–1439,Apply absolute-value chain rule and choose signs on the negligible derivative set.
+eq:alpha.beta,step:regularized-space,and,main.tex:1450–1455,Define gamma and the terminal-zero Sobolev space.
+standing:domain,step:regularized-space,and,main.tex:1450–1455,Define gamma and the terminal-zero Sobolev space.
+gap:cylinder-sobolev,step:regularized-space,and,main.tex:1450–1455,Define gamma and the terminal-zero Sobolev space.
+step:regularized-space,step:regularized-set,and,main.tex:1455–1459,Affine nonnegative-density admissible set.
+prob.mfg,step:regularized-set,and,main.tex:1455–1459,Affine nonnegative-density admissible set.
+step:regularized-set,defA,and,main.tex:1459–1465,Define the dual pairing.
+prob.mfg,defA,and,main.tex:1459–1465,Define the dual pairing.
+defA,step:A-properties,and,main.tex:1472–1483,Well-defined dual pairings and trace term.
+res:H.upper.simple,step:A-properties,and,main.tex:1472–1483,Well-defined dual pairings and trace term.
+eq:assH.lower.simple,step:A-properties,and,main.tex:1472–1483,Well-defined dual pairings and trace term.
+ext:Holder,step:A-properties,and,main.tex:1472–1483,Well-defined dual pairings and trace term.
+eq:assH.potential,step:A-properties,and,main.tex:1472–1483,Well-defined dual pairings and trace term.
+eq:assH.DpH.upper.simple,step:A-properties,and,main.tex:1472–1483,Well-defined dual pairings and trace term.
+gap:sobolev-trace,step:A-properties,and,main.tex:1472–1483,Well-defined dual pairings and trace term.
+gap:caratheodory,step:A-properties,and,main.tex:1472–1483,Well-defined dual pairings and trace term.
+hmon,step:A-properties,and,main.tex:1494–1497,Monotonicity and hemicontinuity.
+standing:data,step:A-properties,and,main.tex:1494–1497,Monotonicity and hemicontinuity.
+ext:DCT,step:A-properties,and,main.tex:1494–1497,Monotonicity and hemicontinuity.
+defA,defAepsi,and,main.tex:1501–1505,Add gamma-power derivative energy.
+step:regularized-space,defAepsi,and,main.tex:1501–1505,Add gamma-power derivative energy.
+defAepsi,step:gamma-monotone,and,main.tex:1516–1519,The regularization is monotone by convexity of its energy.
+ext:Holder,step:gamma-monotone,and,main.tex:1516–1519,The regularization is monotone by convexity of its energy.
+defA,eq:coercive-test.Aepsi,and,main.tex:1522–1530,"Expand at base point (0,uT)."
+defAepsi,eq:coercive-test.Aepsi,and,main.tex:1522–1530,"Expand at base point (0,uT)."
+eq:coercive-test.Aepsi,eq:coercive.Aepsi,and,main.tex:1533–1540,Apply pointwise growth and absorption.
+dphdotp-minus-h.lower.bound,eq:coercive.Aepsi,and,main.tex:1533–1540,Apply pointwise growth and absorption.
+eq:assH.lower.simple,eq:coercive.Aepsi,and,main.tex:1533–1540,Apply pointwise growth and absorption.
+eq:assH.DpH.upper.simple,eq:coercive.Aepsi,and,main.tex:1533–1540,Apply pointwise growth and absorption.
+eq:assH.potential,eq:coercive.Aepsi,and,main.tex:1533–1540,Apply pointwise growth and absorption.
+ext:Young,eq:coercive.Aepsi,and,main.tex:1533–1540,Apply pointwise growth and absorption.
+eq:coercive.Aepsi,step:coercive,and,main.tex:1542–1547,Terminal-zero Poincare completes coercivity.
+ext:Young,step:coercive,and,main.tex:1542–1547,Terminal-zero Poincare completes coercivity.
+gap:sobolev-trace,step:coercive,and,main.tex:1542–1547,Terminal-zero Poincare completes coercivity.
+P.reflexive,gap:cylinder-sobolev,and,main.tex:1550,Existing product/closed-subspace and scalar Lp tools; the Sobolev identification is still missing.
+P.lp,gap:cylinder-sobolev,and,main.tex:1550,Existing product/closed-subspace and scalar Lp tools; the Sobolev identification is still missing.
+step:A-properties,prop:regularized-solutions,and,main.tex:1516–1550,Apply the affine monotone theorem; this target uses no BV.
+step:gamma-monotone,prop:regularized-solutions,and,main.tex:1516–1550,Apply the affine monotone theorem; this target uses no BV.
+step:coercive,prop:regularized-solutions,and,main.tex:1516–1550,Apply the affine monotone theorem; this target uses no BV.
+gap:cylinder-sobolev,prop:regularized-solutions,and,main.tex:1516–1550,Apply the affine monotone theorem; this target uses no BV.
+P.lp,prop:regularized-solutions,and,main.tex:1516–1550,Apply the affine monotone theorem; this target uses no BV.
+thm:monotone.abstract-weak,prop:regularized-solutions,and,main.tex:1516–1550,Apply the affine monotone theorem; this target uses no BV.
+ext:DCT,prop:regularized-solutions,and,main.tex:1516–1550,Apply the affine monotone theorem; this target uses no BV.
+prop:regularized-solutions,hjb-strong-epsi,and,main.tex:1577–1588,Density variations recover HJ complementarity.
+defAepsi,hjb-strong-epsi,and,main.tex:1577–1588,Density variations recover HJ complementarity.
+prop:regularized-solutions,transport-strong-epsi,and,main.tex:1589–1597,Two-sided value variations recover transport.
+defAepsi,transport-strong-epsi,and,main.tex:1589–1597,Two-sided value variations recover transport.
+hjb-strong-epsi,lem:strong-epsi,and,main.tex:1597,Collect the regularized equations.
+transport-strong-epsi,lem:strong-epsi,and,main.tex:1597,Collect the regularized equations.
+hjb-strong-epsi,hjb-times-m,and,main.tex:1621,Multiply by the regularized density.
+transport-strong-epsi,transport-against-u,and,main.tex:1625,Test by u-epsilon minus uT.
+hjb-times-m,basic-equality,and,main.tex:1632,Cancel time terms.
+transport-against-u,basic-equality,and,main.tex:1632,Cancel time terms.
+basic-equality,first-estimate-crude,and,main.tex:1641,Apply Hamiltonian growth.
+dphdotp-minus-h.lower.bound,first-estimate-crude,and,main.tex:1641,Apply Hamiltonian growth.
+eq:assH.DpH.upper.simple,first-estimate-crude,and,main.tex:1641,Apply Hamiltonian growth.
+first-estimate-crude,first-estimate,and,main.tex:1652–1660,Absorb lower powers; uniform estimates have epsilon at most one.
+ext:Young,first-estimate,and,main.tex:1652–1660,Absorb lower powers; uniform estimates have epsilon at most one.
+eq:assH.potential,first-estimate,and,main.tex:1652–1660,Absorb lower powers; uniform estimates have epsilon at most one.
+standing:epsilon,first-estimate,and,main.tex:1652–1660,Absorb lower powers; uniform estimates have epsilon at most one.
+hjb-strong-epsi,hjb-estimated-wo-Du,and,main.tex:1670,Drop the coercive gradient contribution.
+eq:assH.lower.simple,hjb-estimated-wo-Du,and,main.tex:1670,Drop the coercive gradient contribution.
+hjb-estimated-wo-Du,ut-minus-bound.in-terms-of-m,and,main.tex:1676,Raise the negative part to beta-prime.
+eq:assH.potential,ut-minus-bound.in-terms-of-m,and,main.tex:1676,Raise the negative part to beta-prime.
+hjb-estimated-wo-Du,pre-sesqui-estimate.for-remark-reference,and,main.tex:1681,Integrate backward from terminal time.
+gap:sobolev-trace,pre-sesqui-estimate.for-remark-reference,and,main.tex:1681,Integrate backward from terminal time.
+pre-sesqui-estimate.for-remark-reference,sesqui-estimate,and,main.tex:1687,Time Holder controls slice powers.
+ext:Holder,sesqui-estimate,and,main.tex:1687,Time Holder controls slice powers.
+sesqui-estimate,second-estimate,and,main.tex:1694,Integrate the slice estimate in space.
+eq:assH.potential,second-estimate,and,main.tex:1694,Integrate the slice estimate in space.
+first-estimate,u.initial.m0,and,main.tex:1703,Final energy absorption.
+second-estimate,u.initial.m0,and,main.tex:1703,Final energy absorption.
+ext:Young,u.initial.m0,and,main.tex:1703,Final energy absorption.
+first-estimate,mDu-basic,and,main.tex:1703,Final energy absorption.
+second-estimate,mDu-basic,and,main.tex:1703,Final energy absorption.
+ext:Young,mDu-basic,and,main.tex:1703,Final energy absorption.
+first-estimate,m.bound,and,main.tex:1703,Final energy absorption.
+second-estimate,m.bound,and,main.tex:1703,Final energy absorption.
+ext:Young,m.bound,and,main.tex:1703,Final energy absorption.
+first-estimate,epsi-dependent-bound,and,main.tex:1703,Final energy absorption.
+second-estimate,epsi-dependent-bound,and,main.tex:1703,Final energy absorption.
+ext:Young,epsi-dependent-bound,and,main.tex:1703,Final energy absorption.
+m.bound,ut-minus-bound,and,main.tex:1705,Insert the density bound.
+ut-minus-bound.in-terms-of-m,ut-minus-bound,and,main.tex:1705,Insert the density bound.
+m.bound,u.upper.beta'-uniform-in-time,and,main.tex:1705,Insert the density bound.
+second-estimate,u.upper.beta'-uniform-in-time,and,main.tex:1705,Insert the density bound.
+u.initial.m0,prop:uinitial.and.m.bound,and,main.tex:1705,Collect uniform estimates.
+mDu-basic,prop:uinitial.and.m.bound,and,main.tex:1705,Collect uniform estimates.
+m.bound,prop:uinitial.and.m.bound,and,main.tex:1705,Collect uniform estimates.
+epsi-dependent-bound,prop:uinitial.and.m.bound,and,main.tex:1705,Collect uniform estimates.
+ut-minus-bound,prop:uinitial.and.m.bound,and,main.tex:1705,Collect uniform estimates.
+u.upper.beta'-uniform-in-time,prop:uinitial.and.m.bound,and,main.tex:1705,Collect uniform estimates.
+transport-strong-epsi,transport-epsi-on.one.side,and,main.tex:1728–1732,Use a terminal-zero negative-part test.
+gap:sobolev-lattice,transport-epsi-on.one.side,and,main.tex:1728–1732,Use a terminal-zero negative-part test.
+gap:sobolev-trace,transport-epsi-on.one.side,and,main.tex:1728–1732,Use a terminal-zero negative-part test.
+onH.Lagrangianlowerbound,lagrangian-lower-bound-taken.as.c,and,main.tex:1734,Choose a positive zero-state upper bound.
+transport-epsi-on.one.side,transport-epsi-one.side-applied.at.u,and,main.tex:1738,Insert the affine barrier.
+lagrangian-lower-bound-taken.as.c,transport-epsi-one.side-applied.at.u,and,main.tex:1738,Insert the affine barrier.
+eq:alpha.beta,remove-u-epsi-by-increasing-function-trick-blue,and,main.tex:1749,Monotonicity of the signed gamma power.
+transport-epsi-one.side-applied.at.u,transport-one-side-applied-and-cleaned,and,main.tex:1749,Clean the barrier inequality and boundary term.
+remove-u-epsi-by-increasing-function-trick-blue,transport-one-side-applied-and-cleaned,and,main.tex:1749,Clean the barrier inequality and boundary term.
+gap:sobolev-trace,transport-one-side-applied-and-cleaned,and,main.tex:1749,Clean the barrier inequality and boundary term.
+hjb-strong-epsi,integrand-on-the-negative-part-of-test-function-also-negative-blue,and,main.tex:1756,Convexity makes the tested integrand nonpositive.
+rmk:cxty,integrand-on-the-negative-part-of-test-function-also-negative-blue,and,main.tex:1756,Convexity makes the tested integrand nonpositive.
+lagrangian-lower-bound-taken.as.c,integrand-on-the-negative-part-of-test-function-also-negative-blue,and,main.tex:1756,Convexity makes the tested integrand nonpositive.
+transport-one-side-applied-and-cleaned,step:barrier-rigidity,and,main.tex:1764–1806,All nonnegative terms vanish.
+integrand-on-the-negative-part-of-test-function-also-negative-blue,step:barrier-rigidity,and,main.tex:1764–1806,All nonnegative terms vanish.
+remove-u-epsi-by-increasing-function-trick-blue,step:barrier-rigidity,and,main.tex:1764–1806,All nonnegative terms vanish.
+step:barrier-rigidity,eq:lower-bound-w,and,main.tex:1792–1806,Conclude the lower bound on every slice.
+gap:sobolev-trace,eq:lower-bound-w,and,main.tex:1792–1806,Conclude the lower bound on every slice.
+eq:lower-bound-w,prop:uepsi-lower-bound-A,and,main.tex:1806,Lagrangian route conclusion.
+step:initial-positive,u-lower-L1-uniform-in-time:initial-time,and,main.tex:1834,Remove the positive initial-density weight.
+u.initial.m0,u-lower-L1-uniform-in-time:initial-time,and,main.tex:1834,Remove the positive initial-density weight.
+u-lower-L1-uniform-in-time:initial-time,u-lower-L1-uniform-in-time,and,main.tex:1838,Propagate the initial lower L1 bound forward.
+hjb-estimated-wo-Du,u-lower-L1-uniform-in-time,and,main.tex:1838,Propagate the initial lower L1 bound forward.
+m.bound,u-lower-L1-uniform-in-time,and,main.tex:1838,Propagate the initial lower L1 bound forward.
+eq:assH.potential,u-lower-L1-uniform-in-time,and,main.tex:1838,Propagate the initial lower L1 bound forward.
+u-lower-L1-uniform-in-time,prop:uepsi-lower-bound-B,and,main.tex:1842,Positive-initial-density route conclusion.
+prop:uepsi-lower-bound-A,prop:uinitial.lower,or,main.tex:1852–1853,OR: Lagrangian bound suffices; integrate the pointwise bound.
+prop:uepsi-lower-bound-B,prop:uinitial.lower,or,main.tex:1854,OR: strictly positive initial density suffices.
+ut-minus-bound,ut-plus-bound,and,main.tex:1873–1875,Use total time variation and endpoint traces.
+prop:uinitial.lower,ut-plus-bound,and,main.tex:1873–1875,Use total time variation and endpoint traces.
+gap:sobolev-trace,ut-plus-bound,and,main.tex:1873–1875,Use total time variation and endpoint traces.
+hjb-strong-epsi,Du-alpha-upper-bound:hjb+Hlower,and,main.tex:1878,Pointwise gradient estimate.
+eq:assH.lower.simple,Du-alpha-upper-bound:hjb+Hlower,and,main.tex:1878,Pointwise gradient estimate.
+Du-alpha-upper-bound:hjb+Hlower,Du.bound,and,main.tex:1886,Integrate the pointwise estimate.
+m.bound,Du.bound,and,main.tex:1886,Integrate the pointwise estimate.
+eq:assH.potential,Du.bound,and,main.tex:1886,Integrate the pointwise estimate.
+ut-plus-bound,Du.bound,and,main.tex:1886,Integrate the pointwise estimate.
+ut-plus-bound,prop:Du.bound,and,main.tex:1886,Collect derivative bounds.
+Du.bound,prop:Du.bound,and,main.tex:1886,Collect derivative bounds.
+step:regularized-space,step:shifted-regularized,and,main.tex:1889–1898,Shift and extend by terminal data.
+gap:sobolev-trace,step:shifted-regularized,and,main.tex:1889–1898,Shift and extend by terminal data.
+hjb-strong-epsi,hjb-times-m.epsi-delta.shifted,and,main.tex:1909,Shifted HJ against the other density.
+step:shifted-regularized,hjb-times-m.epsi-delta.shifted,and,main.tex:1909,Shifted HJ against the other density.
+transport-strong-epsi,transport-against-u.epsi-delta-shifted,and,main.tex:1913,Test transport with the shifted value.
+step:shifted-regularized,transport-against-u.epsi-delta-shifted,and,main.tex:1913,Test transport with the shifted value.
+hjb-times-m.epsi-delta.shifted,basic-equality.epsi-delta-shifted,and,main.tex:1921,Cancel time terms in the cross pairing.
+transport-against-u.epsi-delta-shifted,basic-equality.epsi-delta-shifted,and,main.tex:1921,Cancel time terms in the cross pairing.
+basic-equality.epsi-delta-shifted,crude-estimate.epsi-delta-shifted,and,main.tex:1930,Growth and lower traces bound the cross terms.
+eq:assH.lower.simple,crude-estimate.epsi-delta-shifted,and,main.tex:1930,Growth and lower traces bound the cross terms.
+eq:assH.DpH.upper.simple,crude-estimate.epsi-delta-shifted,and,main.tex:1930,Growth and lower traces bound the cross terms.
+prop:uinitial.lower,crude-estimate.epsi-delta-shifted,and,main.tex:1930,Growth and lower traces bound the cross terms.
+crude-estimate.epsi-delta-shifted,estimate.epsi-delta-shifted,and,main.tex:1939,Absorb mixed powers.
+eq:assH.potential,estimate.epsi-delta-shifted,and,main.tex:1939,Absorb mixed powers.
+m.bound,estimate.epsi-delta-shifted,and,main.tex:1939,Absorb mixed powers.
+ext:Young,estimate.epsi-delta-shifted,and,main.tex:1939,Absorb mixed powers.
+estimate.epsi-delta-shifted,mDu-advanced,and,main.tex:1947,Use epsilon-prime at most epsilon and the two energy bounds.
+mDu-basic,mDu-advanced,and,main.tex:1947,Use epsilon-prime at most epsilon and the two energy bounds.
+m.bound,mDu-advanced,and,main.tex:1947,Use epsilon-prime at most epsilon and the two energy bounds.
+epsi-dependent-bound,mDu-advanced,and,main.tex:1947,Use epsilon-prime at most epsilon and the two energy bounds.
+standing:epsilon,mDu-advanced,and,main.tex:1947,Use epsilon-prime at most epsilon and the two energy bounds.
+mDu-advanced,cross-estimate,and,main.tex:1947,Collect the cross bound.
+gap:sobolev-lattice,step:positive-weight,and,main.tex:1969–1990,"OPTIONAL extra estimate, explicitly unused for weak.exists at 1952."
+gap:sobolev-trace,step:positive-weight,and,main.tex:1969–1990,"OPTIONAL extra estimate, explicitly unused for weak.exists at 1952."
+Du-alpha-upper-bound:hjb+Hlower,step:positive-weight,and,main.tex:1969–1990,"OPTIONAL extra estimate, explicitly unused for weak.exists at 1952."
+m.bound,step:positive-weight,and,main.tex:1969–1990,"OPTIONAL extra estimate, explicitly unused for weak.exists at 1952."
+eq:assH.potential,step:positive-weight,and,main.tex:1969–1990,"OPTIONAL extra estimate, explicitly unused for weak.exists at 1952."
+u.upper.beta'-uniform-in-time,step:positive-weight,and,main.tex:1969–1990,"OPTIONAL extra estimate, explicitly unused for weak.exists at 1952."
+step:positive-weight,uplus-grad-bound-v2,and,main.tex:1995–1997,Remove the upper truncation.
+ext:MCT,uplus-grad-bound-v2,and,main.tex:1995–1997,Remove the upper truncation.
+u.upper.beta'-uniform-in-time,uminus-integral-bound-v2,and,main.tex:2020–2022,OPTIONAL spatial Sobolev estimate.
+prop:uinitial.lower,uminus-integral-bound-v2,and,main.tex:2020–2022,OPTIONAL spatial Sobolev estimate.
+gap:slice-embedding,uminus-integral-bound-v2,and,main.tex:2020–2022,OPTIONAL spatial Sobolev estimate.
+Du.bound,uminus-integral-bound-v2,and,main.tex:2020–2022,OPTIONAL spatial Sobolev estimate.
+uminus-integral-bound-v2,alpha-star-space-minimize-over-time,and,main.tex:2024,Choose an early slice with bounded norm.
+hjb-estimated-wo-Du,uminus-forward-bound,and,main.tex:2029–2037,Propagate the early slice estimate.
+alpha-star-space-minimize-over-time,uminus-forward-bound,and,main.tex:2029–2037,Propagate the early slice estimate.
+m.bound,uminus-forward-bound,and,main.tex:2029–2037,Propagate the early slice estimate.
+eq:assH.potential,uminus-forward-bound,and,main.tex:2029–2037,Propagate the early slice estimate.
+ext:Holder,uminus-forward-bound,and,main.tex:2029–2037,Propagate the early slice estimate.
+uminus-integral-bound-v2,step:slice-sobolev,and,main.tex:2037,Collect OPTIONAL estimates only.
+uminus-forward-bound,step:slice-sobolev,and,main.tex:2037,Collect OPTIONAL estimates only.
+prop:regularized-solutions,step:compactness,and,main.tex:2047–2059,Extract simultaneous subsequences; BV convergence includes strong L1.
+m.bound,step:compactness,and,main.tex:2047–2059,Extract simultaneous subsequences; BV convergence includes strong L1.
+ut-minus-bound,step:compactness,and,main.tex:2047–2059,Extract simultaneous subsequences; BV convergence includes strong L1.
+ut-plus-bound,step:compactness,and,main.tex:2047–2059,Extract simultaneous subsequences; BV convergence includes strong L1.
+Du.bound,step:compactness,and,main.tex:2047–2059,Extract simultaneous subsequences; BV convergence includes strong L1.
+gap:bv-compactness,step:compactness,and,main.tex:2047–2059,Extract simultaneous subsequences; BV convergence includes strong L1.
+gap:bv-trace-green,step:compactness,and,main.tex:2047–2059,Extract simultaneous subsequences; BV convergence includes strong L1.
+P.lp,step:compactness,and,main.tex:2047–2059,Extract simultaneous subsequences; BV convergence includes strong L1.
+step:compactness,step:negative-time-limit,and,main.tex:2060–2061,Positive-measure domination gives the negative derivative bound.
+u.upper.beta'-uniform-in-time,step:initial-trace-measure,and,main.tex:2063–2068,Keep the endpoint limit as a separate signed measure.
+prop:uinitial.lower,step:initial-trace-measure,and,main.tex:2063–2068,Keep the endpoint limit as a separate signed measure.
+gap:radon-compactness,step:initial-trace-measure,and,main.tex:2063–2068,Keep the endpoint limit as a separate signed measure.
+prop:regularized-solutions,variational-ineq-epsi,and,main.tex:2070,Move the operator to the fixed test by monotonicity.
+defAepsi,variational-ineq-epsi,and,main.tex:2070,Move the operator to the fixed test by monotonicity.
+step:A-properties,variational-ineq-epsi,and,main.tex:2070,Move the operator to the fixed test by monotonicity.
+step:compactness,green-limit-argument,and,main.tex:2082–2097,Identify the measure limit including endpoint defects.
+step:initial-trace-measure,green-limit-argument,and,main.tex:2082–2097,Identify the measure limit including endpoint defects.
+gap:bv-trace-green,green-limit-argument,and,main.tex:2082–2097,Identify the measure limit including endpoint defects.
+variational-ineq-epsi,step:minty-defects,and,main.tex:2080–2108,Cancel defects using mu(0)=m0; do not assume trace continuity under weak BV convergence.
+eq:assH.lower.simple,step:minty-defects,and,main.tex:2080–2108,Cancel defects using mu(0)=m0; do not assume trace continuity under weak BV convergence.
+res:H.upper.simple,step:minty-defects,and,main.tex:2080–2108,Cancel defects using mu(0)=m0; do not assume trace continuity under weak BV convergence.
+eq:assH.DpH.upper.simple,step:minty-defects,and,main.tex:2080–2108,Cancel defects using mu(0)=m0; do not assume trace continuity under weak BV convergence.
+ut-minus-bound,step:minty-defects,and,main.tex:2080–2108,Cancel defects using mu(0)=m0; do not assume trace continuity under weak BV convergence.
+ut-plus-bound,step:minty-defects,and,main.tex:2080–2108,Cancel defects using mu(0)=m0; do not assume trace continuity under weak BV convergence.
+Du.bound,step:minty-defects,and,main.tex:2080–2108,Cancel defects using mu(0)=m0; do not assume trace continuity under weak BV convergence.
+green-limit-argument,step:minty-defects,and,main.tex:2080–2108,Cancel defects using mu(0)=m0; do not assume trace continuity under weak BV convergence.
+def.weak.sol,step:minty-defects,and,main.tex:2080–2108,Cancel defects using mu(0)=m0; do not assume trace continuity under weak BV convergence.
+mDu-advanced,step:shift-limit,and,main.tex:2110–2125,"First fix epsilon, then use truncated weights and send the weight cutoff to infinity."
+step:compactness,step:shift-limit,and,main.tex:2110–2125,"First fix epsilon, then use truncated weights and send the weight cutoff to infinity."
+gap:weighted-weak-lsc,step:shift-limit,and,main.tex:2110–2125,"First fix epsilon, then use truncated weights and send the weight cutoff to infinity."
+ext:MCT,step:shift-limit,and,main.tex:2110–2125,"First fix epsilon, then use truncated weights and send the weight cutoff to infinity."
+step:compactness,weak.exists,and,main.tex:2061–2125,Core existence with four bounds; the conditional fifth bound is separate.
+step:negative-time-limit,weak.exists,and,main.tex:2061–2125,Core existence with four bounds; the conditional fifth bound is separate.
+step:minty-defects,weak.exists,and,main.tex:2061–2125,Core existence with four bounds; the conditional fifth bound is separate.
+step:shift-limit,weak.exists,and,main.tex:2061–2125,Core existence with four bounds; the conditional fifth bound is separate.
+rmk:cxty,step:H-positive-limit,and,main.tex:2127–2141,EXTRA hypothesis only: tangent domination of the positive residual.
+hjb-strong-epsi,step:H-positive-limit,and,main.tex:2127–2141,EXTRA hypothesis only: tangent domination of the positive residual.
+eq:high-order-p.has-no-m,step:H-positive-limit,and,main.tex:2127–2141,EXTRA hypothesis only: tangent domination of the positive residual.
+Du.bound,step:H-positive-limit,and,main.tex:2127–2141,EXTRA hypothesis only: tangent domination of the positive residual.
+m.bound,step:H-positive-limit,and,main.tex:2127–2141,EXTRA hypothesis only: tangent domination of the positive residual.
+P.lp,step:H-positive-limit,and,main.tex:2127–2141,EXTRA hypothesis only: tangent domination of the positive residual.
+step:compactness,step:H-positive-limit,and,main.tex:2127–2141,EXTRA hypothesis only: tangent domination of the positive residual.
+eq:assH.DpH.upper.simple,step:H-positive-limit,and,main.tex:2127–2141,EXTRA hypothesis only: tangent domination of the positive residual.
+weak.exists,step:weak-enhanced,and,"main.tex:363–365,2127–2141",Conditional fifth-bound enhancement of the constructed solution.
+step:H-positive-limit,step:weak-enhanced,and,"main.tex:363–365,2127–2141",Conditional fifth-bound enhancement of the constructed solution.
+standing:BV,integrability.further.ut,and,"main.tex:359,519–525",Schema for density of the negative derivative measure; not a construction edge.
+standing:BV,integrability.further.H,and,"main.tex:364,519–525",Schema for positive residual measure; not a construction edge.
+standing:exponents,integrability.further.m,and,main.tex:357,Density integrability schema.
+standing:exponents,integrability.further.du,and,main.tex:358,Gradient integrability schema.
+standing:domain,integrability.further.mdu,and,main.tex:360,Shifted weighted-energy schema.
+def.weak.sol,weak-sol-mu.n.seq,and,main.tex:2173–2188,Approximate bounded density tests preserving their initial trace.
+weak-sol,weak-sol-mu.n.seq,and,main.tex:2173–2188,Approximate bounded density tests preserving their initial trace.
+lem:dense.restr-cont,weak-sol-mu.n.seq,and,main.tex:2173–2188,Approximate bounded density tests preserving their initial trace.
+weak-sol-mu.n.seq,weak-sol-mu-borel,and,main.tex:2188–2197,Pass to bounded Borel tests for the dominating finite measure.
+ext:DCT,weak-sol-mu-borel,and,main.tex:2188–2197,Pass to bounded Borel tests for the dominating finite measure.
+onH.powergrowth,weak-sol-mu-borel,and,main.tex:2188–2197,Pass to bounded Borel tests for the dominating finite measure.
+standing:BV,weak-sol-mu-borel,and,main.tex:2188–2197,Pass to bounded Borel tests for the dominating finite measure.
+weak-sol-mu-borel,weak-sol-mu-borel-ac,and,main.tex:2199–2216,"Separate ac, singular and terminal contributions."
+weak-sol-mu-borel-ac,step:borel-separation,and,main.tex:2218,Independently scale the singular/terminal Borel values.
+step:borel-separation,u.jumps.forward,and,main.tex:2218,Recover positivity and terminal trace inequality.
+weak-sol-mu-borel-ac,weak-sol-mu-improved-Linfty,and,main.tex:2218,Choose zero singular and terminal values.
+u.jumps.forward,lem:mu-improved,and,main.tex:2218,Collect enlarged density tests and forward-jump conclusions.
+weak-sol-mu-improved-Linfty,lem:mu-improved,and,main.tex:2218,Collect enlarged density tests and forward-jump conclusions.
+upsilon-HJB-upper,rmk:m-upsilon-t-integrable,and,main.tex:2254–2283,Derive weighted absolute time integrability; first interpret the preceding inequality with an integrable one-sided part.
+eq:assH.lower.simple,rmk:m-upsilon-t-integrable,and,main.tex:2254–2283,Derive weighted absolute time integrability; first interpret the preceding inequality with an integrable one-sided part.
+integrability.further.m,rmk:m-upsilon-t-integrable,and,main.tex:2254–2283,Derive weighted absolute time integrability; first interpret the preceding inequality with an integrable one-sided part.
+eq:assH.potential,rmk:m-upsilon-t-integrable,and,main.tex:2254–2283,Derive weighted absolute time integrability; first interpret the preceding inequality with an integrable one-sided part.
+ext:Holder,rmk:m-upsilon-t-integrable,and,main.tex:2254–2283,Derive weighted absolute time integrability; first interpret the preceding inequality with an integrable one-sided part.
+weak-sol-upsilon-improved,rmk:m-upsilon-t-integrable,and,main.tex:2254–2283,Derive weighted absolute time integrability; first interpret the preceding inequality with an integrable one-sided part.
+mDupsilon-shift-L1,rmk:m-upsilon-t-integrable,and,main.tex:2254–2283,Derive weighted absolute time integrability; first interpret the preceding inequality with an integrable one-sided part.
+gap:weighted-time-order,rmk:m-upsilon-t-integrable,and,main.tex:2254–2283,Derive weighted absolute time integrability; first interpret the preceding inequality with an integrable one-sided part.
+standing:BV,eq:upsilon-extension,and,main.tex:2291–2296,Extend by uT beyond T.
+standing:data,eq:upsilon-extension,and,main.tex:2291–2296,Extend by uT beyond T.
+eq:upsilon-extension,eq:upsilon-mollified,and,main.tex:2298–2303,Define the forward convolution.
+kernel-mollification,eq:upsilon-mollified,and,main.tex:2298–2303,Define the forward convolution.
+standing:BV,xi-tau-choice,and,main.tex:2305–2307,Finite derivative mass vanishes in a shrinking open initial layer.
+eq:upsilon-mollified,upsilon_n.defined,and,main.tex:2309–2313,Exact terminal correction.
+xi-tau-choice,upsilon_n.defined,and,main.tex:2309–2313,Exact terminal correction.
+standing:data,upsilon_n.defined,and,main.tex:2309–2313,Exact terminal correction.
+upsilon_n.defined,Dupsilon_n.formula,and,main.tex:2324–2329,Differentiate the spatial convolution.
+eq:upsilon-mollified,Dupsilon_n.formula,and,main.tex:2324–2329,Differentiate the spatial convolution.
+gap:bv-mollifier,Dupsilon_n.formula,and,main.tex:2324–2329,Differentiate the spatial convolution.
+Dupsilon_n.formula,Dupsilon.limit-aux,and,main.tex:2332,"Strong L^alpha convergence, with vanishing C1 terminal correction."
+Dupsilon.Lalpha,Dupsilon.limit-aux,and,main.tex:2332,"Strong L^alpha convergence, with vanishing C1 terminal correction."
+gap:one-sided-Lp,Dupsilon.limit-aux,and,main.tex:2332,"Strong L^alpha convergence, with vanishing C1 terminal correction."
+standing:data,Dupsilon.limit-aux,and,main.tex:2332,"Strong L^alpha convergence, with vanishing C1 terminal correction."
+eq:upsilon-mollified,upsilon-mollified-at-t.equals.zero,and,main.tex:2335–2345,Initial-trace Green calculation.
+gap:bv-trace-green,upsilon-mollified-at-t.equals.zero,and,main.tex:2335–2345,Initial-trace Green calculation.
+upsilon-mollified-at-t.equals.zero,upsilon-trace-limit-aux,and,main.tex:2349–2369,Control the initial variation error and convolve the trace.
+xi-tau-choice,upsilon-trace-limit-aux,and,main.tex:2349–2369,Control the initial variation error and convolve the trace.
+upsilon_n.defined,upsilon-trace-limit-aux,and,main.tex:2349–2369,Control the initial variation error and convolve the trace.
+gap:one-sided-Lp,upsilon-trace-limit-aux,and,main.tex:2349–2369,Control the initial variation error and convolve the trace.
+Dupsilon.limit-aux,lem:trace-approx,and,main.tex:2332–2369,Collect approximation statements.
+upsilon-trace-limit-aux,lem:trace-approx,and,main.tex:2332–2369,Collect approximation statements.
+P.smoothing,gap:one-sided-Lp,and,main.tex:2332–2369,"Implementation ingredients only; time extension, representative identity and two scales remain to prove."
+S.mollifier,gap:one-sided-Lp,and,main.tex:2332–2369,"Implementation ingredients only; time extension, representative identity and two scales remain to prove."
+P.torus,gap:torus-kernel,and,main.tex:1238–1248,Spatial translation and periodic-cell interfaces can support the omitted realization.
+eq:upsilon-extension,step:extension-derivative,and,main.tex:2383–2390,Nonnegative terminal jump atom.
+upsilon.jumps.forward,step:extension-derivative,and,main.tex:2383–2390,Nonnegative terminal jump atom.
+gap:bv-extension,step:extension-derivative,and,main.tex:2383–2390,Nonnegative terminal jump atom.
+step:extension-derivative,upsilon_t.singular.removed,and,main.tex:2390–2392,Remove nonnegative singular mass.
+upsilon_n.defined,upsilon_t.singular.removed,and,main.tex:2390–2392,Remove nonnegative singular mass.
+eq:upsilon-mollified,upsilon_t.singular.removed,and,main.tex:2390–2392,Remove nonnegative singular mass.
+gap:bv-mollifier,upsilon_t.singular.removed,and,main.tex:2390–2392,Remove nonnegative singular mass.
+rmk:cxty,hjb-upsilon_n.cxty.upper-bound,and,main.tex:2394–2399,Convexity at the corrected momentum.
+Dupsilon_n.formula,hjb-upsilon_n.cxty.upper-bound,and,main.tex:2394–2399,Convexity at the corrected momentum.
+ext:Jensen,hjb-upsilon_n.cxty.upper-bound,and,main.tex:2394–2399,Convexity at the corrected momentum.
+upsilon-HJB-upper,step:principal-commutator,and,main.tex:2401–2418,Define principal residual h and correction hc.
+eq:upsilon-extension,step:principal-commutator,and,main.tex:2401–2418,Define principal residual h and correction hc.
+upsilon_t.singular.removed,upsilon_n.hjb.bounded.by.two-terms,and,main.tex:2419–2423,Split the HJ upper bound.
+hjb-upsilon_n.cxty.upper-bound,upsilon_n.hjb.bounded.by.two-terms,and,main.tex:2419–2423,Split the HJ upper bound.
+step:principal-commutator,upsilon_n.hjb.bounded.by.two-terms,and,main.tex:2419–2423,Split the HJ upper bound.
+upsilon-HJB-upper,hplus-limit,and,main.tex:2439–2450,Pair strong L^(beta-prime) convergence with m.
+rmk:cxty,hplus-limit,and,main.tex:2439–2450,Pair strong L^(beta-prime) convergence with m.
+gap:one-sided-Lp,hplus-limit,and,main.tex:2439–2450,Pair strong L^(beta-prime) convergence with m.
+integrability.further.m,hplus-limit,and,main.tex:2439–2450,Pair strong L^(beta-prime) convergence with m.
+ext:Holder,hplus-limit,and,main.tex:2439–2450,Pair strong L^(beta-prime) convergence with m.
+lem:mollification-convergence-with-adapted.Lebesgue,hminus-limit,and,main.tex:2451–2462,Adapted differentiation and Fatou apply also to the scalar negative part.
+ext:Fatou,hminus-limit,and,main.tex:2451–2462,Adapted differentiation and Fatou apply also to the scalar negative part.
+hplus-limit,mh-limsup,and,main.tex:2462,Subtract the two parts before establishing full weighted finiteness.
+hminus-limit,mh-limsup,and,main.tex:2462,Subtract the two parts before establishing full weighted finiteness.
+eq:assH.lower.simple,I.n-converges-ae,and,main.tex:2477–2508,Use adapted differentiation for the Caratheodory composition.
+res:H.upper.simple,I.n-converges-ae,and,main.tex:2477–2508,Use adapted differentiation for the Caratheodory composition.
+Dupsilon.Lalpha,I.n-converges-ae,and,main.tex:2477–2508,Use adapted differentiation for the Caratheodory composition.
+lem:mollification-convergence-with-adapted.Lebesgue,I.n-converges-ae,and,main.tex:2477–2508,Use adapted differentiation for the Caratheodory composition.
+kernel-mollification,hc-leftover-converges-L1m,and,main.tex:2514–2520,The error is confined to a shrinking terminal strip.
+eq:assH.lower.simple,hc-leftover-converges-L1m,and,main.tex:2514–2520,The error is confined to a shrinking terminal strip.
+res:H.upper.simple,hc-leftover-converges-L1m,and,main.tex:2514–2520,The error is confined to a shrinking terminal strip.
+eq:assH.potential,hc-leftover-converges-L1m,and,main.tex:2514–2520,The error is confined to a shrinking terminal strip.
+integrability.further.m,hc-leftover-converges-L1m,and,main.tex:2514–2520,The error is confined to a shrinking terminal strip.
+ext:Jensen,mollification-Lqm-bound-calculation,and,main.tex:2532–2539,Bound the convolution by shifted weighted energies.
+ext:Fubini,mollification-Lqm-bound-calculation,and,main.tex:2532–2539,Bound the convolution by shifted weighted energies.
+kernel-mollification,mollification-Lqm-bound-calculation,and,main.tex:2532–2539,Bound the convolution by shifted weighted energies.
+lem:deviation-bound,integrand-estimated-devH-bound,and,main.tex:2543–2563,Choose q greater than one to cancel the subcritical power.
+eq:devH-quadruple,integrand-estimated-devH-bound,and,main.tex:2543–2563,Choose q greater than one to cancel the subcritical power.
+onH.highest-order-p.has-no-txm,integrand-estimated-devH-bound,and,main.tex:2543–2563,Choose q greater than one to cancel the subcritical power.
+integrand-estimated-devH-bound,mollification-Lqm-bound-pre.calculation,and,main.tex:2532–2564,Obtain uniform Lq control for the finite measure with density m.
+mDupsilon-shift-L1,mollification-Lqm-bound-pre.calculation,and,main.tex:2532–2564,Obtain uniform Lq control for the finite measure with density m.
+integrability.further.m,mollification-Lqm-bound-pre.calculation,and,main.tex:2532–2564,Obtain uniform Lq control for the finite measure with density m.
+eq:assH.potential,mollification-Lqm-bound-pre.calculation,and,main.tex:2532–2564,Obtain uniform Lq control for the finite measure with density m.
+mollification-Lqm-bound-calculation,mollification-Lqm-bound-pre.calculation,and,main.tex:2532–2564,Obtain uniform Lq control for the finite measure with density m.
+I.n-converges-ae,step:weighted-vitali,and,main.tex:2523–2530,Higher integrability upgrades a.e. convergence to weighted L1.
+hc-leftover-converges-L1m,step:weighted-vitali,and,main.tex:2523–2530,Higher integrability upgrades a.e. convergence to weighted L1.
+ext:Vitali,step:weighted-vitali,and,main.tex:2523–2530,Higher integrability upgrades a.e. convergence to weighted L1.
+mollification-Lqm-bound-pre.calculation,step:weighted-vitali,and,main.tex:2523–2530,Higher integrability upgrades a.e. convergence to weighted L1.
+step:weighted-vitali,mhc-lim,and,main.tex:2530,Control the interior commutator and add the terminal remainder.
+upsilon_n.hjb.bounded.by.two-terms,m-times-hjb.upsilon-limit,and,"main.tex:2427–2435,2564",Collect the weighted limsup.
+mh-limsup,m-times-hjb.upsilon-limit,and,"main.tex:2427–2435,2564",Collect the weighted limsup.
+mhc-lim,m-times-hjb.upsilon-limit,and,"main.tex:2427–2435,2564",Collect the weighted limsup.
+m-times-hjb.upsilon-limit,lem:hjb-limsup,and,main.tex:2564,Proposition conclusion.
+upsilon_n.defined,weak-sol.upsilon_n,and,main.tex:2568–2576,Smooth approximants are admissible tests.
+weak-sol-mu-improved-Linfty,weak-sol.upsilon_n,and,main.tex:2568–2576,Smooth approximants are admissible tests.
+weak-sol.upsilon_n,weak-sol-upsilon-improved,and,main.tex:2579–2601,Strong gradient/trace convergence and the HJ limsup pass the VI to BV tests.
+Dupsilon.limit-aux,weak-sol-upsilon-improved,and,main.tex:2579–2601,Strong gradient/trace convergence and the HJ limsup pass the VI to BV tests.
+gap:dominated-subsequence,weak-sol-upsilon-improved,and,main.tex:2579–2601,Strong gradient/trace convergence and the HJ limsup pass the VI to BV tests.
+eq:assH.DpH.upper.simple,weak-sol-upsilon-improved,and,main.tex:2579–2601,Strong gradient/trace convergence and the HJ limsup pass the VI to BV tests.
+res:H.upper.simple,weak-sol-upsilon-improved,and,main.tex:2579–2601,Strong gradient/trace convergence and the HJ limsup pass the VI to BV tests.
+ext:DCT,weak-sol-upsilon-improved,and,main.tex:2579–2601,Strong gradient/trace convergence and the HJ limsup pass the VI to BV tests.
+upsilon-trace-limit-aux,weak-sol-upsilon-improved,and,main.tex:2579–2601,Strong gradient/trace convergence and the HJ limsup pass the VI to BV tests.
+m-times-hjb.upsilon-limit,weak-sol-upsilon-improved,and,main.tex:2579–2601,Strong gradient/trace convergence and the HJ limsup pass the VI to BV tests.
+gap:weighted-time-order,weak-sol-upsilon-improved,and,main.tex:2579–2601,Strong gradient/trace convergence and the HJ limsup pass the VI to BV tests.
+weak-sol-upsilon-improved,lem:upsilon-improved,and,main.tex:2601,Enlarged value-test lemma.
+integrability.further.du,weak-sol-upsilon-equals-u,and,main.tex:2613–2617,The solution itself is an admissible value test.
+u.jumps.forward,weak-sol-upsilon-equals-u,and,main.tex:2613–2617,The solution itself is an admissible value test.
+integrability.further.H,weak-sol-upsilon-equals-u,and,main.tex:2613–2617,The solution itself is an admissible value test.
+integrability.further.mdu,weak-sol-upsilon-equals-u,and,main.tex:2613–2617,The solution itself is an admissible value test.
+weak-sol-upsilon-improved,weak-sol-upsilon-equals-u,and,main.tex:2613–2617,The solution itself is an admissible value test.
+weak-sol-upsilon-equals-u,step:density-reverse-fatou,and,main.tex:2624–2642,Remove bounded density cutoffs with a common integrable upper bound.
+integrability.further.m,step:density-reverse-fatou,and,main.tex:2624–2642,Remove bounded density cutoffs with a common integrable upper bound.
+integrability.further.ut,step:density-reverse-fatou,and,main.tex:2624–2642,Remove bounded density cutoffs with a common integrable upper bound.
+integrability.further.mdu,step:density-reverse-fatou,and,main.tex:2624–2642,Remove bounded density cutoffs with a common integrable upper bound.
+eq:assH.potential,step:density-reverse-fatou,and,main.tex:2624–2642,Remove bounded density cutoffs with a common integrable upper bound.
+onH.powergrowth,step:density-reverse-fatou,and,main.tex:2624–2642,Remove bounded density cutoffs with a common integrable upper bound.
+ext:reverse-Fatou,step:density-reverse-fatou,and,main.tex:2624–2642,Remove bounded density cutoffs with a common integrable upper bound.
+res:H.upper.simple,step:threshold-density,and,main.tex:2646–2655,Infimum-defined density selection.
+rmk:cxty,step:threshold-density,and,main.tex:2646–2655,Infimum-defined density selection.
+gap:threshold-measurable,step:threshold-density,and,main.tex:2646–2655,Infimum-defined density selection.
+step:threshold-density,mu-at-zero,and,main.tex:2655–2659,Threshold case zero.
+rmk:cxty,mu-at-zero,and,main.tex:2655–2659,Threshold case zero.
+step:threshold-density,mu-midrange,and,main.tex:2655–2663,Interior threshold case.
+rmk:cxty,mu-midrange,and,main.tex:2655–2663,Interior threshold case.
+step:threshold-density,step:threshold-cap,and,main.tex:2665–2668,Upper cap case.
+rmk:cxty,step:threshold-cap,and,main.tex:2665–2668,Upper cap case.
+mu-midrange,mu-above,and,main.tex:2672–2677,Selected density above m.
+step:threshold-cap,mu-above,and,main.tex:2672–2677,Selected density above m.
+rmk:cxty,mu-above,and,main.tex:2672–2677,Selected density above m.
+mu-at-zero,mu-under,and,main.tex:2680–2685,Selected density at most m.
+mu-midrange,mu-under,and,main.tex:2680–2685,Selected density at most m.
+rmk:cxty,mu-under,and,main.tex:2680–2685,Selected density at most m.
+mu-above,hjb-at-test,and,main.tex:2689–2693,The VI product has fixed sign and zero integral.
+mu-under,hjb-at-test,and,main.tex:2689–2693,The VI product has fixed sign and zero integral.
+step:density-reverse-fatou,hjb-at-test,and,main.tex:2689–2693,The VI product has fixed sign and zero integral.
+hjb-at-test,lem:vi-gives-hjb,and,main.tex:2695–2702,Recover HJ inequality and complementarity.
+mu-above,lem:vi-gives-hjb,and,main.tex:2695–2702,Recover HJ inequality and complementarity.
+mu-under,lem:vi-gives-hjb,and,main.tex:2695–2702,Recover HJ inequality and complementarity.
+mu-midrange,lem:vi-gives-hjb,and,main.tex:2695–2702,Recover HJ inequality and complementarity.
+mu-at-zero,lem:vi-gives-hjb,and,main.tex:2695–2702,Recover HJ inequality and complementarity.
+u.jumps.forward,lem:vi-gives-hjb,and,main.tex:2695–2702,Recover HJ inequality and complementarity.
+rmk:m-upsilon-t-integrable,weak-sol-desired-test-functions-truncated,and,main.tex:2711–2718,Truncate the L^beta density test.
+weak-sol-upsilon-improved,weak-sol-desired-test-functions-truncated,and,main.tex:2711–2718,Truncate the L^beta density test.
+lem:vi-gives-hjb,mutac-L1,and,main.tex:2734–2740,Weighted ac time derivative of the solution is integrable.
+u.jumps.forward,mutac-L1,and,main.tex:2734–2740,Weighted ac time derivative of the solution is integrable.
+eq:assH.lower.simple,mutac-L1,and,main.tex:2734–2740,Weighted ac time derivative of the solution is integrable.
+res:H.upper.simple,mutac-L1,and,main.tex:2734–2740,Weighted ac time derivative of the solution is integrable.
+integrability.further.m,mutac-L1,and,main.tex:2734–2740,Weighted ac time derivative of the solution is integrable.
+integrability.further.ut,mutac-L1,and,main.tex:2734–2740,Weighted ac time derivative of the solution is integrable.
+integrability.further.mdu,mutac-L1,and,main.tex:2734–2740,Weighted ac time derivative of the solution is integrable.
+weak-sol-desired-test-functions-truncated,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+eq:assH.lower.simple,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+res:H.upper.simple,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+eq:assH.DpH.upper.simple,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+ext:Young,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+ext:DCT,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+mDupsilon-shift-L1,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+integrability.further.du,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+Dupsilon.Lalpha,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+mutac-L1,full-test-functions,and,main.tex:2721–2740,Dominate all terms and remove density truncation.
+full-test-functions,transport-tested-pre.conv.comb,and,main.tex:2755–2759,Set density test equal to m.
+weak-sol-upsilon-improved,transport-tested-pre.conv.comb,and,main.tex:2755–2759,Set density test equal to m.
+transport-tested-pre.conv.comb,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+Dupsilon.Lalpha,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+upsilon.jumps.forward,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+mDupsilon-shift-L1,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+upsilon-HJB-upper,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+rmk:cxty,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+eq:assH.DpH.upper.simple,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+integrability.further.m,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+eq:assH.potential,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+integrability.further.mdu,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+ext:Young,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+ext:DCT,step:convex-linearization,and,main.tex:2762–2785,Preserve admissibility under convex interpolation and differentiate by dominated convergence.
+step:convex-linearization,transport-tested-upsilon.minus.u,and,main.tex:2785,Linearized transport inequality.
+transport-tested-upsilon.minus.u,lem:transport-tested-upsilon.minus.u,and,main.tex:2785,Testing lemma conclusion.
+integrability.further.du,step:basic-integrability,and,main.tex:2791–2809,Establish basic MFG flux and energy integrability.
+eq:assH.DpH.upper.simple,step:basic-integrability,and,main.tex:2791–2809,Establish basic MFG flux and energy integrability.
+integrability.further.m,step:basic-integrability,and,main.tex:2791–2809,Establish basic MFG flux and energy integrability.
+integrability.further.mdu,step:basic-integrability,and,main.tex:2791–2809,Establish basic MFG flux and energy integrability.
+eq:assH.potential,step:basic-integrability,and,main.tex:2791–2809,Establish basic MFG flux and energy integrability.
+mutac-L1,step:basic-integrability,and,main.tex:2791–2809,Establish basic MFG flux and energy integrability.
+integrability.further.du,step:plus-minus-tests,and,main.tex:2820–2844,Use bounded momentum slack to admit u plus or minus a smooth test.
+u.jumps.forward,step:plus-minus-tests,and,main.tex:2820–2844,Use bounded momentum slack to admit u plus or minus a smooth test.
+integrability.further.H,step:plus-minus-tests,and,main.tex:2820–2844,Use bounded momentum slack to admit u plus or minus a smooth test.
+integrability.further.mdu,step:plus-minus-tests,and,main.tex:2820–2844,Use bounded momentum slack to admit u plus or minus a smooth test.
+transport-tested-upsilon.minus.u,step:plus-minus-tests,and,main.tex:2820–2844,Use bounded momentum slack to admit u plus or minus a smooth test.
+transport-tested-upsilon.minus.u,step:terminal-test,and,main.tex:2846–2861,Test by uT.
+res:H.upper.simple,step:terminal-test,and,main.tex:2846–2861,Test by uT.
+integrability.further.m,step:terminal-test,and,main.tex:2846–2861,Test by uT.
+standing:data,step:terminal-test,and,main.tex:2846–2861,Test by uT.
+step:basic-integrability,weak.is.strong,and,main.tex:2790–2861,Recover all components of the MFG definition independently of weak.exists.
+lem:vi-gives-hjb,weak.is.strong,and,main.tex:2790–2861,Recover all components of the MFG definition independently of weak.exists.
+u.jumps.forward,weak.is.strong,and,main.tex:2790–2861,Recover all components of the MFG definition independently of weak.exists.
+step:plus-minus-tests,weak.is.strong,and,main.tex:2790–2861,Recover all components of the MFG definition independently of weak.exists.
+step:terminal-test,weak.is.strong,and,main.tex:2790–2861,Recover all components of the MFG definition independently of weak.exists.
+prob.mfg,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+def.weak.sol,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+onH.monotone,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+onH.powergrowth,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+onH.highest-order-p.has-no-txm,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+integrability.further.m,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+integrability.further.du,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+integrability.further.ut,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+integrability.further.mdu,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+integrability.further.H,weak.is.strong,and,main.tex:374–376,Contract inputs: an arbitrary VI solution with five bounds; neither lower-bound alternative is assumed.
+standing:BV,Dupsilon.Lalpha,and,main.tex:2237,Admissible test schema.
+standing:BV,upsilon.jumps.forward,and,main.tex:2238,Admissible test schema.
+standing:exponents,upsilon-HJB-upper,and,main.tex:2239,Admissible test schema with bounded momentum slack.
+standing:domain,mDupsilon-shift-L1,and,main.tex:2240,Admissible weighted shift schema.
+def.strong.sol,def:Um,and,main.tex:383–389,Solution class uses equivalence under the stated structural hypotheses.
+def.weak.sol,def:Um,and,main.tex:383–389,Solution class uses equivalence under the stated structural hypotheses.
+weak.is.strong,def:Um,and,main.tex:383–389,Solution class uses equivalence under the stated structural hypotheses.
+strong.is.weak,def:Um,and,main.tex:383–389,Solution class uses equivalence under the stated structural hypotheses.
+integrability.further.du,def:Um,and,main.tex:383–389,Solution class uses equivalence under the stated structural hypotheses.
+integrability.further.ut,def:Um,and,main.tex:383–389,Solution class uses equivalence under the stated structural hypotheses.
+integrability.further.mdu,def:Um,and,main.tex:383–389,Solution class uses equivalence under the stated structural hypotheses.
+integrability.further.H,def:Um,and,main.tex:383–389,Solution class uses equivalence under the stated structural hypotheses.
+def:hjb-strong,def:Um-tilde,and,main.tex:391–397,Subsolution class includes terminal inequality and four value-function bounds.
+integrability.further.du,def:Um-tilde,and,main.tex:391–397,Subsolution class includes terminal inequality and four value-function bounds.
+integrability.further.ut,def:Um-tilde,and,main.tex:391–397,Subsolution class includes terminal inequality and four value-function bounds.
+integrability.further.mdu,def:Um-tilde,and,main.tex:391–397,Subsolution class includes terminal inequality and four value-function bounds.
+integrability.further.H,def:Um-tilde,and,main.tex:391–397,Subsolution class includes terminal inequality and four value-function bounds.
+def:Um,def:u-classes-at-given-m,and,main.tex:380–398,The two classes at fixed L^beta density.
+def:Um-tilde,def:u-classes-at-given-m,and,main.tex:380–398,The two classes at fixed L^beta density.
+def:hjb-strong,hjb-estimated-wo-Du:mfgsolution,and,main.tex:2885–2888,Measure HJ upper bound for minus time derivative.
+eq:assH.lower.simple,hjb-estimated-wo-Du:mfgsolution,and,main.tex:2885–2888,Measure HJ upper bound for minus time derivative.
+hjb-estimated-wo-Du:mfgsolution,ut.minus-Lbeta':mfgsolution,and,main.tex:2889,Control the negative measure density.
+integrability.further.m,ut.minus-Lbeta':mfgsolution,and,main.tex:2889,Control the negative measure density.
+eq:assH.potential,ut.minus-Lbeta':mfgsolution,and,main.tex:2889,Control the negative measure density.
+hjb-estimated-wo-Du:mfgsolution,uplus-initial:mfgsolution,and,main.tex:2891–2908,Trace Green and terminal inequality control the initial positive part.
+gap:bv-trace-green,uplus-initial:mfgsolution,and,main.tex:2891–2908,Trace Green and terminal inequality control the initial positive part.
+ext:Holder,uplus-initial:mfgsolution,and,main.tex:2891–2908,Trace Green and terminal inequality control the initial positive part.
+standing:data,uplus-initial:mfgsolution,and,main.tex:2891–2908,Trace Green and terminal inequality control the initial positive part.
+def:hjb-strong,uminus-initial-m0:mfgsolution,and,main.tex:2910–2928,Energy identity and absorption control the weighted negative trace.
+def:singular-and-terminal,uminus-initial-m0:mfgsolution,and,main.tex:2910–2928,Energy identity and absorption control the weighted negative trace.
+dphdotp-minus-h.lower.bound,uminus-initial-m0:mfgsolution,and,main.tex:2910–2928,Energy identity and absorption control the weighted negative trace.
+eq:assH.DpH.upper.simple,uminus-initial-m0:mfgsolution,and,main.tex:2910–2928,Energy identity and absorption control the weighted negative trace.
+uplus-initial:mfgsolution,uminus-initial-m0:mfgsolution,and,main.tex:2910–2928,Energy identity and absorption control the weighted negative trace.
+ext:Young,uminus-initial-m0:mfgsolution,and,main.tex:2910–2928,Energy identity and absorption control the weighted negative trace.
+def:hjb-strong,mDualpha-basic:mfgsolution,and,main.tex:2910–2928,The same absorption controls weighted gradient energy.
+def:singular-and-terminal,mDualpha-basic:mfgsolution,and,main.tex:2910–2928,The same absorption controls weighted gradient energy.
+dphdotp-minus-h.lower.bound,mDualpha-basic:mfgsolution,and,main.tex:2910–2928,The same absorption controls weighted gradient energy.
+eq:assH.DpH.upper.simple,mDualpha-basic:mfgsolution,and,main.tex:2910–2928,The same absorption controls weighted gradient energy.
+uplus-initial:mfgsolution,mDualpha-basic:mfgsolution,and,main.tex:2910–2928,The same absorption controls weighted gradient energy.
+ext:Young,mDualpha-basic:mfgsolution,and,main.tex:2910–2928,The same absorption controls weighted gradient energy.
+ut.minus-Lbeta':mfgsolution,prop:uinitial.and.m.bound:mfgsolution,and,main.tex:2928,Collect fixed-density bounds.
+uplus-initial:mfgsolution,prop:uinitial.and.m.bound:mfgsolution,and,main.tex:2928,Collect fixed-density bounds.
+uminus-initial-m0:mfgsolution,prop:uinitial.and.m.bound:mfgsolution,and,main.tex:2928,Collect fixed-density bounds.
+mDualpha-basic:mfgsolution,prop:uinitial.and.m.bound:mfgsolution,and,main.tex:2928,Collect fixed-density bounds.
+ut.minus-Lbeta':mfgsolution,ut.plus-bound:mfgsolution,and,main.tex:2942–2949,Use the total derivative and terminal inequality.
+gap:bv-trace-green,ut.plus-bound:mfgsolution,and,main.tex:2942–2949,Use the total derivative and terminal inequality.
+standing:data,ut.plus-bound:mfgsolution,and,main.tex:2942–2949,Use the total derivative and terminal inequality.
+def:hjb-strong,Du-Lalpha:mfgsolution,and,main.tex:2949–2953,Integrate the coercive HJ estimate.
+eq:assH.lower.simple,Du-Lalpha:mfgsolution,and,main.tex:2949–2953,Integrate the coercive HJ estimate.
+ut.plus-bound:mfgsolution,Du-Lalpha:mfgsolution,and,main.tex:2949–2953,Integrate the coercive HJ estimate.
+hjb-estimated-wo-Du:mfgsolution,u-lower-uniform-in-time.in-terms-of-initial:mfgsolution,and,main.tex:2955–2972,Apply Green on every truncated cylinder.
+gap:bv-trace-green,u-lower-uniform-in-time.in-terms-of-initial:mfgsolution,and,main.tex:2955–2972,Apply Green on every truncated cylinder.
+ut.plus-bound:mfgsolution,prop:u-derivatives-bound:mfgsolution,and,main.tex:2972,Collect derivative and slice bounds.
+Du-Lalpha:mfgsolution,prop:u-derivatives-bound:mfgsolution,and,main.tex:2972,Collect derivative and slice bounds.
+u-lower-uniform-in-time.in-terms-of-initial:mfgsolution,prop:u-derivatives-bound:mfgsolution,and,main.tex:2972,Collect derivative and slice bounds.
+transport-tested-upsilon.minus.u,ineq,and,main.tex:2988–3047,Shift the value function and use its forward/terminal traces to admit it as a BV test.
+integrability.further.du,ineq,and,main.tex:2988–3047,Shift the value function and use its forward/terminal traces to admit it as a BV test.
+integrability.further.mdu,ineq,and,main.tex:2988–3047,Shift the value function and use its forward/terminal traces to admit it as a BV test.
+integrability.further.H,ineq,and,main.tex:2988–3047,Shift the value function and use its forward/terminal traces to admit it as a BV test.
+remedy-bound,ineq,and,main.tex:2988–3047,Shift the value function and use its forward/terminal traces to admit it as a BV test.
+res:H.upper.simple,ineq,and,main.tex:2988–3047,Shift the value function and use its forward/terminal traces to admit it as a BV test.
+gap:bv-order-trace,ineq,and,main.tex:2988–3047,Shift the value function and use its forward/terminal traces to admit it as a BV test.
+def:hjb-strong,ineq,and,main.tex:2988–3047,Shift the value function and use its forward/terminal traces to admit it as a BV test.
+ineq,mDu-shift:mfgsolution,and,main.tex:3048–3077,Absorb shifted gradient terms and use fixed-density energy bounds.
+eq:assH.lower.simple,mDu-shift:mfgsolution,and,main.tex:3048–3077,Absorb shifted gradient terms and use fixed-density energy bounds.
+eq:assH.DpH.upper.simple,mDu-shift:mfgsolution,and,main.tex:3048–3077,Absorb shifted gradient terms and use fixed-density energy bounds.
+res:H.upper.simple,mDu-shift:mfgsolution,and,main.tex:3048–3077,Absorb shifted gradient terms and use fixed-density energy bounds.
+uplus-initial:mfgsolution,mDu-shift:mfgsolution,and,main.tex:3048–3077,Absorb shifted gradient terms and use fixed-density energy bounds.
+u-lower-uniform-in-time.in-terms-of-initial:mfgsolution,mDu-shift:mfgsolution,and,main.tex:3048–3077,Absorb shifted gradient terms and use fixed-density energy bounds.
+mDualpha-basic:mfgsolution,mDu-shift:mfgsolution,and,main.tex:3048–3077,Absorb shifted gradient terms and use fixed-density energy bounds.
+ext:Holder,mDu-shift:mfgsolution,and,main.tex:3048–3077,Absorb shifted gradient terms and use fixed-density energy bounds.
+ext:Young,mDu-shift:mfgsolution,and,main.tex:3048–3077,Absorb shifted gradient terms and use fixed-density energy bounds.
+mDu-shift:mfgsolution,cross-estimate:mfgsolution,and,"main.tex:2977–2979,3077",Quantitative shift-bound conclusion.
+onH.remedy-bound,cross-estimate:mfgsolution,and,"main.tex:2977–2979,3077",Quantitative shift-bound conclusion.
+onH.highest-order-p.has-no-txm,cross-estimate:mfgsolution,and,"main.tex:2977–2979,3077",Quantitative shift-bound conclusion.
+gap:bv-order-trace,un-trivial-lowerbound,and,main.tex:3085–3088,The increasing sequence preserves order at the initial trace.
+un-trivial-lowerbound,step:envelope-finiteness,and,"main.tex:3089–3091,3287",Uniform L1 plus monotonicity above the first function excludes an infinite supremum.
+ut.minus-Lbeta':mfgsolution,step:envelope-finiteness,and,"main.tex:3089–3091,3287",Uniform L1 plus monotonicity above the first function excludes an infinite supremum.
+ut.plus-bound:mfgsolution,step:envelope-finiteness,and,"main.tex:3089–3091,3287",Uniform L1 plus monotonicity above the first function excludes an infinite supremum.
+Du-Lalpha:mfgsolution,step:envelope-finiteness,and,"main.tex:3089–3091,3287",Uniform L1 plus monotonicity above the first function excludes an infinite supremum.
+uplus-initial:mfgsolution,step:envelope-finiteness,and,"main.tex:3089–3091,3287",Uniform L1 plus monotonicity above the first function excludes an infinite supremum.
+gap:bv-trace-green,step:envelope-finiteness,and,"main.tex:3089–3091,3287",Uniform L1 plus monotonicity above the first function excludes an infinite supremum.
+ext:MCT,step:envelope-finiteness,and,"main.tex:3089–3091,3287",Uniform L1 plus monotonicity above the first function excludes an infinite supremum.
+def:Um,step:stable-VI,and,main.tex:3091–3095,Pass through the VI using endpoint cancellation and continuous density tests.
+gap:stable-continuous-test,step:stable-VI,and,main.tex:3091–3095,Pass through the VI using endpoint cancellation and continuous density tests.
+gap:bv-trace-green,step:stable-VI,and,main.tex:3091–3095,Pass through the VI using endpoint cancellation and continuous density tests.
+gap:bv-compactness,step:stable-VI,and,main.tex:3091–3095,Pass through the VI using endpoint cancellation and continuous density tests.
+step:envelope-finiteness,step:stable-VI,and,main.tex:3091–3095,Pass through the VI using endpoint cancellation and continuous density tests.
+rmk:cxty,step:stable-H,and,main.tex:3098–3106,"Reuse the tangent argument itself, not weak.exists or its lower-bound assumptions."
+def:hjb-strong,step:stable-H,and,main.tex:3098–3106,"Reuse the tangent argument itself, not weak.exists or its lower-bound assumptions."
+eq:high-order-p.has-no-m,step:stable-H,and,main.tex:3098–3106,"Reuse the tangent argument itself, not weak.exists or its lower-bound assumptions."
+Du-Lalpha:mfgsolution,step:stable-H,and,main.tex:3098–3106,"Reuse the tangent argument itself, not weak.exists or its lower-bound assumptions."
+integrability.further.m,step:stable-H,and,main.tex:3098–3106,"Reuse the tangent argument itself, not weak.exists or its lower-bound assumptions."
+eq:assH.potential,step:stable-H,and,main.tex:3098–3106,"Reuse the tangent argument itself, not weak.exists or its lower-bound assumptions."
+P.lp,step:stable-H,and,main.tex:3098–3106,"Reuse the tangent argument itself, not weak.exists or its lower-bound assumptions."
+step:stable-VI,strong-ae-stable,and,main.tex:3089–3106,Preserve all five bounds and return to the MFG formulation.
+step:stable-H,strong-ae-stable,and,main.tex:3089–3106,Preserve all five bounds and return to the MFG formulation.
+un-trivial-lowerbound,strong-ae-stable,and,main.tex:3089–3106,Preserve all five bounds and return to the MFG formulation.
+ut.minus-Lbeta':mfgsolution,strong-ae-stable,and,main.tex:3089–3106,Preserve all five bounds and return to the MFG formulation.
+Du-Lalpha:mfgsolution,strong-ae-stable,and,main.tex:3089–3106,Preserve all five bounds and return to the MFG formulation.
+mDu-shift:mfgsolution,strong-ae-stable,and,main.tex:3089–3106,Preserve all five bounds and return to the MFG formulation.
+gap:weighted-weak-lsc,strong-ae-stable,and,main.tex:3089–3106,Preserve all five bounds and return to the MFG formulation.
+gap:bv-compactness,strong-ae-stable,and,main.tex:3089–3106,Preserve all five bounds and return to the MFG formulation.
+weak.is.strong,strong-ae-stable,and,main.tex:3089–3106,Preserve all five bounds and return to the MFG formulation.
+def:Um,lem:hjb-sub-under-value,and,main.tex:3119–3171,Use an increasing time coefficient and nonnegative weighted difference.
+def:Um-tilde,lem:hjb-sub-under-value,and,main.tex:3119–3171,Use an increasing time coefficient and nonnegative weighted difference.
+transport-tested-upsilon.minus.u,lem:hjb-sub-under-value,and,main.tex:3119–3171,Use an increasing time coefficient and nonnegative weighted difference.
+rmk:cxty,lem:hjb-sub-under-value,and,main.tex:3119–3171,Use an increasing time coefficient and nonnegative weighted difference.
+gap:bv-order-trace,lem:hjb-sub-under-value,and,main.tex:3119–3171,Use an increasing time coefficient and nonnegative weighted difference.
+gap:bv-locality,step:comparison-locality,and,main.tex:3173–3196,Transfer density-weighted equations where functions agree.
+def:hjb-strong,step:comparison-locality,and,main.tex:3173–3196,Transfer density-weighted equations where functions agree.
+def:transport-strong,step:comparison-locality,and,main.tex:3173–3196,Transfer density-weighted equations where functions agree.
+def:singular-and-terminal,step:comparison-locality,and,main.tex:3173–3196,Transfer density-weighted equations where functions agree.
+step:comparison-locality,lem:hjb-sub-under-value,and,main.tex:3196,The dominating subsolution is itself an MFG solution.
+cor:bv-chain,maxut-s-conv.comb,and,main.tex:3210–3216,Project the BV max formula onto singular time measures.
+cor:bv-chain,maxuDt-conv.comb,and,main.tex:3210–3219,The mixing coefficient is zero or one Lebesgue-a.e.
+maxut-s-conv.comb,max-of-subsolutions,and,main.tex:3221–3257,Check all bounds and traces; max with a solution remains a solution.
+maxuDt-conv.comb,max-of-subsolutions,and,main.tex:3221–3257,Check all bounds and traces; max with a solution remains a solution.
+def:Um-tilde,max-of-subsolutions,and,main.tex:3221–3257,Check all bounds and traces; max with a solution remains a solution.
+gap:bv-order-trace,max-of-subsolutions,and,main.tex:3221–3257,Check all bounds and traces; max with a solution remains a solution.
+lem:hjb-sub-under-value,max-of-subsolutions,and,main.tex:3221–3257,Check all bounds and traces; max with a solution remains a solution.
+standing:fixed-density,step:maximal-sequence,and,main.tex:3261–3289,Finite maxima with a fixed solution form an increasing sequence converging to the envelope.
+lub-lemma,step:maximal-sequence,and,main.tex:3261–3289,Finite maxima with a fixed solution form an increasing sequence converging to the envelope.
+max-of-subsolutions,step:maximal-sequence,and,main.tex:3261–3289,Finite maxima with a fixed solution form an increasing sequence converging to the envelope.
+strong-ae-stable,step:maximal-sequence,and,main.tex:3261–3289,Finite maxima with a fixed solution form an increasing sequence converging to the envelope.
+step:envelope-finiteness,step:maximal-sequence,and,main.tex:3261–3289,Finite maxima with a fixed solution form an increasing sequence converging to the envelope.
+step:maximal-sequence,step:maximal-characterization,and,main.tex:3291–3344,"Mutual dominance gives uniqueness, and locality gives the converse characterization."
+lem:hjb-sub-under-value,step:maximal-characterization,and,main.tex:3291–3344,"Mutual dominance gives uniqueness, and locality gives the converse characterization."
+gap:bv-locality,step:maximal-characterization,and,main.tex:3291–3344,"Mutual dominance gives uniqueness, and locality gives the converse characterization."
+step:maximal-sequence,thmitem:maximal.u,and,"main.tex:404–409,3260–3344","Fixed-density maximality; nonempty U(m) is assumed, not constructed here."
+step:maximal-characterization,thmitem:maximal.u,and,"main.tex:404–409,3260–3344","Fixed-density maximality; nonempty U(m) is assumed, not constructed here."
+onH.high-order-p.has-no-m,thmitem:maximal.u,and,"main.tex:404–409,3260–3344","Fixed-density maximality; nonempty U(m) is assumed, not constructed here."
+onH.remedy-bound,thmitem:maximal.u,and,"main.tex:404–409,3260–3344","Fixed-density maximality; nonempty U(m) is assumed, not constructed here."
+def:u-classes-at-given-m,thmitem:maximal.u,and,"main.tex:404–409,3260–3344","Fixed-density maximality; nonempty U(m) is assumed, not constructed here."
+eq:upsilon-extension,upsilon_n.redefined,and,main.tex:3361–3391,Subtract a constant terminal error; the gradient is unperturbed.
+eq:upsilon-mollified,upsilon_n.redefined,and,main.tex:3361–3391,Subtract a constant terminal error; the gradient is unperturbed.
+xi-tau-choice,upsilon_n.redefined,and,main.tex:3361–3391,Subtract a constant terminal error; the gradient is unperturbed.
+standing:data,upsilon_n.redefined,and,main.tex:3361–3391,Subtract a constant terminal error; the gradient is unperturbed.
+upsilon_n.redefined,Dupsilon_n.formula-new,and,main.tex:3409–3417,Differentiate the new spatial convolution.
+gap:bv-mollifier,Dupsilon_n.formula-new,and,main.tex:3409–3417,Differentiate the new spatial convolution.
+Dupsilon_n.formula-new,Dupsilon.limit-aux:repeated,and,main.tex:3419–3424,Strong gradient approximation.
+Dupsilon.Lalpha,Dupsilon.limit-aux:repeated,and,main.tex:3419–3424,Strong gradient approximation.
+gap:one-sided-Lp,Dupsilon.limit-aux:repeated,and,main.tex:3419–3424,Strong gradient approximation.
+standing:data,Dupsilon.limit-aux:repeated,and,main.tex:3419–3424,Strong gradient approximation.
+xi-tau-choice,upsilon-trace-limit-aux:repeated,and,main.tex:3426–3445,Repeat the trace argument with a constant correction.
+upsilon-mollified-at-t.equals.zero,upsilon-trace-limit-aux:repeated,and,main.tex:3426–3445,Repeat the trace argument with a constant correction.
+gap:one-sided-Lp,upsilon-trace-limit-aux:repeated,and,main.tex:3426–3445,Repeat the trace argument with a constant correction.
+upsilon_n.redefined,upsilon-trace-limit-aux:repeated,and,main.tex:3426–3445,Repeat the trace argument with a constant correction.
+Dupsilon.limit-aux:repeated,prop:terminal-ineq-approx,and,main.tex:3445,Collect terminal-inequality approximation bounds.
+upsilon-trace-limit-aux:repeated,prop:terminal-ineq-approx,and,main.tex:3445,Collect terminal-inequality approximation bounds.
+upsilon.jumps.forward,upsilon_t.singular.removed:repeated,and,main.tex:3504–3513,The extended derivative has nonnegative singular part.
+gap:bv-extension,upsilon_t.singular.removed:repeated,and,main.tex:3504–3513,The extended derivative has nonnegative singular part.
+gap:bv-mollifier,upsilon_t.singular.removed:repeated,and,main.tex:3504–3513,The extended derivative has nonnegative singular part.
+upsilon_n.redefined,upsilon_t.singular.removed:repeated,and,main.tex:3504–3513,The extended derivative has nonnegative singular part.
+Dupsilon_n.formula-new,hjb-upsilon_n.cxty.upper-bound-new,and,main.tex:3515–3522,"Jensen with common momentum, without spatial terminal correction."
+rmk:cxty,hjb-upsilon_n.cxty.upper-bound-new,and,main.tex:3515–3522,"Jensen with common momentum, without spatial terminal correction."
+ext:Jensen,hjb-upsilon_n.cxty.upper-bound-new,and,main.tex:3515–3522,"Jensen with common momentum, without spatial terminal correction."
+lem:highest-order-m.separated,step:no-shift-commutator,and,main.tex:3526–3546,Add and subtract the extracted density potential.
+eq:highest-order-m.separated,step:no-shift-commutator,and,main.tex:3526–3546,Add and subtract the extracted density potential.
+upsilon_t.singular.removed:repeated,upsilon_n.hjb.bounded.by.two-terms-new,and,main.tex:3548–3557,Split the new residual.
+hjb-upsilon_n.cxty.upper-bound-new,upsilon_n.hjb.bounded.by.two-terms-new,and,main.tex:3548–3557,Split the new residual.
+step:no-shift-commutator,upsilon_n.hjb.bounded.by.two-terms-new,and,main.tex:3548–3557,Split the new residual.
+upsilon-HJB-upper:stricter,hplus-limit-new,and,main.tex:3582–3590,Positive part converges in the conjugate exponent.
+eq:highest-order-m.separated,hplus-limit-new,and,main.tex:3582–3590,Positive part converges in the conjugate exponent.
+rmk:cxty,hplus-limit-new,and,main.tex:3582–3590,Positive part converges in the conjugate exponent.
+gap:one-sided-Lp,hplus-limit-new,and,main.tex:3582–3590,Positive part converges in the conjugate exponent.
+integrability.further.m,hplus-limit-new,and,main.tex:3582–3590,Positive part converges in the conjugate exponent.
+ext:Holder,hplus-limit-new,and,main.tex:3582–3590,Positive part converges in the conjugate exponent.
+standing:BV,hminus-limit-new,and,main.tex:3593–3607,Adapted differentiation and Fatou for the negative part.
+onH.powergrowth,hminus-limit-new,and,main.tex:3593–3607,Adapted differentiation and Fatou for the negative part.
+eq:highest-order-m.separated,hminus-limit-new,and,main.tex:3593–3607,Adapted differentiation and Fatou for the negative part.
+lem:mollification-convergence-with-adapted.Lebesgue,hminus-limit-new,and,main.tex:3593–3607,Adapted differentiation and Fatou for the negative part.
+ext:Fatou,hminus-limit-new,and,main.tex:3593–3607,Adapted differentiation and Fatou for the negative part.
+hplus-limit-new,mh-limsup-new,and,main.tex:3607,Subtract principal parts.
+hminus-limit-new,mh-limsup-new,and,main.tex:3607,Subtract principal parts.
+lem:mollification-convergence-with-adapted.Lebesgue,hc2-converges-ae,and,main.tex:3619–3631,Use adapted composition at the same momentum.
+step:no-shift-commutator,hc2-converges-ae,and,main.tex:3619–3631,Use adapted composition at the same momentum.
+kernel-mollification,hc2-leftover-converges-Lbeta',and,main.tex:3641–3668,Terminal strip and absolute continuity of the integrable power bound.
+eq:assH.lower.simple,hc2-leftover-converges-Lbeta',and,main.tex:3641–3668,Terminal strip and absolute continuity of the integrable power bound.
+res:H.upper.simple,hc2-leftover-converges-Lbeta',and,main.tex:3641–3668,Terminal strip and absolute continuity of the integrable power bound.
+eq:highest-order-m.separated,hc2-leftover-converges-Lbeta',and,main.tex:3641–3668,Terminal strip and absolute continuity of the integrable power bound.
+integrability.further.m,hc2-leftover-converges-Lbeta',and,main.tex:3641–3668,Terminal strip and absolute continuity of the integrable power bound.
+eq:assH.potential,hc2-leftover-converges-Lbeta',and,main.tex:3641–3668,Terminal strip and absolute continuity of the integrable power bound.
+standing:data,hc2-leftover-converges-Lbeta',and,main.tex:3641–3668,Terminal strip and absolute continuity of the integrable power bound.
+ext:Jensen,mollification-Lqbeta'-bound-calculation,and,main.tex:3680–3713,Stronger same-momentum deviation controls an unweighted higher power; no cross shift bound is used.
+ext:Fubini,mollification-Lqbeta'-bound-calculation,and,main.tex:3680–3713,Stronger same-momentum deviation controls an unweighted higher power; no cross shift bound is used.
+kernel-mollification,mollification-Lqbeta'-bound-calculation,and,main.tex:3680–3713,Stronger same-momentum deviation controls an unweighted higher power; no cross shift bound is used.
+eq:deviation-at-fixed-pm-improved-to-m1m2,mollification-Lqbeta'-bound-calculation,and,main.tex:3680–3713,Stronger same-momentum deviation controls an unweighted higher power; no cross shift bound is used.
+Dupsilon.Lalpha,mollification-Lqbeta'-bound-calculation,and,main.tex:3680–3713,Stronger same-momentum deviation controls an unweighted higher power; no cross shift bound is used.
+integrability.further.m,mollification-Lqbeta'-bound-calculation,and,main.tex:3680–3713,Stronger same-momentum deviation controls an unweighted higher power; no cross shift bound is used.
+eq:assH.potential,mollification-Lqbeta'-bound-calculation,and,main.tex:3680–3713,Stronger same-momentum deviation controls an unweighted higher power; no cross shift bound is used.
+hc2-converges-ae,step:no-shift-vitali,and,main.tex:3670–3718,Upgrade a.e. convergence in L^(beta-prime).
+hc2-leftover-converges-Lbeta',step:no-shift-vitali,and,main.tex:3670–3718,Upgrade a.e. convergence in L^(beta-prime).
+mollification-Lqbeta'-bound-calculation,step:no-shift-vitali,and,main.tex:3670–3718,Upgrade a.e. convergence in L^(beta-prime).
+ext:Vitali,step:no-shift-vitali,and,main.tex:3670–3718,Upgrade a.e. convergence in L^(beta-prime).
+step:no-shift-vitali,mhc-lim-new,and,main.tex:3715–3718,Pair the error with m.
+ext:Holder,mhc-lim-new,and,main.tex:3715–3718,Pair the error with m.
+upsilon_n.hjb.bounded.by.two-terms-new,m-times-hjb.upsilon-limit:repeated,and,main.tex:3719–3721,Combine principal and commutator estimates.
+mh-limsup-new,m-times-hjb.upsilon-limit:repeated,and,main.tex:3719–3721,Combine principal and commutator estimates.
+mhc-lim-new,m-times-hjb.upsilon-limit:repeated,and,main.tex:3719–3721,Combine principal and commutator estimates.
+m-times-hjb.upsilon-limit:repeated,prop:hjb-limsup-no-shift,and,"main.tex:3451–3457,3721",Stronger structural assumption replaces the unavailable cross shift hypothesis.
+onH.high-order-pm.has-no-tx,prop:hjb-limsup-no-shift,and,"main.tex:3451–3457,3721",Stronger structural assumption replaces the unavailable cross shift hypothesis.
+upsilon-HJB-upper:stricter,prop:hjb-limsup-no-shift,and,"main.tex:3451–3457,3721",Stronger structural assumption replaces the unavailable cross shift hypothesis.
+rmk:last-deviation-implies-the-earlier-two,transport-test-convexity.flip,and,main.tex:3762–3787,"Apply old testing only to smooth approximants, which automatically satisfy the shifted bound."
+upsilon_n.redefined,transport-test-convexity.flip,and,main.tex:3762–3787,"Apply old testing only to smooth approximants, which automatically satisfy the shifted bound."
+lem:transport-tested-upsilon.minus.u,transport-test-convexity.flip,and,main.tex:3762–3787,"Apply old testing only to smooth approximants, which automatically satisfy the shifted bound."
+rmk:cxty,transport-test-convexity.flip,and,main.tex:3762–3787,"Apply old testing only to smooth approximants, which automatically satisfy the shifted bound."
+def:hjb-strong,transport-test-convexity.flip,and,main.tex:3762–3787,"Apply old testing only to smooth approximants, which automatically satisfy the shifted bound."
+upsilon-trace-limit-aux:repeated,transport-test-convexity.flip,and,main.tex:3762–3787,"Apply old testing only to smooth approximants, which automatically satisfy the shifted bound."
+m-times-hjb.upsilon-limit:repeated,transport-test-convexity.flip,and,main.tex:3762–3787,"Apply old testing only to smooth approximants, which automatically satisfy the shifted bound."
+transport-test-convexity.flip,transport-test-flipped-conv.comb,and,main.tex:3790–3807,Convex interpolation preserves the stricter admissibility conditions.
+rmk:cxty,transport-test-flipped-conv.comb,and,main.tex:3790–3807,Convex interpolation preserves the stricter admissibility conditions.
+def:hjb-strong,transport-test-flipped-conv.comb,and,main.tex:3790–3807,Convex interpolation preserves the stricter admissibility conditions.
+upsilon-HJB-upper:stricter,transport-test-flipped-conv.comb,and,main.tex:3790–3807,Convex interpolation preserves the stricter admissibility conditions.
+transport-test-flipped-conv.comb,transport-tested-upsilon.minus.u:repeated,and,main.tex:3810–3833,Integrable common upper bound permits reverse Fatou with grouped integrands.
+upsilon-HJB-upper:stricter,transport-tested-upsilon.minus.u:repeated,and,main.tex:3810–3833,Integrable common upper bound permits reverse Fatou with grouped integrands.
+rmk:cxty,transport-tested-upsilon.minus.u:repeated,and,main.tex:3810–3833,Integrable common upper bound permits reverse Fatou with grouped integrands.
+integrability.further.m,transport-tested-upsilon.minus.u:repeated,and,main.tex:3810–3833,Integrable common upper bound permits reverse Fatou with grouped integrands.
+ext:Holder,transport-tested-upsilon.minus.u:repeated,and,main.tex:3810–3833,Integrable common upper bound permits reverse Fatou with grouped integrands.
+ext:reverse-Fatou,transport-tested-upsilon.minus.u:repeated,and,main.tex:3810–3833,Integrable common upper bound permits reverse Fatou with grouped integrands.
+transport-test-convexity.flip,step:cross-integrability,and,"main.tex:3470–3495,3785–3833",Finite lower bounds plus integrable positive parts exclude negative infinity; retain grouped expressions.
+transport-tested-upsilon.minus.u:repeated,step:cross-integrability,and,"main.tex:3470–3495,3785–3833",Finite lower bounds plus integrable positive parts exclude negative infinity; retain grouped expressions.
+upsilon-HJB-upper:stricter,step:cross-integrability,and,"main.tex:3470–3495,3785–3833",Finite lower bounds plus integrable positive parts exclude negative infinity; retain grouped expressions.
+ext:Holder,step:cross-integrability,and,"main.tex:3470–3495,3785–3833",Finite lower bounds plus integrable positive parts exclude negative infinity; retain grouped expressions.
+transport-tested-upsilon.minus.u:repeated,lem:upsilontest-wo-mintegr,and,main.tex:3833,The no-shift testing inequality is finite as a combined integrand.
+step:cross-integrability,lem:upsilontest-wo-mintegr,and,main.tex:3833,The no-shift testing inequality is finite as a combined integrand.
+lem:upsilontest-wo-mintegr,step:cross-density-sum,and,main.tex:3837–3859,Sum reciprocal tests; the final monotonicity integrand is trapped between an integrable function and zero.
+def:hjb-strong,step:cross-density-sum,and,main.tex:3837–3859,Sum reciprocal tests; the final monotonicity integrand is trapped between an integrable function and zero.
+hmon,step:cross-density-sum,and,main.tex:3837–3859,Sum reciprocal tests; the final monotonicity integrand is trapped between an integrable function and zero.
+onH.strict-monotone,step:cross-density-sum,and,main.tex:3837–3859,Sum reciprocal tests; the final monotonicity integrand is trapped between an integrable function and zero.
+step:cross-integrability,step:cross-density-sum,and,main.tex:3837–3859,Sum reciprocal tests; the final monotonicity integrand is trapped between an integrable function and zero.
+step:cross-density-sum,thmitem:unique.m,and,"main.tex:416,3836–3860","Uniqueness of admissible density, without constructing either solution."
+onH.high-order-pm.has-no-tx,thmitem:unique.m,and,"main.tex:416,3836–3860","Uniqueness of admissible density, without constructing either solution."
+def:Um,thmitem:unique.m,and,"main.tex:416,3836–3860","Uniqueness of admissible density, without constructing either solution."
+thmitem:maximal.u,maximal-u-exists,and,"main.tex:403–418,3260–3860",The two independently qualified theorem clauses.
+thmitem:unique.m,maximal-u-exists,and,"main.tex:403–418,3260–3860",The two independently qualified theorem clauses.
+step:weak-enhanced,step:strong-corollary,and,main.tex:421–442,Triple deviation supplies all weaker hypotheses; semi-strict includes monotonicity.
+weak.is.strong,step:strong-corollary,and,main.tex:421–442,Triple deviation supplies all weaker hypotheses; semi-strict includes monotonicity.
+thmitem:maximal.u,step:strong-corollary,and,main.tex:421–442,Triple deviation supplies all weaker hypotheses; semi-strict includes monotonicity.
+thmitem:unique.m,step:strong-corollary,and,main.tex:421–442,Triple deviation supplies all weaker hypotheses; semi-strict includes monotonicity.
+rmk:last-deviation-implies-the-earlier-two,step:strong-corollary,and,main.tex:421–442,Triple deviation supplies all weaker hypotheses; semi-strict includes monotonicity.
+onH.strict-monotone,step:strong-corollary,and,main.tex:421–442,Triple deviation supplies all weaker hypotheses; semi-strict includes monotonicity.
+step:strong-corollary,strong.exists,and,main.tex:428–442,Existence of the unique maximal pair; this is the requested strong existence result.
+standing:exponents,upsilon-HJB-upper:stricter,and,main.tex:3456–3457,Admissibility schema with zero momentum slack.
+integrability.further.m,weak-sol-mu-borel,and,main.tex:2188–2197,Dominated convergence uses the integrability of mV.
+integrability.further.du,weak-sol-mu-borel,and,main.tex:2188–2197,Pair the potential-dependent momentum derivative with Du in L^alpha.
+gap:caratheodory,weak-sol-mu-borel,and,main.tex:2188–2197,Composition measurability is needed independently of the regularized construction.
+standing:data,gap:caratheodory,and,main.tex:1472–1497,Standing parameter measurability and a.e. continuity supply the composition input.
+ext:Caratheodory-measurable,gap:caratheodory,and,main.tex:1472–1497,Adapt the everywhere-continuous measurable-section theorem to a common full-measure set.
+ext:Lebesgue-decomposition,standing:BV,and,main.tex:517–522,Decompose the signed time-derivative measure.
+Dupsilon.Lalpha,hminus-limit-new,and,main.tex:3593–3598,Growth gives integrability of the principal negative part before applying Fatou.
+integrability.further.m,hminus-limit-new,and,main.tex:3593–3598,Growth gives integrability of the principal negative part before applying Fatou.
+Dupsilon.Lalpha,hc2-converges-ae,and,main.tex:3619–3631,Adapted composition requires the L^alpha momentum and integrability of H plus the density potential.
+integrability.further.m,hc2-converges-ae,and,main.tex:3619–3631,Adapted composition requires the L^alpha momentum and integrability of H plus the density potential.
+onH.powergrowth,hc2-converges-ae,and,main.tex:3619–3631,Adapted composition requires the L^alpha momentum and integrability of H plus the density potential.
+gap:bv-smooth-product,lem:hjb-sub-under-value,and,main.tex:3119–3133,The time-dependent convex combination uses the smooth-times-BV product rule.
+remedy-bound,gap:fixed-shift-deviation,and,main.tex:3012–3019,Upgrade the pairwise a.e. deviation bound to a common full-measure base-point set before fixing a shift.
+ext:Fubini,gap:fixed-shift-deviation,and,main.tex:3012–3019,Fix a good intermediate base point and use triangle bounds to control all pairs from a common full-measure set.
+gap:fixed-shift-deviation,ineq,and,main.tex:3012–3019,"The shifted BV test must be admissible for each prescribed shift, not only for almost every shift."

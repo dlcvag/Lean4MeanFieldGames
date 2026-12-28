@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ViscousAdjoint",
+  "solution_module": "PDEBase.HamiltonJacobi.ViscousAdjoint",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.viscousCell_properties",
+    "PDEBase.HamiltonJacobi.existsUnique_stationaryAdjointDensity",
+    "PDEBase.HamiltonJacobi.integral_hessian_sq_mul_adjoint_le",
+    "PDEBase.HamiltonJacobi.existsUnique_regularizedCauchySolution",
+    "PDEBase.HamiltonJacobi.regularizedCauchy_gradient_bound",
+    "PDEBase.HamiltonJacobi.regularizedCauchy_sub_le",
+    "PDEBase.HamiltonJacobi.exists_backwardAdjointKernel",
+    "PDEBase.HamiltonJacobi.integral_backwardAdjointKernel_eq_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

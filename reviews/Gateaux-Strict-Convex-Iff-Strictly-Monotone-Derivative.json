@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "fa51a051c624f0bf7ec4846485a5f14aec05c0feea7dca51f7f9c473e737132a",
+    "comparison": "reviews/Gateaux-Strict-Convex-Iff-Strictly-Monotone-Derivative.comparison.md",
+    "comparison_sha256": "720a88132ec219bb32d742e148638af3be670bbe05bba1342b1415a439236425",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fa51a051c624f0bf7ec4846485a5f14aec05c0feea7dca51f7f9c473e737132a",
+    "comparison": "reviews/Gateaux-Strict-Convex-Iff-Strictly-Monotone-Derivative.codex.comparison.md",
+    "comparison_sha256": "2ed36152c9c58716dbf03737960ce508068363cde1aee73bae908ada66a83137",
+    "reviewed_commit": "ef0bd7f7295bba7f62640f4327cf20273e30100e",
+    "date": "2026-11-23T03:03:06+00:00"
+  }
+]

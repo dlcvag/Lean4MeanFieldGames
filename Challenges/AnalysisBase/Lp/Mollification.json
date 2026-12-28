@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Mollification",
+  "solution_module": "AnalysisBase.Lp.Mollification",
+  "theorem_names": [
+    "AnalysisBase.Lp.convolution_support_subset",
+    "AnalysisBase.Lp.convolution_uniform_convergence_on_compacts",
+    "AnalysisBase.Lp.mollifier_tendsto_lp",
+    "AnalysisBase.Lp.smooth_compact_support_dense_lp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

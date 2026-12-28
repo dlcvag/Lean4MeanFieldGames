@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f4d8f7d11e36bed86a07c6dc73e206831869eb29f897304ee6d31e9cba3b18b5",
+    "comparison": "reviews/Wave-Duhamel-Formula-1D.comparison.md",
+    "comparison_sha256": "566cc6c6e1c9f16a391be74bbfa05f2fa84988ebfe4eb82e2df89532ef7324da",
+    "reviewed_commit": "f240c15cd413cbb29c2342880c9c239eff6a7705",
+    "date": "2026-11-29T03:54:52+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9dfbb4056f41604a99e92648c8b878e03e8f04ebb5012be3ac570fb71092bfbb",
+    "comparison": "reviews/Wave-Duhamel-Formula-1D.codex.comparison.md",
+    "comparison_sha256": "a2fe22b415105e61300bc7792e553d91508eab8d9662b2513b3e71b023d78ff8",
+    "reviewed_commit": "748931b5f801866d585d4f0500b75748605bf8f3",
+    "date": "2026-12-05T10:01:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9dfbb4056f41604a99e92648c8b878e03e8f04ebb5012be3ac570fb71092bfbb",
+    "comparison": "reviews/Wave-Duhamel-Formula-1D.codex.comparison.md",
+    "comparison_sha256": "b038b6271b0a5703e1d3b790976db4dfebddad1b173722405e0172f76efc9f38",
+    "reviewed_commit": "a8f3aa3a686b3accfa7d66ee13da072ae944041e",
+    "date": "2026-12-20T16:24:54+00:00"
+  }
+]

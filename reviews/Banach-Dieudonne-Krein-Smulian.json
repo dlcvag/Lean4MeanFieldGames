@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "4b993696b0caca5460e8c27df5e13d8b06e7dca31a80a14df0bc536927316059",
+    "comparison": "reviews/Banach-Dieudonne-Krein-Smulian.comparison.md",
+    "comparison_sha256": "1b4d665b00a4c2dc25b4686173bd936f1836038de7f0e9d89d69e2b60bef3df4",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4b993696b0caca5460e8c27df5e13d8b06e7dca31a80a14df0bc536927316059",
+    "comparison": "reviews/Banach-Dieudonne-Krein-Smulian.codex.comparison.md",
+    "comparison_sha256": "e07331d20a0e9552804f82ebdcfa17157b0c661254e971938998b8bd89f47a0a",
+    "reviewed_commit": "356489a4a0d17c833aaf88c8abd02a44e9d1d9d4",
+    "date": "2026-11-22T21:23:21+00:00"
+  }
+]

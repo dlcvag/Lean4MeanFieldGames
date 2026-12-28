@@ -1,0 +1,9 @@
+id = "MFG-PORRETTA-CROSS"
+assigned_to = "antigravity"
+priority = 41
+tasks = ["MFG-PORRETTA-CROSS"]
+allowed_paths = [
+  "lean/MFG/Weak/CrossEstimates.lean",
+  "docs/proposals/MFG-PORRETTA-CROSS.md",
+  "delegated/MFG-PORRETTA-CROSS/REPORT.md"
+]

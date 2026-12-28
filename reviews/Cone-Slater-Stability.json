@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "046af0cc489d28a7f2f7d8aa2807e7e9cb0d8c94b3beb086f09d464c222217d5",
+    "comparison": "reviews/Cone-Slater-Stability.comparison.md",
+    "comparison_sha256": "18345bfa26a96ba6e462742b2434b7ae2bad869f69c64aaf9fb0257cb723b960",
+    "reviewed_commit": "d4a01583e56eb8cfff0c3038f2fe35439c96ddcc",
+    "date": "2026-11-22T09:43:05+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "046af0cc489d28a7f2f7d8aa2807e7e9cb0d8c94b3beb086f09d464c222217d5",
+    "comparison": "reviews/Cone-Slater-Stability.codex.comparison.md",
+    "comparison_sha256": "d5e8de4a18008adbcb2d5a7c0cfd7f47e0c0edcce9973ecfaead99e1e84c3076",
+    "reviewed_commit": "0a3e0322d3ed9b87cf6685ef8273242712f1ccf8",
+    "date": "2026-11-22T22:24:17+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "046af0cc489d28a7f2f7d8aa2807e7e9cb0d8c94b3beb086f09d464c222217d5",
+    "comparison": "reviews/Cone-Slater-Stability.codex.comparison.md",
+    "comparison_sha256": "8fae3e093209adb0ebeed483c62689f293ac3e39bce9d0add085dc0acff2d61c",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  }
+]

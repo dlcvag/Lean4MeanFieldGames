@@ -1,0 +1,8 @@
+id = "EKELAND-TEMAM-RESULT-MAP"
+assigned_to = "codex"
+priority = 67
+tasks = ["EKELAND-TEMAM-RESULT-MAP"]
+allowed_paths = [
+  "paper_registry/inventory/EkelandTemam1999-map.csv",
+  "delegated/EKELAND-TEMAM-RESULT-MAP/REPORT.md"
+]

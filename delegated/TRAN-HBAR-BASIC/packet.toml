@@ -1,0 +1,9 @@
+id = "TRAN-HBAR-BASIC"
+assigned_to = "claude"
+priority = 146
+tasks = ["TRAN-HBAR-BASIC"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonian.lean",
+  "docs/proposals/TRAN-HBAR-BASIC.md",
+  "delegated/TRAN-HBAR-BASIC/REPORT.md"
+]

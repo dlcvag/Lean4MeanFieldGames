@@ -1,0 +1,71 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "727606c9eeaabb7f311333c3bab3fad006edd35722705049903c88dc068b1128",
+    "comparison": "reviews/Subgradients-Certify-Optima.comparison.md",
+    "reviewed_commit": "6ad5ed847481fbf87aef273063a7c27ef4749ef6",
+    "date": "2026-11-03T11:58:48+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "727606c9eeaabb7f311333c3bab3fad006edd35722705049903c88dc068b1128",
+    "date": "2026-11-03T17:56:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "727606c9eeaabb7f311333c3bab3fad006edd35722705049903c88dc068b1128",
+    "comparison": "reviews/Subgradients-Certify-Optima.comparison.md",
+    "reviewed_commit": "a3388b4f5877f419a45be06f4b3a8b01982ca61f",
+    "date": "2026-11-03T18:06:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b862d5f00404b2e3dd015888714558f77ac3a064960f4df1965f4769d230f0da",
+    "comparison": "reviews/Subgradients-Certify-Optima.comparison.md",
+    "reviewed_commit": "dc8c10b6aa30dce4f3964aa82984c9094c79eaad",
+    "date": "2026-11-10T15:33:38+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b862d5f00404b2e3dd015888714558f77ac3a064960f4df1965f4769d230f0da",
+    "comparison": "reviews/Subgradients-Certify-Optima.codex.comparison.md",
+    "comparison_sha256": "2b53fffb63f8d111f7c6f8a4c55de2dc24f1171395183289a642f798c65ad291",
+    "reviewed_commit": "62690a79078cadf2eaa3db57ff9d48b0162b263d",
+    "date": "2026-11-27T10:51:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "85096cd91fa34595aabae7acaf4b487e06645ba4dfe3f61c6403f7299a55050c",
+    "comparison": "reviews/Subgradients-Certify-Optima.codex.comparison.md",
+    "comparison_sha256": "ba194c7d581b9966a58510f515dd6a97cd4c588c2ef45b60823b547a668d788a",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "85096cd91fa34595aabae7acaf4b487e06645ba4dfe3f61c6403f7299a55050c",
+    "comparison": "reviews/Subgradients-Certify-Optima.antigravity.comparison.md",
+    "comparison_sha256": "9c639567e81279feb3377391407e52292402502ca32a8f643e7c124e78b8032a",
+    "reviewed_commit": "83fbf448ba2887721de813d0d2babad01ec1749f",
+    "date": "2026-11-27T20:07:06+00:00"
+  }
+]

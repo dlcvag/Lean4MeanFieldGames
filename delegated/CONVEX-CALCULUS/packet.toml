@@ -1,0 +1,5 @@
+id = "CONVEX-CALCULUS"
+assigned_to = "antigravity"
+priority = 7
+tasks = ["CONVEX-CONJUGATE-INDICATOR", "CONVEX-CONJUGATE-NORM", "CONVEX-CONJUGATE-TRANSLATION", "CONVEX-DISTANCE-DUALITY", "CONVEX-CONJUGATE-SUM", "CONVEX-INFIMAL-CONVOLUTION-SUBGRADIENT"]
+allowed_paths = ["lean/AnalysisBase/Convex/Calculus.lean", "delegated/CONVEX-CALCULUS/REPORT.md"]

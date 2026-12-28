@@ -1,0 +1,10 @@
+id = "FRIEDMAN-SPECTRAL-FAMILY"
+assigned_to = "antigravity"
+priority = 64
+tasks = ["FRIEDMAN-SPECTRAL-FAMILY"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/SpectralFamily.lean",
+  "lean/AnalysisBase/FunctionalAnalysis/SpectralIntegral.lean",
+  "docs/proposals/FRIEDMAN-SPECTRAL-FAMILY.md",
+  "delegated/FRIEDMAN-SPECTRAL-FAMILY/REPORT.md"
+]

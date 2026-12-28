@@ -1,0 +1,5 @@
+id = "WEAK-CONVERGENCE"
+assigned_to = "antigravity"
+priority = 1
+tasks = ["WEAK-LIMIT-BOUNDED", "WEAK-NORM-LSC", "WEAK-STRONG-PAIRING", "WEAKSTAR-LIMIT-BOUNDED", "WEAKSTAR-NORM-LSC", "WEAKSTAR-STRONG-PAIRING"]
+allowed_paths = ["lean/AnalysisBase/FunctionalAnalysis/WeakConvergence.lean", "delegated/WEAK-CONVERGENCE/REPORT.md"]

@@ -1,0 +1,9 @@
+id = "TORUS-CUBE-BRIDGE"
+assigned_to = "codex"
+tasks = ["TORUS-CUBE-BRIDGE"]
+allowed_paths = [
+  "lean/AnalysisBase/Domains/CubeTorus.lean",
+  "lean/AnalysisBase/Sobolev/TorusCube.lean",
+  "docs/proposals/TORUS-CUBE-BRIDGE.md",
+  "delegated/TORUS-CUBE-BRIDGE/REPORT.md",
+]

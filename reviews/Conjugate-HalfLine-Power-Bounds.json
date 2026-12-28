@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-affine-power",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1e2955db94c6e3176b18890528859982301cd9e790fa5b02bf2daaeb60f49a12",
+    "comparison": "reviews/Conjugate-HalfLine-Power-Bounds.comparison.md",
+    "reviewed_commit": "78c866ee6c00a93bb41d4017fe1f239b32bb39aa",
+    "date": "2026-11-04T05:34:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "230109ae4e625c91f25b18e8307da394254ee95dac2f4a3516690b58ba1fed72",
+    "comparison": "reviews/Conjugate-HalfLine-Power-Bounds.comparison.md",
+    "reviewed_commit": "3f9b405e5deed623b5e77c0d82dd7998b76a457c",
+    "date": "2026-11-10T12:44:42+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "230109ae4e625c91f25b18e8307da394254ee95dac2f4a3516690b58ba1fed72",
+    "date": "2026-11-20T03:43:24+00:00"
+  }
+]

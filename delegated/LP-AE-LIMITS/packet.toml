@@ -1,0 +1,5 @@
+id = "LP-AE-LIMITS"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["WEAK-LIMIT-OF-AE-LIMIT", "WEAK-LIMIT-OF-L1-LIMIT", "BREZIS-LIEB", "AE-NORM-CONVERGENCE-STRONG"]
+allowed_paths = ["lean/AnalysisBase/Lp/AeLimits.lean", "delegated/LP-AE-LIMITS/REPORT.md"]

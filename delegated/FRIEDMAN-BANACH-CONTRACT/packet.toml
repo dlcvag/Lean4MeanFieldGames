@@ -1,0 +1,11 @@
+id = "FRIEDMAN-BANACH-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-BANACH-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Hahn-Banach-Distance-To-Subspace.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Weakly-Bounded-Normed-Space.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/BanachComplements.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/BanachComplements.json",
+  "delegated/FRIEDMAN-BANACH-CONTRACT/REPORT.md",
+]

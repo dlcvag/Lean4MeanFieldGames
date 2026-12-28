@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenges.NumericsBase.Schemes.PeriodicFokkerPlanck",
+  "solution_module": "NumericsBase.Schemes.PeriodicFokkerPlanck",
+  "theorem_names": [
+    "NumericsBase.Schemes.periodicFPMatrix_mulVec",
+    "NumericsBase.Schemes.periodicFPOp_adjoint",
+    "NumericsBase.Schemes.sum_periodicFPOp",
+    "NumericsBase.Schemes.sum_col_periodicFPMatrix",
+    "NumericsBase.Schemes.IsPeriodicFPMidpointStep.mass_eq",
+    "NumericsBase.Schemes.periodicGridViscosity_peclet",
+    "NumericsBase.Schemes.IsPeriodicFPMidpointStep.half_nonneg",
+    "NumericsBase.Schemes.IsPeriodicFPMidpointStep.nonneg",
+    "NumericsBase.Schemes.periodicCentralDiff_laplacian_quad_interior",
+    "NumericsBase.Schemes.IsPeriodicFPMidpointStep.firstMoment_balance",
+    "NumericsBase.Schemes.IsPeriodicFPMidpointStep.secondMoment_balance",
+    "NumericsBase.Schemes.IsPeriodicStrangStep2D.mass_eq",
+    "NumericsBase.Schemes.IsPeriodicStrangStep2D.nonneg",
+    "NumericsBase.Schemes.periodicFPMidpointStep_witness_positive",
+    "NumericsBase.Schemes.periodicFPMidpointStep_witness_moments"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

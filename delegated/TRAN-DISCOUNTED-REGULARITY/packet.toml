@@ -1,0 +1,9 @@
+id = "TRAN-DISCOUNTED-REGULARITY"
+assigned_to = "antigravity"
+priority = 99
+tasks = ["TRAN-DISCOUNTED-REGULARITY"]
+allowed_paths = [
+  "lean/PDEBase/Control/DiscountedValueRegularity.lean",
+  "docs/proposals/TRAN-DISCOUNTED-REGULARITY.md",
+  "delegated/TRAN-DISCOUNTED-REGULARITY/REPORT.md"
+]

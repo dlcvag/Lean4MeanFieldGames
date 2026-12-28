@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5b6ab24d864ae5bb0d5949942872d8e8070f88122580bd7518c064559944ea61",
+    "comparison": "reviews/Integral-Lsc-Narrow.comparison.md",
+    "comparison_sha256": "965a9bf8800ae42a01f16926a2e2e3f9645abd57e93ace663bf5a59d104e34db",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5b6ab24d864ae5bb0d5949942872d8e8070f88122580bd7518c064559944ea61",
+    "comparison": "reviews/Integral-Lsc-Narrow.codex.comparison.md",
+    "comparison_sha256": "769fbe989c714aa8f2a72df0b453b1fbb4f6dccaac59c06024f3b64cf66a423f",
+    "reviewed_commit": "1b98b7d586724f6bab4c3eb4d9d32fb3569ddf06",
+    "date": "2026-12-05T10:07:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5b6ab24d864ae5bb0d5949942872d8e8070f88122580bd7518c064559944ea61",
+    "comparison": "reviews/Integral-Lsc-Narrow.claude.comparison.md",
+    "comparison_sha256": "89d00f1bd6f6dc1b04fb46f2f6b9f88db1c627363662ee3fc96dbcd400afb457",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

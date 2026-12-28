@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b2dd7365a31eb4ab9f5034539e3af00af93564d6e8e5b2dd3c95418d9fff447d",
+    "comparison": "reviews/Sesquilinear-Lax-Milgram.comparison.md",
+    "comparison_sha256": "fd639ff6f127d081a7f9506e419abe716a23182a1dbade34947c444fee00fe3b",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b2dd7365a31eb4ab9f5034539e3af00af93564d6e8e5b2dd3c95418d9fff447d",
+    "comparison": "reviews/Sesquilinear-Lax-Milgram.claude.comparison.md",
+    "comparison_sha256": "e27f0c24008f49d647a12fa9fced155873fc8a7d57c3b77074c8ae114e8e0729",
+    "reviewed_commit": "04e1957b5c53d7c8d3bf1fd147f36793cb1f87f0",
+    "date": "2026-11-29T01:25:35+00:00"
+  }
+]

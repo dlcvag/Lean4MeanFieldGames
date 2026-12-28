@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-4",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "de3c5bb52b0ab983b838bc6f5dc55cea3770dcb6f48720ca2ed1a0cafe6311ea",
+    "comparison": "reviews/Mathlib-Unif-Integrable.claude.comparison.md",
+    "comparison_sha256": "cbfc0981f5266c80d0eb4038df85251f329cfa1f1a90b700f48a51a7d7fe8589",
+    "reviewed_commit": "714d522489d39db7fa6745eb89c325e5cc4291f4",
+    "date": "2026-12-13T03:16:37+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "de3c5bb52b0ab983b838bc6f5dc55cea3770dcb6f48720ca2ed1a0cafe6311ea",
+    "comparison": "reviews/Mathlib-Unif-Integrable.codex.comparison.md",
+    "comparison_sha256": "6984eee34d4c2217d01801c5bbe879684c02524457f309a32c9a324c8a6f9b12",
+    "reviewed_commit": "ead28e56e69127972a9364f8c47a79168b2b37e5",
+    "date": "2026-12-13T04:22:09+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "de3c5bb52b0ab983b838bc6f5dc55cea3770dcb6f48720ca2ed1a0cafe6311ea",
+    "comparison": "reviews/Mathlib-Unif-Integrable.codex.comparison.md",
+    "comparison_sha256": "80fb39520db4e3d72fde7e5bff7c29f3fcbd86e7791cc1d11702a9f19d016afe",
+    "reviewed_commit": "41d71bc5ea35758a3bae8ae671c48ba54f1fd43c",
+    "date": "2026-12-17T03:26:46+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "de3c5bb52b0ab983b838bc6f5dc55cea3770dcb6f48720ca2ed1a0cafe6311ea",
+    "comparison": "reviews/Mathlib-Unif-Integrable.codex.comparison.md",
+    "comparison_sha256": "a55e61bdd256a285dc3b64a2daa4da73ae56b9ed1918b4eb083a8aec648e6d07",
+    "reviewed_commit": "43441b7ea3636611a9f70d5f552d7c5db944d630",
+    "date": "2026-12-17T07:35:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "de3c5bb52b0ab983b838bc6f5dc55cea3770dcb6f48720ca2ed1a0cafe6311ea",
+    "comparison": "reviews/Mathlib-Unif-Integrable.codex.comparison.md",
+    "comparison_sha256": "1c56134864e3fe3cb00e52427108eb6f0f82f5834d147c96d90b2488abca9436",
+    "reviewed_commit": "98f35835f779977448e89beb6d0d4931d82e2264",
+    "date": "2026-12-17T07:51:35+00:00"
+  }
+]

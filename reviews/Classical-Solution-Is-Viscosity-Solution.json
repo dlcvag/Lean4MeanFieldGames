@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "93e8973cdeed2e014f83c7217f303f6e37705996301b7dd81b11503dcdc88f39",
+    "comparison": "reviews/Classical-Solution-Is-Viscosity-Solution.comparison.md",
+    "comparison_sha256": "f8fc6f7c59400fce461971e158f68caf4405dd1c14a07065b49306e54855f494",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "93e8973cdeed2e014f83c7217f303f6e37705996301b7dd81b11503dcdc88f39",
+    "comparison": "reviews/Classical-Solution-Is-Viscosity-Solution.claude.comparison.md",
+    "comparison_sha256": "9f582db36de1b44e7c2ada01001b42409eeb31e134e90a01c82c4194a1b60502",
+    "reviewed_commit": "a92ebc6066bce523877a14137606aa1ab87f12ac",
+    "date": "2026-11-27T08:19:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ec229b7a93be56e41744a719aa67f0b6dc95d396ae7406715ae74aed044446c4",
+    "comparison": "reviews/Classical-Solution-Is-Viscosity-Solution.comparison.md",
+    "comparison_sha256": "2260d46e5a4a3d0be358d5b352c4aedd381a8c78f9203287ceae8244d27317a6",
+    "reviewed_commit": "3ad09e44915bc26af7a4db9077b00d4a925fadf8",
+    "date": "2026-12-03T22:40:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ec229b7a93be56e41744a719aa67f0b6dc95d396ae7406715ae74aed044446c4",
+    "comparison": "reviews/Classical-Solution-Is-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "40aab6be5c38f6b73aeccca10dba725bbf2754fafeb100a9982fa3d0be86d474",
+    "reviewed_commit": "a1ac771d7e8164a46397b554a73e85c64b028188",
+    "date": "2026-12-10T11:16:29+00:00"
+  }
+]

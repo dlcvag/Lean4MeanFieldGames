@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.StationaryPositivity",
+  "solution_module": "PDEBase.FokkerPlanck.StationaryPositivity",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.stationary_fokker_planck_supersolution_pos_or_zero",
+    "PDEBase.FokkerPlanck.stationary_fokker_planck_pos_or_zero_viscosity",
+    "PDEBase.FokkerPlanck.stationary_fokker_planck_pos_or_zero",
+    "PDEBase.FokkerPlanck.stationary_fokker_planck_periodic_pos_lower_bound_viscosity",
+    "PDEBase.FokkerPlanck.stationary_fokker_planck_periodic_pos_lower_bound_of_integral_pos"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,16 @@
+id = "FRIEDMAN-DOUBLE-LAYER-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-DOUBLE-LAYER-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/Double-Layer-Kernel.md",
+  "vault/PDEBase/Elliptic/Double-Layer-Potential.md",
+  "vault/PDEBase/Elliptic/Double-Layer-Potential-Harmonic.md",
+  "vault/PDEBase/Elliptic/Surface-Upper-Growth.md",
+  "vault/PDEBase/Elliptic/Surface-Weakly-Singular-Operator-Compact.md",
+  "vault/PDEBase/Elliptic/Double-Layer-Jump-Relation.md",
+  "vault/PDEBase/Elliptic/Double-Layer-Dirichlet-Existence.md",
+  "Challenges/PDEBase/Elliptic/DoubleLayerDirichlet.lean",
+  "Challenges/PDEBase/Elliptic/DoubleLayerDirichlet.json",
+  "delegated/FRIEDMAN-DOUBLE-LAYER-CONTRACT/REPORT.md",
+]

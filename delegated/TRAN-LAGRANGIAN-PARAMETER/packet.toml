@@ -1,0 +1,9 @@
+id = "TRAN-LAGRANGIAN-PARAMETER"
+assigned_to = "antigravity"
+priority = 88
+tasks = ["TRAN-LAGRANGIAN-PARAMETER"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/LagrangianOfHamiltonian.lean",
+  "docs/proposals/TRAN-LAGRANGIAN-PARAMETER.md",
+  "delegated/TRAN-LAGRANGIAN-PARAMETER/REPORT.md"
+]

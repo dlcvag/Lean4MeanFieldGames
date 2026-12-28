@@ -1,0 +1,11 @@
+id = "TRAN-DISCOUNTED-LAGRANGIAN"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["TRAN-DISCOUNTED-LAGRANGIAN"]
+allowed_paths = [
+  "lean/PDEBase/Control/DiscountedLagrangianValue.lean",
+  "lean/PDEBase/HamiltonJacobi/DiscountedLagrangianViscosity.lean",
+  "lean/PDEBase/HamiltonJacobi/DiscountedLagrangianSupersolution.lean",
+  "docs/proposals/TRAN-DISCOUNTED-LAGRANGIAN.md",
+  "delegated/TRAN-DISCOUNTED-LAGRANGIAN/REPORT.md",
+]

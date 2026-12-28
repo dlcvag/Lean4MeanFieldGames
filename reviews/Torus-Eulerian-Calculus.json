@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "caa2292b1656f532d2d9fbc1bbc5c6386ecc9e2732de02279a5d7bf90d704b56",
+    "comparison": "reviews/Torus-Eulerian-Calculus.codex.comparison.md",
+    "comparison_sha256": "8e21cd77b5b135f58da61f7c1bf4e4ea8cf47d477f1a2ed539ead06d1f56846b",
+    "reviewed_commit": "6c9c9ab9247b9de6dcac6c861046c0eef707fe47",
+    "date": "2026-12-17T08:13:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "caa2292b1656f532d2d9fbc1bbc5c6386ecc9e2732de02279a5d7bf90d704b56",
+    "comparison": "reviews/Torus-Eulerian-Calculus.antigravity.comparison.md",
+    "comparison_sha256": "86822c9fa46a6f1fa87a625cfcc5b7a4241f9bf34146b51f7e883a2ca2bbf9b5",
+    "reviewed_commit": "2ffe0532b3512027e182a2b42ba28aeca35c0049",
+    "date": "2026-12-17T12:39:44+00:00"
+  }
+]

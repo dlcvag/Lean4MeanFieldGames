@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-signed-riesz",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "30a5506a6aca4ef294730a7b505197d46843b7ce8ae90d2ed3d9ef41559e0c77",
+    "comparison": "reviews/Signed-Riesz-Representation.comparison.md",
+    "reviewed_commit": "d3341f80a121190ae052b9f101cb9f1cd7a4d6bc",
+    "date": "2026-11-04T05:26:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "496d6396f21a82bd32e386526acfebbce5390830289c8c3463b8ba7e54064589",
+    "comparison": "reviews/Signed-Riesz-Representation.comparison.md",
+    "comparison_sha256": "4bbdb1af5967b162794b5ca9fd17ec60da4c16e52f4949da3ce2e7c3e9d1024e",
+    "reviewed_commit": "232e383429387f273524e24e9efc841050d2bc06",
+    "date": "2026-11-10T16:55:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "496d6396f21a82bd32e386526acfebbce5390830289c8c3463b8ba7e54064589",
+    "comparison": "reviews/Signed-Riesz-Representation.claude.comparison.md",
+    "comparison_sha256": "6a8e245d47ccf2b9de29b85ba7fb218dfa29b8ca3429b8b27d0f649a71c5e977",
+    "reviewed_commit": "14667366af8e16ffc092b3be5072adf692b4d07c",
+    "date": "2026-11-27T07:24:00+00:00"
+  }
+]

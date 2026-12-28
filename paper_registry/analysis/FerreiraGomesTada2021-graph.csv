@@ -1,0 +1,350 @@
+from,to,kind,where,note
+standing:domain,Highd1o,and,FGT_Jan2020.tex:272-278,Space-time cylinder and periodic spatial derivatives.
+standing:data,Highd1o,and,FGT_Jan2020.tex:262-278,"PDE coefficients, Hamiltonian, coupling, and initial-terminal data."
+Highd1o,OP,and,FGT_Jan2020.tex:262-280,Classical PDE system defining Problem OP.
+standing:domain,DAa,and,FGT_Jan2020.tex:362,Cylinder domain for H^{2k}(Omega_T).
+standing:data,DAa,and,FGT_Jan2020.tex:362,Initial density m_0.
+standing:H2k,DAa,and,FGT_Jan2020.tex:355-362,Higher-order Sobolev space H^{2k}(Omega_T).
+gap:Morrey-cylinder,DAa,and,FGT_Jan2020.tex:357-362,"Continuous representative for pointwise trace m(0,x)=m_0(x) and m>=0."
+DAa,DAawh,and,FGT_Jan2020.tex:363-366,Subspace of A with unit spatial integral at every time slice.
+standing:domain,DAa0,and,FGT_Jan2020.tex:367,Cylinder domain for H^{2k}(Omega_T).
+standing:data,DAa0,and,FGT_Jan2020.tex:367,Initial density m_0 in shifted positivity constraint m+m_0>=0.
+standing:H2k,DAa0,and,FGT_Jan2020.tex:367,Higher-order Sobolev space H^{2k}(Omega_T).
+gap:Morrey-cylinder,DAa0,and,FGT_Jan2020.tex:357-367,"Continuous representative for pointwise trace m(0,x)=0 and m+m_0>=0."
+standing:domain,DBb,and,FGT_Jan2020.tex:368,Cylinder domain for H^{2k}(Omega_T).
+standing:data,DBb,and,FGT_Jan2020.tex:368,Terminal cost u_T.
+standing:H2k,DBb,and,FGT_Jan2020.tex:368,Higher-order Sobolev space H^{2k}(Omega_T).
+gap:Morrey-cylinder,DBb,and,FGT_Jan2020.tex:357-368,"Continuous representative for pointwise terminal trace w(T,x)=u_T(x)."
+standing:domain,DBb0,and,FGT_Jan2020.tex:370,Cylinder domain for H^{2k}(Omega_T).
+standing:H2k,DBb0,and,FGT_Jan2020.tex:370,Higher-order Sobolev space H^{2k}(Omega_T).
+gap:Morrey-cylinder,DBb0,and,FGT_Jan2020.tex:357-370,"Continuous representative for pointwise terminal trace w(T,x)=0."
+standing:domain,DRF2,and,FGT_Jan2020.tex:402-415,Space-time integral pairing on Omega_T.
+standing:data,DRF2,and,FGT_Jan2020.tex:402-415,"Operator coefficients a_{ij}, H, D_pH, g, h, V."
+standing:H2k,DRF2,and,FGT_Jan2020.tex:400-415,"Smoothness of test pair (eta,v) in H^{2k}(Omega_T) x H^{2k}(Omega_T)."
+gap:Morrey-cylinder,DRF2,and,"FGT_Jan2020.tex:357,400-415",Ensure H^{2k} test functions have bounded classical derivatives in L^infinity.
+OP,DOPWS1,and,FGT_Jan2020.tex:374-415,Problem data and ambient spaces for weak solutions of Problem OP.
+standing:bochner-sobolev,DOPWS1,and,FGT_Jan2020.tex:374-399,"Solution space L^1(Omega_T) x L^gamma((0,T);W^{1,gamma}(T^d))."
+DAawh,DOPWS1,and,FGT_Jan2020.tex:398,Test density space A-hat in (D2).
+DBb,DOPWS1,and,FGT_Jan2020.tex:398,Test value space B in (D2).
+DRF2,DOPWS1,and,FGT_Jan2020.tex:383-415,"Minty operator F[eta,v] used in variational inequality (D2)."
+standing:domain,HighdRP,and,FGT_Jan2020.tex:498-512,Space-time cylinder and 4k-th order differential operators.
+standing:data,HighdRP,and,FGT_Jan2020.tex:490-512,"Problem data plus regularizing shifts sigma, xi in C^{4k}(bar Omega_T)."
+standing:H2k,HighdRP,and,FGT_Jan2020.tex:490-512,"Higher-order space-time multi-index operators partial_{t,x}^{2beta}."
+HighdRP,MP,and,FGT_Jan2020.tex:490-515,Regularized system defining Problem MP.
+HighdRP,BCum,and,FGT_Jan2020.tex:517-533,Higher-order natural boundary conditions associated with HighdRP.
+MP,DMPWS1,and,FGT_Jan2020.tex:540-559,Regularized problem statement and data.
+DAa,DMPWS1,and,FGT_Jan2020.tex:541-552,Trial and test space A for the regularized density inequality (E2).
+DBb,DMPWS1,and,FGT_Jan2020.tex:541,Trial space B for the regularized value function u.
+DBb0,DMPWS1,and,FGT_Jan2020.tex:558,Test space B_0 for the regularized Fokker-Planck equality (E3).
+HighdRP,rmk:intparts,and,FGT_Jan2020.tex:562-598,Start from a classical solution of HighdRP.
+BCum,rmk:intparts,and,FGT_Jan2020.tex:562-598,Use natural boundary conditions at t=0 and t=T.
+DMPWS1,rmk:intparts,and,FGT_Jan2020.tex:562-598,Derive (E1)-(E3) by formal integration by parts.
+gap:ibp-cylinder-H2k,rmk:intparts,and,FGT_Jan2020.tex:562-598,Higher-order space-time integration by parts on Omega_T.
+DMPWS1,ELineq1,and,FGT_Jan2020.tex:600-631,Test (E2) with w = m + varphi for nonnegative varphi in C_c^infinity(Omega_T).
+gap:ibp-cylinder-H2k,ELineq1,and,FGT_Jan2020.tex:620-631,Integrate 2k-th order terms by parts against compactly supported smooth tests.
+ELineq1,Eqdist1,and,FGT_Jan2020.tex:632-638,Represent the nonnegative distribution by a Radon measure.
+ext:RieszMarkov,Eqdist1,and,FGT_Jan2020.tex:632-638,Riesz-Markov representation of nonnegative distributions.
+ELineq1,rmkmEL,and,FGT_Jan2020.tex:600-639,Distributional Euler-Lagrange inequality.
+Eqdist1,rmkmEL,and,FGT_Jan2020.tex:600-639,Measure complementarity on {m>0}.
+standing:data,Hconv,and,FGT_Jan2020.tex:663-665,Hamiltonian H in C^2(T^d x R^d).
+Hconv,Hconv2,and,FGT_Jan2020.tex:666-672,Convexity of C^2 Hamiltonian implies first-order tangent inequality.
+P.convex-wlsc,Hconv2,and,FGT_Jan2020.tex:666-672,Supporting convex subgradient inequality infrastructure.
+standing:data,Hcoer,and,FGT_Jan2020.tex:675-681,Hamiltonian Legendre coercivity hypothesis.
+standing:data,Hbdd,and,FGT_Jan2020.tex:689-697,Hamiltonian lower bound hypothesis.
+standing:data,Bderi,and,FGT_Jan2020.tex:703-709,Hamiltonian gradient growth hypothesis.
+standing:domain,exah,and,FGT_Jan2020.tex:714-725,Spatial convolution on T^d.
+P.torus,exah,and,FGT_Jan2020.tex:714-725,Periodic convolution on T^d.
+standing:data,hFD,and,FGT_Jan2020.tex:745-755,Frechet derivative of nonlocal operator h.
+standing:data,hbounds,and,FGT_Jan2020.tex:762-772,L^infinity and H^kappa Lipschitz-growth bounds on h.
+hFD,hhyp,and,FGT_Jan2020.tex:729-772,First component of Assumption hhyp.
+hbounds,hhyp,and,FGT_Jan2020.tex:729-772,Second component of Assumption hhyp.
+standing:data,gint,and,FGT_Jan2020.tex:780-795,Coupling L^2 monotonicity and delta-absorption bound.
+standing:data,AWC1,and,FGT_Jan2020.tex:806-814,"Uniform lower bound on int m g(m,h(m))."
+standing:data,gwc,and,FGT_Jan2020.tex:820-827,"Weak L^1 compactness from bounded int m_j g(m_j,h(m_j))."
+exah,esth1,and,FGT_Jan2020.tex:831-867,Model nonlocal convolution h.
+gint,esth1,and,FGT_Jan2020.tex:831-867,"Verify Assumption gint for g(m,theta)=m^tau+theta."
+AWC1,esth1,and,FGT_Jan2020.tex:831-867,Verify Assumption AWC1 by nonnegativity.
+gwc,esth1,and,FGT_Jan2020.tex:831-867,Verify Assumption gwc via L^{tau+1} reflexivity.
+ext:Young,esth1,and,"FGT_Jan2020.tex:838,853",Young inequality |s|^tau <= delta |s|^{tau+1} + C_delta.
+ext:Lp-weak-compact,esth1,and,FGT_Jan2020.tex:831-834,Boundedness in L^{tau+1}(Omega_T) implies weak L^1 compactness.
+P.torus,esth1,and,FGT_Jan2020.tex:839-864,Self-adjointness of symmetric periodic convolution on T^d.
+DRF2,Hmono,and,FGT_Jan2020.tex:880-906,Monotonicity of the Minty functional F on A x B.
+DAa,Hmono,and,FGT_Jan2020.tex:880-906,Domain A for density component.
+DBb,Hmono,and,FGT_Jan2020.tex:880-906,Domain B for value component.
+MP,E3.2,and,FGT_Jan2020.tex:943-967,Multiply HighdRP by (m-m_0) and (u-u_T).
+BCum,E3.2,and,FGT_Jan2020.tex:943-967,Apply boundary conditions at t=0 and t=T.
+gap:ibp-cylinder-H2k,E3.2,and,FGT_Jan2020.tex:943-967,Integrate by parts in time and space on Omega_T.
+P.cylinder-order1,gap:ibp-cylinder-H2k,and,"FGT_Jan2020.tex:562-598,943-967",First-order cylinder Green and trace infrastructure.
+P.torus,gap:ibp-cylinder-H2k,and,"FGT_Jan2020.tex:562-598,943-967",Periodic spatial integration by parts on T^d.
+E3.2,aprimu,and,FGT_Jan2020.tex:970-1021,Estimate each term in the cross-testing identity.
+Hcoer,aprimu,and,FGT_Jan2020.tex:970-977,Lower bound (m+sigma)(-H + D_pH.Du) >= (m+sigma)|Du|^gamma/C - C(m+sigma).
+Hbdd,aprimu,and,"FGT_Jan2020.tex:979-985,998-1003","Lower bound m_0 H(x,Du) and upper bound -sigma H(x,Du)."
+Bderi,aprimu,and,FGT_Jan2020.tex:987-995,"Control (m+sigma) D_pH(x,Du).Du_T via |D_pH| <= C(|Du|^{gamma-1}+1)."
+hhyp,aprimu,and,FGT_Jan2020.tex:922,Listed in the proposition hypothesis range Hcoer--gint.
+gint,aprimu,and,FGT_Jan2020.tex:1005-1020,"Absorb int m_0 g(m,h(m)) + C int m into (1/2) int m g(m,h(m)) + C."
+ext:Young,aprimu,and,"FGT_Jan2020.tex:970,993,1005",Young's inequality with delta on gradient and H^{2k} inner-product terms.
+P.lp,ext:Young,and,FGT_Jan2020.tex:970,Young inequality in AnalysisBase/Lp/Young.lean.
+P.lp,ext:Holder,and,FGT_Jan2020.tex:1362,Holder inequality in AnalysisBase/Lp/Holder.lean.
+P.lp,ext:Lp-weak-compact,and,FGT_Jan2020.tex:2483,Reflexivity and weak sequential compactness of L^p in AnalysisBase/Lp/Reflexive.lean.
+P.functional-analysis,ext:Hilbert-weak-compact,and,FGT_Jan2020.tex:1192,Weak sequential compactness and norm w.l.s.c. in reflexive/Hilbert spaces.
+P.monotone,ext:LaxMilgram,and,FGT_Jan2020.tex:1367,Stampacchia / Lax-Milgram theorem in AnalysisBase/Monotone/Stampacchia.lean.
+P.torus,ext:PoincareWirtinger,and,FGT_Jan2020.tex:1916-1923,Torus slice Poincare-Wirtinger inequality in AnalysisBase/Sobolev/TorusPoincare.lean.
+S.periodic-sobolev,ext:PoincareWirtinger,and,FGT_Jan2020.tex:1916-1923,Sibling torus Poincare-Wirtinger infrastructure.
+aprimu,apriori1,and,FGT_Jan2020.tex:921-1022,Conclude Proposition apriori1.
+DMPWS1,apriWS1,and,FGT_Jan2020.tex:1026-1033,Test (E2) with w=m_0 in A and (E3) with v=u_T-u in B_0.
+apriori1,apriWS1,and,FGT_Jan2020.tex:1031-1033,Obtain E3.2 with <= in place of = and repeat the estimates of apriori1.
+gap:ibp-cylinder-H2k,apriWS1,and,FGT_Jan2020.tex:1031-1033,Integrate by parts in time and space for H^{2k}(Omega_T) weak solutions.
+apriWS1,apriDu1,and,FGT_Jan2020.tex:1054-1071,Use aprimu and strict positivity of m_0 on T^d.
+AWC1,apriDu1,and,FGT_Jan2020.tex:1060-1066,"Lower bound int m g(m,h(m)) >= -C."
+ext:Young,apriDu1,and,FGT_Jan2020.tex:1060-1069,Absorb C ||Du||_{L^1} into (c/(2C)) ||Du||_{L^gamma}^gamma.
+apriWS1,aprisqrt,and,FGT_Jan2020.tex:1075-1102,Bound epsilon(||m||_{L^2}^2 + ||u||_{L^2}^2 + ||D^{2k}m||_{L^2}^2 + ||D^{2k}u||_{L^2}^2) by C(1+||Du||_{L^1}).
+AWC1,aprisqrt,and,FGT_Jan2020.tex:1084-1095,"Bound int m g(m,h(m)) from below by -C."
+apriDu1,aprisqrt,and,FGT_Jan2020.tex:1100-1101,Bound ||Du||_{L^1} via ||Du||_{L^gamma} <= C.
+eqvp-4,aprisqrt,and,"FGT_Jan2020.tex:1080,1099-1101",Control full H^{2k}(Omega_T) norm from L^2 and 2k-th order derivatives.
+MP,defImu,and,FGT_Jan2020.tex:1111-1119,"Define shifted quadratic functional I_{(m,u)}[w] on H^{2k}(Omega_T)."
+standing:H2k,defImu,and,FGT_Jan2020.tex:1111-1119,Ambient space H^{2k}(Omega_T) and frozen pair in H^{2k-2} x H^{2k-1}.
+defImu,VP1,and,FGT_Jan2020.tex:1122-1129,"Minimize I_1 = I_{(m_1,u_1)} over A_0."
+DAa0,VP1,and,FGT_Jan2020.tex:1122-1129,Constraint cone A_0.
+VP1,Bvp1,and,FGT_Jan2020.tex:1146-1151,Take a minimizing sequence w_n in A_0 and compare with w=0 in A_0.
+standing:H2k,eq:MorreyET,and,FGT_Jan2020.tex:1152-1166,"Embedding H^{2k-3}(Omega_T) into C^{0,l}(bar Omega_T) for 2k > (d+1)/2 + 3."
+gap:Morrey-cylinder,eq:MorreyET,and,FGT_Jan2020.tex:1152-1166,Morrey embedding and compact embedding on the periodic cylinder Omega_T.
+Bvp1,eqvp-3,and,FGT_Jan2020.tex:1168-1183,Absorb linear terms in w_n into (epsilon/4) ||w_n||_{L^2}^2.
+eq:MorreyET,eqvp-3,and,FGT_Jan2020.tex:1168-1170,"Ensure m_1 in C^{1,l} and u_1 in C^{2,l} so the linear drift coefficient C_0 is in L^infinity."
+ext:Young,eqvp-3,and,FGT_Jan2020.tex:1171-1182,Young inequality on C_0(epsilon+1)|w_n|.
+standing:H2k,eqvp-4,and,FGT_Jan2020.tex:1184-1190,Intermediate derivative bound on H^{2k}(Omega_T).
+gap:GagliardoNirenberg-cylinder,eqvp-4,and,FGT_Jan2020.tex:1184-1190,Gagliardo-Nirenberg interpolation inequality on the cylinder Omega_T.
+defImu,eqvp-5,and,FGT_Jan2020.tex:1197-1226,Parallelogram identity showing strict convexity of I_1 on A_0.
+eqvp-3,EMVP1,and,FGT_Jan2020.tex:1191-1196,Coercivity bound on minimizing sequence.
+eqvp-4,EMVP1,and,FGT_Jan2020.tex:1191,Upgrade L^2 + dot-H^{2k} bound to full H^{2k}(Omega_T) boundedness.
+ext:Hilbert-weak-compact,EMVP1,and,FGT_Jan2020.tex:1192-1195,Extract weakly convergent subsequence in H^{2k}(Omega_T) and use norm w.l.s.c.
+eq:MorreyET,EMVP1,and,FGT_Jan2020.tex:1193-1194,"Compact embedding into C^{2,l}(bar Omega_T) preserves w(0,x)=0 and w+m_0>=0."
+eqvp-5,EMVP1,and,FGT_Jan2020.tex:1197-1226,Uniqueness of the minimizer m in A_0.
+EMVP1,aprimvp1,and,FGT_Jan2020.tex:1231-1240,Compare minimizer m with 0 in A_0: I_1[m] <= I_1[0].
+eqvp-3,aprimvp1,and,FGT_Jan2020.tex:1238-1240,Apply coercivity estimate with w_n replaced by m.
+eqvp-4,aprimvp1,and,FGT_Jan2020.tex:1238-1240,Bound full H^{2k}(Omega_T) norm of m.
+EMVP1,VI1,and,FGT_Jan2020.tex:1261-1283,Differentiate I_1[m + tau(w-m)] at tau=0^+ for w in A_0.
+DAa0,VI1,and,FGT_Jan2020.tex:1262,Convexity of A_0 ensures (1-tau)m + tau w in A_0.
+VI1,PVI,and,FGT_Jan2020.tex:1244-1283,Conclude Proposition PVI.
+PVI,step:ELEI-regularized,and,FGT_Jan2020.tex:1288-1308,Euler-Lagrange equation on {m+m_0>0} and distributional inequality on Omega_T.
+rmkmEL,step:ELEI-regularized,and,FGT_Jan2020.tex:1306-1308,Repeat the complementarity argument of Remark rmkmEL.
+eq:MorreyET,step:ELEI-regularized,and,FGT_Jan2020.tex:1307-1308,"Use H^{2k-2}(Omega_T) -> C^{1,l}(bar Omega_T) regularity."
+MP,defBfmu,and,FGT_Jan2020.tex:1318-1336,"Define bilinear form B on B_0 and functional f_{(m,u)} on H^{2k}(Omega_T)."
+DBb0,defBfmu,and,FGT_Jan2020.tex:1318-1336,Test and trial space B_0.
+defBfmu,BL1,and,FGT_Jan2020.tex:1339-1341,"Linear variational problem B[u,v] = <f_1,v> for all v in B_0."
+BL1,ESBP1,and,FGT_Jan2020.tex:1346-1383,Solve BL1 and bound ||u||_{H^{2k}(Omega_T)}.
+eq:MorreyET,ESBP1,and,FGT_Jan2020.tex:1359-1362,"Embed (m_1,u_1) into C^{1,l} x C^{2,l} so the source term of f_1 lies in L^2(Omega_T)."
+ext:Holder,ESBP1,and,FGT_Jan2020.tex:1362-1364,Boundedness of f_1 and continuity of B via Holder/Cauchy-Schwarz.
+eqvp-4,ESBP1,and,FGT_Jan2020.tex:1365-1375,"Coercivity B[v,v] >= epsilon C ||v||_{H^{2k}(Omega_T)}^2 via Gagliardo-Nirenberg."
+ext:LaxMilgram,ESBP1,and,FGT_Jan2020.tex:1367,Apply Lax-Milgram theorem on the closed subspace B_0 of H^{2k}(Omega_T).
+ext:Young,ESBP1,and,FGT_Jan2020.tex:1370-1382,"Absorb <f_1,u> to obtain ||u||_{H^{2k}}^2 <= c_0 / (4 C^2 epsilon^2)."
+standing:H2k,OpeA,and,FGT_Jan2020.tex:1400-1420,Define domain A-tilde_0 x B-tilde_0 in H^{2k-2}(Omega_T) x H^{2k-1}(Omega_T).
+EMVP1,OpeA,and,FGT_Jan2020.tex:1406-1420,First component m_1* in A_0 is the unique minimizer of VP1.
+ESBP1,OpeA,and,FGT_Jan2020.tex:1406-1420,Second component u_1* in B_0 is the unique solution of BL1.
+OpeA,eq:bymin,and,FGT_Jan2020.tex:1469-1507,Combine optimality of m_1* and m_{1n}* with midpoint identity eqvp-5.
+eqvp-5,eq:bymin,and,FGT_Jan2020.tex:1479-1507,Use midpoint quadratic identity for I_1 and I_n.
+eq:bymin,eq1-6-1,and,FGT_Jan2020.tex:1510-1521,Apply Young's inequality to the difference of linear drift terms.
+ext:Young,eq1-6-1,and,FGT_Jan2020.tex:1510-1521,Absorb (epsilon/8)||m_1* - m_{1n}*||_{L^2}^2.
+eq:MorreyET,eq:bounds,and,FGT_Jan2020.tex:1523-1540,"Convergent sequences in H^{2k-2} x H^{2k-1} are uniformly bounded in L^infinity x W^{1,infinity}."
+OpeA,eq:eq2-6-1,and,FGT_Jan2020.tex:1569-1595,"Subtract bilinear equations B[u_1* - u_{1n}*, u_1* - u_{1n}*] = <f_1 - f_n, u_1* - u_{1n}*>."
+defBfmu,eq:eq2-6-1,and,FGT_Jan2020.tex:1570-1591,Expand f_1 - f_n and integrate divergence term by parts.
+eq:bounds,eq:eq2-6-1,and,FGT_Jan2020.tex:1570-1591,"Uniform W^{1,infinity} x L^infinity bounds on (m_{1n}, u_{1n})."
+eqvp-4,eq:eq2-6-1,and,FGT_Jan2020.tex:1575-1591,Coercivity of B in H^{2k}(Omega_T).
+gap:local-lipschitz-composition,eq:eq2-6-1,and,FGT_Jan2020.tex:1580-1591,"Local Lipschitz bound on D_pH(x,Du_1) - D_pH(x,Du_{1n})."
+eq1-6-1,ACC,and,FGT_Jan2020.tex:1542-1567,Continuity of the first component m_1* in H^{2k}(Omega_T).
+eq:bounds,ACC,and,FGT_Jan2020.tex:1542-1560,"Uniform L^infinity and W^{1,infinity} bounds for local Lipschitz estimates."
+hhyp,ACC,and,"FGT_Jan2020.tex:1433,1544-1558,1601",Lipschitz-growth bounds hFD and hbounds on the nonlocal operator h.
+gap:local-lipschitz-composition,ACC,and,FGT_Jan2020.tex:1542-1560,Local Lipschitz composition bounds for H and g on bounded balls.
+eqvp-4,ACC,and,FGT_Jan2020.tex:1565-1566,Gagliardo-Nirenberg upgrades L^2 + dot-H^{2k} convergence of m_{1n}* to H^{2k}.
+eq:eq2-6-1,ACC,and,FGT_Jan2020.tex:1569-1595,Continuity of the second component u_1* in H^{2k}(Omega_T).
+aprimvp1,ACC,and,FGT_Jan2020.tex:1598-1602,Uniform H^{2k}(Omega_T) bound on m_{1n}* for bounded inputs.
+ESBP1,ACC,and,FGT_Jan2020.tex:1598-1602,Uniform H^{2k}(Omega_T) bound on u_{1n}* for bounded inputs.
+gap:Rellich-cylinder,ACC,and,FGT_Jan2020.tex:1601-1602,Rellich-Kondrachov compact embedding H^{2k} x H^{2k} -> H^{2k-2} x H^{2k-1}.
+cite:FGT1,thm:SFPT,and,FGT_Jan2020.tex:1605-1616,Cited statement of Schaefer's fixed-point theorem on a closed convex subset.
+gap:Schaefer-FPT,thm:SFPT,and,FGT_Jan2020.tex:1605-1616,External fixed-point theorem used without local proof.
+OpeA,OLA1,and,FGT_Jan2020.tex:1628-1642,"Schaefer homotopy equation (m_lambda, u_lambda) = lambda A(m_lambda, u_lambda)."
+OLA1,E3.1,and,FGT_Jan2020.tex:1644-1701,"Unpack (m_lambda/lambda, u_lambda/lambda) via PVI and ESBP1 and test with w=0, v=u_lambda."
+PVI,E3.1,and,FGT_Jan2020.tex:1645-1666,Variational inequality for m_lambda/lambda in A_0.
+ESBP1,E3.1,and,FGT_Jan2020.tex:1645-1680,Variational equality for u_lambda/lambda in B_0.
+apriWS1,E3.1,and,FGT_Jan2020.tex:1685-1701,Repeat the cross-testing energy estimate of Proposition apriWS1.
+eqvp-4,E3.1,and,FGT_Jan2020.tex:1686,Control intermediate derivatives via Gagliardo-Nirenberg.
+gap:ibp-cylinder-H2k,E3.1,and,FGT_Jan2020.tex:1685-1701,"Integrate by parts in time and space on Omega_T with m_lambda(0)=0, u_lambda(T)=0."
+E3.1,step:schaefer-homotopy-bound,and,FGT_Jan2020.tex:1703-1744,"Eliminate the coupling term to bound epsilon ||(m_lambda, u_lambda)||_{H^{2k}}^2 <= C."
+gint,step:schaefer-homotopy-bound,and,FGT_Jan2020.tex:1704-1723,"Bound int m_0 g(m_lambda+m_0, h(m_lambda+m_0)) using delta = 1/(2(1+||m_0||_infinity))."
+AWC1,step:schaefer-homotopy-bound,and,FGT_Jan2020.tex:1704-1723,"Lower bound int (m_lambda+m_0) g(m_lambda+m_0, h(m_lambda+m_0)) >= -C."
+eqvp-4,step:schaefer-homotopy-bound,and,FGT_Jan2020.tex:1740-1744,Upgrade L^2 + dot-H^{2k} bound to uniform H^{2k} x H^{2k} bound.
+OpeA,step:fixed-point-to-DMPWS1,and,FGT_Jan2020.tex:1748-1800,Shift fixed point m-bar := m-tilde + m_0.
+EMVP1,step:fixed-point-to-DMPWS1,and,FGT_Jan2020.tex:1749-1753,Ensure m-bar in A.
+PVI,step:fixed-point-to-DMPWS1,and,FGT_Jan2020.tex:1750-1793,"Verify (E2) for (m-bar, u) by testing VI1 with w = w-bar - m_0 in A_0."
+ESBP1,step:fixed-point-to-DMPWS1,and,FGT_Jan2020.tex:1751-1796,"Verify (E3) for (m-bar, u) with u_T = 0."
+DMPWS1,step:fixed-point-to-DMPWS1,and,FGT_Jan2020.tex:1791-1800,"Conclude (m-bar, u) satisfies (E1)-(E3) with u_T = 0."
+DMPWS1,ineqUni-1,and,FGT_Jan2020.tex:1805-1816,"Test (E2) for (m_1,u_1) with w=m_2 and for (m_2,u_2) with w=m_1 and add."
+DMPWS1,ineqUni-2,and,FGT_Jan2020.tex:1817-1829,Test (E3) for both solutions with v = u_1 - u_2 in B_0 and subtract.
+ineqUni-1,step:uniqueness-MP-uT0,and,FGT_Jan2020.tex:1830-1869,Subtract ineqUni-1 from ineqUni-2.
+ineqUni-2,step:uniqueness-MP-uT0,and,FGT_Jan2020.tex:1830-1869,Subtract ineqUni-1 from ineqUni-2.
+Hconv2,step:uniqueness-MP-uT0,and,"FGT_Jan2020.tex:1839,1866","Nonnegativity of sigma (D_pH(x,Du_1)-D_pH(x,Du_2)).(Du_1-Du_2)."
+Hmono,step:uniqueness-MP-uT0,and,FGT_Jan2020.tex:1840-1867,"Nonnegativity of <F[m_2,u_2]-F[m_1,u_1], (m_2,u_2)-(m_1,u_1)>."
+eqvp-4,step:uniqueness-MP-uT0,and,FGT_Jan2020.tex:1835-1868,"Vanishing of L^2 and 2k-th order derivatives implies (m_1,u_1)=(m_2,u_2)."
+gap:ibp-cylinder-H2k,step:uniqueness-MP-uT0,and,FGT_Jan2020.tex:1830-1864,"Integration by parts assembling the Minty difference <F[m_2,u_2]-F[m_1,u_1], ...>."
+ACC,ExiUniS1,and,FGT_Jan2020.tex:1744-1746,Continuity and compactness of A on A-tilde_0 x B-tilde_0.
+thm:SFPT,ExiUniS1,and,FGT_Jan2020.tex:1744-1746,Apply Schaefer's fixed-point theorem to obtain a fixed point of A.
+step:schaefer-homotopy-bound,ExiUniS1,and,FGT_Jan2020.tex:1740-1746,Boundedness of the Schaefer homotopy set.
+step:fixed-point-to-DMPWS1,ExiUniS1,and,FGT_Jan2020.tex:1748-1800,Fixed point yields a weak solution of Problem MP with u_T=0.
+step:uniqueness-MP-uT0,ExiUniS1,and,FGT_Jan2020.tex:1804-1869,Uniqueness of the weak solution of Problem MP with u_T=0.
+ExiUniS1,MT,and,FGT_Jan2020.tex:1874-1891,Apply homogeneous-terminal existence and uniqueness to shifted problem.
+gap:terminal-shift-invariance,MT,and,FGT_Jan2020.tex:1875-1890,"Verify shifted data (H-hat, V-hat, xi-hat) satisfy all assumptions and preserve DMPWS1."
+MT,Defutild,and,FGT_Jan2020.tex:1902-1906,Center the unique regularized solution u_epsilon by its spatial mean <u_epsilon>(t).
+Defutild,WCWS1,and,FGT_Jan2020.tex:1910-1925,"Bound u-tilde_epsilon in L^gamma((0,T);W^{1,gamma}(T^d))."
+apriDu1,WCWS1,and,FGT_Jan2020.tex:1916-1935,Uniform bound ||D u-tilde_epsilon||_{L^gamma(Omega_T)} = ||Du_epsilon||_{L^gamma(Omega_T)} <= C.
+ext:PoincareWirtinger,WCWS1,and,FGT_Jan2020.tex:1916-1923,Bound ||u-tilde_epsilon||_{L^gamma(Omega_T)} by C ||D u-tilde_epsilon||_{L^gamma(Omega_T)}.
+gap:bochner-sobolev-reflexive,WCWS1,and,FGT_Jan2020.tex:1924-1925,"Extract weakly convergent subsequence of u-tilde_epsilon in L^gamma((0,T);W^{1,gamma}(T^d))."
+P.lp,gap:bochner-sobolev-reflexive,and,FGT_Jan2020.tex:1924-1925,Supporting L^p reflexivity infrastructure.
+P.functional-analysis,gap:bochner-sobolev-reflexive,and,FGT_Jan2020.tex:1924-1925,Supporting reflexive weak sequential compactness infrastructure.
+S.periodic-sobolev,gap:bochner-sobolev-reflexive,and,FGT_Jan2020.tex:1924-1925,Supporting torus Sobolev reflexivity infrastructure.
+apriWS1,WCWS1,and,FGT_Jan2020.tex:1929-1935,"Uniform bound sup_epsilon int m_epsilon g(m_epsilon, h(m_epsilon)) < infinity."
+gwc,WCWS1,and,FGT_Jan2020.tex:1936,Extract weakly convergent subsequence of m_epsilon in L^1(Omega_T).
+DRF2,DRF1,and,FGT_Jan2020.tex:1944-1973,"Add epsilon H^{2k} inner-product terms to F[eta,v]."
+MT,Dst1,and,FGT_Jan2020.tex:1981-2003,"Test (E3) for (m_epsilon, u_epsilon) with space-independent v in C_c^infinity(0,T)."
+DMPWS1,Dst1,and,FGT_Jan2020.tex:1994-2001,Use (E3) with sigma=0 and xi=0.
+aprisqrt,Dst1,and,FGT_Jan2020.tex:2002,Vanishing of the epsilon H^{2k} term as epsilon -> 0.
+WCWS1,Dst1,and,FGT_Jan2020.tex:2002,Pass m_epsilon -> m weakly in L^1(Omega_T).
+gap:ibp-cylinder-H2k,Dst1,and,FGT_Jan2020.tex:1994-2000,Spatial derivatives of v(t) vanish.
+Dst1,PAm,and,FGT_Jan2020.tex:1981-2003,Conclude Lemma PAm.
+DRF1,MORF,and,FGT_Jan2020.tex:2008-2072,Monotonicity of F_epsilon on A x B.
+Hmono,MORF,and,FGT_Jan2020.tex:2042-2070,Use monotonicity of F and nonnegativity of the epsilon H^{2k} quadratic form.
+gap:ibp-cylinder-H2k,MORF,and,FGT_Jan2020.tex:2042,Integration by parts noted in proof of MORF.
+MORF,rmmono1,and,FGT_Jan2020.tex:2075-2077,Restrict MORF from A x B to A-hat x B.
+DAawh,rmmono1,and,FGT_Jan2020.tex:2075-2077,Subspace A-hat subset A.
+DRF2,Equtu,and,FGT_Jan2020.tex:2081-2154,"Expand <F[eta,v], (eta,v)-(m_epsilon, u_epsilon)> using u_epsilon = u-tilde_epsilon + <u_epsilon>(t)."
+Defutild,Equtu,and,FGT_Jan2020.tex:2125-2141,Decompose v - u_epsilon = (v - u-tilde_epsilon) - <u_epsilon>(t).
+DAawh,Equtu,and,FGT_Jan2020.tex:2143-2153,"For eta in A-hat, int_{T^d} eta_t(t,x) dx = (d/dt) int_{T^d} eta(t,x) dx = 0."
+gap:ibp-cylinder-H2k,Equtu,and,FGT_Jan2020.tex:2144-2153,Spatial divergence terms integrate to 0 against space-independent <u_epsilon>(t).
+MT,eq:pfe,and,FGT_Jan2020.tex:2158-2234,"Let (m_epsilon, u_epsilon) be the unique weak solution of Problem MP with sigma=0, xi=0."
+DMPWS1,eq:pfe,and,FGT_Jan2020.tex:2159-2178,"Combine (E2) and (E3) to get <F_epsilon[m_epsilon,u_epsilon], (eta,v)-(m_epsilon,u_epsilon)> >= 0."
+MORF,eq:pfe,and,FGT_Jan2020.tex:2179-2234,Apply monotonicity of F_epsilon (Minty step).
+P.monotone,eq:pfe,and,FGT_Jan2020.tex:2179-2234,Minty variational inequality passage.
+S.monotone,eq:pfe,and,FGT_Jan2020.tex:2179-2234,Sibling monotone operator Minty pattern.
+DRF1,vanish1,and,FGT_Jan2020.tex:2236-2245,"Isolate the epsilon H^{2k} remainder c_epsilon = <F_epsilon[eta,v] - F[eta,v], (eta,v)-(m_epsilon,u_epsilon)>."
+vanish1,eq:lim1,and,FGT_Jan2020.tex:2249-2255,Estimate c_epsilon by sqrt(epsilon) * O(sqrt(epsilon)).
+aprisqrt,eq:lim1,and,FGT_Jan2020.tex:2249-2255,Uniform bound ||sqrt(epsilon) m_epsilon||_{H^{2k}} + ||sqrt(epsilon) u_epsilon||_{H^{2k}} <= C.
+ext:Holder,eq:lim1,and,FGT_Jan2020.tex:2249-2255,Holder/Cauchy-Schwarz inequality on the H^{2k} inner product.
+WCWS1,eq:lim2,and,FGT_Jan2020.tex:2258-2319,"Weak convergence of (m_epsilon, u-tilde_epsilon) in L^1(Omega_T) x L^gamma((0,T);W^{1,gamma}(T^d))."
+DRF2,eq:lim2,and,FGT_Jan2020.tex:2262-2319,"Linearity and continuity of w -> <F[eta,v], w> for fixed smooth (eta,v)."
+Equtu,eq:lim2,and,FGT_Jan2020.tex:2263-2302,Replace u_epsilon by u-tilde_epsilon inside the Minty pairing for eta in A-hat.
+eq:pfe,TOP,and,FGT_Jan2020.tex:2322-2346,Pass to the limit epsilon -> 0 in the Minty inequality.
+eq:lim1,TOP,and,FGT_Jan2020.tex:2322-2346,Remainder c_epsilon -> 0.
+eq:lim2,TOP,and,FGT_Jan2020.tex:2322-2346,"Pairing converges to <F[eta,v], (eta,v)-(m,u-tilde)>."
+DOPWS1,TOP,and,FGT_Jan2020.tex:2345-2346,"Conclude (m, u-tilde) is a weak solution of Problem OP."
+DOPWS1,Meq1,and,FGT_Jan2020.tex:2354-2374,Test (D2) with eta = m + delta varphi_{x_i} in A-hat and v = u-tilde in B.
+eq:MorreyET,Meq1,and,FGT_Jan2020.tex:2362,"Embed m in H^{2k}(Omega_T) into C^{1,l}(Omega_T)."
+PAm,Meq1,and,FGT_Jan2020.tex:2362-2366,Conservation of mass implies m in A-hat.
+gap:ibp-cylinder-H2k,Meq1,and,FGT_Jan2020.tex:2368-2374,Integrate by parts on T^d.
+Meq1,Meq2,and,FGT_Jan2020.tex:2375-2382,"Divide by delta != 0, send delta -> 0, and deduce spatial constancy of the HJ residual."
+hFD,Meq2,and,FGT_Jan2020.tex:2381,"Differentiate g(m, h(m)) along perturbations using hFD."
+ext:DCT,Meq2,and,FGT_Jan2020.tex:2380-2381,Pass derivative inside integral by dominated convergence.
+gap:spatial-constancy-distribution,Meq2,and,FGT_Jan2020.tex:2381-2382,"Zero distributional spatial gradient implies residual equals mu(t) in C(0,T)."
+Meq2,Elam1,and,FGT_Jan2020.tex:2352-2383,Conclude Lemma Elam1.
+standing:data,stmono1,and,FGT_Jan2020.tex:2393-2398,"Strict L^2 monotonicity hypothesis on m -> g(m,h(m))."
+OP,step:classical-uniqueness-OP,and,FGT_Jan2020.tex:2421-2423,Lasry-Lions uniqueness argument for classical solutions of Problem OP.
+Hconv2,step:classical-uniqueness-OP,and,FGT_Jan2020.tex:2421-2423,Convexity of H in p.
+stmono1,step:classical-uniqueness-OP,and,FGT_Jan2020.tex:2421-2423,Strict L^2 monotonicity of the coupling forces m_1 = m_2.
+Elam1,ECS1,and,FGT_Jan2020.tex:2388-2423,Shift u := u-tilde + int_t^T mu(s) ds to eliminate mu(t) in the HJ equation.
+DOPWS1,ECS1,and,FGT_Jan2020.tex:2411-2421,"Test (D2) with (eta,v) = (m, u-tilde + delta psi) to recover the classical FP equation."
+step:classical-uniqueness-OP,ECS1,and,FGT_Jan2020.tex:2421-2423,Conclude uniqueness of the classical solution.
+standing:data,exaHg,and,FGT_Jan2020.tex:2436-2441,"Specialize to H=|p|^2/2, g=m^r+theta, and symmetric double convolution h."
+esth1,exaHg,and,FGT_Jan2020.tex:2441,Verify Assumptions Hconv--Hmono hold with gamma=2.
+P.torus,exaHg,and,FGT_Jan2020.tex:2438-2440,Symmetric periodic convolution on T^d.
+exaHg,lem81a,and,FGT_Jan2020.tex:2451-2461,"Use m_epsilon g(m_epsilon, h(m_epsilon)) >= m_epsilon^{1+r}."
+MT,lem81a,and,FGT_Jan2020.tex:2446-2455,"Regularized solution (m_epsilon, u_epsilon) of Problem MP."
+apriWS1,lem81a,and,FGT_Jan2020.tex:2453-2460,"Bound int m_epsilon g(m_epsilon, h(m_epsilon)) <= C(1 + ||Du_epsilon||_{L^1})."
+apriDu1,lem81a,and,FGT_Jan2020.tex:2454-2460,Bound ||Du_epsilon||_{L^1} <= C.
+lem81a,lem81b,and,FGT_Jan2020.tex:2463-2479,Combine L^{1+r} bound on m_epsilon with weighted gradient energy.
+apriWS1,lem81b,and,FGT_Jan2020.tex:2466-2477,Uniform bound on int m_epsilon |Du_epsilon|^2.
+apriDu1,lem81b,and,FGT_Jan2020.tex:2466-2477,Uniform bound on ||Du_epsilon||_{L^2}.
+ext:Young,lem81b,and,FGT_Jan2020.tex:2465-2477,Young inequality with exponents 2(1+r)/q and 2/q for q = 2(1+r)/(2+r).
+lem81a,wlmJ,and,FGT_Jan2020.tex:2481-2485,Uniform L^{1+r}(Omega_T) bound on m_epsilon.
+lem81b,wlmJ,and,FGT_Jan2020.tex:2481-2485,Uniform L^q(Omega_T;R^d) bound on m_epsilon Du_epsilon.
+ext:Lp-weak-compact,wlmJ,and,FGT_Jan2020.tex:2481-2485,Reflexivity of L^{1+r}(Omega_T) and L^q(Omega_T;R^d) yields weakly convergent subsequences.
+DMPWS1,eq:weakFP,and,FGT_Jan2020.tex:2498-2510,"Use (E3) for (m_epsilon, u_epsilon) against v in B_0 and integrate by parts."
+aprisqrt,eq:weakFP,and,FGT_Jan2020.tex:2511-2512,Vanishing of the epsilon H^{2k} term as epsilon -> 0.
+ext:Holder,eq:weakFP,and,FGT_Jan2020.tex:2511-2512,Holder inequality on the epsilon H^{2k} inner product.
+wlmJ,eq:weakFP,and,FGT_Jan2020.tex:2512-2517,Pass m_epsilon -> m in L^{1+r} and m_epsilon Du_epsilon -> J in L^q.
+gap:ibp-cylinder-H2k,eq:weakFP,and,FGT_Jan2020.tex:2498-2505,Integration by parts on Omega_T for v in B_0.
+eq:weakFP,Pwsm1,and,FGT_Jan2020.tex:2488-2518,Conclude Proposition Pwsm1.
+exaHg,eq:subsHJ,and,"FGT_Jan2020.tex:2534,2555-2569",Substitute H=|p|^2/2 and g=m^r + zeta*(zeta*m) into (E2).
+DMPWS1,eq:subsHJ,and,FGT_Jan2020.tex:2555-2569,"Test (E2) with w = m_epsilon + varphi in A for varphi >= 0, varphi(0,.) = 0."
+gap:ibp-cylinder-H2k,eq:subsHJ,and,FGT_Jan2020.tex:2555-2569,Integrate time and second-order spatial derivatives by parts.
+eq:subsHJ,eq:limHJ1,and,FGT_Jan2020.tex:2572-2583,Send the right-hand epsilon H^{2k} term of eq:subsHJ to 0.
+aprisqrt,eq:limHJ1,and,FGT_Jan2020.tex:2573-2583,Bound ||sqrt(epsilon) m_epsilon||_{H^{2k}} <= C.
+ext:Holder,eq:limHJ1,and,FGT_Jan2020.tex:2573-2583,Holder inequality on the H^{2k} inner product.
+WCWS1,eq:limHJ2,and,FGT_Jan2020.tex:2585-2610,Cited for weak L^2 convergence of u_epsilon and (u_epsilon)_{x_i}.
+gap:pwsu1-uncentered-limit,eq:limHJ2,and,FGT_Jan2020.tex:2585-2610,Passage in int u_epsilon varphi_t uses uncentered u_epsilon whereas WCWS1 bounds centered u-tilde_epsilon.
+WCWS1,eq:limHJ3,and,FGT_Jan2020.tex:2612-2633,Weak L^1 convergence m_epsilon -> m.
+P.torus,eq:limHJ3,and,FGT_Jan2020.tex:2614-2633,Symmetry of periodic convolution transfers zeta*(zeta*.) to varphi.
+WCWS1,step:wlsc-HJ-subsolution,and,FGT_Jan2020.tex:2635-2663,Weak convergence of Du_epsilon in L^2 and m_epsilon in L^1.
+cite:FoLe07,step:wlsc-HJ-subsolution,and,FGT_Jan2020.tex:2642,Fonseca-Leoni Theorem 6.54 for weak lower semicontinuity of convex integral functionals.
+P.convex-wlsc,step:wlsc-HJ-subsolution,and,FGT_Jan2020.tex:2635-2663,Convex integral weak lower semicontinuity infrastructure.
+eq:subsHJ,Pwsu1,and,FGT_Jan2020.tex:2665-2667,Combine regularized inequality with limit passages.
+eq:limHJ1,Pwsu1,and,FGT_Jan2020.tex:2665-2667,Vanishing regularization term.
+eq:limHJ2,Pwsu1,and,FGT_Jan2020.tex:2665-2667,Linear derivative terms limit.
+eq:limHJ3,Pwsu1,and,FGT_Jan2020.tex:2665-2667,Nonlocal convolution term limit.
+step:wlsc-HJ-subsolution,Pwsu1,and,FGT_Jan2020.tex:2647-2667,Liminf inequality for quadratic gradient and concave-sign power term.
+standing:domain,fr1,and,FGT_Jan2020.tex:2714-2725,Space-time cylinder Omega_T.
+standing:data,fr1,and,FGT_Jan2020.tex:2714-2725,Problem data with congestion Hamiltonian H in C^2(T^d x R^d x R^+) and m_0 >= delta_0 > 0.
+fr1,DFfr1,and,FGT_Jan2020.tex:2761-2781,"Congestion Minty functional F-hat[eta,v]."
+eq:MorreyET,DFfr1,and,FGT_Jan2020.tex:2871-2873,"Morrey embedding ensures |Dv|^gamma / eta^tau in C(bar Omega_T) for (eta,v) in A-hat_{delta_0} x B."
+fr1,dwsfr1,and,FGT_Jan2020.tex:2736-2782,Weak solution definition for congestion Problem fr1.
+DFfr1,dwsfr1,and,FGT_Jan2020.tex:2743-2781,Minty inequality (F2) on A-hat_{delta_0} x B.
+DAawh,dwsfr1,and,FGT_Jan2020.tex:2728-2760,Test space A-hat_{delta_0} = {eta in A-hat | eta >= delta_0}.
+DBb,dwsfr1,and,FGT_Jan2020.tex:2759,Test space B.
+fr1,Hconvc,and,FGT_Jan2020.tex:2793-2795,"Convexity of p -> H(x,p,m)."
+fr1,Hcoer2,and,FGT_Jan2020.tex:2798-2805,Congestion Legendre coercivity.
+fr1,Hbdd2,and,FGT_Jan2020.tex:2808-2818,Congestion lower bound.
+fr1,Bderi2,and,FGT_Jan2020.tex:2822-2828,Congestion gradient growth bound.
+dwsfr1,Hmono2,and,FGT_Jan2020.tex:2836-2864,Monotonicity of F-hat on positive densities in A x B.
+fr1,rpMFGfr1,and,FGT_Jan2020.tex:2883-2901,"Regularized congestion system for epsilon in (0, delta_0)."
+rpMFGfr1,Eq9.1,and,FGT_Jan2020.tex:2916-2934,Cross-testing energy inequality for rpMFGfr1.
+Hcoer2,Eq9.1,and,FGT_Jan2020.tex:2916-2934,Coercive congestion Legendre term.
+Hbdd2,Eq9.1,and,FGT_Jan2020.tex:2916-2934,"Lower bound on m_0 H(x,Du,m)."
+Bderi2,Eq9.1,and,FGT_Jan2020.tex:2916-2934,"Growth bound on D_pH(x,Du,m)."
+hhyp,Eq9.1,and,"FGT_Jan2020.tex:2878,2916",Assumed in Theorem frtm1.
+gint,Eq9.1,and,"FGT_Jan2020.tex:2878,2916",Coupling absorption estimate.
+AWC1,Eq9.1,and,"FGT_Jan2020.tex:2878,2916",Coupling lower bound.
+apriWS1,Eq9.1,and,FGT_Jan2020.tex:2916,Argue as in Proposition apriWS1.
+cite:FG2,Eq9.2,and,FGT_Jan2020.tex:2935-2954,"Split Omega_T into {m>=1} and {m<1} as in [FG2, Proposition 4.2]."
+defImu,fr1vp,and,FGT_Jan2020.tex:2969-2975,"Minimize I_1 over A_{epsilon,0} = {m in H^{2k} | m(0)=0, m+m_0 >= epsilon}."
+EMVP1,fr1vp,and,FGT_Jan2020.tex:2976,"Unique minimizer in A_{epsilon,0} by the proof of Proposition EMVP1."
+DFfr1,fr1eq1,and,FGT_Jan2020.tex:2983-3023,Define regularized congestion operator F-hat_epsilon.
+fr1vp,fr1eq2,and,"FGT_Jan2020.tex:2977-2980,3024-3043","Apply Sections 4-6 on A_epsilon to obtain unique regularized solution (m_epsilon, u_epsilon)."
+MT,fr1eq2,and,FGT_Jan2020.tex:3024-3043,Analogue of Theorem MT on A_epsilon x B.
+fr1eq1,fr1eq2,and,FGT_Jan2020.tex:3024-3043,"Variational inequality for F-hat_epsilon against (eta,v) in A-hat_{delta_0} x B."
+gap:congestion-adaptation,fr1eq2,and,"FGT_Jan2020.tex:2977-2980,3024","Adaptation of Sections 4-6 to A_{epsilon,0} and H(x,p,m)."
+Hmono2,fr1eq3,and,FGT_Jan2020.tex:3044-3070,Monotonicity of F-hat for eta >= delta_0 > 0 and m_epsilon >= epsilon > 0.
+Hconvc,frtm1,and,FGT_Jan2020.tex:2876-2879,Hypothesis of Theorem frtm1.
+Eq9.1,frtm1,and,"FGT_Jan2020.tex:2956-2960,2981",Energy estimate for regularized congestion solutions.
+Eq9.2,frtm1,and,FGT_Jan2020.tex:2956-2960,Uniform bound ||Du_epsilon||_{L^gamma(Omega_T)} <= C.
+ext:Young,frtm1,and,FGT_Jan2020.tex:2958,Absorb ||Du_epsilon||_{L^1} into ||Du_epsilon||_{L^gamma}^gamma.
+gwc,frtm1,and,FGT_Jan2020.tex:2981,Weak L^1 compactness of m_epsilon.
+WCWS1,frtm1,and,"FGT_Jan2020.tex:2981,3176","Weak convergence of (m_epsilon, u-tilde_epsilon)."
+Equtu,frtm1,and,"FGT_Jan2020.tex:2981,3176-3235","Replace u_epsilon by u-tilde_epsilon in <F-hat[eta,v], ...>."
+vanish1,frtm1,and,FGT_Jan2020.tex:3138-3175,Vanishing regularization remainder c_epsilon -> 0.
+ext:Holder,frtm1,and,FGT_Jan2020.tex:3175,Holder inequality for c_epsilon -> 0.
+fr1eq2,frtm1,and,FGT_Jan2020.tex:3073-3235,Regularized variational inequality.
+fr1eq3,frtm1,and,FGT_Jan2020.tex:3073-3235,Minty passage to the limit as epsilon -> 0.
+dwsfr1,frtm1,and,FGT_Jan2020.tex:2876-3236,Conclude existence of a weak solution to Problem fr1.
+gap:congestion-adaptation,frtm1,and,"FGT_Jan2020.tex:2977-2981,3176",Unproved sketch adaptations for congestion.
+standing:domain,fr2,and,FGT_Jan2020.tex:3251-3263,Space-time cylinder Omega_T.
+standing:data,fr2,and,FGT_Jan2020.tex:3251-3263,Problem data with upper density cap M > 1 and 0 < m_0 <= M.
+fr2,dwsfr2,and,FGT_Jan2020.tex:3275-3300,Weak solution definition for density-constrained Problem fr2.
+DAawh,dwsfr2,and,FGT_Jan2020.tex:3267-3298,Constrained test space A-hat_1 = {m in A-hat | 0 <= m <= M}.
+DBb,dwsfr2,and,FGT_Jan2020.tex:3297,Test space B.
+DRF2,dwsfr2,and,FGT_Jan2020.tex:3281-3300,"Minty functional F[eta,v] in (G2)."
+defImu,fr2vp1,and,FGT_Jan2020.tex:3321-3325,"Minimize I_1 over A_{1,0} = {m in A_0 | 0 <= m + m_0 <= M}."
+DAa0,fr2vp1,and,FGT_Jan2020.tex:3315-3325,"Constrained shifted space A_{1,0} subset A_0."
+EMVP1,fr2vp1,and,FGT_Jan2020.tex:3326-3327,"Existence and uniqueness of minimizer in A_{1,0} via Morrey compactness and strict convexity."
+eq:MorreyET,fr2vp1,and,FGT_Jan2020.tex:3326,Compact embedding preserves pointwise constraint 0 <= m + m_0 <= M.
+gap:Rellich-cylinder,fr2vp1,and,FGT_Jan2020.tex:3326,"Cited alongside Morrey for C^{2,l}(bar Omega_T) convergence."
+fr2vp1,frtm2,and,FGT_Jan2020.tex:3327-3350,"Unique minimizer in A_{1,0} drives the fixed-point map A on A-tilde_{1,0} x B-tilde_0."
+MT,frtm2,and,FGT_Jan2020.tex:3343-3345,"Analogue of Theorem MT on the closed convex set A-tilde_{1,0} x B-tilde_0."
+TOP,frtm2,and,FGT_Jan2020.tex:3345-3350,Pass to the limit epsilon -> 0 as in Theorem TOP and preserve 0 <= m <= M a.e.
+dwsfr2,frtm2,and,FGT_Jan2020.tex:3305-3350,Conclude existence of a weak solution to Problem fr2.
+gap:density-constraint-adaptation,frtm2,and,"FGT_Jan2020.tex:3327,3343,3348",Unproved sketch adaptations for density constraints (including preserving 0<=m<=M under weak L^1 limit).

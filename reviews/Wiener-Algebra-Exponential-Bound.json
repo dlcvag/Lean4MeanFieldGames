@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ca5b429a6d0189a665eb76b076f85430ba795d1651da33c0ff5bd4aeaec6b495",
+    "comparison": "reviews/Wiener-Algebra-Exponential-Bound.codex.comparison.md",
+    "comparison_sha256": "27ad342d68ee6896a01b79613754d9cff945686689850aa499749c6bdad1f6b8",
+    "reviewed_commit": "695a4a05e09718c8bb22b1b677b95ec855ce070d",
+    "date": "2026-12-16T19:54:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ca5b429a6d0189a665eb76b076f85430ba795d1651da33c0ff5bd4aeaec6b495",
+    "comparison": "reviews/Wiener-Algebra-Exponential-Bound.antigravity.comparison.md",
+    "comparison_sha256": "441e887346b15e71929738445ba28f29cedfc383ba1c5dc16ff5ca8b7c63162f",
+    "reviewed_commit": "8981971823d8fa06208dacbc259364136bac77cb",
+    "date": "2026-12-17T14:13:03+00:00"
+  }
+]

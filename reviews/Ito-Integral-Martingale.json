@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da77100b07db7d4ffee0b03fa5cd11f0cc5e59830ff1f5e759291bf0a13de9ea",
+    "comparison": "reviews/Ito-Integral-Martingale.codex.comparison.md",
+    "comparison_sha256": "d07d5be12236484d8e82ce630d61673be5d0918af8cc4992661aa4b7af13e0d6",
+    "reviewed_commit": "020b5d4859a5c5f8c4b8d8400bd9ae8c1e4bd1b1",
+    "date": "2026-12-19T06:07:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "da77100b07db7d4ffee0b03fa5cd11f0cc5e59830ff1f5e759291bf0a13de9ea",
+    "comparison": "reviews/Ito-Integral-Martingale.antigravity.comparison.md",
+    "comparison_sha256": "89afa17d1aaa072065766962a835b5d4fa61d4d48ac76f17275fc697b2f22e9b",
+    "reviewed_commit": "24be150823a9273975bb13e6b73a9863d4734233",
+    "date": "2026-12-19T07:52:03+00:00"
+  }
+]

@@ -1,0 +1,9 @@
+id = "ENVELOPE-THEOREMS"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["ENVELOPE-THEOREMS"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/EnvelopeTheorems.lean",
+  "docs/proposals/ENVELOPE-THEOREMS.md",
+  "delegated/ENVELOPE-THEOREMS/REPORT.md"
+]

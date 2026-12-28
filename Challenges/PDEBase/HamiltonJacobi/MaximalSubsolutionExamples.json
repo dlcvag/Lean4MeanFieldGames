@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.MaximalSubsolutionExamples",
+  "solution_module": "PDEBase.HamiltonJacobi.MaximalSubsolutionExamples",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.norm_mem_admissibleSubsolutionLevels_iff",
+    "PDEBase.HamiltonJacobi.metricSubsolution_norm",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_norm",
+    "PDEBase.HamiltonJacobi.norm_isStaticViscositySolution_eikonal_punctured",
+    "PDEBase.HamiltonJacobi.norm_not_isStaticViscositySupersolution_eikonal_univ",
+    "PDEBase.HamiltonJacobi.zero_mem_globalLipschitzSubsolutions_norm_sub",
+    "PDEBase.HamiltonJacobi.zero_mem_admissibleSubsolutionLevels_norm_sub",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_norm_sub_nonneg",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_norm_sub_zero",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_norm_sub_not_isStaticViscositySupersolution",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_norm_sub_isStaticViscositySolution",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_norm_sub_isStaticViscositySolution_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

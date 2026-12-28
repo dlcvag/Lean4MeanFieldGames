@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusLadyzhenskaya",
+  "solution_module": "AnalysisBase.Sobolev.TorusLadyzhenskaya",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.integral_abs_pow_six_le",
+    "AnalysisBase.Sobolev.integral_abs_pow_four_le_euclideanCell"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "16ef0ca89cb42219ffeeb7bb92344147669757f2d9e30ac7e0e721e6766af77c",
+    "comparison": "reviews/Subgradient-Field-Gradient.comparison.md",
+    "reviewed_commit": "1d8563edf80c48ae68a3bddf0f3a086a263e60bc",
+    "date": "2026-11-02T18:42:55+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "16ef0ca89cb42219ffeeb7bb92344147669757f2d9e30ac7e0e721e6766af77c",
+    "date": "2026-11-03T17:56:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "130e7c998bd60d5618c16107901601f3a0d40bb28bd839fe2b7fd574a38a5ca9",
+    "comparison": "reviews/Subgradient-Field-Gradient.comparison.md",
+    "reviewed_commit": "f6601914bc2eb9db61b74d549d4d9e2c6cb98019",
+    "date": "2026-11-10T15:24:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "130e7c998bd60d5618c16107901601f3a0d40bb28bd839fe2b7fd574a38a5ca9",
+    "comparison": "reviews/Subgradient-Field-Gradient.codex.comparison.md",
+    "comparison_sha256": "d6c8d67906c678fc8423d01cf807c6c87101e9c78fb93a12d5c2e61699fdd998",
+    "reviewed_commit": "dae77b1e4f04cfb2dd91fc0193e544a9d6edcc13",
+    "date": "2026-11-27T10:24:03+00:00"
+  }
+]

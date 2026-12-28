@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d51ea1a1461d809150d9875ee3d72e26c5b6b0c2d2339ca3e0328f9d541d33e1",
+    "comparison": "reviews/Scorza-Dragoni.comparison.md",
+    "comparison_sha256": "e2b1bd8fb124ae232f11890f7c142e571ff405f20f19d58c2ac5b6c514f4038a",
+    "reviewed_commit": "b85a98eed368965085f17bb32517d8a36cea9284",
+    "date": "2026-11-28T02:54:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d51ea1a1461d809150d9875ee3d72e26c5b6b0c2d2339ca3e0328f9d541d33e1",
+    "comparison": "reviews/Scorza-Dragoni.claude.comparison.md",
+    "comparison_sha256": "1f462f4d28d28646680a5fc684d72490439cdeed908420077a2c56d6ef33c6c3",
+    "reviewed_commit": "496581f73b45aa0cac52b0abb3f4df79dc88983f",
+    "date": "2026-11-29T00:28:33+00:00"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.PeriodicHomogenization",
+  "solution_module": "PDEBase.HamiltonJacobi.PeriodicHomogenization",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isViscositySolution_homogenization_limit",
+    "PDEBase.HamiltonJacobi.effective_solution_unique",
+    "PDEBase.HamiltonJacobi.homogenization_cauchy"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

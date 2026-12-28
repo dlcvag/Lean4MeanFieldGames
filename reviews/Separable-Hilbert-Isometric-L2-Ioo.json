@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7d75e87c0a3176b2c9a6713467fe09cd4455ae603e3350364c59cefdbf75c313",
+    "comparison": "reviews/Separable-Hilbert-Isometric-L2-Ioo.comparison.md",
+    "comparison_sha256": "c2b9e8e2794e3856c5707d56f95f402390964694e40a14e0795b9658cd7284f3",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "7d75e87c0a3176b2c9a6713467fe09cd4455ae603e3350364c59cefdbf75c313",
+    "comparison": "reviews/Separable-Hilbert-Isometric-L2-Ioo.claude.comparison.md",
+    "comparison_sha256": "ac61ccb1c33d03f6bec3ac04e411bc6c41e8ca2d583ba7ee04aa21ecc03d4973",
+    "reviewed_commit": "d64b229f607d35da9ab362cdb4a4567fd10e7b69",
+    "date": "2026-11-28T23:23:48+00:00"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianLargeTime",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianLargeTime",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.viscosity_comparison_of_static_lipschitz_supersolution",
+    "PDEBase.HamiltonJacobi.viscosity_comparison_of_static_lipschitz_subsolution",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.abs_add_effectiveHamiltonian_mul_le",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.tendstoUniformly_effectiveHamiltonian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

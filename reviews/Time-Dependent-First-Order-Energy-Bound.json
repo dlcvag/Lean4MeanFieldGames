@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6479a25d1a9f76b2d065a5aa06787b890510ecfed8511e8ca1cf611cd7fd75da",
+    "comparison": "reviews/Time-Dependent-First-Order-Energy-Bound.claude.comparison.md",
+    "comparison_sha256": "d0c24c837abc3839250e6fbfe71856854ebe88fd5b1d8a7c9bd45caa34482cbf",
+    "reviewed_commit": "4188151ab82b8de8b340e9327c23a00b6173097d",
+    "date": "2026-12-02T16:25:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6479a25d1a9f76b2d065a5aa06787b890510ecfed8511e8ca1cf611cd7fd75da",
+    "comparison": "reviews/Time-Dependent-First-Order-Energy-Bound.comparison.md",
+    "comparison_sha256": "f53b3a4f77eac9e57f79a17b679c02fab53a7a1c204fd1e8e6a5f628d8254ae4",
+    "reviewed_commit": "c731ea2e0084cb417c6cafbfb56ee55542a09664",
+    "date": "2026-12-02T16:31:48+00:00"
+  }
+]

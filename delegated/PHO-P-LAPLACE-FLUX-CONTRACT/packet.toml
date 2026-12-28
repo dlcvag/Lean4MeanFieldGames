@@ -1,0 +1,14 @@
+id = "PHO-P-LAPLACE-FLUX-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["PHO-P-LAPLACE-FLUX-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/P-Laplace-Flux.md",
+  "vault/PDEBase/Elliptic/P-Laplace-Flux-Norm-Continuity.md",
+  "vault/PDEBase/Elliptic/P-Laplace-Flux-Differentiability.md",
+  "vault/PDEBase/Elliptic/P-Laplace-Flux-Jacobian-Ellipticity.md",
+  "vault/PDEBase/Elliptic/P-Laplace-Flux-Monotonicity.md",
+  "Challenges/PDEBase/Elliptic/PLaplaceFlux.lean",
+  "Challenges/PDEBase/Elliptic/PLaplaceFlux.json",
+  "delegated/PHO-P-LAPLACE-FLUX-CONTRACT/REPORT.md",
+]

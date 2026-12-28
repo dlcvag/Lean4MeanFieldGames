@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "dc820367e232317b2f2020b5fd3ed2e1b1bacd59cd717cd874cc00be083fc0d4",
+    "comparison": "reviews/Absolutely-Continuous-Time-Derivative-Slicing.comparison.md",
+    "reviewed_commit": "8b8dba229e7918c9caaabacff51c9e95cb539563",
+    "date": "2026-11-04T15:17:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "57edbe3fca9c9eaa5eae152e1ad24c038ca42dfe71309cb14adc4ba937a801cc",
+    "comparison": "reviews/Absolutely-Continuous-Time-Derivative-Slicing.comparison.md",
+    "reviewed_commit": "2e48f750cfd9acee1bdc533580a4b132797a8d8e",
+    "date": "2026-11-10T10:25:07+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "57edbe3fca9c9eaa5eae152e1ad24c038ca42dfe71309cb14adc4ba937a801cc",
+    "date": "2026-11-11T04:45:36+00:00"
+  }
+]

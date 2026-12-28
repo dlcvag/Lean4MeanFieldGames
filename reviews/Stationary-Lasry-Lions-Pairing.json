@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0a35431c389dfea269b8196f8d8b04d02c9a0dff8e29b00996869be7418b4a3b",
+    "comparison": "reviews/Stationary-Lasry-Lions-Pairing.comparison.md",
+    "comparison_sha256": "9a7d9d004868a5ebb3d08d27a414c4523e7ee930fd28900902262a72991f4ded",
+    "reviewed_commit": "6c786bd24ccdc3942483912345deac3a020e8eb9",
+    "date": "2026-11-29T02:31:26+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0a35431c389dfea269b8196f8d8b04d02c9a0dff8e29b00996869be7418b4a3b",
+    "comparison": "reviews/Stationary-Lasry-Lions-Pairing.codex.comparison.md",
+    "comparison_sha256": "ce71fa93fb7a7cb37aed0acaf7d8c5084baad8a3b2f5ab3f64e7047aa7cfcdd1",
+    "reviewed_commit": "5d8b96890b0ee42856a80581da5198e671b0af07",
+    "date": "2026-12-05T09:55:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "73e16bd80c68c602766a886e9bcda0d1486761408eff4e6a8253f846a600340d",
+    "comparison": "reviews/Stationary-Lasry-Lions-Pairing.codex.comparison.md",
+    "comparison_sha256": "8c99fc951caa04733843e982c64525f405e1560f0b157b60791954121cb3ef6a",
+    "reviewed_commit": "c0e1c61736d3ac712c6c3a2985899e1162e11942",
+    "date": "2026-12-06T12:09:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "73e16bd80c68c602766a886e9bcda0d1486761408eff4e6a8253f846a600340d",
+    "comparison": "reviews/Stationary-Lasry-Lions-Pairing.codex.comparison.md",
+    "comparison_sha256": "947b16e7df9bb40c9dd6cbd6bd61da5f956aa4a48d5923f9940bbabb2cfc1a1a",
+    "reviewed_commit": "6107274b009f0263442b8a92137980a20059f51b",
+    "date": "2026-12-10T05:02:05+00:00"
+  }
+]

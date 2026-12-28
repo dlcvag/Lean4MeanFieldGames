@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.SaddlePoints",
+  "solution_module": "AnalysisBase.Convex.SaddlePoints",
+  "theorem_names": [
+    "AnalysisBase.Convex.saddlePointSet_eq_prod",
+    "AnalysisBase.Convex.convex_saddlePointComponents",
+    "AnalysisBase.Convex.subsingleton_saddlePointFst_of_strictConvexOn",
+    "AnalysisBase.Convex.subsingleton_saddlePointSnd_of_strictConcaveOn",
+    "AnalysisBase.Convex.isSaddlePointOn_iff_variational_inequalities",
+    "AnalysisBase.Convex.isSaddlePointOn_add_iff_mixed_variational_inequalities"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,11 @@
+id = "SMOOTHING-OPERATORS-VANISHING-MOMENTS"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["SMOOTHING-OPERATORS-VANISHING-MOMENTS"]
+allowed_paths = [
+  "lean/AnalysisBase/Holder/SmoothingKernel.lean",
+  "lean/AnalysisBase/Holder/SmoothingOperator.lean",
+  "docs/proposals/SMOOTHING-OPERATORS-VANISHING-MOMENTS.md",
+  "bibliography/proposed.bib",
+  "delegated/SMOOTHING-OPERATORS-VANISHING-MOMENTS/REPORT.md",
+]

@@ -1,0 +1,8 @@
+id = "LP-RIESZ-THORIN"
+assigned_to = "antigravity"
+tasks = ["LP-RIESZ-THORIN"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/RieszThorin.lean",
+  "docs/proposals/LP-RIESZ-THORIN.md",
+  "delegated/LP-RIESZ-THORIN/REPORT.md",
+]

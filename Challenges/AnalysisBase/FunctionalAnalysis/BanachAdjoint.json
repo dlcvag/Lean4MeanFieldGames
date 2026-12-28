@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.BanachAdjoint",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.UnboundedAdjointReflexive",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.mem_banachAdjoint_graph_iff",
+    "AnalysisBase.FunctionalAnalysis.banachAdjoint_graph_skewSwap_eq_orthogonalBilin",
+    "AnalysisBase.FunctionalAnalysis.banachAdjoint_isClosed",
+    "AnalysisBase.FunctionalAnalysis.banachAdjoint_domain_dense_of_reflexive",
+    "AnalysisBase.FunctionalAnalysis.banachAdjoint_bidual_graph_eq",
+    "AnalysisBase.FunctionalAnalysis.banachAdjoint_bidual_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

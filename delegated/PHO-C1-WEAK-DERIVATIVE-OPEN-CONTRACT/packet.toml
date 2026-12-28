@@ -1,0 +1,16 @@
+id = "PHO-C1-WEAK-DERIVATIVE-OPEN-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["PHO-C1-WEAK-DERIVATIVE-OPEN-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Open-ContDiff-Of-Compact-Support.md",
+  "vault/AnalysisBase/Sobolev/Open-Gradient-Support-Properties.md",
+  "vault/AnalysisBase/Sobolev/Open-C1-Has-Weak-Derivative.md",
+  "vault/AnalysisBase/Sobolev/Open-Bilinear-Integration-By-Parts.md",
+  "vault/AnalysisBase/Sobolev/Open-Gradient-Integration-By-Parts.md",
+  "vault/AnalysisBase/Sobolev/Compact-Support-C1-Integral-Derivative-Zero.md",
+  "vault/AnalysisBase/Sobolev/Open-Affine-Test-Function-Pullback.md",
+  "Challenges/AnalysisBase/Sobolev/OpenClassicalWeak.lean",
+  "Challenges/AnalysisBase/Sobolev/OpenClassicalWeak.json",
+  "delegated/PHO-C1-WEAK-DERIVATIVE-OPEN-CONTRACT/REPORT.md",
+]

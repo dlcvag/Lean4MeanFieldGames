@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.OptimalRateTwoDim",
+  "solution_module": "PDEBase.HamiltonJacobi.OptimalRateTwoDim",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.homogenization_rate_two_dim",
+    "PDEBase.HamiltonJacobi.exists_globalCharacteristic_bound_of_unit_level",
+    "PDEBase.HamiltonJacobi.exists_globalCharacteristic_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

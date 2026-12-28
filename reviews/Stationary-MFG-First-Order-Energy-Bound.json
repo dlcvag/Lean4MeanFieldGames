@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "52276a73beec15db2d8869b8089afc466f0af9ef88f37aba8ac4ec51f13e534b",
+    "comparison": "reviews/Stationary-MFG-First-Order-Energy-Bound.comparison.md",
+    "comparison_sha256": "7e386d40152e47bb65dd07e5a953583d68a4bd9ac32934f92e009a09860f762c",
+    "reviewed_commit": "6c786bd24ccdc3942483912345deac3a020e8eb9",
+    "date": "2026-11-29T02:31:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "52276a73beec15db2d8869b8089afc466f0af9ef88f37aba8ac4ec51f13e534b",
+    "comparison": "reviews/Stationary-MFG-First-Order-Energy-Bound.codex.comparison.md",
+    "comparison_sha256": "2f22f3369d4720e490023a3ecdaf40f3487a39bcd71794b0341139c40b2cc1ba",
+    "reviewed_commit": "5d8b96890b0ee42856a80581da5198e671b0af07",
+    "date": "2026-12-05T09:55:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "52276a73beec15db2d8869b8089afc466f0af9ef88f37aba8ac4ec51f13e534b",
+    "comparison": "reviews/Stationary-MFG-First-Order-Energy-Bound.claude.comparison.md",
+    "comparison_sha256": "1ee8e91d32d8ac4f53d3e84a8345d1abfe4c2a17eada77f5e74fd039bb6a2eeb",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

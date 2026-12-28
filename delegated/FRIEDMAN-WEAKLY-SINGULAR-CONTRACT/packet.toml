@@ -1,0 +1,13 @@
+id = "FRIEDMAN-WEAKLY-SINGULAR-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-WEAKLY-SINGULAR-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Weakly-Singular-Integral-Operator-Compact.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Weakly-Singular-Fredholm-Alternative.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/WeaklySingularKernel.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/WeaklySingularKernel.json",
+  "Challenges/AnalysisBase/FunctionalAnalysis/WeaklySingularFredholm.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/WeaklySingularFredholm.json",
+  "delegated/FRIEDMAN-WEAKLY-SINGULAR-CONTRACT/REPORT.md",
+]

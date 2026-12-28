@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Parabolic.EnergyUniquenessTorus",
+  "solution_module": "PDEBase.Parabolic.EnergyUniquenessTorus",
+  "theorem_names": [
+    "PDEBase.Parabolic.EnergyUniquenessTorus.uniqueness",
+    "PDEBase.Parabolic.EnergyUniquenessTorus.backwards_uniqueness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.StrictExtremaStability",
+  "solution_module": "PDEBase.HamiltonJacobi.StrictExtremaStability",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.eventually_exists_isLocalMax_in_ball_of_strictLocalMax",
+    "PDEBase.HamiltonJacobi.exists_isLocalMax_subseq_tendsto_of_strictLocalMax",
+    "PDEBase.HamiltonJacobi.eventually_exists_isLocalMin_in_ball_of_strictLocalMin",
+    "PDEBase.HamiltonJacobi.exists_isLocalMin_subseq_tendsto_of_strictLocalMin"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

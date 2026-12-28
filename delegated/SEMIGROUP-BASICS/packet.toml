@@ -1,0 +1,10 @@
+id = "SEMIGROUP-BASICS"
+assigned_to = "antigravity"
+priority = 54
+tasks = ["SEMIGROUP-BASICS"]
+allowed_paths = [
+  "lean/AnalysisBase/TimeSpaces/ContractionSemigroup.lean",
+  "lean/AnalysisBase/TimeSpaces/SemigroupGenerator.lean",
+  "docs/proposals/SEMIGROUP-BASICS.md",
+  "delegated/SEMIGROUP-BASICS/REPORT.md"
+]

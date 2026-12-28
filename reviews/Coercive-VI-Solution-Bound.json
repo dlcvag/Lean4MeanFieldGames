@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "106e391fc1b291d26b24baa5d7632a30fb670f033dfdfbb029a8e1bdf34e264b",
+    "comparison": "reviews/Coercive-VI-Solution-Bound.codex.comparison.md",
+    "comparison_sha256": "7d887b9eb3c0bf88f620213f747a73ad3a9a063b46a941091cc02e205f5e61e8",
+    "reviewed_commit": "0e75fe7a406e4803e7330f5a2d7761261bcbefc0",
+    "date": "2026-12-13T15:30:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3cd51d173d332da42115297b57e454d53304f14ae750ee231c320a2ed80ea7ce",
+    "comparison": "reviews/Coercive-VI-Solution-Bound.codex.comparison.md",
+    "comparison_sha256": "a52a282421e9d1a3decda4286a106f002f5b697bb1b036313364e50a0e0d915d",
+    "reviewed_commit": "ab0d7034e5fe7da474c24a02d506cc6956ab62b7",
+    "date": "2026-12-15T14:35:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3cd51d173d332da42115297b57e454d53304f14ae750ee231c320a2ed80ea7ce",
+    "comparison": "reviews/Coercive-VI-Solution-Bound.antigravity.comparison.md",
+    "comparison_sha256": "c77a87be1b461137b795771d242e823a71f80a996a1e056b7c598290c321a358",
+    "reviewed_commit": "177e689a487a6c416213a787b7ee1cb112b1976d",
+    "date": "2026-12-15T17:33:53+00:00"
+  }
+]

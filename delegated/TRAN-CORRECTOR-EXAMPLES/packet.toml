@@ -1,0 +1,9 @@
+id = "TRAN-CORRECTOR-EXAMPLES"
+assigned_to = "antigravity"
+priority = 135
+tasks = ["TRAN-CORRECTOR-EXAMPLES"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/CorrectorExamples.lean",
+  "docs/proposals/TRAN-CORRECTOR-EXAMPLES.md",
+  "delegated/TRAN-CORRECTOR-EXAMPLES/REPORT.md"
+]

@@ -1,0 +1,8 @@
+id = "BV-B1"
+assigned_to = "codex"
+tasks = ["BV-SMOOTH-L1-APPROXIMATION", "BV-SMOOTH-VARIATION-UPPER-BOUND", "BV-VARIATION-LOWER-SEMICONTINUITY"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/VariationDensity.lean",
+  "docs/proposals/BV-B1.md",
+  "delegated/BV-B1/REPORT.md",
+]

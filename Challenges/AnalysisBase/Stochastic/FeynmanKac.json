@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.FeynmanKac",
+  "solution_module": "AnalysisBase.Stochastic.FeynmanKac",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.feynman_kac_of_isItoDiffusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

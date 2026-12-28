@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.HilbertSchmidtExpansion",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.HilbertSchmidtExpansion",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.hilbertSchmidt_expansion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-signed-riesz",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1834fdf5cb520ff73e16989931c8e42bbb12e4773a8d8496c90b98ecbae926fa",
+    "comparison": "reviews/Coordinate-Riesz-Representation.comparison.md",
+    "reviewed_commit": "db21c7f012f001b8f6e030e392745b4228d36f07",
+    "date": "2026-11-04T05:27:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8821f71e2005b20e538c48b840472b084115cc8e050919e5a46a90cfb2133562",
+    "comparison": "reviews/Coordinate-Riesz-Representation.comparison.md",
+    "comparison_sha256": "62caf3c32f6a71d78628b7fa2c6bd4c179b3e2c2abd108c51e6aae0688c70323",
+    "reviewed_commit": "ad428a5e7bc7d890bd824f8c0d0e87442affaa68",
+    "date": "2026-11-10T16:18:14+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "8821f71e2005b20e538c48b840472b084115cc8e050919e5a46a90cfb2133562",
+    "date": "2026-11-20T03:48:32+00:00"
+  }
+]

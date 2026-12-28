@@ -1,0 +1,8 @@
+id = "LP-ESSENTIAL-ENVELOPE"
+assigned_to = "antigravity"
+tasks = ["LP-ESSENTIAL-ENVELOPE"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/EssentialEnvelope.lean",
+  "docs/proposals/LP-ESSENTIAL-ENVELOPE.md",
+  "delegated/LP-ESSENTIAL-ENVELOPE/REPORT.md",
+]

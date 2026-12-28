@@ -1,0 +1,12 @@
+id = "HILBERT-PROJECTION-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["HILBERT-PROJECTION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Uniformly-Convex-Reflexive.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Projection-Convex-Nonexpansive.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Lax-Milgram-Energy-Minimizer.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/HilbertProjection.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/HilbertProjection.json",
+  "delegated/HILBERT-PROJECTION-CONTRACT/REPORT.md",
+]

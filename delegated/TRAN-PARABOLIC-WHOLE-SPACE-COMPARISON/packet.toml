@@ -1,0 +1,9 @@
+id = "TRAN-PARABOLIC-WHOLE-SPACE-COMPARISON"
+assigned_to = "claude"
+priority = 140
+tasks = ["TRAN-PARABOLIC-WHOLE-SPACE-COMPARISON"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/WholeSpaceComparison.lean",
+  "docs/proposals/TRAN-PARABOLIC-WHOLE-SPACE-COMPARISON.md",
+  "delegated/TRAN-PARABOLIC-WHOLE-SPACE-COMPARISON/REPORT.md"
+]

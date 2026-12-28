@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "60d791ebb31d67e0fa9951b1d76e0a94ee202fa1ba1963bab92927c3b5862cef",
+    "comparison": "reviews/Periodic-Mass-Coordinates-Existence.codex.comparison.md",
+    "comparison_sha256": "7da378853b0de7e1cf7cd35a918e1558897a3cc55dfc9c5d0f08e906bbefa6d4",
+    "reviewed_commit": "35e318820ea3fb4802ade96e3cb4a116170f93b3",
+    "date": "2026-12-16T19:02:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "60d791ebb31d67e0fa9951b1d76e0a94ee202fa1ba1963bab92927c3b5862cef",
+    "comparison": "reviews/Periodic-Mass-Coordinates-Existence.antigravity.comparison.md",
+    "comparison_sha256": "9b68438114cc27a6efdcc2347f5cb7c02de510e755742b27d673d003d0a5c3bd",
+    "reviewed_commit": "aac4568b50548a67df737fc6df38668ec77c155a",
+    "date": "2026-12-17T04:15:07+00:00"
+  }
+]

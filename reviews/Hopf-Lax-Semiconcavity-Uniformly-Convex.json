@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fc2270503a45423cd0e07088d1bf018a4e1096c6df3ac1e219a0704b3ef18c77",
+    "comparison": "reviews/Hopf-Lax-Semiconcavity-Uniformly-Convex.comparison.md",
+    "comparison_sha256": "e6ddb5d9a5524ad2a5071dc9ff94c1398804e13cad53831cd4cdf1ca43a8256b",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "fc2270503a45423cd0e07088d1bf018a4e1096c6df3ac1e219a0704b3ef18c77",
+    "comparison": "reviews/Hopf-Lax-Semiconcavity-Uniformly-Convex.claude.comparison.md",
+    "comparison_sha256": "e8baf8a99c6843636c038a9c1d6ec1911764a586c54226e30a285d9b5418a71f",
+    "reviewed_commit": "a92ebc6066bce523877a14137606aa1ab87f12ac",
+    "date": "2026-11-27T08:19:44+00:00"
+  }
+]

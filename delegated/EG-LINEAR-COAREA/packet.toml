@@ -1,0 +1,9 @@
+id = "EG-LINEAR-COAREA"
+assigned_to = "antigravity"
+priority = 73
+tasks = ["EG-LINEAR-COAREA"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/LinearCoarea.lean",
+  "docs/proposals/EG-LINEAR-COAREA.md",
+  "delegated/EG-LINEAR-COAREA/REPORT.md"
+]

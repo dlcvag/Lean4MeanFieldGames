@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.AscoliArzela",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.AscoliArzela",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.isCompact_closure_of_bounded_equicontinuous"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

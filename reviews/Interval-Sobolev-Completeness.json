@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cf75b9069943aba8912ea4364273dd63de319ec72c0e7e37237618825fc15849",
+    "comparison": "reviews/Interval-Sobolev-Completeness.comparison.md",
+    "comparison_sha256": "c80d0943900ea5528cf6d7c9100163f4924935c35f94aac123d75981ff5bed72",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ffb3ea5557fc5d11f2eb9d48b0b06bea7345948931bc66bd018bc436aa83efd2",
+    "comparison": "reviews/Interval-Sobolev-Completeness.comparison.md",
+    "comparison_sha256": "c7e1287b528e38e4ee262f503edfb47eec7d0fe3f01efb5ca43a5d4aa17268c9",
+    "reviewed_commit": "64108a316d259faf0465d590470504110377e991",
+    "date": "2026-12-03T03:39:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ffb3ea5557fc5d11f2eb9d48b0b06bea7345948931bc66bd018bc436aa83efd2",
+    "comparison": "reviews/Interval-Sobolev-Completeness.comparison.md",
+    "comparison_sha256": "7fde548e85a13b188f4807c89bafe394e04afb7029aa63b2ba2160eaa8923fa2",
+    "reviewed_commit": "f229504905f09c486553f9e47ffae8bd9b8d8511",
+    "date": "2026-12-03T09:54:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ffb3ea5557fc5d11f2eb9d48b0b06bea7345948931bc66bd018bc436aa83efd2",
+    "comparison": "reviews/Interval-Sobolev-Completeness.comparison.md",
+    "comparison_sha256": "cd116cc7087fb417b98d5ea24108b83ae61ec1259159af665bdd375d253a8713",
+    "reviewed_commit": "42c320824a2a2fbf3293f724dbe01f8bef91fdfd",
+    "date": "2026-12-03T16:42:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ffb3ea5557fc5d11f2eb9d48b0b06bea7345948931bc66bd018bc436aa83efd2",
+    "comparison": "reviews/Interval-Sobolev-Completeness.claude.comparison.md",
+    "comparison_sha256": "48a8a96aca8e1bd3843c640cbc5a4fa1e5c278f0665b323c0a7f9f934e798c96",
+    "reviewed_commit": "9af00874a7ee643f8fa966228a18ff51c20f88b5",
+    "date": "2026-12-03T16:47:52+00:00"
+  }
+]

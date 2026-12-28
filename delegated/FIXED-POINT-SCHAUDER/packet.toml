@@ -1,0 +1,10 @@
+id = "FIXED-POINT-SCHAUDER"
+assigned_to = "antigravity"
+priority = 55
+tasks = ["FIXED-POINT-SCHAUDER"]
+allowed_paths = [
+  "lean/AnalysisBase/FixedPoints/Schauder.lean",
+  "lean/AnalysisBase/FixedPoints/Schaefer.lean",
+  "docs/proposals/FIXED-POINT-SCHAUDER.md",
+  "delegated/FIXED-POINT-SCHAUDER/REPORT.md"
+]

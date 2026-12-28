@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1a34ff65a029526c7a1dd8417769c2febf4e0904e8ec52ade047016d0f1dd6fb",
+    "comparison": "reviews/Wave-Duhamel-Integrable-1D.codex.comparison.md",
+    "comparison_sha256": "b26646a9edb23cad184e9cc7ceef11d121494ed44098699c66fd6a82da108fcf",
+    "reviewed_commit": "4e06a5ea527500c22d1396a92658f2c3f2b58018",
+    "date": "2026-12-04T13:35:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1a34ff65a029526c7a1dd8417769c2febf4e0904e8ec52ade047016d0f1dd6fb",
+    "comparison": "reviews/Wave-Duhamel-Integrable-1D.codex.comparison.md",
+    "comparison_sha256": "185850a815cc00013da2ca651782629489f1c152747dbf8f7b9e29cc15b90c7c",
+    "reviewed_commit": "a8f3aa3a686b3accfa7d66ee13da072ae944041e",
+    "date": "2026-12-20T16:24:54+00:00"
+  }
+]

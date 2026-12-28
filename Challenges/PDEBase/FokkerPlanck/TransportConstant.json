@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.TransportConstant",
+  "solution_module": "PDEBase.FokkerPlanck.TransportConstant",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.transport_homogeneous_solution",
+    "PDEBase.FokkerPlanck.transport_homogeneous_unique",
+    "PDEBase.FokkerPlanck.transport_nonhomogeneous_solution",
+    "PDEBase.FokkerPlanck.transport_nonhomogeneous_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

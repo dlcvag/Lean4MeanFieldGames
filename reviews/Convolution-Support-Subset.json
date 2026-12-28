@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "69ebcaa406daf3aaf52b8e0b410106eec4a20877588371f14cfda012f820beed",
+    "comparison": "reviews/Convolution-Support-Subset.comparison.md",
+    "comparison_sha256": "8049e1213a2bc3dc18e1035c2b99ed1ca06c821990d6112bde743fec26f08809",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "69ebcaa406daf3aaf52b8e0b410106eec4a20877588371f14cfda012f820beed",
+    "comparison": "reviews/Convolution-Support-Subset.codex.comparison.md",
+    "comparison_sha256": "5c80c17b1a3040f6750515e89785045a1c594ebd0e14c0b63f737e0a5b642a89",
+    "reviewed_commit": "87c6dd052a630254591c7a921c14904cc5e58120",
+    "date": "2026-11-28T15:38:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "93f5a9f7c71741ba7085c73c5fb5b64ef85c4ba94886d198811cbd58126f7774",
+    "comparison": "reviews/Convolution-Support-Subset.codex.comparison.md",
+    "comparison_sha256": "a1671bacf9dd404278403a02d7b9d410c6f59dcd7e91733855b0bd476be62214",
+    "reviewed_commit": "0cf9b5f0abe38de87d2d838ee977df2ddfbe45b2",
+    "date": "2026-11-30T04:59:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-4",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "93f5a9f7c71741ba7085c73c5fb5b64ef85c4ba94886d198811cbd58126f7774",
+    "comparison": "reviews/Convolution-Support-Subset.claude.comparison.md",
+    "comparison_sha256": "370f096c70601395e62368b44ee8d2686797f12c88388d054fa9a8e1e1740aa5",
+    "reviewed_commit": "c3674040401248c856db1bf41d782fbe6e8d4491",
+    "date": "2026-12-01T04:44:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "93f5a9f7c71741ba7085c73c5fb5b64ef85c4ba94886d198811cbd58126f7774",
+    "comparison": "reviews/Convolution-Support-Subset.codex.comparison.md",
+    "comparison_sha256": "109b10d88d80602ee8cdedd618d33b8a6c3ee6c754cfa4c6e0becb30c6fbbfde",
+    "reviewed_commit": "994a7bedfb53c43d0f1117e0c701d47d75afa2fe",
+    "date": "2026-12-09T19:30:42+00:00"
+  }
+]

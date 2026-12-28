@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.ReflexiveGeneral",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.ReflexiveGeneral",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.reflexive_of_uniformConvexSpace",
+    "AnalysisBase.FunctionalAnalysis.exists_subseq_weakly_tendsto_of_reflexive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

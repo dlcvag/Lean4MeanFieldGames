@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bc47995f0663d78aaf89ad51fc17a3e714d9a9ac7449f8d38f88bec1b2ec8f28",
+    "comparison": "reviews/Caratheodory-AE-Sections-Of-Product.comparison.md",
+    "comparison_sha256": "3c3028f83c0441d6c8e94c1a0a0a4e3655fca06b6a2c3eff6f45c2107866b3d5",
+    "reviewed_commit": "c34792965c5f714db02c51726e28f7fb7e31b7dd",
+    "date": "2026-11-30T19:00:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bc47995f0663d78aaf89ad51fc17a3e714d9a9ac7449f8d38f88bec1b2ec8f28",
+    "comparison": "reviews/Caratheodory-AE-Sections-Of-Product.antigravity.comparison.md",
+    "comparison_sha256": "f6db32e6475277343e55df7a443fefaa68e78a5e0483525a5dc6e565d16457d1",
+    "reviewed_commit": "4f0ad216d26f27edfd8592778f0a02ae51d7cafa",
+    "date": "2026-12-02T20:51:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0f6ef8b919f68acc636cf121f52683e2c96392cf036957bbe5babc8c40c0edc4",
+    "comparison": "reviews/Caratheodory-AE-Sections-Of-Product.antigravity.comparison.md",
+    "comparison_sha256": "5f319e632a9c2efaff1f7f000436dd2f19bf721bdc78336495afa852353ca545",
+    "reviewed_commit": "f0068b59051e5c4b8ced59fcb751241c031e4c16",
+    "date": "2026-12-03T22:41:23+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0f6ef8b919f68acc636cf121f52683e2c96392cf036957bbe5babc8c40c0edc4",
+    "comparison": "reviews/Caratheodory-AE-Sections-Of-Product.comparison.md",
+    "comparison_sha256": "872ecac8c0f3fa8eecda9139609d0962e78873ea5b370c1bfcb786caae9b1225",
+    "reviewed_commit": "1fcf173af85735870ae7831cbf5e5385f27b5a7c",
+    "date": "2026-12-03T22:45:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8173783e724faf3847f202e6d8ec86da65691b4bf47686e5ebbb656d61fe451b",
+    "comparison": "reviews/Caratheodory-AE-Sections-Of-Product.antigravity.comparison.md",
+    "comparison_sha256": "da171061d7fb3c99b11846f708f90d0458b5bf2b84c82e79e5f8c195962cb214",
+    "reviewed_commit": "dc44e973c91f6dfb64a168ef507b167972e66764",
+    "date": "2026-12-04T09:16:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8173783e724faf3847f202e6d8ec86da65691b4bf47686e5ebbb656d61fe451b",
+    "comparison": "reviews/Caratheodory-AE-Sections-Of-Product.comparison.md",
+    "comparison_sha256": "3d06bcb89da7212a016de147883fb369db68de9d28433bc2a301193f7bcd5d0d",
+    "reviewed_commit": "4569a64a3d7638c51be0ea066cb2c5fdb69316c3",
+    "date": "2026-12-04T09:43:30+00:00"
+  }
+]

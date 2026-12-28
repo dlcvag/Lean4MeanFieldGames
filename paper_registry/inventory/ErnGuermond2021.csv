@@ -1,0 +1,227 @@
+label,chapter,book_page,marked_key,name
+1.2 Lemma 1.9,1,6,,Characterization of measurable real-valued functions via preimages of rays
+1.2 Corollary 1.11,1,6,,Measurability and equality almost everywhere
+1.2 Theorem 1.12,1,6,,Pointwise limit of measurable functions is measurable
+1.2 Theorem 1.14,1,6,,Composition of a continuous function with a measurable function is measurable
+1.2 Theorem 1.16,1,7,,Algebraic and lattice operations preserve measurability
+1.3 Theorem 1.17,1,7,,Monotone approximation of nonnegative measurable functions by simple functions
+1.4 Theorem 1.22,1,8,,Monotone convergence theorem (Beppo Levi)
+1.4 Theorem 1.23,1,9,,Lebesgue's dominated convergence theorem
+1.4 Theorem 1.25,1,9,,Fischer-Riesz: L^1(D) is a Banach space
+1.4 Theorem 1.27,1,9,,L^1 convergence implies a.e. convergence along a subsequence with L^1 dominator
+1.4 Theorem 1.32,1,10,,Fundamental lemma of calculus of variations (vanishing integral against C_0^infty implies v = 0 a.e.)
+1.4 Theorem 1.34,1,10,,L^p convergence implies a.e. convergence along a subsequence with L^p dominator
+1.4 Theorem 1.35,1,10,,Fischer-Riesz: L^p(D) is a Banach space for 1 <= p <= infinity
+1.4 Theorem 1.36,1,11,,L^2(D) is a Hilbert space
+1.4 Theorem 1.38,1,11,,Density of C_0^infty(D) in L^p(D) for 1 <= p < infinity
+1.4 Lemma 1.40,1,11,,Holder's inequality and conjugate exponents
+1.4 Theorem 1.41,1,11,,Riesz-Frechet duality: dual of L^p(D) is L^{p'}(D) for 1 <= p < infinity
+1.4 Corollary 1.43,1,12,,Log-convexity / Lp interpolation inequality
+1.4 Theorem 1.44,1,12,,Riesz-Thorin interpolation theorem
+1.4 Theorem 1.46,1,12,,Tonelli's theorem for nonnegative measurable functions on products
+1.4 Theorem 1.47,1,12,,Fubini's theorem for integrable functions on products
+2.1 Theorem 2.1,2,15,,Lebesgue differentiation theorem (Lebesgue points)
+2.1 Lemma 2.4,2,16,,Uniqueness of weak partial derivatives
+2.1 Lemma 2.6,2,17,,Closedness / limit passage of weak partial derivatives in L^p
+2.1 Theorem 2.7,2,18,,Rademacher's theorem: locally Lipschitz functions are differentiable a.e.
+2.2 Proposition 2.9,2,18,,"W^{m,p}(D) is a Banach space (and H^m(D) is a Hilbert space)"
+2.2 Lemma 2.11,2,19,,Kernel of the weak gradient on a connected open set consists of constants
+2.3 Theorem 2.21,2,22,,"Meyers-Serrin theorem: density of C^infty(D) cap W^{s,p}(D) in W^{s,p}(D)"
+2.3 Corollary 2.23,2,22,,"Product rule in W^{1,p}(D) cap L^infty(D)"
+2.3 Corollary 2.24,2,22,,"Chain rule for composition G o u in W^{1,p}(D)"
+2.3 Corollary 2.25,2,22,,"Change of variables in W^{1,p} under a C^1 diffeomorphism"
+2.3 Theorem 2.26,2,23,,"Sobolev embeddings of W^{1,p}(R^d) (Gagliardo-Nirenberg-Sobolev and Morrey)"
+2.3 Theorem 2.28,2,23,,"Fractional Sobolev embeddings of W^{s,p}(R^d)"
+2.3 Theorem 2.30,2,24,,Sobolev extension operator from bounded Lipschitz sets to R^d
+2.3 Theorem 2.31,2,24,,"Sobolev embeddings of W^{s,p}(D) on bounded Lipschitz sets"
+2.3 Theorem 2.35,2,25,,Rellich-Kondrachov compact Sobolev embeddings on bounded Lipschitz sets
+3.1 Lemma 3.4,3,28,,Equivalence of Lipschitz domain and uniform cone property for d >= 2
+3.2 Theorem 3.10,3,31,,"Boundary trace theorem from W^{s,p}(D) to W^{s-1/p,p}(partial D) on Lipschitz domains"
+3.2 Theorem 3.15,3,32,,Trace theorem on lower-dimensional manifolds of a Lipschitz domain
+3.2 Theorem 3.16,3,32,,"Normal derivative trace theorem on C^{k,1} domains"
+3.2 Theorem 3.18,3,33,,"Completion characterization of W^{s,p}_0(D) and W^{s,p}_~(D)"
+3.2 Theorem 3.19,3,33,,"Coincidence and kernel-of-trace characterizations of W^{s,p}(D), W^{s,p}_0(D), and W^{s,p}_~(D)"
+3.3 Lemma 3.24,3,34,,"Poincare-Steklov inequality for zero-mean functions in W^{1,p}(D) on a Lipschitz domain"
+3.3 Lemma 3.26,3,34,,"Fractional Poincare-Steklov inequality in W^{s,p}(D)"
+3.3 Lemma 3.27,3,34,,"Poincare-Steklov inequality for W^{1,p}_0(D) (zero boundary trace)"
+3.3 Lemma 3.30,3,35,,Extended Poincare-Steklov inequality for a bounded linear functional nonvanishing on constants
+4.2 Theorem 4.12,4,42,,"Representation of elements in W^{-1,p'}(D) as g_0 - div g"
+4.3 Theorem 4.15,4,44,,Normal and tangential trace theorems on H(div) and H(curl) spaces
+5.2 Proposition 5.5,5,51,,"Existence and uniqueness of dual local shape functions for a finite element (K, P, Sigma)"
+5.3 Proposition 5.8,5,53,,Boundedness of the local Ciarlet interpolation operator I_K : V(K) -> P
+5.3 Proposition 5.9,5,53,,P-invariance and projection property I_K o I_K = I_K of the local interpolation operator
+5.4 Proposition 5.12,5,54,,Modal finite element construction via L^2-inner-product degrees of freedom
+5.5 Lemma 5.13,5,55,,Lower bound ||I_K|| >= 1 for the Lebesgue constant of a projection
+5.5 Theorem 5.14,5,55,,Lebesgue's lemma: interpolation error bounded by (1 + ||I_K||) times best approximation error
+5.5 Lemma 5.17,5,56,,Oblique projection characterization and norm formula for the Lebesgue constant
+6.1 Proposition 6.2,6,59,,"L^2(-1, 1) orthogonality and norm of Legendre polynomials"
+6.2 Lemma 6.4,6,61,,Exactness order of interpolatory quadrature rules on m nodes
+6.2 Proposition 6.5,6,62,,Gauss-Legendre quadrature exactness on P_{2m-1} and positivity of weights
+6.2 Proposition 6.6,6,63,,Gauss-Lobatto quadrature exactness on P_{2m-3} and positivity of weights
+6.2 Proposition 6.7,6,63,,Right-sided Gauss-Radau quadrature exactness on P_{2m-2}
+6.3 Proposition 6.8,6,64,,Unisolvence of 1D degree-k Lagrange finite element
+6.3 Proposition 6.9,6,65,,Unisolvence of 1D Legendre modal finite element
+6.3 Proposition 6.10,6,66,,Unisolvence of 1D canonical hybrid finite element
+6.3 Proposition 6.11,6,66,,Commuting diagram of 1D canonical hybrid interpolant with derivative and L^2 projection
+6.4 Lemma 6.13,6,69,,"Restriction of tensor-product polynomials Q_{k,d} to coordinate-aligned affine subspaces"
+6.4 Proposition 6.14,6,69,,"Unisolvence of multidimensional tensor-product Lagrange element Q_{k,d}"
+6.4 Lemma 6.15,6,70,,"Face unisolvence of tensor-product Lagrange element Q_{k,d}"
+7.2 Proposition 7.9,7,77,,Affine geometric mapping between reference simplex and l-dimensional sub-simplex
+7.3 Lemma 7.10,7,78,,"Restriction of simplicial polynomials P_{k,d} to l-dimensional affine subspaces"
+7.4 Proposition 7.11,7,79,,Unisolvence of simplicial P_1 Lagrange finite element (barycentric coordinates)
+7.4 Proposition 7.12,7,79,,"Unisolvence of degree-k simplicial Lagrange finite element P_{k,d}"
+7.4 Lemma 7.13,7,80,,"Face unisolvence of simplicial Lagrange finite element P_{k,d}"
+7.5 Proposition 7.17,7,82,,Unisolvence of Crouzeix-Raviart nonconforming P_1 finite element
+7.6 Proposition 7.19,7,84,,Unisolvence of simplicial canonical hybrid finite element
+8.2 Proposition 8.12,8,94,,Mesh faces of a matching mesh equal the union of cell faces
+9.1 Proposition 9.3,9,103,,Commuting diagram I_K = psi_K^{-1} o I_{K_hat} o psi_K for generated finite elements
+9.2 Lemma 9.6,9,105,,"Transformation of grad, curl, and div under pullback by geometric mapping T_K"
+9.2 Corollary 9.9,9,106,,Commuting properties of contravariant and covariant Piola transformations with div and curl
+9.2 Lemma 9.11,9,107,,Transformation of unit normal and tangent vectors under geometric mapping T_K
+9.2 Lemma 9.12,9,108,,Transformation of surface and line measures on faces/edges under T_K
+9.2 Lemma 9.13,9,109,,Preservation of normal and tangential moments under Piola transformations
+10.2 Lemma 10.4,10,114,,Preservation of normal and tangential face/edge moments under generation-compatible orientation
+10.4 Theorem 10.8,10,117,,Generation-compatibility of increasing vertex-index orientation for simplicial meshes
+10.5 Theorem 10.10,10,118,,Orientation compatibility for quadrilateral/hexahedral meshes
+11.1 Lemma 11.1,11,123,,Jacobian bounds ||J_K|| <= h_K / rho_{K_hat} and ||J_K^{-1}|| <= h_{K_hat} / rho_K for affine cells
+11.1 Proposition 11.6,11,125,,Uniform bound on number of neighboring cells in a shape-regular mesh sequence
+11.2 Lemma 11.7,11,126,,Sobolev norm and seminorm scaling under affine pullback psi_K
+11.3 Lemma 11.9,11,127,,P_k-Bramble-Hilbert / Deny-Lions lemma on a Lipschitz domain
+11.3 Corollary 11.11,11,128,,P_k-Bramble-Hilbert lemma for continuous linear functionals vanishing on P_k
+11.4 Theorem 11.13,11,129,,"Local W^{m,p} interpolation error estimate on affine shape-regular cells"
+11.5 Lemma 11.18,11,133,,"Local W^{m,p} approximation and stability of the L^2-orthogonal projection onto P_k"
+12.1 Lemma 12.1,12,137,,"Inverse inequality bounding W^{m,p} seminorm by L^r norm on finite element cells"
+12.1 Proposition 12.5,12,138,,Equivalence of L^p cell norm with scaled l^p norm of local degrees of freedom
+12.1 Lemma 12.7,12,139,,"Markov's inequality for derivatives of univariate polynomials on [-1, 1]"
+12.2 Lemma 12.8,12,140,,Discrete trace inequality on mesh faces for finite element functions
+12.2 Lemma 12.9,12,141,,"Explicit-constant discrete trace inequality on cuboids for Q_{k,d}"
+12.2 Lemma 12.10,12,142,,"Explicit-constant discrete trace inequality on simplices for P_{k,d}"
+12.3 Lemma 12.11,12,142,,Payne-Weinberger / convex-cell Poincare-Steklov inequality with constant 1/pi in H^1(K)
+12.3 Lemma 12.12,12,142,,"Cell-level fractional Poincare-Steklov inequality in W^{r,p}(K)"
+12.3 Corollary 12.13,12,142,,"Best polynomial approximation error in W^{m,p}(K) on shape-regular cells"
+12.3 Lemma 12.15,12,143,,Multiplicative trace inequality on faces of affine simplicial meshes
+13.2 Lemma 13.3,13,149,,Jacobian bounds DT_K and D(T_K^{-1}) for non-affine curved cells
+13.2 Lemma 13.5,13,150,,Higher-order derivative bounds for curved geometric mappings T_K
+13.3 Lemma 13.6,13,152,,Sobolev norm scaling under non-affine pullback
+13.3 Lemma 13.8,13,153,,Q_k-Bramble-Hilbert lemma on a Lipschitz domain
+13.3 Corollary 13.9,13,153,,Q_k-Bramble-Hilbert lemma for continuous linear functionals
+13.3 Theorem 13.10,13,153,,Local interpolation error estimate on non-affine cells
+14.1 Proposition 14.1,14,162,,"Unisolvence of lowest-order simplicial Raviart-Thomas element RT_{0,d}"
+14.2 Lemma 14.3,14,163,,Euler's identity and divergence identity for homogeneous polynomials
+14.2 Lemma 14.6,14,163,,"Dimension formula for simplicial Raviart-Thomas polynomial space RT_{k,d}"
+14.2 Lemma 14.7,14,163,,"Normal trace of RT_{k,d} on an affine hyperplane belongs to P_{k,d-1}"
+14.2 Lemma 14.9,14,164,,"Divergence maps RT_{k,d} into P_{k,d}, and divergence-free RT_{k,d} lies in [P_{k,d}]^d"
+14.3 Lemma 14.12,14,165,,"Affine invariance of face polynomial bases for RT_{k,d}"
+14.3 Lemma 14.14,14,166,,"Face unisolvence of simplicial Raviart-Thomas element RT_{k,d}"
+14.3 Proposition 14.15,14,166,,"Unisolvence of degree-k simplicial Raviart-Thomas finite element RT_{k,d}"
+14.4 Lemma 14.18,14,168,,"Transformation of RT_{k,d} degrees of freedom under contravariant Piola map"
+14.4 Proposition 14.19,14,168,,"Generation of simplicial RT_{k,d} elements via contravariant Piola transformation"
+14.5 Proposition 14.22,14,170,,Unisolvence of Brezzi-Douglas-Marini (BDM) finite element
+14.5 Proposition 14.24,14,171,,Unisolvence of Cartesian Raviart-Thomas element on cuboids
+15.1 Proposition 15.1,15,174,,"Edge unisolvence of lowest-order 2D Nedelec element N_{0,2}"
+15.1 Proposition 15.2,15,174,,"Unisolvence of lowest-order 2D Nedelec finite element N_{0,2}"
+15.1 Proposition 15.3,15,175,,"Face unisolvence of lowest-order 3D Nedelec element N_{0,3}"
+15.1 Proposition 15.4,15,176,,"Unisolvence of lowest-order 3D Nedelec finite element N_{0,3}"
+15.2 Lemma 15.7,15,176,,"Dimension formula for simplicial Nedelec polynomial space N_{k,d}"
+15.2 Lemma 15.8,15,177,,"Tangential trace of N_{k,d} on an affine hyperplane"
+15.2 Lemma 15.9,15,177,,"2D rotation equivalence N_{k,2} = R_{pi/2}(RT_{k,2})"
+15.2 Lemma 15.10,15,177,,"Curl maps N_{k,d} into P_{k,d} and curl-free fields in N_{k,d} are gradients of P_{k+1,d}"
+15.3 Lemma 15.14,15,179,,"Affine invariance of edge/face bases for N_{k,3}"
+15.3 Lemma 15.15,15,180,,"Face unisolvence of degree-k 3D Nedelec element N_{k,3}"
+15.3 Proposition 15.16,15,180,,"Unisolvence of degree-k 3D Nedelec finite element N_{k,3}"
+15.4 Lemma 15.19,15,182,,"Transformation of N_{k,3} degrees of freedom under covariant Piola map"
+15.4 Proposition 15.20,15,183,,Generation of simplicial Nedelec elements via covariant Piola transformation
+15.5 Proposition 15.23,15,185,,Unisolvence of Cartesian Nedelec finite element on cuboids
+16.1 Proposition 16.1,16,188,,Contravariant Piola isomorphism and extended RT dofs on V^d(K)
+16.1 Lemma 16.2,16,189,,Commuting diagram of local RT interpolant with divergence and L^2 projection
+16.1 Theorem 16.6,16,190,,Local RT interpolation error estimate for fractional regularity r > 1/p
+16.2 Proposition 16.7,16,192,,Covariant Piola isomorphism and extended Nedelec dofs on V^c(K)
+16.2 Lemma 16.8,16,192,,Commuting diagram of local Nedelec interpolant with curl and RT interpolant
+16.2 Lemma 16.9,16,194,,Kelvin-Stokes formula on a simplex face for H(curl) fields
+16.2 Theorem 16.10,16,194,,Local Nedelec interpolation error estimate for r >= 1 or r >= 2
+16.2 Theorem 16.12,16,195,,Local Nedelec interpolation error estimate for fractional regularity r > 2/p
+16.3 Proposition 16.14,16,196,,Exactness of the continuous 3D de Rham complex on a simply connected Lipschitz domain
+16.3 Proposition 16.15,16,196,,"Exactness of the discrete local de Rham complex (P_{k+1}, N_k, RT_k, P_k)"
+16.3 Lemma 16.16,16,197,,Commuting diagrams linking continuous and discrete local de Rham complexes
+17.1 Lemma 17.1,17,201,,Face-to-cell lifting estimate for low-regularity vector fields
+17.2 Lemma 17.2,17,203,,Low-regularity extension of reference RT degrees of freedom
+17.2 Proposition 17.3,17,204,,Low-regularity extension of local RT degrees of freedom and Piola invariance
+17.2 Theorem 17.5,17,205,,"Low-regularity RT interpolation error estimate for r in (0, 1]"
+17.3 Lemma 17.7,17,207,,Low-regularity extension of reference Nedelec degrees of freedom
+17.3 Proposition 17.9,17,208,,Low-regularity extension of local Nedelec degrees of freedom and Piola invariance
+17.3 Theorem 17.11,17,210,,"Low-regularity Nedelec interpolation error estimate for r in (1/2, 1]"
+18.2 Theorem 18.8,18,218,,"Broken W^{1,p}(T_h) function lies in W^{1,p}(D) iff its jumps across interior faces vanish a.e."
+18.2 Lemma 18.9,18,219,,"Restriction of weak gradient of v in W^{1,p}(D) to each mesh cell equals local weak gradient"
+18.2 Theorem 18.10,18,220,,Broken H(curl) and H(div) conformity iff tangential / normal jumps vanish across interior faces
+18.3 Lemma 18.13,18,223,,Invariance and L^p stability of the local L^1-stable modal/quasi-interpolant
+18.3 Theorem 18.14,18,224,,"Local W^{m,p} approximation estimate for the L^1-stable broken interpolant"
+18.3 Corollary 18.15,18,224,,Face approximation error estimate for the broken interpolant
+18.4 Theorem 18.16,18,226,,Stability and local approximation of the canonical L^2-orthogonal projection onto broken P_k(T_h)
+19.1 Lemma 19.3,19,231,,"Conformity and duality sigma_a(phi_{a'}) = delta_{a,a'} of global shape functions"
+19.1 Proposition 19.4,19,231,,Global shape functions and global dofs form dual bases of the conforming space P_k^x(T_h)
+19.3 Lemma 19.6,19,237,,Global commuting de Rham complex for canonical finite element interpolation operators
+19.3 Corollary 19.8,19,238,,"Global H^1-conforming (Lagrange) interpolation error estimate in W^{m,p}"
+19.3 Corollary 19.9,19,238,,Global H(curl)-conforming (Nedelec) interpolation error estimate
+19.3 Corollary 19.10,19,239,,Global H(div)-conforming (Raviart-Thomas) interpolation error estimate
+19.4 Proposition 19.13,19,240,,Global shape functions and dofs form dual bases for zero-boundary-trace conforming spaces
+19.4 Lemma 19.14,19,241,,Global de Rham complex with homogeneous boundary conditions
+20.1 Lemma 20.2,20,244,,"Induced Lagrange face finite element (F, P_{K,F}, Sigma_{K,F})"
+20.1 Lemma 20.4,20,245,,Zero-jump equivalence across an interior face for Lagrange spaces via face dofs
+20.2 Lemma 20.5,20,246,,"Characterization of the Lagrange face trace space P_{K,F} on simplices and cuboids"
+20.2 Lemma 20.6,20,246,,"Face matching (i): equality of face trace spaces P_{K_l,F} = P_{K_r,F}"
+20.2 Lemma 20.10,20,248,,Face matching (ii): matching of face degrees of freedom under vertex permutation invariance
+20.3 Lemma 20.13,20,250,,Generalized face finite element under general trace operator gamma
+20.3 Lemma 20.15,20,251,,Zero gamma-jump equivalence across an interior face via face dofs
+20.4 Lemma 20.16,20,252,,Verification of face unisolvence for H(div)-conforming RT elements
+20.4 Lemma 20.17,20,252,,Characterization of face trace space for H(div)-conforming RT elements
+20.4 Lemma 20.18,20,252,,Verification of face matching for H(div)-conforming RT elements
+20.4 Lemma 20.20,20,253,,Verification of face unisolvence for H(curl)-conforming Nedelec elements
+20.4 Lemma 20.21,20,254,,Characterization of face trace space for H(curl)-conforming Nedelec elements
+21.1 Lemma 21.4,21,259,,Existence of an M-path between any two cells sharing a geometric entity M
+21.1 Lemma 21.5,21,259,,Every geometric entity of a cell is an intersection of its faces
+21.1 Lemma 21.7,21,260,,Intersection property of boundary dof subsets on simplices and cuboids
+21.1 Lemma 21.11,21,261,,Path independence of dof matching along M-paths
+21.1 Lemma 21.12,21,261,,"Minimal geometric entity M_{K,i} associated with a boundary dof"
+21.1 Lemma 21.14,21,262,,Equivalence relation defining global dof connectivity classes
+21.1 Lemma 21.15,21,263,,Compatibility of the connectivity equivalence relation with face-matching maps
+21.1 Theorem 21.16,21,263,,Verification of the Chapter 19 global conformity assumptions via connectivity classes
+22.1 Lemma 22.2,22,275,,Bound on dof jumps across interior faces sharing a global dof
+22.2 Lemma 22.3,22,276,,Approximation error of the averaging operator J_h^{av} in terms of interior face jumps
+22.2 Corollary 22.4,22,277,,Local L^p stability of the averaging operator J_h^{av}
+22.3 Theorem 22.6,22,278,,"Local W^{m,p} approximation error of the quasi-interpolation operator I_h^{av}"
+22.3 Corollary 22.8,22,279,,"Local W^{m,p} stability of the quasi-interpolation operator I_h^{av}"
+22.3 Corollary 22.9,22,279,,"Best approximation error in conforming finite element spaces in L^p and W^{m,p}"
+22.4 Lemma 22.12,22,280,,"Approximation error of the zero-trace averaging operator J_{h,0}^{av}"
+22.4 Corollary 22.13,22,280,,"Local L^p stability of the zero-trace averaging operator J_{h,0}^{av}"
+22.4 Theorem 22.14,22,281,,"Local approximation error of the zero-trace quasi-interpolation operator I_{h,0}^{av}"
+22.4 Corollary 22.15,22,282,,"W^{m,p} stability of the zero-trace quasi-interpolation operator"
+22.4 Corollary 22.16,22,282,,Best approximation error in zero-trace conforming finite element spaces
+22.5 Proposition 22.19,22,283,,Global L^2 approximation error of the conforming L^2-orthogonal projection P_h^x
+22.5 Proposition 22.21,22,284,,H^1 stability and approximation of the conforming L^2-orthogonal projection on quasi-uniform meshes
+23.1 Lemma 23.1,23,288,,Properties of the shrinking diffeomorphism phi_delta on star-shaped / Lipschitz domains
+23.1 Lemma 23.2,23,288,,Smoothness of the shrunk mollification operator K_delta(f) in C^infty(D_bar)
+23.1 Lemma 23.3,23,288,,"Commuting diagrams of the shrunk mollification operators with grad, curl, and div"
+23.1 Theorem 23.4,23,289,,Uniform L^p stability and convergence of the shrunk mollification operator K_delta
+23.1 Corollary 23.5,23,289,,"Convergence of grad, curl, and div under shrunk mollification K_delta"
+23.3 Lemma 23.10,23,293,,Discrete L^p approximation bound ||f_h - (I_h o K_delta)(f_h)|| <= c delta ||f_h||
+23.3 Lemma 23.11,23,295,,Uniform L^p stability of the composed operator I_h o K_delta
+23.3 Theorem 23.12,23,296,,"Properties of the L^1-stable commuting projection J_h (P_k-invariance, L^p stability, commuting diagrams, best approximation)"
+23.4 Lemma 23.15,23,298,,Smoothness and derivative bounds for the expanding mapping theta_delta
+23.4 Lemma 23.16,23,298,,"Compactly supported smoothness of zero-extension mollification K_{delta,0}(f) in C_0^infty(D)"
+23.4 Lemma 23.17,23,298,,"Commuting diagrams of zero-extension mollification K_{delta,0} with grad, curl, and div"
+23.4 Theorem 23.18,23,298,,"Uniform L^p stability and convergence of zero-extension mollification K_{delta,0}"
+23.4 Corollary 23.19,23,299,,"Convergence of derivatives under zero-extension mollification K_{delta,0}"
+A.2 Proposition A.9,A,304,,Space L(V; W) of bounded linear maps into a Banach space W is a Banach space
+A.3 Proposition A.14,A,305,,Cauchy-Schwarz inequality in an inner product space
+A.3 Theorem A.16,A,306,,Riesz-Frechet representation theorem in a Hilbert space
+A.4 Proposition A.19,A,306,,Two-sided ideal property of compact operators under composition with bounded operators
+A.4 Lemma A.20,A,306,,Peetre-Tartar lemma: injective bounded operator plus compact operator gives lower bound
+A.4 Theorem A.21,A,307,,Limit in operator norm of compact (or finite-rank) operators is compact
+A.5 Lemma A.26,A,308,,"Continuous embedding of real interpolation spaces [V_0, V_1]_{theta,p} -> [V_0, V_1]_{theta,q} for p <= q"
+A.5 Theorem A.27,A,308,,Exact interpolation theorem for linear operators between real interpolation spaces
+A.5 Theorem A.28,A,308,,Lions-Peetre reiteration theorem for real interpolation spaces
+A.5 Theorem A.29,A,308,,Lions-Peetre extension theorem for operators on V_0 cap V_1
+A.5 Theorem A.30,A,308,,Duality theorem for real interpolation spaces
+B.1 Lemma B.2,B,310,,Higher-order Leibniz product rule for bilinear maps between Banach spaces
+B.1 Theorem B.3,B,310,,Symmetry of higher-order Frechet derivatives (Schwarz's theorem)
+B.1 Lemma B.4,B,310,,Higher-order chain rule (Faa di Bruno) for Frechet derivatives

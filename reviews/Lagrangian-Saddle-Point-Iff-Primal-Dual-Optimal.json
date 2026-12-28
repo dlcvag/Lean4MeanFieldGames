@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b2ce2d2b16e3b2143904c0d6e701f5961aafbe293382929ae2a4c3341f469c31",
+    "comparison": "reviews/Lagrangian-Saddle-Point-Iff-Primal-Dual-Optimal.comparison.md",
+    "comparison_sha256": "c3c55e20030db19c76158ce1a97c14dabd26622a855b47a3ba14f6297baa3617",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b2ce2d2b16e3b2143904c0d6e701f5961aafbe293382929ae2a4c3341f469c31",
+    "comparison": "reviews/Lagrangian-Saddle-Point-Iff-Primal-Dual-Optimal.comparison.md",
+    "comparison_sha256": "8e92d8836c87627eefea297a79858a9836f3485ada7f9d6c79950522d9d9162a",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b2ce2d2b16e3b2143904c0d6e701f5961aafbe293382929ae2a4c3341f469c31",
+    "comparison": "reviews/Lagrangian-Saddle-Point-Iff-Primal-Dual-Optimal.claude.comparison.md",
+    "comparison_sha256": "c7d798d2d0247b2610ea95faad7076a4619bf7871b705668f7fb37093456fd11",
+    "reviewed_commit": "b2cc78e18c2358931eb70121d1a1be134db8f6a4",
+    "date": "2026-12-04T15:59:05+00:00"
+  }
+]

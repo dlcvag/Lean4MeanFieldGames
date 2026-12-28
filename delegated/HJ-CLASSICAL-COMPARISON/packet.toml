@@ -1,0 +1,9 @@
+id = "HJ-CLASSICAL-COMPARISON"
+assigned_to = "antigravity"
+priority = 35
+tasks = ["HJ-CLASSICAL-COMPARISON"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/ClassicalComparison.lean",
+  "docs/proposals/HJ-CLASSICAL-COMPARISON.md",
+  "delegated/HJ-CLASSICAL-COMPARISON/REPORT.md"
+]

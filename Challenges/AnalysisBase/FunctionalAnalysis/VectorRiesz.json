@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.VectorRiesz",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.VectorRieszOpen",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.vector_riesz_representation",
+    "AnalysisBase.FunctionalAnalysis.measure_eq_zero_of_test",
+    "AnalysisBase.FunctionalAnalysis.vector_riesz_open"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

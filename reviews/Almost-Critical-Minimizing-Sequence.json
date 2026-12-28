@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5dfa3e0d464790b80d0526932123d9d40e0ccb24262452d40bddcb25444a838a",
+    "comparison": "reviews/Almost-Critical-Minimizing-Sequence.comparison.md",
+    "comparison_sha256": "d6bad88408fb4e8932dd5000f3bc1a47c64a49f4676b1b21ebb0fc76e6b6dbb8",
+    "reviewed_commit": "01933fa93931f6c9f49e9d6859b3703f3c1f6327",
+    "date": "2026-11-28T00:18:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5dfa3e0d464790b80d0526932123d9d40e0ccb24262452d40bddcb25444a838a",
+    "comparison": "reviews/Almost-Critical-Minimizing-Sequence.claude.comparison.md",
+    "comparison_sha256": "16d82425c0d786bbe564bcc07ee81d368d10eeed4296ab4b20e8be82e29ede51",
+    "reviewed_commit": "c9c05a43a5ab303d047e8b5473d2dd623437bed0",
+    "date": "2026-11-28T21:15:11+00:00"
+  }
+]

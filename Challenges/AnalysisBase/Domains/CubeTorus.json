@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.CubeTorus",
+  "solution_module": "AnalysisBase.Domains.CubeTorus",
+  "theorem_names": [
+    "AnalysisBase.Domains.cubeToTorus_eLpNorm",
+    "AnalysisBase.Domains.cubeToTorus_aestronglyMeasurable_iff",
+    "AnalysisBase.Domains.cubeToTorus_memLp_iff",
+    "AnalysisBase.Domains.cubeToTorus_integrable_iff",
+    "AnalysisBase.Domains.cubeToTorus_integral",
+    "AnalysisBase.Domains.cubeToTorus_ae_iff",
+    "AnalysisBase.Domains.cubeToTorus_ae_eq_iff",
+    "AnalysisBase.Domains.cubeToTorus_comp",
+    "AnalysisBase.Domains.cubeToTorus_mul",
+    "AnalysisBase.Domains.cubeToTorus_quotient",
+    "AnalysisBase.Domains.cubeToTorus_lift",
+    "AnalysisBase.Domains.exists_smoothPeriodic_of_cube",
+    "AnalysisBase.Domains.SmoothPeriodic.cube_smooth",
+    "AnalysisBase.Domains.SmoothPeriodic.cube_periodic",
+    "AnalysisBase.Domains.SmoothPeriodic.cube_partialDeriv"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "503bfe668d23a11350b2c01e0a550d2b5a53bf4be3c5c7fdbf86453cf35d37c9",
+    "comparison": "reviews/Borel-Decomposition-Injective-Derivative.codex.comparison.md",
+    "comparison_sha256": "0b021752304f171b1dd8e8ff90a6ee2b3f003cef684d428c76484e31eb4e17c2",
+    "reviewed_commit": "921108a3623d509a1adf8d9db10a9e4b6782d58c",
+    "date": "2026-12-17T03:01:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "503bfe668d23a11350b2c01e0a550d2b5a53bf4be3c5c7fdbf86453cf35d37c9",
+    "comparison": "reviews/Borel-Decomposition-Injective-Derivative.antigravity.comparison.md",
+    "comparison_sha256": "4f3fcfbadd1bca9bac59879693c0fe262647592cd92294ecb0927fff455f4716",
+    "reviewed_commit": "f0d683d23a3a9f3f29a1db5f678b31c5ac4cd2ff",
+    "date": "2026-12-17T03:21:21+00:00"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "82dcf78209e38d86501849242bef5a0cfa948808b4a86de89c1986d20bfe6b65",
+    "comparison": "reviews/Smooth-Compact-Support-Dense-Lp.comparison.md",
+    "comparison_sha256": "ef0dff7f5f849d860f1d728e9d306ed4dd6923e1a678b339f89492556adadfa1",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "82dcf78209e38d86501849242bef5a0cfa948808b4a86de89c1986d20bfe6b65",
+    "comparison": "reviews/Smooth-Compact-Support-Dense-Lp.codex.comparison.md",
+    "comparison_sha256": "3fc1d4939bbed25cd07ce5ce92ff9ba4165c9aa85152c86d9889ca6d0189f97e",
+    "reviewed_commit": "40803b79d74588aeb7ab533d9f09595ecb669a03",
+    "date": "2026-11-23T06:44:31+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "82dcf78209e38d86501849242bef5a0cfa948808b4a86de89c1986d20bfe6b65",
+    "comparison": "reviews/Smooth-Compact-Support-Dense-Lp.codex.comparison.md",
+    "comparison_sha256": "fed4966612a78228d05f286341c82da869a01d9003d6eefe0fc28a0d23316252",
+    "reviewed_commit": "994a7bedfb53c43d0f1117e0c701d47d75afa2fe",
+    "date": "2026-12-09T19:30:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "82dcf78209e38d86501849242bef5a0cfa948808b4a86de89c1986d20bfe6b65",
+    "comparison": "reviews/Smooth-Compact-Support-Dense-Lp.codex.comparison.md",
+    "comparison_sha256": "1ab8ac633f92e34e1a9fbf793fb8f44c1f3dd217833bafb1e2861054b955d375",
+    "reviewed_commit": "a1c52b40a919e8358f4535cba8c589fe51b41bd9",
+    "date": "2026-12-09T23:43:17+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoProcess",
+  "solution_module": "AnalysisBase.Stochastic.ItoProcess",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isItoProcess_brownian_sq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

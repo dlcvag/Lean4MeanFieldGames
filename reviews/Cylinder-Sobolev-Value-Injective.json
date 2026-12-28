@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-cylinder",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "90630586f0bc7a9f1d64e4cdb849782dc535159490c9f0abc29a47642a37e32d",
+    "comparison": "reviews/Cylinder-Sobolev-Value-Injective.comparison.md",
+    "reviewed_commit": "8c35373607cc7d48976f8b5d8a8e5639650b96cf",
+    "date": "2026-11-04T14:56:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bd697a03c605fe1beb17f62b07d82c4bf552eb54179e277d68bdc9e69c76a8f1",
+    "comparison": "reviews/Cylinder-Sobolev-Value-Injective.comparison.md",
+    "comparison_sha256": "a581299483c5ca2ecdb9270c3ebfcedf8a3930523d78a975e8878b66f53cc3d4",
+    "reviewed_commit": "9ac0d538e46889e0abaf66834c5292fdcc40f6f1",
+    "date": "2026-11-10T20:26:29+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "bd697a03c605fe1beb17f62b07d82c4bf552eb54179e277d68bdc9e69c76a8f1",
+    "date": "2026-11-19T10:29:41+00:00"
+  }
+]

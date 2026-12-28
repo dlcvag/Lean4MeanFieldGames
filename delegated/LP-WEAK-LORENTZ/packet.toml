@@ -1,0 +1,10 @@
+id = "LP-WEAK-LORENTZ"
+assigned_to = "antigravity"
+priority = 116
+tasks = ["LP-WEAK-LORENTZ"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/WeakLp.lean",
+  "lean/AnalysisBase/Lp/Lorentz.lean",
+  "docs/proposals/LP-WEAK-LORENTZ.md",
+  "delegated/LP-WEAK-LORENTZ/REPORT.md"
+]

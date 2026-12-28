@@ -1,0 +1,9 @@
+id = "TRAN-STATIC-SUPREMUM"
+assigned_to = "antigravity"
+priority = 105
+tasks = ["TRAN-STATIC-SUPREMUM"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/StaticSupremum.lean",
+  "docs/proposals/TRAN-STATIC-SUPREMUM.md",
+  "delegated/TRAN-STATIC-SUPREMUM/REPORT.md"
+]

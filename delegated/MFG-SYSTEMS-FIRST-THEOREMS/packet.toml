@@ -1,0 +1,8 @@
+id = "MFG-SYSTEMS-FIRST-THEOREMS"
+assigned_to = "codex"
+priority = 69
+tasks = ["MFG-SYSTEMS-FIRST-THEOREMS"]
+allowed_paths = [
+  "docs/proposals/MFG-SYSTEMS-FIRST-THEOREMS.md",
+  "delegated/MFG-SYSTEMS-FIRST-THEOREMS/REPORT.md"
+]

@@ -1,0 +1,22 @@
+id = "LP-DUALITY-MAP-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["LP-DUALITY-MAP-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Monotone/Monotone-Operator-Pullback.md",
+  "vault/AnalysisBase/Monotone/Coercive-Of-Power-Lower-Bound.md",
+  "vault/AnalysisBase/Lp/Lp-Duality-Map.md",
+  "vault/AnalysisBase/Lp/Lp-Duality-Map-Monotone.md",
+  "vault/AnalysisBase/Lp/Lp-Duality-Map-Coercive.md",
+  "vault/AnalysisBase/Lp/Lp-Duality-Map-Hemicontinuous.md",
+  "vault/AnalysisBase/Sobolev/Torus-Regularizer.md",
+  "vault/AnalysisBase/Sobolev/Torus-Regularizer-Monotone-Coercive.md",
+  "vault/AnalysisBase/Sobolev/Torus-Regularizer-Strong-VI.md",
+  "Challenges/AnalysisBase/Monotone/Pullback.lean",
+  "Challenges/AnalysisBase/Monotone/Pullback.json",
+  "Challenges/AnalysisBase/Lp/DualityMap.lean",
+  "Challenges/AnalysisBase/Lp/DualityMap.json",
+  "Challenges/AnalysisBase/Sobolev/TorusRegularizer.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusRegularizer.json",
+  "delegated/LP-DUALITY-MAP-CONTRACT/REPORT.md",
+]

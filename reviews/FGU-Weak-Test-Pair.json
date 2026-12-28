@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "48566d0eb2fa32903fa4b4e67b389b5d1160e0764f928763227bc59aa1d5e4bf",
+    "comparison": "reviews/FGU-Weak-Test-Pair.comparison.md",
+    "comparison_sha256": "ac91dff86aa9c3420d0e347349247037d0c1108e3dc5a36754c0177a3a24f826",
+    "reviewed_commit": "a4a72347b663a62895279b0451281e596db8fbf4",
+    "date": "2026-11-10T22:45:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "eb9282dc80db77663adf078e1e5c8a4c5a507edc65066dd709483cd712d16086",
+    "comparison": "reviews/FGU-Weak-Test-Pair.comparison.md",
+    "comparison_sha256": "fb1bfd814abee3b98e59c38c47c36ba97ecac398560099e4f120ef0ce45de33b",
+    "reviewed_commit": "36182ab949c016ec2f849ea488c16605b46cabc2",
+    "date": "2026-11-28T16:36:32+00:00"
+  }
+]

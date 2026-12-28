@@ -1,0 +1,9 @@
+id = "VISCOSITY-CONSISTENCY"
+assigned_to = "antigravity"
+priority = 52
+tasks = ["VISCOSITY-CONSISTENCY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/ViscosityBasics.lean",
+  "docs/proposals/VISCOSITY-CONSISTENCY.md",
+  "delegated/VISCOSITY-CONSISTENCY/REPORT.md"
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f6e1cab7c7d795143a724cbcf157e776e4d61a137ee612b642dd843d0126cea9",
+    "comparison": "reviews/Trace-Product-Square-Dimension-Bound.codex.comparison.md",
+    "comparison_sha256": "3e2a9e2fc8d1d3fe9ce9d88a4ec9a0cd1b38ea9708888414816c7aa9c99d610a",
+    "reviewed_commit": "f924988a51f98e3bbe16159aad4bcf3d3435e526",
+    "date": "2026-12-16T18:41:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f6e1cab7c7d795143a724cbcf157e776e4d61a137ee612b642dd843d0126cea9",
+    "comparison": "reviews/Trace-Product-Square-Dimension-Bound.antigravity.comparison.md",
+    "comparison_sha256": "496074dc305fe0d57186fa9f5f0047fd35ce7cac4c155e245cd3e63205fa42de",
+    "reviewed_commit": "94e8d51875fb74998d3c77d701a99592b02c3f04",
+    "date": "2026-12-17T04:11:10+00:00"
+  }
+]

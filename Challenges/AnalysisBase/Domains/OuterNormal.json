@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.OuterNormal",
+  "solution_module": "AnalysisBase.Domains.OuterNormal",
+  "theorem_names": [
+    "AnalysisBase.Domains.exists_isOuterUnitNormal_of_lipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "20d67a7f670ed561379398aebe30801ed14c180fe03d1b3eed38212b3552ddd5",
+    "comparison": "reviews/Box-Riemann-Integrable-Bounded-And-Continuous-AE.comparison.md",
+    "comparison_sha256": "c3388ed5359c0065edb4724cffb86f2364af02f132a5ff8995e886969442fbe2",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "20d67a7f670ed561379398aebe30801ed14c180fe03d1b3eed38212b3552ddd5",
+    "comparison": "reviews/Box-Riemann-Integrable-Bounded-And-Continuous-AE.antigravity.comparison.md",
+    "comparison_sha256": "f0277b3cd2465f2565f2f85f3aa6f9ca0cc9e5252caf7c182906851ac0c1daac",
+    "reviewed_commit": "7511eddff448a618a33b50a68eadcf3d5e21cd35",
+    "date": "2026-11-25T01:02:32+00:00"
+  }
+]

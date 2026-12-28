@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8377432f0e3173bf96d14e9393f8495ebc2f7494c4d8bc9be63e313a56b2975e",
+    "comparison": "reviews/Egorov-Theorem.comparison.md",
+    "comparison_sha256": "10ed7233e0adb17cadc9a3c5c3fd2619c077c6909d46a836574d8e2ad0fb285e",
+    "reviewed_commit": "cc32d437bec34b7ec25adfb54ef63ae0186dbf16",
+    "date": "2026-11-28T02:11:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8377432f0e3173bf96d14e9393f8495ebc2f7494c4d8bc9be63e313a56b2975e",
+    "comparison": "reviews/Egorov-Theorem.claude.comparison.md",
+    "comparison_sha256": "3beaccb33e3dde97cc2c0b7533fb299265dc7fd46bd5c9c03720fcce081b047f",
+    "reviewed_commit": "c3a759728b296ef8239b809fe863fc4f9d501023",
+    "date": "2026-11-29T00:14:12+00:00"
+  }
+]

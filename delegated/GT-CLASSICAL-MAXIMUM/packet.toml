@@ -1,0 +1,10 @@
+id = "GT-CLASSICAL-MAXIMUM"
+assigned_to = "antigravity"
+priority = 71
+tasks = ["GT-CLASSICAL-MAXIMUM"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/ClassicalMaximumPrinciple.lean",
+  "lean/PDEBase/Elliptic/ClassicalAprioriBounds.lean",
+  "docs/proposals/GT-CLASSICAL-MAXIMUM.md",
+  "delegated/GT-CLASSICAL-MAXIMUM/REPORT.md"
+]

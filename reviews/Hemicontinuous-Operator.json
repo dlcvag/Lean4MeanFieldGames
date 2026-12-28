@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9b283195b01bb52f3736cb547e60a1eba2b5370ef94535e3e87b63a4a8a0afc5",
+    "comparison": "reviews/Hemicontinuous-Operator.comparison.md",
+    "reviewed_commit": "3b3ac4cad2b01c3a7cfbae054994f183c7051fb6",
+    "date": "2026-11-02T11:19:39+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "9b283195b01bb52f3736cb547e60a1eba2b5370ef94535e3e87b63a4a8a0afc5",
+    "date": "2026-11-02T15:48:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "54f5da7b0f7b7f3b32605b30c4d6beb064b280effcfb2bb0cc07b0145bac2d17",
+    "comparison": "reviews/Hemicontinuous-Operator.comparison.md",
+    "comparison_sha256": "40d34a4dbe0ba343457ccfb7c5c6200d4528927419cacc99b6119fd632617a91",
+    "reviewed_commit": "910e8222bf52eb4fc08743abac53232f63af3a2f",
+    "date": "2026-11-10T19:18:45+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "54f5da7b0f7b7f3b32605b30c4d6beb064b280effcfb2bb0cc07b0145bac2d17",
+    "date": "2026-11-19T18:12:36+00:00"
+  }
+]

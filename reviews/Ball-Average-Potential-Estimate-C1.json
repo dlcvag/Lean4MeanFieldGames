@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "64466ddb505244eb9a7824c0ee44945ccc493f82b1b74f175bc2463a822170c6",
+    "comparison": "reviews/Ball-Average-Potential-Estimate-C1.comparison.md",
+    "comparison_sha256": "63b82cc18a10fd9feca34de3b16a5ef04d95feb0424a7f76a28e8aac8b1d998a",
+    "reviewed_commit": "fdb1a253f24a19661b8898ab2474f47cd044d56c",
+    "date": "2026-11-17T18:26:20+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "64466ddb505244eb9a7824c0ee44945ccc493f82b1b74f175bc2463a822170c6",
+    "date": "2026-11-19T10:15:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "64466ddb505244eb9a7824c0ee44945ccc493f82b1b74f175bc2463a822170c6",
+    "comparison": "reviews/Ball-Average-Potential-Estimate-C1.claude.comparison.md",
+    "comparison_sha256": "aa290afa5fb6aa5affdf270976345cff31af184dbe0a5ad2c7415979d199d35a",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  }
+]

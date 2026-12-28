@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f388ad4aed929a64d11fac6ffe0f86bc70fcbec41069ae9894d9b1d7f42505c5",
+    "comparison": "reviews/Hopf-Lax-Quadratic-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "1ce05720fa232f23c9afdf9a5b45b63c78cac44c816bda5c1e1bda71f1315671",
+    "reviewed_commit": "9d8c06f0fd9e0ff7934a9bb9b9ee709830c67078",
+    "date": "2026-12-10T16:33:03+00:00"
+  }
+]

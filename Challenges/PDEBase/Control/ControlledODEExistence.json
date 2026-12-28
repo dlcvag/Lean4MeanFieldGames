@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.ControlledODEExistence",
+  "solution_module": "PDEBase.Control.ControlledODEExistence",
+  "theorem_names": [
+    "PDEBase.Control.controlledODE_exists",
+    "PDEBase.Control.controlledODE_exists_unique_lipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "744187c4d2ed88ff8a2838fddea12b74aaae73cd7c64538ff8aadd9e0efef07a",
+    "comparison": "reviews/Ito-Formula.codex.comparison.md",
+    "comparison_sha256": "aace0d27c90d05b11bfefd040139375b64a81b09b6bb6c2f35cc8660a192f82c",
+    "reviewed_commit": "66b94747cc53176599355a2507dafa3966b25ee0",
+    "date": "2026-12-19T06:22:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "744187c4d2ed88ff8a2838fddea12b74aaae73cd7c64538ff8aadd9e0efef07a",
+    "comparison": "reviews/Ito-Formula.antigravity.comparison.md",
+    "comparison_sha256": "7c74d45240faa16fdeb89923a9f1cc128302305efe5d03ce720940583a1e4437",
+    "reviewed_commit": "fe508e47781fd72f0ae1bc1d5b630c15c9543564",
+    "date": "2026-12-19T08:04:15+00:00"
+  }
+]

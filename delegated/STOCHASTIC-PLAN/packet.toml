@@ -1,0 +1,7 @@
+id = "STOCHASTIC-PLAN"
+assigned_to = "antigravity"
+tasks = ["STOCHASTIC-PLAN"]
+allowed_paths = [
+  "docs/STOCHASTIC_PLAN.md",
+  "delegated/STOCHASTIC-PLAN/REPORT.md",
+]

@@ -1,0 +1,10 @@
+id = "TRAN-FINITE-SPEED"
+assigned_to = "antigravity"
+priority = 95
+tasks = ["TRAN-FINITE-SPEED"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/FiniteSpeedLemmas.lean",
+  "lean/PDEBase/HamiltonJacobi/FiniteSpeed.lean",
+  "docs/proposals/TRAN-FINITE-SPEED.md",
+  "delegated/TRAN-FINITE-SPEED/REPORT.md"
+]

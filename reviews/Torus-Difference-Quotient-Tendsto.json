@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8df6a9d823958eca5a9e610c40a4d52c9b27428cded05e8601eed310673483ea",
+    "comparison": "reviews/Torus-Difference-Quotient-Tendsto.comparison.md",
+    "comparison_sha256": "9f09dc9af2fca4e59b58275dca6427caa3e12a1b7a4c65d54684960badd0e900",
+    "reviewed_commit": "450a089a0a3431866bc8b38c95133832dc738d21",
+    "date": "2026-11-28T05:30:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8df6a9d823958eca5a9e610c40a4d52c9b27428cded05e8601eed310673483ea",
+    "comparison": "reviews/Torus-Difference-Quotient-Tendsto.claude.comparison.md",
+    "comparison_sha256": "ed98eb8b072469fdaae82d3764dd408dbb027c9040e590ef8844e8e6ac4eec94",
+    "reviewed_commit": "2dce84632513b9babe0dbc2b31826404d573465f",
+    "date": "2026-11-29T00:57:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8df6a9d823958eca5a9e610c40a4d52c9b27428cded05e8601eed310673483ea",
+    "comparison": "reviews/Torus-Difference-Quotient-Tendsto.comparison.md",
+    "comparison_sha256": "fd887c03f10326cd4632017969d977000b455ba0f523888e34ba27ca168b4cfe",
+    "reviewed_commit": "76cde3d3e6dc264042e0ae16a73c2888e4ed72f7",
+    "date": "2026-12-09T17:32:43+00:00"
+  }
+]

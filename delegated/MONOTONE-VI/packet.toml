@@ -1,0 +1,4 @@
+id = "MONOTONE-VI"
+assigned_to = "antigravity"
+tasks = ["MONOTONE-VI-MINTY", "MONOTONE-VI-POLYTOPE", "MONOTONE-VI-STRONG", "MONOTONE-VI-WEAK"]
+allowed_paths = ["lean/AnalysisBase/Monotone/VariationalInequality.lean", "lean/AnalysisBase/Monotone/FiniteVI.lean", "lean/AnalysisBase/Monotone/WeakCompactness.lean", "delegated/MONOTONE-VI/REPORT.md"]

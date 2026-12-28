@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.Papers.GomesUcer2026.Supplementary",
+  "solution_module": "Papers.GomesUcer2026.Supplementary",
+  "theorem_names": [
+    "TimeDependentMFGChallenge.Supplementary.hjDistributional_iff",
+    "TimeDependentMFGChallenge.Supplementary.hjDistributional_of_isMFGSolution",
+    "TimeDependentMFGChallenge.Supplementary.isMFGSolution_iff_isVISolution",
+    "TimeDependentMFGChallenge.Supplementary.mem_valueClassU_iff",
+    "TimeDependentMFGChallenge.Supplementary.exists_powerGrowth_of_euclidean"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,20 @@
+# Sections of the chapter "Control and calculus of variations", in order. Each lists
+# the Lean files whose notes it holds, named from the chapter's folder;
+# `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Controlled ODEs and the control Hamiltonian"
+files = ["ControlledODE", "ControlledODEExistence", "Spec.ControlHamiltonian",
+  "ControlHamiltonian"]
+
+[[section]]
+title = "Calculus of variations and verification"
+files = ["EulerLagrange", "Verification", "Spec.CauchyValue", "CauchyValue"]
+
+[[section]]
+title = "Discounted optimal control"
+files = ["Spec.DiscountedValue", "DiscountedValue", "DiscountedViscosity"]
+
+[[section]]
+title = "Differential games"
+files = ["Spec.DifferentialGame", "DifferentialGame", "DifferentialGameDPP"]

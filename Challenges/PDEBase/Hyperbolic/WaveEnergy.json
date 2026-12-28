@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Hyperbolic.WaveEnergy",
+  "solution_module": "PDEBase.Hyperbolic.WaveEnergy",
+  "theorem_names": [
+    "PDEBase.Hyperbolic.wave_unique_interval",
+    "PDEBase.Hyperbolic.wave_finite_propagation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

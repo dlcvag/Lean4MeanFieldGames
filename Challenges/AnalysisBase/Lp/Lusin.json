@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Lusin",
+  "solution_module": "AnalysisBase.Lp.Lusin",
+  "theorem_names": [
+    "AnalysisBase.Lp.lusin_theorem",
+    "AnalysisBase.Lp.lusin_continuous_approximation",
+    "AnalysisBase.Lp.dominated_convergence_variable_dominators"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d3bd6db8e6cf3c274614079155e47d24b0e3d69dadf440bf076daef4379091e3",
+    "comparison": "reviews/Homogenization-Rate-Lipschitz-Selection.codex.comparison.md",
+    "comparison_sha256": "fedb40b5d43efb10b54b9861071e3b2dcc45a469f7bc16da3d29ca1c20acedb0",
+    "reviewed_commit": "624ecb296f3e20e5cce1d943a02d25da1c026bd4",
+    "date": "2026-12-13T04:48:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d3bd6db8e6cf3c274614079155e47d24b0e3d69dadf440bf076daef4379091e3",
+    "comparison": "reviews/Homogenization-Rate-Lipschitz-Selection.antigravity.comparison.md",
+    "comparison_sha256": "6ac71d73c59c3a561aea624f0bedaae15519d6864d290a345678ca6b57188eac",
+    "reviewed_commit": "b388e21e807a99072d964ef0cc4c7beaa496812e",
+    "date": "2026-12-13T05:48:30+00:00"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b8846ef9368c668aec13c0e63423f657859bb6a3a5204721de530f055cfd8ad7",
+    "comparison": "reviews/Unbounded-Resolvent-Identity.comparison.md",
+    "comparison_sha256": "79632b80ca995af02d523e124335cab6ff3cf84ce023893d59827615df1107eb",
+    "reviewed_commit": "a539bff7fa4680d33967c494bac3177c40325064",
+    "date": "2026-11-28T14:11:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b8846ef9368c668aec13c0e63423f657859bb6a3a5204721de530f055cfd8ad7",
+    "comparison": "reviews/Unbounded-Resolvent-Identity.claude.comparison.md",
+    "comparison_sha256": "4a79ff76356fdf280e46b53e881bcb783a2b6d2adff36f1f165b7baea7322bc8",
+    "reviewed_commit": "409be7b6b79547085cc76a7abd3c7632ffb424fb",
+    "date": "2026-11-28T22:37:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-m1m2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d4ac6a14758b37c73b7751a1b6ba75ce99bfe90290791eaf98d8630d58ee3d66",
+    "comparison": "reviews/Unbounded-Resolvent-Identity.claude.comparison.md",
+    "comparison_sha256": "8d53d0183ef6e329a3b7ea6c91edf4295f3bc5dca8d07447d6e4f590e8729902",
+    "reviewed_commit": "421189f68a13edef7d5fcf21c62e7361130e2a51",
+    "date": "2026-12-05T08:48:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d4ac6a14758b37c73b7751a1b6ba75ce99bfe90290791eaf98d8630d58ee3d66",
+    "comparison": "reviews/Unbounded-Resolvent-Identity.claude.comparison.md",
+    "comparison_sha256": "959742b494f10c9b16636887c6e356b1980b6352b193cf447786199b424a7f6e",
+    "reviewed_commit": "99bf770e9260eb4372a2ccf1854025da517f5385",
+    "date": "2026-12-07T10:37:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d4ac6a14758b37c73b7751a1b6ba75ce99bfe90290791eaf98d8630d58ee3d66",
+    "comparison": "reviews/Unbounded-Resolvent-Identity.codex.comparison.md",
+    "comparison_sha256": "8f066cc6a2e4174a32d7a1f41b9e5dc1fb273d84fe91133703ffc91c30e5a89f",
+    "reviewed_commit": "840eba2e36236d7f511f2a0224c4a8ca91819ca0",
+    "date": "2026-12-07T12:14:41+00:00"
+  }
+]

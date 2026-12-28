@@ -1,0 +1,18 @@
+id = "MULTI-INDEX-TAYLOR-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["MULTI-INDEX-TAYLOR-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Holder/Iterated-FDeriv-Comp-Perm.md",
+  "vault/AnalysisBase/Holder/Multi-Index-Deriv.md",
+  "vault/AnalysisBase/Holder/Iterated-FDeriv-Diag-Multi-Index.md",
+  "vault/AnalysisBase/Holder/Multi-Index-Deriv-Linear.md",
+  "vault/AnalysisBase/Holder/Multi-Index-Deriv-Add-Index.md",
+  "vault/AnalysisBase/Holder/Multi-Index-Deriv-Leibniz.md",
+  "vault/AnalysisBase/Holder/Taylor-Poly-Multi-Index.md",
+  "vault/AnalysisBase/Holder/Multi-Index-Taylor-Integral-Remainder.md",
+  "vault/AnalysisBase/Holder/Multi-Index-Taylor-Remainder-Norm-Le.md",
+  "Challenges/AnalysisBase/Holder/MultiIndexTaylor.lean",
+  "Challenges/AnalysisBase/Holder/MultiIndexTaylor.json",
+  "delegated/MULTI-INDEX-TAYLOR-CONTRACT/REPORT.md",
+]

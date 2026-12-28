@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "820d0e19c230df6edb1d0b1a6d10e67886084e8874cde0610075acbcd4a20bec",
+    "comparison": "reviews/Max-Principle-Second-Order-Comparison.codex.comparison.md",
+    "comparison_sha256": "8bd78d9c5e86757df8a898c94dbeefa9f2f183199eb8a4125807e1346d1d3b62",
+    "reviewed_commit": "695a4a05e09718c8bb22b1b677b95ec855ce070d",
+    "date": "2026-12-16T19:54:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "820d0e19c230df6edb1d0b1a6d10e67886084e8874cde0610075acbcd4a20bec",
+    "comparison": "reviews/Max-Principle-Second-Order-Comparison.antigravity.comparison.md",
+    "comparison_sha256": "117661e799d68e15b968662303c8aeccb715a9f0ad00d2c99d36925e6618c349",
+    "reviewed_commit": "d5f71a79f88705315e4d5111741b26714ec0f984",
+    "date": "2026-12-17T14:14:01+00:00"
+  }
+]

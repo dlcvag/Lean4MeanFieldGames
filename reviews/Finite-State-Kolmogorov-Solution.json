@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "efedc9c4600d98bea890f083f4dccdb7be07bc953a3ea259d0a23edb07d7b5e3",
+    "comparison": "reviews/Finite-State-Kolmogorov-Solution.comparison.md",
+    "comparison_sha256": "96171ef90b011806e8a4b64690c85ce65ee2a50d6583917aa771ec631802627f",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "efedc9c4600d98bea890f083f4dccdb7be07bc953a3ea259d0a23edb07d7b5e3",
+    "comparison": "reviews/Finite-State-Kolmogorov-Solution.claude.comparison.md",
+    "comparison_sha256": "2eec4870cb34a6efad4db5a98ea4630988b18e44847899d18063ec3d8f3764cd",
+    "reviewed_commit": "fdb9e98c01e897a45342ef2902aac70ce526d10f",
+    "date": "2026-11-28T20:02:53+00:00"
+  }
+]

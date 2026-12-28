@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.CylinderLattice",
+  "solution_module": "AnalysisBase.Sobolev.CylinderLattice",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.cylinder_time_positive_part",
+    "AnalysisBase.Sobolev.cylinder_space_positive_part",
+    "AnalysisBase.Sobolev.cylinder_weak_derivative_zero_on_zero_set",
+    "AnalysisBase.Sobolev.cylinder_sobolev_max"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

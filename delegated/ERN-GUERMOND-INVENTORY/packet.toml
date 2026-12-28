@@ -1,0 +1,9 @@
+id = "ERN-GUERMOND-INVENTORY"
+assigned_to = "antigravity"
+priority = 21
+tasks = ["ERN-GUERMOND-INVENTORY"]
+allowed_paths = [
+  "paper_registry/inventory/ErnGuermond2021.csv",
+  "paper_registry/inventory/ErnGuermond2021-classified.csv",
+  "delegated/ERN-GUERMOND-INVENTORY/REPORT.md"
+]

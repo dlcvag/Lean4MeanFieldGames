@@ -1,0 +1,12 @@
+id = "ODE-PICARD-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ODE-PICARD-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/TimeSpaces/Global-Cauchy-Lipschitz.md",
+  "vault/AnalysisBase/TimeSpaces/Gronwall-Integral-Form.md",
+  "vault/AnalysisBase/TimeSpaces/Lipschitz-Flow-Stability.md",
+  "Challenges/AnalysisBase/TimeSpaces/CauchyLipschitz.lean",
+  "Challenges/AnalysisBase/TimeSpaces/CauchyLipschitz.json",
+  "delegated/ODE-PICARD-CONTRACT/REPORT.md",
+]

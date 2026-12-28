@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.LipschitzInverseDerivative",
+  "solution_module": "AnalysisBase.GeometricMeasure.LipschitzInverseDerivative",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.ae_fderiv_comp_eq_id_of_locallyLipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

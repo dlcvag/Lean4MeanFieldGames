@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e918a15ae8560e1d3e2bca3f3b0cdb6ceb531aa170640e62b43c20dd48e6d9ba",
+    "comparison": "reviews/Discrete-Time-Finite-State-MFG-Solution.comparison.md",
+    "comparison_sha256": "076b721e6b90fe3bb63ddc133e12ac414dfe9f10c1d61f28ee9f32136d2d0723",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e918a15ae8560e1d3e2bca3f3b0cdb6ceb531aa170640e62b43c20dd48e6d9ba",
+    "comparison": "reviews/Discrete-Time-Finite-State-MFG-Solution.codex.comparison.md",
+    "comparison_sha256": "dc3380c6acba19783138d20a87c927a8d9e301a5061189f51f7236576b77052b",
+    "reviewed_commit": "748931b5f801866d585d4f0500b75748605bf8f3",
+    "date": "2026-12-05T10:01:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "25517ff710eae61de31b60a084110eab80d389f9b8a4beedc7fc16f629a5f1c0",
+    "comparison": "reviews/Discrete-Time-Finite-State-MFG-Solution.codex.comparison.md",
+    "comparison_sha256": "6d19969bcb95b6082c3e2e699d436197e2e2c31d7404df499b9fb4a712a85f1f",
+    "reviewed_commit": "4a38730a7076f9566ee95d5f95805f4bec1dd886",
+    "date": "2026-12-05T23:02:18+00:00"
+  }
+]

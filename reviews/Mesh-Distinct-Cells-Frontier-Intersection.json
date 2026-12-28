@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d54b3d4b614a7a7fa48491e52a72b8ce2b429a24ad7f6bdd346ad125540f7912",
+    "comparison": "reviews/Mesh-Distinct-Cells-Frontier-Intersection.codex.comparison.md",
+    "comparison_sha256": "6e4b94c203f06ad1a5a183d8e128bd2ac23bdcb19c0a5138c8bb356cb7de6887",
+    "reviewed_commit": "fd88a860d69399a6d682a42c630949e351a2a626",
+    "date": "2026-12-05T09:32:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "827f28ca2f2ffe242c48e53558927a8193c0767e0c2b60d6ee5cc7c8a224eb55",
+    "comparison": "reviews/Mesh-Distinct-Cells-Frontier-Intersection.codex.comparison.md",
+    "comparison_sha256": "674ef44c3787c1ec036740c42bd9491d0c29b311dd683ba6d19a328dbfdd8d1a",
+    "reviewed_commit": "11256300a2d9be45952afcbe14f86a762dafbf29",
+    "date": "2026-12-20T16:27:40+00:00"
+  }
+]

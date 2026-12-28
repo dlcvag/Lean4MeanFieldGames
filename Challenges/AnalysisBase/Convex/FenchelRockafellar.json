@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.FenchelRockafellar",
+  "solution_module": "AnalysisBase.Convex.FenchelRockafellar",
+  "theorem_names": [
+    "AnalysisBase.Convex.weak_duality",
+    "AnalysisBase.Convex.perturbation_conjugate",
+    "AnalysisBase.Convex.perturbation_proper_convex_supported",
+    "AnalysisBase.Convex.continuity_qualification_iff",
+    "AnalysisBase.Convex.fenchel_rockafellar"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

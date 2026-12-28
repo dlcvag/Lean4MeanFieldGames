@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "515eaab84e3a35b82cad57e0ced55121727d11b7aee60ea92f456b78a69e792e",
+    "comparison": "reviews/Norm-Continuity-Implies-Hemicontinuity.comparison.md",
+    "comparison_sha256": "2acf18a96db134edde3224094eacc8eec1d3aed199871f088eecd4cbdd34e4c0",
+    "reviewed_commit": "2a2f23fb89c11d1a6a5d5b42f5e5d34279c58791",
+    "date": "2026-11-24T08:35:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "515eaab84e3a35b82cad57e0ced55121727d11b7aee60ea92f456b78a69e792e",
+    "comparison": "reviews/Norm-Continuity-Implies-Hemicontinuity.codex.comparison.md",
+    "comparison_sha256": "7f8522c3653a9f3bdfc143820887773aea9eab5bb4eecfd882711b97519492ec",
+    "reviewed_commit": "82805f4cf3060fd6b414cabb452ade9c6ffdde7d",
+    "date": "2026-12-05T09:42:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "515eaab84e3a35b82cad57e0ced55121727d11b7aee60ea92f456b78a69e792e",
+    "comparison": "reviews/Norm-Continuity-Implies-Hemicontinuity.antigravity.comparison.md",
+    "comparison_sha256": "a027dc2ecfed24e3e44e90765d6dd736884a848e0310946560c61f69893934f0",
+    "reviewed_commit": "ac9db668272c6df14b99d0c6750314fc37b6b33e",
+    "date": "2026-12-15T07:20:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "515eaab84e3a35b82cad57e0ced55121727d11b7aee60ea92f456b78a69e792e",
+    "comparison": "reviews/Norm-Continuity-Implies-Hemicontinuity.claude.comparison.md",
+    "comparison_sha256": "11368d197ab0a01c3c5f69df0359ba6cd1a98199f4299759fbb3550c2e03e0af",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

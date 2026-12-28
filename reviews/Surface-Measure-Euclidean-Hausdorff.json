@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "01d01ff210195b2d622fd501cb3e83b16029eafd4631b42314e9ef562b16f56e",
+    "comparison": "reviews/Surface-Measure-Euclidean-Hausdorff.codex.comparison.md",
+    "comparison_sha256": "2158d717c625d15c77c9dd736f2fa2a82bf109343b2e471256dadc50c0156ff6",
+    "reviewed_commit": "8fa8042296fa8aa7c3313abb466246d04fec2afc",
+    "date": "2026-12-06T10:26:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "01d01ff210195b2d622fd501cb3e83b16029eafd4631b42314e9ef562b16f56e",
+    "comparison": "reviews/Surface-Measure-Euclidean-Hausdorff.antigravity.comparison.md",
+    "comparison_sha256": "5817968b829ee4070df85b5cee9d50b8869101c222ffb85bbed67b4a51ce72ad",
+    "reviewed_commit": "d97ce5ac2daa1e595557abfe17b605668618469e",
+    "date": "2026-12-06T15:49:26+00:00"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6cca9936e48d5e00133c97b64fef79f2d8aff6df8378243966a7ac0650e9611d",
+    "comparison": "reviews/Lagrangian-Concave-And-Upper-Semicontinuous.comparison.md",
+    "comparison_sha256": "07df637462ea53bfdf857bd1c16c06c67d9419564b762885bfdb9899679aad25",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6cca9936e48d5e00133c97b64fef79f2d8aff6df8378243966a7ac0650e9611d",
+    "comparison": "reviews/Lagrangian-Concave-And-Upper-Semicontinuous.comparison.md",
+    "comparison_sha256": "e9290baa5f7005fb559ce608d2f3dfcb71afce71e040456bcc66b2968412e433",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6cca9936e48d5e00133c97b64fef79f2d8aff6df8378243966a7ac0650e9611d",
+    "comparison": "reviews/Lagrangian-Concave-And-Upper-Semicontinuous.claude.comparison.md",
+    "comparison_sha256": "ae2824da5de154a721a65323dae1f3973f30b469116263d33f21f02945047555",
+    "reviewed_commit": "606e6643fb5ebdb2be4fb9dbf546e7a1914bc550",
+    "date": "2026-12-04T13:10:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6cca9936e48d5e00133c97b64fef79f2d8aff6df8378243966a7ac0650e9611d",
+    "comparison": "reviews/Lagrangian-Concave-And-Upper-Semicontinuous.claude.comparison.md",
+    "comparison_sha256": "ae4e98dc8d6ad2e831af971f548935325863814894e6d4b9db30510c27e13383",
+    "reviewed_commit": "b2cc78e18c2358931eb70121d1a1be134db8f6a4",
+    "date": "2026-12-04T15:59:05+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6aff54faccfb0962f8b7a4b4b77884f6cb7c5282222e7ab4aa5614e15da17989",
+    "comparison": "reviews/Fredholm-Solvability-Annihilators.comparison.md",
+    "comparison_sha256": "9a07529e105cf4e46fbfdb990471693b7e1518b456f6b5c5af0632779e6170cc",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6aff54faccfb0962f8b7a4b4b77884f6cb7c5282222e7ab4aa5614e15da17989",
+    "comparison": "reviews/Fredholm-Solvability-Annihilators.claude.comparison.md",
+    "comparison_sha256": "4cf02ee09a1123cea5f3a6d796b3b5e06a3e63deed0a62ff7aba501be261c410",
+    "reviewed_commit": "14667366af8e16ffc092b3be5072adf692b4d07c",
+    "date": "2026-11-27T07:24:00+00:00"
+  }
+]

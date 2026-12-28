@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b875c5e209f069af2e1acfec214d460262eadd75b595fab4c5bf7949bf81a72d",
+    "comparison": "reviews/Local-Lipschitz-Upper-Bound.comparison.md",
+    "reviewed_commit": "efde183294f8aec3b50394464c316fd43492fcf3",
+    "date": "2026-11-03T11:58:22+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "b875c5e209f069af2e1acfec214d460262eadd75b595fab4c5bf7949bf81a72d",
+    "date": "2026-11-03T13:40:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b875c5e209f069af2e1acfec214d460262eadd75b595fab4c5bf7949bf81a72d",
+    "comparison": "reviews/Local-Lipschitz-Upper-Bound.comparison.md",
+    "reviewed_commit": "13e68aa433ae39d9233c8768acde7288c8cc3e18",
+    "date": "2026-11-03T18:06:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "60c408a63148079f4dfc832963420e9e88a96fc61f21ffa334eee18071d5f2c7",
+    "comparison": "reviews/Local-Lipschitz-Upper-Bound.comparison.md",
+    "reviewed_commit": "0a7c9884ddef33dab09ba1b2a2dcc9f32a81d702",
+    "date": "2026-11-10T14:40:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "60c408a63148079f4dfc832963420e9e88a96fc61f21ffa334eee18071d5f2c7",
+    "comparison": "reviews/Local-Lipschitz-Upper-Bound.codex.comparison.md",
+    "comparison_sha256": "a574f5cdfe0a1ce587307d881c633babddd943406bf2331c2ca12d2d577016bd",
+    "reviewed_commit": "754ca74f5174ef13140874cc7e2a40eb22fc60c9",
+    "date": "2026-11-27T07:44:11+00:00"
+  }
+]

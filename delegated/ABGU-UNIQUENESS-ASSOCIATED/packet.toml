@@ -1,0 +1,11 @@
+id = "ABGU-UNIQUENESS-ASSOCIATED"
+assigned_to = "claude"
+priority = 3
+tasks = ["ABGU-UNIQUENESS-ASSOCIATED"]
+public_contract = "exempt"
+public_contract_reason = "A step of one proof. The public contract is the paper's challenge and its notes, which the last packet, ABGU-EXISTENCE-MAIN, connects."
+allowed_paths = [
+  "examples/AlmadehBakaryanGomesUcer2026/lean/Papers/AlmadehBakaryanGomesUcer2026/UniquenessAssociated.lean",
+  "delegated/ABGU-UNIQUENESS-ASSOCIATED/PROPOSAL.md",
+  "delegated/ABGU-UNIQUENESS-ASSOCIATED/REPORT.md",
+]

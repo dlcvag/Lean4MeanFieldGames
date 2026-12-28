@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bab2917ee0f2102a2881b8b211d6886ac36a41ff30705ccd793d27e74645226c",
+    "comparison": "reviews/Brownian-Motion-Finite-Dimensional-Laws.codex.comparison.md",
+    "comparison_sha256": "54b1c97eb96ef749ec99e9f5b39836b502c14e9568be41d4f0a9bc8b55d9fd26",
+    "reviewed_commit": "3537c6af347b93064654ed67396e85e6d71cbda4",
+    "date": "2026-12-19T05:47:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bab2917ee0f2102a2881b8b211d6886ac36a41ff30705ccd793d27e74645226c",
+    "comparison": "reviews/Brownian-Motion-Finite-Dimensional-Laws.antigravity.comparison.md",
+    "comparison_sha256": "0c3332d9b826abd0d8c74d1e349b7b74b71b9d733cb7a44d6d35c63958a7e0a7",
+    "reviewed_commit": "a826f144e61f4e4ff4ec9ae5eb58e6dbc98633d1",
+    "date": "2026-12-19T07:28:03+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+id = "ET-MINIMAX-COERCIVE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-MINIMAX-COERCIVE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Saddle-Point-Coercive-Reflexive.md",
+  "vault/AnalysisBase/Convex/Minimax-One-Sided-Coercive.md",
+  "vault/AnalysisBase/Convex/Saddle-Point-Weak-Coercive-Reflexive.md",
+  "Challenges/AnalysisBase/Convex/MinimaxCoercive.lean",
+  "Challenges/AnalysisBase/Convex/MinimaxCoercive.json",
+  "delegated/ET-MINIMAX-COERCIVE-CONTRACT/REPORT.md",
+]

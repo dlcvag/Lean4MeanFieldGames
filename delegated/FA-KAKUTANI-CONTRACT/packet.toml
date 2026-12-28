@@ -1,0 +1,13 @@
+id = "FA-KAKUTANI-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-KAKUTANI-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Kakutani-Reflexive-Iff-Weakly-Compact-Ball.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Reflexive-Iff-Dual-Reflexive.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Closed-Convex-Bounded-Weakly-Compact.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Convex-Coercive-Minimizer-Exists.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Kakutani.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Kakutani.json",
+  "delegated/FA-KAKUTANI-CONTRACT/REPORT.md",
+]

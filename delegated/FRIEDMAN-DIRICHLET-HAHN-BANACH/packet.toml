@@ -1,0 +1,10 @@
+id = "FRIEDMAN-DIRICHLET-HAHN-BANACH"
+assigned_to = "antigravity"
+priority = 66
+tasks = ["FRIEDMAN-DIRICHLET-HAHN-BANACH"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/DirichletHahnBanach.lean",
+  "lean/PDEBase/Elliptic/GreenFunction.lean",
+  "docs/proposals/FRIEDMAN-DIRICHLET-HAHN-BANACH.md",
+  "delegated/FRIEDMAN-DIRICHLET-HAHN-BANACH/REPORT.md"
+]

@@ -1,0 +1,10 @@
+id = "EG-HAUSDORFF-LEBESGUE-POLAR"
+assigned_to = "antigravity"
+priority = 108
+tasks = ["EG-HAUSDORFF-LEBESGUE-POLAR"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/HausdorffLebesgue.lean",
+  "lean/AnalysisBase/Lp/PolarCoordinates.lean",
+  "docs/proposals/EG-HAUSDORFF-LEBESGUE-POLAR.md",
+  "delegated/EG-HAUSDORFF-LEBESGUE-POLAR/REPORT.md"
+]

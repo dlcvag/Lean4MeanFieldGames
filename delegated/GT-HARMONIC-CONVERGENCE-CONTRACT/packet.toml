@@ -1,0 +1,13 @@
+id = "GT-HARMONIC-CONVERGENCE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GT-HARMONIC-CONVERGENCE-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/GT-Harnack-Inequality-Sup-Inf.md",
+  "vault/PDEBase/Elliptic/GT-Harmonic-Iff-Spherical-Mean-Value.md",
+  "vault/PDEBase/Elliptic/GT-Uniform-Limit-Harmonic.md",
+  "vault/PDEBase/Elliptic/GT-Harnack-Convergence-Theorem.md",
+  "Challenges/PDEBase/Elliptic/HarmonicConvergence.lean",
+  "Challenges/PDEBase/Elliptic/HarmonicConvergence.json",
+  "delegated/GT-HARMONIC-CONVERGENCE-CONTRACT/REPORT.md",
+]

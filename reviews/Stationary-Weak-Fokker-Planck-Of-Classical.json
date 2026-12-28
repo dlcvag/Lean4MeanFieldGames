@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "94033e3309c392cd6421e83421a04d8371168fbfabd36765f6ed5379aac92c5b",
+    "comparison": "reviews/Stationary-Weak-Fokker-Planck-Of-Classical.comparison.md",
+    "comparison_sha256": "5caeb8f93f6d2fb3b0eac4616507d7444d5e88bc34e82fec0fa7c5072959556c",
+    "reviewed_commit": "4c291b871fd88be059252997c6a8757b083552a5",
+    "date": "2026-11-29T03:04:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d8fce20cf024a747a9685b856d01a1ea63cbf85f896e2e33a1d060f169cfe589",
+    "comparison": "reviews/Stationary-Weak-Fokker-Planck-Of-Classical.codex.comparison.md",
+    "comparison_sha256": "951f0e25312ef1bf8eceacbcdb5d5f2bd53ff6ce06f0348a4d0525d022e30d45",
+    "reviewed_commit": "c0e1c61736d3ac712c6c3a2985899e1162e11942",
+    "date": "2026-12-06T12:09:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d8fce20cf024a747a9685b856d01a1ea63cbf85f896e2e33a1d060f169cfe589",
+    "comparison": "reviews/Stationary-Weak-Fokker-Planck-Of-Classical.codex.comparison.md",
+    "comparison_sha256": "da4dcd1ffaddeeb13b6808de3f4fdc7ff09bcdb8bde1e6da6724bfeacf1e1bf9",
+    "reviewed_commit": "6107274b009f0263442b8a92137980a20059f51b",
+    "date": "2026-12-10T05:02:05+00:00"
+  }
+]

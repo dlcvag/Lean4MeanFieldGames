@@ -1,0 +1,8 @@
+id = "TOOLS-LANDING-QUEUE-DESIGN"
+assigned_to = "codex"
+priority = 64
+tasks = ["TOOLS-LANDING-QUEUE-DESIGN"]
+allowed_paths = [
+  "docs/proposals/TOOLS-LANDING-QUEUE-DESIGN.md",
+  "delegated/TOOLS-LANDING-QUEUE-DESIGN/REPORT.md"
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b5843973fd908e51196ba2e9b2e0e88c78c4eab26fcb09cc5cb210a2a10aa2af",
+    "comparison": "reviews/Cylinder-Coefficient-Functional.antigravity.comparison.md",
+    "comparison_sha256": "38a5e34a0b1bbc7bc1cfa9c52cd99f172b913986c92b1bf0fce635c237ebc9e2",
+    "reviewed_commit": "6b2266876515c7da3b17ba05ec31bb665d6c7d6a",
+    "date": "2026-12-05T12:57:25+00:00"
+  }
+]

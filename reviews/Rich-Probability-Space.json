@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d7e899586a80dd602018549a0e3db6e6f38cc7c717d1cf24e7898af7b595d5cf",
+    "comparison": "reviews/Rich-Probability-Space.codex.comparison.md",
+    "comparison_sha256": "c2e6171f02afd6b43a89ba2f9cf8ac1c36ae8399cf0ddf64f6db50a976f6fe08",
+    "reviewed_commit": "407108ff528b533401b50bdec88a40d1c55c3441",
+    "date": "2026-12-19T00:15:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d7e899586a80dd602018549a0e3db6e6f38cc7c717d1cf24e7898af7b595d5cf",
+    "comparison": "reviews/Rich-Probability-Space.antigravity.comparison.md",
+    "comparison_sha256": "84975f0f120f51f6f1e37002d9a719b43c5c740d820fe635ac8f5667c803598c",
+    "reviewed_commit": "288183503b430f235d78f36a62b9ed97488d98e5",
+    "date": "2026-12-19T08:35:18+00:00"
+  }
+]

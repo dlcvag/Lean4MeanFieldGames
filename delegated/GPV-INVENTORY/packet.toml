@@ -1,0 +1,8 @@
+id = "GPV-INVENTORY"
+assigned_to = "antigravity"
+tasks = ["GPV-INVENTORY"]
+allowed_paths = [
+  "paper_registry/inventory/GomesPimentelVoskanyan2016.csv",
+  "paper_registry/inventory/GomesPimentelVoskanyan2016-classified.csv",
+  "delegated/GPV-INVENTORY/REPORT.md",
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.BackwardCharacteristicsRate",
+  "solution_module": "PDEBase.HamiltonJacobi.BackwardCharacteristicsRate",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.backwardCharacteristic_rate_of_secondOrder",
+    "PDEBase.HamiltonJacobi.backwardCharacteristic_rate_of_affine"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

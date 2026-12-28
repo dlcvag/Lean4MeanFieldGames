@@ -1,0 +1,11 @@
+id = "LIPSCHITZ-BOUNDARY-CHARTS"
+assigned_to = "claude"
+priority = 6
+tasks = ["LIPSCHITZ-BOUNDARY-CHARTS"]
+public_contract = "exempt"
+public_contract_reason = "Proof-first: the boundary predicate is a new definition that awaits the owner's approval. Notes and challenges follow in a contract packet once it is approved."
+allowed_paths = [
+  "lean/AnalysisBase/Domains/LipschitzBoundary.lean",
+  "delegated/LIPSCHITZ-BOUNDARY-CHARTS/PROPOSAL.md",
+  "delegated/LIPSCHITZ-BOUNDARY-CHARTS/REPORT.md"
+]

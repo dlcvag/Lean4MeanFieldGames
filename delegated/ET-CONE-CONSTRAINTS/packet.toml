@@ -1,0 +1,9 @@
+id = "ET-CONE-CONSTRAINTS"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["ET-CONE-CONSTRAINTS"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/ConeConstraints.lean",
+  "docs/proposals/ET-CONE-CONSTRAINTS.md",
+  "delegated/ET-CONE-CONSTRAINTS/REPORT.md",
+]

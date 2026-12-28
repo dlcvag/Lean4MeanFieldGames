@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-composition",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1e2506799fee394bb04c623ff2dcc02feda0f9849207a78c94b9f790d545ebd4",
+    "comparison": "reviews/AestronglyMeasurable-Sections-Nonnegative-Density.comparison.md",
+    "reviewed_commit": "9e83e10dff2d0d561f5aababcb4ab35b797b1cfc",
+    "date": "2026-11-04T05:29:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "86186aeb3079fbd6cd115b9fbb358dd4da2f1441dc2d278036764bacf9573242",
+    "comparison": "reviews/AestronglyMeasurable-Sections-Nonnegative-Density.comparison.md",
+    "comparison_sha256": "37c39b3e496a51a8507446ebb11e50d89376eb0c87099079309f4934f16a9a07",
+    "reviewed_commit": "36dac6b5a40dc4062cff9248856ac80b5c7cad33",
+    "date": "2026-11-10T17:38:09+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "86186aeb3079fbd6cd115b9fbb358dd4da2f1441dc2d278036764bacf9573242",
+    "comparison": "reviews/AestronglyMeasurable-Sections-Nonnegative-Density.claude.comparison.md",
+    "comparison_sha256": "abddce724789529a0790a451329c4bc97f32e12970df73a39821df1cbcff6d6e",
+    "reviewed_commit": "fffc2ef303975517ac64dad3d11bcf66386b3146",
+    "date": "2026-11-27T10:31:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "86186aeb3079fbd6cd115b9fbb358dd4da2f1441dc2d278036764bacf9573242",
+    "comparison": "reviews/AestronglyMeasurable-Sections-Nonnegative-Density.claude.comparison.md",
+    "comparison_sha256": "deb6a2376ae626d015cfc8c64fd0a2cf6cdb643d9e4ff48c652da6469bb9f87d",
+    "reviewed_commit": "fe22f78e0edabfff4080df5b45d540b2b0ed23b9",
+    "date": "2026-11-27T18:29:26+00:00"
+  }
+]

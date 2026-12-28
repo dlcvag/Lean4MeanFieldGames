@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.SmoothDisplacementConvexity",
+  "solution_module": "PDEBase.FokkerPlanck.SmoothDisplacementConvexity",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.deriv_integral_comp_density",
+    "PDEBase.FokkerPlanck.deriv2_integral_comp_density",
+    "PDEBase.FokkerPlanck.mccann_convex_geodesic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,14 @@
+id = "CYLINDER-SLICEWISE-SOBOLEV"
+assigned_to = "antigravity"
+priority = 25
+tasks = ["CYLINDER-SLICEWISE-SOBOLEV"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's iterated Lp seminorm on a product measure (`TauCeti.eLpNorm_prod_eq_eLpNorm_eLpNorm` and `MeasureTheory.AEStronglyMeasurable.eLpNorm_prod_right`, `TauCeti/MeasureTheory/Function/Lp/Iterated.lean`) in the new interface module `AnalysisBase/Interface/Lp/Iterated.lean`, so that the slicewise characterization of the cylinder Sobolev spaces can state p-integrability of the slice norms in time for every 1 ≤ p ≤ ∞."
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/CylinderSlicewise.lean",
+  "lean/AnalysisBase/Sobolev/CylinderSlicewiseW2p.lean",
+  "lean/AnalysisBase/Interface/Lp/Iterated.lean",
+  "docs/SPEC_CHANGES.md",
+  "docs/proposals/CYLINDER-SLICEWISE-SOBOLEV.md",
+  "delegated/CYLINDER-SLICEWISE-SOBOLEV/REPORT.md",
+]

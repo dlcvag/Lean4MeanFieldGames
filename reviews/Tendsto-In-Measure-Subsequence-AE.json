@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9615a4d3fc0d35f92e6144844d21b59081f1c2d3a70a6219c7119fa6a8ed0a5f",
+    "comparison": "reviews/Tendsto-In-Measure-Subsequence-AE.comparison.md",
+    "comparison_sha256": "597cca7f3b12d66ab77b9a59084c7e24694d060d0e91b66853a5d7a0a54ddc85",
+    "reviewed_commit": "ec099fd9022ccab2c0fa56596ae45e33b7251a30",
+    "date": "2026-11-28T03:00:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9615a4d3fc0d35f92e6144844d21b59081f1c2d3a70a6219c7119fa6a8ed0a5f",
+    "comparison": "reviews/Tendsto-In-Measure-Subsequence-AE.claude.comparison.md",
+    "comparison_sha256": "f384a94ee8434c1761aa214d714bff3d286a1eae3fd87e79ccb6fda9f66e783e",
+    "reviewed_commit": "c3996a54939da331d62e950aa1c978e8dae861b3",
+    "date": "2026-11-28T23:45:29+00:00"
+  }
+]

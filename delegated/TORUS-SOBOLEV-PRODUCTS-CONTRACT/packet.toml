@@ -1,0 +1,11 @@
+id = "TORUS-SOBOLEV-PRODUCTS-CONTRACT"
+assigned_to = "codex"
+tasks = ["TORUS-SOBOLEV-PRODUCTS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Smooth-Multiplier.md",
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Bounded-Product.md",
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Max.md",
+  "Challenges/AnalysisBase/Sobolev/TorusProducts.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusProducts.json",
+  "delegated/TORUS-SOBOLEV-PRODUCTS-CONTRACT/REPORT.md",
+]

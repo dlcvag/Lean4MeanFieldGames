@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "92e08d6ff40c6356ba539e1e6e12531d7fea3d5817822a7fed858e269654d003",
+    "comparison": "reviews/Vector-Riesz-Test-Fields.codex.comparison.md",
+    "comparison_sha256": "fc715936806becf7c74dfbf3408425c197f0bc257bf14215c0ae8d8f58aa790a",
+    "reviewed_commit": "6e9c363f2a1023f3be6def33635940d09a7da339",
+    "date": "2026-12-10T21:59:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "92e08d6ff40c6356ba539e1e6e12531d7fea3d5817822a7fed858e269654d003",
+    "comparison": "reviews/Vector-Riesz-Test-Fields.antigravity.comparison.md",
+    "comparison_sha256": "2258895cce625f0c1ceccdc4a7bc24e6412523ed9f0c4b3cc79780e3648d3fd1",
+    "reviewed_commit": "8504aa3aed61b039c608855d63022bdc137229c3",
+    "date": "2026-12-11T04:48:03+00:00"
+  }
+]

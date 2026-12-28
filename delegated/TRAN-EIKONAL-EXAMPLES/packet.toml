@@ -1,0 +1,9 @@
+id = "TRAN-EIKONAL-EXAMPLES"
+assigned_to = "antigravity"
+priority = 123
+tasks = ["TRAN-EIKONAL-EXAMPLES"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EikonalExamples.lean",
+  "docs/proposals/TRAN-EIKONAL-EXAMPLES.md",
+  "delegated/TRAN-EIKONAL-EXAMPLES/REPORT.md"
+]

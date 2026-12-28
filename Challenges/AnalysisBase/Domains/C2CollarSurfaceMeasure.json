@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.C2CollarSurfaceMeasure",
+  "solution_module": "AnalysisBase.Domains.C2CollarSurfaceMeasure",
+  "theorem_names": [
+    "AnalysisBase.Domains.tendsto_strip_average_euclideanHausdorff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

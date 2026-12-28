@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d0892faed09d3b482830cddacae47e80075a8110cd90215e0fc6f85ef9cd3d0b",
+    "comparison": "reviews/Viscous-HJ-Closed-Solution.codex.comparison.md",
+    "comparison_sha256": "e0320a77e8e4992d3c235570ac6ae312ebfd0b914291caf6f7da6fad7344fa6b",
+    "reviewed_commit": "5663be41193e9a725d5058aceb8beb98441b73ef",
+    "date": "2026-12-11T07:56:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d0892faed09d3b482830cddacae47e80075a8110cd90215e0fc6f85ef9cd3d0b",
+    "comparison": "reviews/Viscous-HJ-Closed-Solution.antigravity.comparison.md",
+    "comparison_sha256": "1693f6628af93a5b0b71cda933632064f0d0a661b9a9368dfc5dc758bcb42a58",
+    "reviewed_commit": "4311eec4e302c3f7134a619de74934776e500cb2",
+    "date": "2026-12-11T11:10:49+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "834a67abe380575864974eb6f87cc5d3e75af1253c24fb5476c62078de78cdf6",
+    "comparison": "reviews/Viscous-HJ-Closed-Solution.codex.comparison.md",
+    "comparison_sha256": "256f7db106d6e1d9ac3f65e9e6259fa0cec5eaab5a6cc54d79dc126f5d168eff",
+    "reviewed_commit": "dc70ec6369f3138382868f2d72b13ef2d34177a7",
+    "date": "2026-12-11T19:10:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "834a67abe380575864974eb6f87cc5d3e75af1253c24fb5476c62078de78cdf6",
+    "comparison": "reviews/Viscous-HJ-Closed-Solution.antigravity.comparison.md",
+    "comparison_sha256": "0d6a952d7008ca4f34ea95f69c808745b725252e783c7832502ee611436cc526",
+    "reviewed_commit": "435770f80edf14475eef49760ddac42ebc0d6c35",
+    "date": "2026-12-12T03:35:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2970f5c9af623395ce74cb79b8d012e526ebad78e0e6817a0c6fde508626da22",
+    "comparison": "reviews/Viscous-HJ-Closed-Solution.codex.comparison.md",
+    "comparison_sha256": "a34073c0b749cae2fe9523f8e9eab4fce89e9efb0cc1f3f001856e22b365b2a6",
+    "reviewed_commit": "57af65fa9566c1b0cceb2794a20457b9f9dda9b4",
+    "date": "2026-12-13T02:15:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2970f5c9af623395ce74cb79b8d012e526ebad78e0e6817a0c6fde508626da22",
+    "comparison": "reviews/Viscous-HJ-Closed-Solution.antigravity.comparison.md",
+    "comparison_sha256": "33292ae19cfc53d7b8a7a83127d458bb534843bdff7ce78ba9e6309a288c74d9",
+    "reviewed_commit": "b460b66ac679552d468499e18eac3610c757f7c5",
+    "date": "2026-12-13T02:20:10+00:00"
+  }
+]

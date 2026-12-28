@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bf4ee829a0dac458788e26808405b5cc2e42c42316925dff1d8ff4c9600af436",
+    "comparison": "reviews/Torus-Quadratic-Hopf-Cole-FP-Reduction.comparison.md",
+    "comparison_sha256": "28507c8e981f841599dd55b20489c97d2d73f50f16e811c95f8747bd0bc013f9",
+    "reviewed_commit": "4c291b871fd88be059252997c6a8757b083552a5",
+    "date": "2026-11-29T03:04:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "bf4ee829a0dac458788e26808405b5cc2e42c42316925dff1d8ff4c9600af436",
+    "comparison": "reviews/Torus-Quadratic-Hopf-Cole-FP-Reduction.claude.comparison.md",
+    "comparison_sha256": "def3c4fb5e52cd4c454d73e5cddf146f566e7021cf4a5da6db63d7d7bbdc7888",
+    "reviewed_commit": "f6eea340f0aeb14eb91f6d11f498a5fdaa5d4bef",
+    "date": "2026-11-29T15:05:04+00:00"
+  }
+]

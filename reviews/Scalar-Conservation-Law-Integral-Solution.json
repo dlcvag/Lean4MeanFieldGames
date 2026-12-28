@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "40b55df34b29a0388c7bec5e7c975e9a456a087c54708264fd841c0d54be5843",
+    "comparison": "reviews/Scalar-Conservation-Law-Integral-Solution.comparison.md",
+    "comparison_sha256": "4296123602eb90c76069377e1e47b279b32c319bc71396c2af5312f8e014918d",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "40b55df34b29a0388c7bec5e7c975e9a456a087c54708264fd841c0d54be5843",
+    "comparison": "reviews/Scalar-Conservation-Law-Integral-Solution.claude.comparison.md",
+    "comparison_sha256": "b341d32669c6509c419b33850d86d7d41a060c57a13fdd3cb0f2bb918bee89a9",
+    "reviewed_commit": "da294f64d7754020be6cfc732f43469ff7e7490e",
+    "date": "2026-11-29T16:06:21+00:00"
+  }
+]

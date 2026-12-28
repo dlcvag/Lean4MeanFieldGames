@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Clarkson",
+  "solution_module": "AnalysisBase.Lp.Clarkson",
+  "theorem_names": ["AnalysisBase.Lp.norm_add_rpow_add_norm_sub_rpow_le", "AnalysisBase.Lp.uniformConvexSpace_of_two_le"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

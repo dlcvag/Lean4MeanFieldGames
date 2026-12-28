@@ -1,0 +1,12 @@
+id = "TRAN-LAX-OLEINIK-BRIDGE"
+assigned_to = "antigravity"
+priority = 15
+tasks = ["TRAN-LAX-OLEINIK-BRIDGE"]
+allowed_paths = [
+  "lean/PDEBase/Control/LaxOleinikViscosity.lean",
+  "lean/PDEBase/Control/LaxOleinikLipschitz.lean",
+  "lean/PDEBase/Control/WeakKAM.lean",
+  "lean/PDEBase/Control/BackwardCharacteristics.lean",
+  "docs/proposals/TRAN-LAX-OLEINIK-BRIDGE.md",
+  "delegated/TRAN-LAX-OLEINIK-BRIDGE/REPORT.md",
+]

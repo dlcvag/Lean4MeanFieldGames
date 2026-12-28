@@ -1,0 +1,15 @@
+# Sections of the chapter "Finite-state and discrete-time games", in order. Each lists
+# the Lean files whose notes it holds, named from the chapter's folder;
+# `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Finite-state models and the Kolmogorov equation"
+files = ["Spec.Basic", "Kolmogorov"]
+
+[[section]]
+title = "Verification theorems"
+files = ["Verification"]
+
+[[section]]
+title = "Existence of equilibria"
+files = ["Existence"]

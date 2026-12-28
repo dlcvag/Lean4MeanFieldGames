@@ -1,0 +1,9 @@
+id = "ET-GATEAUX-CONVEXITY"
+assigned_to = "antigravity"
+priority = 7
+tasks = ["ET-GATEAUX-CONVEXITY"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/GateauxConvexity.lean",
+  "docs/proposals/ET-GATEAUX-CONVEXITY.md",
+  "delegated/ET-GATEAUX-CONVEXITY/REPORT.md",
+]

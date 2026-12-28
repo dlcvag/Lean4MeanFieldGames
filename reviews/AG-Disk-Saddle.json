@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "32e9bb5fd3f240b2e5e5f0feb9d294a3a5eeb56f87d66ba1726b05458eca40a6",
+    "comparison": "reviews/AG-Disk-Saddle.codex.comparison.md",
+    "comparison_sha256": "590c9874a224af6bad979366ed381b1ef919ea5fc2b5094fb5b5a6d78e53c1d2",
+    "reviewed_commit": "417807524f5615190e7b8c52119d5535adac3ea2",
+    "date": "2026-12-08T12:40:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "32e9bb5fd3f240b2e5e5f0feb9d294a3a5eeb56f87d66ba1726b05458eca40a6",
+    "comparison": "reviews/AG-Disk-Saddle.antigravity.comparison.md",
+    "comparison_sha256": "8a7fd7e5c82c1469f415e192d2e9ec43f1c9401fb4ee744355be8df20edbd14a",
+    "reviewed_commit": "549d95e05d302f96fdd54a33a5efb8e8d13de669",
+    "date": "2026-12-08T12:41:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "76cad01e28907290082e5c004d3750aa39ab158d74e43da28c8777521be7da08",
+    "comparison": "reviews/AG-Disk-Saddle.codex.comparison.md",
+    "comparison_sha256": "3d1d5cee13a2e4bd66e02f24c1ec84e14611eb422a2d6a3c93bf0709950a3228",
+    "reviewed_commit": "bceaa00c4477df576b0792d047ae367ba4e4720e",
+    "date": "2026-12-15T10:51:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "76cad01e28907290082e5c004d3750aa39ab158d74e43da28c8777521be7da08",
+    "comparison": "reviews/AG-Disk-Saddle.antigravity.comparison.md",
+    "comparison_sha256": "a78495c2224478b362e6c5af75e2e9d23d43457caf2f462c037d4dc835bb1ee4",
+    "reviewed_commit": "235dbd5655dc9745147f9b150ac1864affeefaa3",
+    "date": "2026-12-15T10:55:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "27326887b009e714128ff8a9257bd4d5b9f748fae54d22a16734a909505f916f",
+    "comparison": "reviews/AG-Disk-Saddle.codex.comparison.md",
+    "comparison_sha256": "703335acc1c6f6d54463fbc7898243f257a7023e7d9ad934fcc86c98069ee40f",
+    "reviewed_commit": "2fcfebb774365282d2de4c8b9fc8984f5056df33",
+    "date": "2026-12-17T13:01:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "27326887b009e714128ff8a9257bd4d5b9f748fae54d22a16734a909505f916f",
+    "comparison": "reviews/AG-Disk-Saddle.antigravity.comparison.md",
+    "comparison_sha256": "c6d8f5832774991c042e89ea65a13bf7601c6e099150d450f1b4470b323010dd",
+    "reviewed_commit": "1fa6353e5407af4b63e7c21bdb8f9afbcd64e777",
+    "date": "2026-12-17T13:02:42+00:00"
+  }
+]

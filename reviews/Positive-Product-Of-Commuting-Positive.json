@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "52376a8d706cd23165d21e7c098f1907a10e4aac90dfd80c02f188d5e74b4eee",
+    "comparison": "reviews/Positive-Product-Of-Commuting-Positive.codex.comparison.md",
+    "comparison_sha256": "ac5861add4393e9534cdf5934aaac40b8c5ebab51f0364982234f58848772358",
+    "reviewed_commit": "87e8417852f13ba31fd1ac2091e7966f22ea5b50",
+    "date": "2026-12-04T13:29:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-b",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "52376a8d706cd23165d21e7c098f1907a10e4aac90dfd80c02f188d5e74b4eee",
+    "comparison": "reviews/Positive-Product-Of-Commuting-Positive.claude.comparison.md",
+    "comparison_sha256": "1069a335132252f80cca3e52828968d8a04f77fb904344bfc268967720c6dea4",
+    "reviewed_commit": "60b7e13ca4480379f9d7c24ced65a20fb86bdf6c",
+    "date": "2026-12-05T14:18:58+00:00"
+  }
+]

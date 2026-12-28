@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "61fc9729e5cd0ba33f300def2ccc0fa067e4edb62b78075515aaa789d3eb5a60",
+    "comparison": "reviews/Discounted-Cell-Lipschitz-In-P.codex.comparison.md",
+    "comparison_sha256": "633cf5e7bc362b09fddd13efce527d7b4e7cf1724d39082ea52609266e4562b6",
+    "reviewed_commit": "5af93c45dd7e34253cffb61aedef70ee5c1984c6",
+    "date": "2026-12-12T03:46:04+00:00"
+  }
+]

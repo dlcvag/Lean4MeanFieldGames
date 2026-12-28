@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.Papers.GomesUcer2026.MainTheorems",
+  "solution_module": "Papers.GomesUcer2026.MainTheorems",
+  "theorem_names": [
+    "TimeDependentMFGChallenge.Theorems.weak_exists",
+    "TimeDependentMFGChallenge.Theorems.weak_is_strong",
+    "TimeDependentMFGChallenge.Theorems.maximal_u_exists",
+    "TimeDependentMFGChallenge.Theorems.strong_exists"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

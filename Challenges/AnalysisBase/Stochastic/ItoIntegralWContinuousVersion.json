@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoIntegralWContinuousVersion",
+  "solution_module": "AnalysisBase.Stochastic.ItoIntegralWContinuousVersion",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_continuousOn_itoIntegralW"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

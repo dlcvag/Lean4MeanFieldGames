@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-spec",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "bf702174eca7d2ad42742a941a5329e333efe4436ba3398ebfecce87d9fade5b",
+    "comparison": "reviews/Cylinder-Weak-Derivatives.comparison.md",
+    "reviewed_commit": "1432e2c8fbc9d9841b95004044a3e74c9eaf6a50",
+    "date": "2026-11-04T15:43:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "432b54e7f88aa22ea0500938f8be29b240c538c14b9fc58548dabd9916c5b4a4",
+    "comparison": "reviews/Cylinder-Weak-Derivatives.comparison.md",
+    "comparison_sha256": "f0f5af11af808aee33addde3af2aea4fcd91072350a58c651fabb890cf2015a7",
+    "reviewed_commit": "5bfbe5b41cc459a245777b1f6865c7caba38ab6b",
+    "date": "2026-11-10T19:51:44+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "432b54e7f88aa22ea0500938f8be29b240c538c14b9fc58548dabd9916c5b4a4",
+    "date": "2026-11-19T07:22:10+00:00"
+  }
+]

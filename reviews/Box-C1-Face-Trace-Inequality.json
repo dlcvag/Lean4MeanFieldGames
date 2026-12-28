@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b003e01b159adb2903dfc79d480b994458ab4b7790e29793f2acfc751867fab8",
+    "comparison": "reviews/Box-C1-Face-Trace-Inequality.comparison.md",
+    "comparison_sha256": "5614610042a1e380e1eb50ae47b97bd2fc2f68015ed20b60a7acffc6e3cfc623",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b003e01b159adb2903dfc79d480b994458ab4b7790e29793f2acfc751867fab8",
+    "comparison": "reviews/Box-C1-Face-Trace-Inequality.antigravity.comparison.md",
+    "comparison_sha256": "b653913ddccb483102f763192bf23c83d83bab00a5396f7b6ed3279b32f6a284",
+    "reviewed_commit": "a648222829077572d15a4c3baa8b5638e95bd9a5",
+    "date": "2026-11-25T01:15:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "002cf20398a686f038f61fd258256fa697ec4b80de8f884f082acb42f8ab2351",
+    "comparison": "reviews/Box-C1-Face-Trace-Inequality.antigravity.comparison.md",
+    "comparison_sha256": "e3c4dc6f449abaf978277e8efa64f460d51e3ecde9dbbd83cf5205d920fb1b66",
+    "reviewed_commit": "6f63d40801f6092f8c50bf218c284d40bb7963b2",
+    "date": "2026-12-08T04:43:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "002cf20398a686f038f61fd258256fa697ec4b80de8f884f082acb42f8ab2351",
+    "comparison": "reviews/Box-C1-Face-Trace-Inequality.claude.comparison.md",
+    "comparison_sha256": "0df219474cd3b9308ec5f1a6f7a117e8be202144f48d87fb634dcb1c8807483f",
+    "reviewed_commit": "4a8901d2c71b067889b0401620b104589f293c4b",
+    "date": "2026-12-15T04:16:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "002cf20398a686f038f61fd258256fa697ec4b80de8f884f082acb42f8ab2351",
+    "comparison": "reviews/Box-C1-Face-Trace-Inequality.codex.comparison.md",
+    "comparison_sha256": "2d4a60979a8f2e4e8f7e100ca68aa98eb29d2376231a622e72bc7aa48527b6a2",
+    "reviewed_commit": "2f07165420450659465a71296cf5493423b955fe",
+    "date": "2026-12-15T04:25:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "002cf20398a686f038f61fd258256fa697ec4b80de8f884f082acb42f8ab2351",
+    "comparison": "reviews/Box-C1-Face-Trace-Inequality.antigravity.comparison.md",
+    "comparison_sha256": "3200275c9e4acd5a7c966936d2e01ef4485efe7371f74206b7c342f091f8410f",
+    "reviewed_commit": "6dfe9981c29d5cb2d85221805c78d9574f58047c",
+    "date": "2026-12-15T06:33:06+00:00"
+  }
+]

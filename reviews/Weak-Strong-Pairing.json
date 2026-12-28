@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2daf0109b585d820aa85973e2e4bff338164011b33bfdfbdc37cafbdecb3d21a",
+    "comparison": "reviews/Weak-Strong-Pairing.comparison.md",
+    "reviewed_commit": "855dcaa2ef699ce1d96c753248ba2c2fd6362a89",
+    "date": "2026-11-03T18:05:49+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "2daf0109b585d820aa85973e2e4bff338164011b33bfdfbdc37cafbdecb3d21a",
+    "date": "2026-11-03T18:18:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3b1fda53cf92b3bcc1646b0a22dd7689bed0de3ef2172415ba93c1c97c935c0b",
+    "comparison": "reviews/Weak-Strong-Pairing.comparison.md",
+    "comparison_sha256": "c9ba9454106683ba1da3e66e832e4db3b3f3ab8364a57d7f8903d32d1f50b7cc",
+    "reviewed_commit": "0289759c8b5a27f146038184e0da376c70fc6a19",
+    "date": "2026-11-10T17:08:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3b1fda53cf92b3bcc1646b0a22dd7689bed0de3ef2172415ba93c1c97c935c0b",
+    "comparison": "reviews/Weak-Strong-Pairing.codex.comparison.md",
+    "comparison_sha256": "7de63b95034106582efab1745bdc98e8872f29bbc87e8f351ee9786232dcc36a",
+    "reviewed_commit": "4c52a5b07dfe0659a2019fc117c41df1072fce6e",
+    "date": "2026-11-27T11:22:01+00:00"
+  }
+]

@@ -1,0 +1,9 @@
+id = "ET-PERTURBATION-LAGRANGIAN"
+assigned_to = "antigravity"
+priority = 71
+tasks = ["ET-PERTURBATION-LAGRANGIAN"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/PerturbationLagrangian.lean",
+  "docs/proposals/ET-PERTURBATION-LAGRANGIAN.md",
+  "delegated/ET-PERTURBATION-LAGRANGIAN/REPORT.md"
+]

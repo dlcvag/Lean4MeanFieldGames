@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7869b4db117972b12e76510e598a78c962ebb6ae5c7afa7aa7e209a7e5347a45",
+    "comparison": "reviews/Maximal-Monotone-Dense-Closed-Resolvent.comparison.md",
+    "comparison_sha256": "ee4f786f07b9d5e56d45658ad339cc26d6b3ade77ab0aa73eb2ff9e8999fa2e2",
+    "reviewed_commit": "ca183f58c546c9a952ba25e3f07eed9468d4db6c",
+    "date": "2026-11-28T21:52:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "7869b4db117972b12e76510e598a78c962ebb6ae5c7afa7aa7e209a7e5347a45",
+    "comparison": "reviews/Maximal-Monotone-Dense-Closed-Resolvent.claude.comparison.md",
+    "comparison_sha256": "7216702607a4d8e6aafded9cfbe5ec6ba617eb25bfc3ad548647eb8433c2aad9",
+    "reviewed_commit": "e680d2fe3dca20e461a51d941e42c7f2ce0f83da",
+    "date": "2026-11-29T12:45:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7869b4db117972b12e76510e598a78c962ebb6ae5c7afa7aa7e209a7e5347a45",
+    "comparison": "reviews/Maximal-Monotone-Dense-Closed-Resolvent.codex.comparison.md",
+    "comparison_sha256": "e65f2a4fac0b6e22232c752b4461c25b014e2f9dfefd8726c518abdc88354916",
+    "reviewed_commit": "213c23be14f3c3b6122477c7a2b9e97467cf96c5",
+    "date": "2026-12-10T12:00:18+00:00"
+  }
+]

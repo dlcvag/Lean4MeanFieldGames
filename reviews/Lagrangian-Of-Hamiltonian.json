@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8fc85d44793b879cb795d88a7b315602e0b48eb9e73a57562138146016873ca8",
+    "comparison": "reviews/Lagrangian-Of-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "07cd4581c21d6b2ab501ecb1b5c255326beb728cfde919aeda0d285e008d4fce",
+    "reviewed_commit": "522c01579ee2a18f0ae9e2e5bddb3a8e139dab3e",
+    "date": "2026-12-10T16:22:32+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.LinftyWeakStar",
+  "solution_module": "AnalysisBase.Lp.LinftyWeakStar",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_subseq_weakStar_tendsto_Linfty"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

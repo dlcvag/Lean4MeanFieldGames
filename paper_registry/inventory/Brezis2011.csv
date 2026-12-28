@@ -1,0 +1,252 @@
+label,chapter,book_page,marked_key,name
+Theorem 1.1,1,1,,"Helly, Hahn–Banach analytic form"
+Theorem 1.2,1,2,,
+Corollary 1.3,1,3,yes,
+Corollary 1.4,1,4,yes,
+Proposition 1.5,1,5,,
+Theorem 1.6,1,5,yes,"Hahn–Banach, ﬁrst geometric form"
+Theorem 1.7,1,7,yes,"Hahn–Banach, second geometric form"
+Corollary 1.8,1,8,yes,
+Proposition 1.9,1,9,,
+Proposition 1.10,1,12,,
+Theorem 1.11,1,13,yes,Fenchel–Moreau
+Theorem 1.12,1,15,,Fenchel–Rockafellar
+Theorem 1.13,1,18,yes,Krein–Milman
+Theorem 2.1,2,31,yes,Baire
+Theorem 2.2,2,32,yes,"Banach–Steinhaus, uniform boundedness principle"
+Corollary 2.3,2,33,,
+Corollary 2.4,2,33,yes,
+Corollary 2.5,2,34,,
+Theorem 2.6,2,35,yes,open mapping theorem
+Corollary 2.7,2,35,yes,
+Corollary 2.8,2,35,,
+Theorem 2.9,2,37,yes,closed graph theorem
+Theorem 2.10,2,37,,
+Corollary 2.11,2,38,,
+Theorem 2.12,2,39,,
+Theorem 2.13,2,40,,
+Proposition 2.14,2,40,,
+Corollary 2.15,2,40,,
+Theorem 2.16,2,41,,
+Proposition 2.17,2,45,,
+Corollary 2.18,2,45,,
+Theorem 2.19,2,46,,
+Theorem 2.20,2,47,,
+Theorem 2.21,2,47,,
+Lemma 3.1,3,56,,
+Proposition 3.2,3,56,yes,
+Proposition 3.3,3,57,,
+Proposition 3.4,3,57,yes,
+Proposition 3.5,3,58,yes,
+Proposition 3.6,3,58,yes,
+Theorem 3.7,3,60,yes,
+Corollary 3.8,3,61,,Mazur
+Corollary 3.9,3,61,yes,
+Theorem 3.10,3,61,,
+Proposition 3.11,3,63,,
+Proposition 3.12,3,63,,
+Proposition 3.13,3,63,yes,
+Proposition 3.14,3,64,,
+Corollary 3.15,3,65,,
+Theorem 3.16,3,66,yes,Banach–Alaoglu–Bourbaki
+Theorem 3.17,3,67,yes,Kakutani
+Theorem 3.18,3,69,yes,
+Theorem 3.19,3,70,,Eberlein–Šmulian
+Proposition 3.20,3,70,yes,
+Corollary 3.21,3,70,,
+Corollary 3.22,3,71,yes,
+Corollary 3.23,3,71,yes,
+Theorem 3.24,3,72,,
+Proposition 3.25,3,73,,
+Theorem 3.26,3,73,,
+Corollary 3.27,3,73,,
+Theorem 3.28,3,74,,
+Theorem 3.29,3,74,,
+Corollary 3.30,3,76,,
+Theorem 3.31,3,77,yes,Milman–Pettis
+Proposition 3.32,3,78,,
+Theorem 3.33,3,79,,Banach–Dieudonné–Krein–Šmulian
+Theorem 4.1,4,90,yes,"monotone convergence theorem, Beppo Levi"
+Theorem 4.2,4,90,yes,"dominated convergence theorem, Lebesgue"
+Theorem 4.3,4,90,,density
+Theorem 4.4,4,91,,Tonelli
+Theorem 4.5,4,91,,Fubini
+Theorem 4.6,4,92,yes,Hölder’s inequality
+Theorem 4.7,4,93,,
+Theorem 4.8,4,93,yes,Fischer–Riesz
+Theorem 4.9,4,94,,
+Theorem 4.10,4,95,yes,
+Theorem 4.11,4,97,yes,Riesz representation theorem
+Theorem 4.12,4,97,,
+Theorem 4.13,4,98,,
+Theorem 4.14,4,99,yes,Riesz representation theorem
+Theorem 4.15,4,104,yes,Young
+Proposition 4.16,4,105,,
+Proposition 4.17,4,105,,and deﬁnition of the support
+Proposition 4.18,4,106,yes,
+Proposition 4.19,4,106,,
+Proposition 4.20,4,107,yes,
+Proposition 4.21,4,108,,
+Theorem 4.22,4,109,yes,
+Corollary 4.23,4,109,yes,
+Corollary 4.24,4,110,,
+Theorem 4.25,4,111,yes,Ascoli–Arzelà
+Theorem 4.26,4,111,yes,Kolmogorov–M. Riesz–Fréchet
+Corollary 4.27,4,113,,
+Corollary 4.28,4,114,,
+Theorem 4.29,4,115,,Egorov
+Theorem 4.30,4,115,,Dunford–Pettis
+Theorem 4.31,4,116,,Riesz representation theorem
+Theorem 4.32,4,117,,"Schur, M. Riesz, Thorin"
+Theorem 4.33,4,117,,Young
+Proposition 5.1,5,132,yes,
+Theorem 5.2,5,132,yes,projection onto a closed convex set
+Proposition 5.3,5,134,,
+Corollary 5.4,5,134,,
+Theorem 5.5,5,135,yes,Riesz–Fréchet representation theorem
+Theorem 5.6,5,138,,Stampacchia
+Theorem 5.7,5,138,yes,"Banach ﬁxed-point theorem—the contraction mapping princi-
+ple"
+Corollary 5.8,5,140,yes,Lax–Milgram
+Theorem 5.9,5,141,yes,
+Corollary 5.10,5,143,yes,
+Theorem 5.11,5,143,yes,
+Theorem 5.12,5,144,,Fréchet–von Neumann–Jordan
+Theorem 5.13,5,144,,Kakutani [1]
+Theorem 5.14,5,144,,de Figueiredo–Karlovitz [1]
+Theorem 5.15,5,145,,Lindenstrauss–Tzafriri [1]
+Theorem 5.16,5,145,,Minty–Browder
+Theorem 5.17,5,146,,Carleson [1]
+Theorem 6.1,6,157,,
+Corollary 6.2,6,157,,
+Proposition 6.3,6,159,,
+Theorem 6.4,6,159,,Schauder
+Theorem 6.5,6,160,yes,Riesz
+Theorem 6.6,6,160,yes,Fredholm alternative
+Proposition 6.7,6,163,,
+Theorem 6.8,6,164,yes,
+Proposition 6.9,6,165,,
+Corollary 6.10,6,167,,
+Theorem 6.11,6,167,yes,
+Theorem 6.12,6,169,,
+Theorem 6.13,6,170,,Krein–Rutman
+Proposition 7.1,7,181,,
+Proposition 7.2,7,182,,
+Theorem 7.3,7,184,yes,"Cauchy, Lipschitz, Picard"
+Theorem 7.4,7,185,yes,Hille–Yosida
+Theorem 7.5,7,191,,
+Proposition 7.6,7,193,,
+Theorem 7.7,7,194,yes,
+Theorem 7.8,7,197,,Hille–Yosida
+Theorem 7.9,7,197,,
+Theorem 7.10,7,198,,
+Proposition 8.1,8,203,,
+Theorem 8.2,8,204,,
+Proposition 8.3,8,206,,
+Proposition 8.4,8,207,,
+Proposition 8.5,8,208,,
+Theorem 8.6,8,209,,extension operator
+Theorem 8.7,8,211,yes,density
+Theorem 8.8,8,212,yes,
+Corollary 8.9,8,214,,
+Corollary 8.10,8,215,,differentiation of a product
+Corollary 8.11,8,215,,differentiation of a composition
+Theorem 8.12,8,217,yes,
+Proposition 8.13,8,218,yes,Poincaré’s inequality
+Proposition 8.14,8,219,,
+Proposition 8.15,8,221,yes,
+Proposition 8.16,8,222,yes,
+Proposition 8.17,8,225,yes,
+Proposition 8.18,8,226,,
+Theorem 8.19,8,229,yes,
+Corollary 8.20,8,230,yes,
+Proposition 8.21,8,230,,
+Theorem 8.22,8,231,yes,
+Proposition 9.1,9,264,yes,
+Theorem 9.2,9,265,yes,Friedrichs
+Proposition 9.3,9,267,,
+Proposition 9.4,9,269,,differentiation of a product
+Proposition 9.5,9,270,,differentiation of a composition
+Proposition 9.6,9,270,,change of variables formula
+Theorem 9.7,9,272,,
+Corollary 9.8,9,277,yes,density
+Theorem 9.9,9,278,yes,"Sobolev, Gagliardo, Nirenberg"
+Corollary 9.10,9,281,yes,
+Corollary 9.11,9,281,yes,the limiting case p = N 
+Theorem 9.12,9,282,yes,Morrey
+Corollary 9.13,9,283,yes,
+Corollary 9.14,9,284,yes,
+Corollary 9.15,9,285,yes,
+Theorem 9.16,9,285,yes,Rellich–Kondrachov
+Theorem 9.17,9,288,,
+Proposition 9.18,9,289,,
+Corollary 9.19,9,290,yes,Poincaré’s inequality
+Proposition 9.20,9,291,,
+Theorem 9.21,9,292,yes,"Dirichlet, Riemann, Poincaré, Hilbert"
+Proposition 9.22,9,293,yes,
+Theorem 9.23,9,295,,
+Proposition 9.24,9,297,,
+Theorem 9.25,9,298,yes,regularity for the Dirichlet problem
+Theorem 9.26,9,299,,regularity for the Neumann problem
+Theorem 9.27,9,307,yes,maximum principle for the Dirichlet problem
+Corollary 9.28,9,308,yes,
+Proposition 9.29,9,309,,
+Proposition 9.30,9,310,,maximum principle for the Neumann problem
+Theorem 9.31,9,311,yes,
+Theorem 9.32,9,316,yes,Agmon–Douglis–Nirenberg
+Theorem 9.33,9,317,yes,Schauder
+Theorem 9.34,9,318,yes,"De Giorgi, Nash, Stampacchia"
+Theorem 9.35,9,319,yes,
+Theorem 9.36,9,320,,Hopf
+Corollary 9.37,9,320,,
+Theorem 10.1,10,326,yes,
+Theorem 10.2,10,328,,
+Theorem 10.3,10,333,yes,
+Corollary 10.4,10,333,,
+Corollary 10.5,10,334,,
+Theorem 10.6,10,334,,
+Theorem 10.7,10,336,yes,existence and uniqueness
+Theorem 10.8,10,336,,regularity
+Theorem 10.9,10,341,,J.-L. Lions
+Theorem 10.10,10,342,,
+Theorem 10.11,10,342,,L2 -regularity
+Theorem 10.12,10,342,,Lp -regularity
+Theorem 10.13,10,343,,Hölder regularity
+Theorem 10.14,10,345,,J.-L. Lions
+Proposition 11.1,11,349,,
+Proposition 11.2,11,349,,
+Proposition 11.3,11,349,,
+Proposition 11.4,11,350,,
+Proposition 11.5,11,351,,
+Proposition 11.6,11,351,,
+Proposition 11.7,11,352,,
+Proposition 11.8,11,353,,
+Proposition 11.9,11,353,,
+Proposition 11.10,11,354,,
+Proposition 11.11,11,355,,
+Proposition 11.12,11,355,,
+Proposition 11.13,11,355,,
+Proposition 11.14,11,356,,
+Proposition 11.15,11,358,,
+Proposition 11.16,11,358,,
+Proposition 11.17,11,358,,
+Proposition 11.18,11,358,,
+Proposition 11.19,11,359,,
+Proposition 11.20,11,359,,
+Proposition 11.21,11,360,,
+Proposition 11.22,11,361,,
+Proposition 11.23,11,362,,
+Proposition 11.24,11,363,,
+Proposition 11.25,11,363,,
+Proposition 11.26,11,364,,
+Proposition 11.27,11,365,,
+Proposition 11.28,11,365,,
+Proposition 11.29,11,365,,Lax–Milgram
+Proposition 11.30,11,366,,
+Proposition 11.31,11,366,,
+Proposition 11.32,11,367,,
+Proposition 11.33,11,367,,
+Proposition 11.34,11,369,,
+Proposition 11.35,11,369,,
+Proposition 11.36,11,369,,
+Proposition 11.37,11,370,,

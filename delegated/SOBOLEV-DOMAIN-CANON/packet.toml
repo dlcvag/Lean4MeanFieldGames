@@ -1,0 +1,7 @@
+id = "SOBOLEV-DOMAIN-CANON"
+assigned_to = "codex"
+tasks = ["SOBOLEV-DOMAIN-CANON"]
+allowed_paths = [
+  "docs/proposals/SOBOLEV-DOMAIN-CANON.md",
+  "delegated/SOBOLEV-DOMAIN-CANON/REPORT.md",
+]

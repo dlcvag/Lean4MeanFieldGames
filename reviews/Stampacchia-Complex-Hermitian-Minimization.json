@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "65b35b27854fbf891b6f4a9a94ec6bae0fba31281039f5707f663ef264210dd7",
+    "comparison": "reviews/Stampacchia-Complex-Hermitian-Minimization.comparison.md",
+    "comparison_sha256": "d4df6be23b5c166de1e4344ea93293fb51c07f6c3f0d3d43615669391b9b033b",
+    "reviewed_commit": "9bc1bd7784b73be8905fde2b6d9b78ef9394d12c",
+    "date": "2026-11-29T02:00:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "65b35b27854fbf891b6f4a9a94ec6bae0fba31281039f5707f663ef264210dd7",
+    "comparison": "reviews/Stampacchia-Complex-Hermitian-Minimization.claude.comparison.md",
+    "comparison_sha256": "a09862313927077add238ebcd57ebca6d365e354d73c8b111efba009282a0998",
+    "reviewed_commit": "87aa228ba727bce98e726276874a7d4c2e716b5f",
+    "date": "2026-11-29T15:51:13+00:00"
+  }
+]

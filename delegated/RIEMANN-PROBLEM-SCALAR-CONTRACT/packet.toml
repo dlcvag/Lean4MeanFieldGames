@@ -1,0 +1,21 @@
+id = "RIEMANN-PROBLEM-SCALAR-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["RIEMANN-PROBLEM-SCALAR-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Hyperbolic/Scalar-Conservation-Law-Integral-Solution.md",
+  "vault/PDEBase/Hyperbolic/Rankine-Hugoniot-Piecewise-Constant.md",
+  "vault/PDEBase/Hyperbolic/Scalar-Conservation-Law-Entropy-Condition.md",
+  "vault/PDEBase/Hyperbolic/Riemann-Problem-Initial-Data.md",
+  "vault/PDEBase/Hyperbolic/Riemann-Problem-Shock-Wave.md",
+  "vault/PDEBase/Hyperbolic/Flux-Derivative-Inverse.md",
+  "vault/PDEBase/Hyperbolic/Riemann-Problem-Rarefaction-Wave.md",
+  "vault/PDEBase/Hyperbolic/Flux-Derivative-Inverse-Spec.md",
+  "vault/PDEBase/Hyperbolic/Riemann-Problem-Shock-Solution.md",
+  "vault/PDEBase/Hyperbolic/Riemann-Problem-Rarefaction-Solution.md",
+  "Challenges/PDEBase/Hyperbolic/RankineHugoniot.lean",
+  "Challenges/PDEBase/Hyperbolic/RankineHugoniot.json",
+  "Challenges/PDEBase/Hyperbolic/RiemannProblem.lean",
+  "Challenges/PDEBase/Hyperbolic/RiemannProblem.json",
+  "delegated/RIEMANN-PROBLEM-SCALAR-CONTRACT/REPORT.md",
+]

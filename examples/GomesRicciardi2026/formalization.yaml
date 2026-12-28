@@ -1,0 +1,75 @@
+# Written by `python3 tools/mfg.py papers --write` from docs/ledger.csv and paper_registry/GomesRicciardi2026.toml.
+# Don't edit it by hand.
+schema: "lean4mfg-formalization/1"
+paper:
+  slug: "GomesRicciardi2026"
+  title: "Time Dependent First-Order Mean Field Games with Neumann Boundary Conditions"
+  citekey: "gomesTimeDependentFirstOrder2024"
+  arxiv: "2310.11444"
+  source_file: "literature/papers/GomesRicciardi2026/final_version.tex"
+  source_sha256: "5d1479733b76680bd2354ad31c2a21e0c0503564368cdde5d8942eb0ce7fdba3"
+lean:
+  toolchain: "leanprover/lean4:v4.35.0"
+  mathlib: "074063781836922cb02701cd12943c9f51731afa"
+  permitted_axioms: ["propext", "Classical.choice", "Quot.sound"]
+package: "examples/GomesRicciardi2026"
+challenge_configurations: ["examples/GomesRicciardi2026/Challenges/Papers/GomesRicciardi2026/MainTheorems.json"]
+verify: "python3 tools/mfg.py verify-paper GomesRicciardi2026"
+results:
+  - note: "GR-Theorem-Mainalt-Existence"
+    title: "Existence of a weak solution on a box (Theorem thm:mainalt)"
+    declaration: "GomesRicciardiChallenge.thm_mainalt_existence"
+    solution_module: "Papers.GomesRicciardi2026.MainTheorems"
+    challenge_module: "Challenges.Papers.GomesRicciardi2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+  - note: "GR-Theorem-Mainalt-Uniqueness"
+    title: "Uniqueness of the density on a box (Theorem thm:mainalt)"
+    declaration: "GomesRicciardiChallenge.thm_mainalt_uniqueness"
+    solution_module: "Papers.GomesRicciardi2026.MainTheorems"
+    challenge_module: "Challenges.Papers.GomesRicciardi2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+divergences: []
+witnesses: []
+witness_modules:
+  - file: "lean/Papers/GomesRicciardi2026/NonVacuity.lean"
+    says: "The hypotheses of the rectangular theorem can all hold"
+definitions:
+  total: 13
+  approved: 13
+findings:
+  - id: "GR-TERMINAL-TRACE"
+    kind: "source-error"
+    status: "open"
+  - id: "GR-FSTAR-STRICT-CONVEXITY"
+    kind: "source-error"
+    status: "open"
+  - id: "GR-LEM81-EXPONENT"
+    kind: "source-error"
+    status: "open"
+  - id: "GR-HOLDER-UP-TO-BOUNDARY"
+    kind: "source-error"
+    status: "open"
+  - id: "GR-RELAXATION-FATOU"
+    kind: "source-error"
+    status: "open"
+  - id: "GR-PERSPECTIVE-STRICT-CONVEXITY"
+    kind: "source-error"
+    status: "open"
+  - id: "GR-DUALITY-HYPOTHESES"
+    kind: "source-error"
+    status: "open"
+  - id: "GR-DUALITY-TEST-CLASS"
+    kind: "source-error"
+    status: "open"
+  - id: "GR-UNIQ-VAR3-SCOPE"
+    kind: "source-error"
+    status: "open"
+  - id: "GR-COR-DUAL-FINITE-ACTION"
+    kind: "source-error"
+    status: "open"

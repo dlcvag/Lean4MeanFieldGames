@@ -1,0 +1,10 @@
+id = "RIEMANN-PROBLEM-SCALAR"
+assigned_to = "antigravity"
+priority = 49
+tasks = ["RIEMANN-PROBLEM-SCALAR"]
+allowed_paths = [
+  "lean/PDEBase/Hyperbolic/RankineHugoniot.lean",
+  "lean/PDEBase/Hyperbolic/RiemannProblem.lean",
+  "docs/proposals/RIEMANN-PROBLEM-SCALAR.md",
+  "delegated/RIEMANN-PROBLEM-SCALAR/REPORT.md"
+]

@@ -1,0 +1,9 @@
+id = "TRAN-CAUCHY-VALUE"
+assigned_to = "antigravity"
+priority = 100
+tasks = ["TRAN-CAUCHY-VALUE"]
+allowed_paths = [
+  "lean/PDEBase/Control/CauchyValue.lean",
+  "docs/proposals/TRAN-CAUCHY-VALUE.md",
+  "delegated/TRAN-CAUCHY-VALUE/REPORT.md"
+]

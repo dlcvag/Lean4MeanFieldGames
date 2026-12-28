@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2694ada35f6b5561120ca7f078bf9bac20f3d000ae4754eff12a8e09de309efe",
+    "comparison": "reviews/FGU-Smooth-Periodic-Test-Function.comparison.md",
+    "reviewed_commit": "f83145fd618812632177b9b6b332aa483c6cc825",
+    "date": "2026-11-04T03:51:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7c102a62d0f656a115ea740be42d882c53760d4044ef0db82167ab7069ce85aa",
+    "comparison": "reviews/FGU-Smooth-Periodic-Test-Function.comparison.md",
+    "comparison_sha256": "0fc493fe22f9ecf2ef347f81b1d5b9d8f0356d4151c29a329f071540cba36505",
+    "reviewed_commit": "36d692979d1a5a120ec5e5db3d38d6c6b14ba771",
+    "date": "2026-11-10T22:23:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "da9b98970a829eca73d6f781d6b58057e5ae36bc49d230d14b3d52445075fd2c",
+    "comparison": "reviews/FGU-Smooth-Periodic-Test-Function.antigravity.comparison.md",
+    "comparison_sha256": "9a4974dcd7700b2e8afb7f931e5bf1aece8eb0c921907297c7a2e49ffd05bc20",
+    "reviewed_commit": "fb8df95b2adfcf44a08c6600f744aef38f39926e",
+    "date": "2026-11-28T14:08:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da9b98970a829eca73d6f781d6b58057e5ae36bc49d230d14b3d52445075fd2c",
+    "comparison": "reviews/FGU-Smooth-Periodic-Test-Function.codex.comparison.md",
+    "comparison_sha256": "e8be184b0ddd91f2ebd5525c83c21b1ab0a61031199c0e7239d40a819a307927",
+    "reviewed_commit": "cbb51a237d3b6ecfe267a7e79278195107575ff3",
+    "date": "2026-11-28T16:05:30+00:00"
+  }
+]

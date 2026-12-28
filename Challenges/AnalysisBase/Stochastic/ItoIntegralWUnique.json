@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoIntegralWUnique",
+  "solution_module": "AnalysisBase.Stochastic.ItoIntegralWUnique",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.ae_eq_of_tendstoInMeasure_elementaryIntegral"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

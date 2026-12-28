@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.MFG.Uniqueness.FiniteState",
+  "solution_module": "MFG.Uniqueness.FiniteState",
+  "theorem_names": [
+    "MFG.Uniqueness.continuous_time_mfg_unique_of_lasryLions",
+    "MFG.Uniqueness.discrete_time_mfg_unique_of_lasryLions",
+    "MFG.Uniqueness.stationary_discounted_unique_of_lasryLions",
+    "MFG.Uniqueness.stationary_ergodic_duality_identity",
+    "MFG.Uniqueness.stationary_ergodic_unique_distribution_and_hbar"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

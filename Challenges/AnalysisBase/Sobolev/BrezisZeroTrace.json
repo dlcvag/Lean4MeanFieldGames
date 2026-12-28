@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BrezisZeroTrace",
+  "solution_module": "AnalysisBase.Sobolev.BrezisZeroTrace",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.mem_w1p0Submodule_iff_forall_frontier_eq_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

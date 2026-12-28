@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "86dc3b289add320b79f7995e03b85c53a63674601e1b00a76378e106db701ed6",
+    "comparison": "reviews/Cylinder-First-Order-HJB-Comparison.comparison.md",
+    "comparison_sha256": "d4e54d028f829d404af6706fb5c971d866970e3d7c94c6bcec77b8f10d885e3e",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "86dc3b289add320b79f7995e03b85c53a63674601e1b00a76378e106db701ed6",
+    "comparison": "reviews/Cylinder-First-Order-HJB-Comparison.claude.comparison.md",
+    "comparison_sha256": "7682557238767acae0c79e1fb3996a044fa9a5f4a889d3e9a1a4437ad8c0b5bf",
+    "reviewed_commit": "9ee683ed063457eeccac9db06f79c6b26e8ec462",
+    "date": "2026-11-27T08:16:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "86dc3b289add320b79f7995e03b85c53a63674601e1b00a76378e106db701ed6",
+    "comparison": "reviews/Cylinder-First-Order-HJB-Comparison.codex.comparison.md",
+    "comparison_sha256": "6a658fb38abbee35f7bc6ca9273f1b4f38c76b42a90f333ae88d2d098fa43310",
+    "reviewed_commit": "6107274b009f0263442b8a92137980a20059f51b",
+    "date": "2026-12-10T05:02:05+00:00"
+  }
+]

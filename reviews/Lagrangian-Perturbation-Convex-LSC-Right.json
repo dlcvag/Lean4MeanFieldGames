@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e8332eb288da4eece3ccfa686789175b219d45c4997bf564565a5bb0cc0e18f9",
+    "comparison": "reviews/Lagrangian-Perturbation-Convex-LSC-Right.comparison.md",
+    "comparison_sha256": "5f821bb621fd832498b973c254d110ee2d571fbf6d477fd9f7bc5f9b304b9549",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e8332eb288da4eece3ccfa686789175b219d45c4997bf564565a5bb0cc0e18f9",
+    "comparison": "reviews/Lagrangian-Perturbation-Convex-LSC-Right.comparison.md",
+    "comparison_sha256": "dbda82cb9b0b0de5e02e1d3a7b2157384e4bc5a814806dfc36148f808bbc7242",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e8332eb288da4eece3ccfa686789175b219d45c4997bf564565a5bb0cc0e18f9",
+    "comparison": "reviews/Lagrangian-Perturbation-Convex-LSC-Right.claude.comparison.md",
+    "comparison_sha256": "474d65b19639a250c6d39fe872dbb60d179a73be7eadbc70978b4ee40bfe9804",
+    "reviewed_commit": "aa30fd1e4ae7dd1decebc3616124ade7a64842dd",
+    "date": "2026-12-04T13:11:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e8332eb288da4eece3ccfa686789175b219d45c4997bf564565a5bb0cc0e18f9",
+    "comparison": "reviews/Lagrangian-Perturbation-Convex-LSC-Right.claude.comparison.md",
+    "comparison_sha256": "55272027914a4f1823f2b1261f2f51fd3c6335444be5bb72b4298d57b3ba62e9",
+    "reviewed_commit": "b2cc78e18c2358931eb70121d1a1be134db8f6a4",
+    "date": "2026-12-04T15:59:05+00:00"
+  }
+]

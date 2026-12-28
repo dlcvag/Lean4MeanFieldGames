@@ -1,0 +1,9 @@
+id = "VI-VANISHING-REGULARIZATION"
+assigned_to = "antigravity"
+priority = 1
+tasks = ["VI-VANISHING-REGULARIZATION"]
+allowed_paths = [
+  "lean/AnalysisBase/Monotone/VanishingRegularization.lean",
+  "docs/proposals/VI-VANISHING-REGULARIZATION.md",
+  "delegated/VI-VANISHING-REGULARIZATION/REPORT.md",
+]

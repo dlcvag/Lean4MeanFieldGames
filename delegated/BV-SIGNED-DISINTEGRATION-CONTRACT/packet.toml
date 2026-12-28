@@ -1,0 +1,10 @@
+id = "BV-SIGNED-DISINTEGRATION-CONTRACT"
+assigned_to = "antigravity"
+priority = 1
+tasks = ["BV-SIGNED-DISINTEGRATION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/BoundedVariation/Signed-Measure-Disintegration.md",
+  "Challenges/AnalysisBase/BoundedVariation/SignedDisintegration.lean",
+  "Challenges/AnalysisBase/BoundedVariation/SignedDisintegration.json",
+  "delegated/BV-SIGNED-DISINTEGRATION-CONTRACT/REPORT.md",
+]

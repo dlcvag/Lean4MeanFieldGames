@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.AdjointEstimates",
+  "solution_module": "PDEBase.FokkerPlanck.AdjointEstimates",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.adjoint_representation",
+    "PDEBase.FokkerPlanck.adjoint_upper_bound",
+    "PDEBase.FokkerPlanck.adjoint_gradient_representation",
+    "PDEBase.FokkerPlanck.adjoint_conserved_quantity",
+    "PDEBase.FokkerPlanck.adjoint_hamiltonian_conserved"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

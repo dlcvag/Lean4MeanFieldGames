@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ea192f3d77e363fb310392377b65ddc6f5010e58ab544c5d461df8fd020ebed0",
+    "comparison": "reviews/Heat-Duhamel-Formula.comparison.md",
+    "comparison_sha256": "116ff3d4a020e1ec2eaf38e6e62b4d07717d47d00eeb09c17717f478ecb9bd30",
+    "reviewed_commit": "420fbdbffb0f1eba95cd68368a060fc153a25508",
+    "date": "2026-11-28T19:17:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2a2d05afd49e24a306d015cf7e4a2bdaa4740626a9bd69c5b03f997bcc68b89f",
+    "comparison": "reviews/Heat-Duhamel-Formula.comparison.md",
+    "comparison_sha256": "26237352e0ef9e626dcb80508e588915b7a4bb790d1c43ef0225e132617535c0",
+    "reviewed_commit": "e07d82d5a0e0e5f048feb2acbc7e853bf182dbe0",
+    "date": "2026-11-30T19:22:30+00:00"
+  }
+]

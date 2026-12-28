@@ -1,0 +1,9 @@
+id = "FRIEDMAN-DOUBLE-LAYER"
+assigned_to = "antigravity"
+priority = 68
+tasks = ["FRIEDMAN-DOUBLE-LAYER"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/DoubleLayerDirichlet.lean",
+  "docs/proposals/FRIEDMAN-DOUBLE-LAYER.md",
+  "delegated/FRIEDMAN-DOUBLE-LAYER/REPORT.md"
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4841c520cf0de668dfbef25b6938d8cf2e7f2c59cbf4e930c6e1320460beef4e",
+    "comparison": "reviews/Static-Viscosity-Supersolution-Stability.codex.comparison.md",
+    "comparison_sha256": "5ef49c01261aaee49b3e0ac696c6fa68c8592378a5ba5989dcc5d3d42da36eaf",
+    "reviewed_commit": "b4a5112d18ed094cffe1e0d008f9c303443cd956",
+    "date": "2026-12-11T09:22:36+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4841c520cf0de668dfbef25b6938d8cf2e7f2c59cbf4e930c6e1320460beef4e",
+    "comparison": "reviews/Static-Viscosity-Supersolution-Stability.antigravity.comparison.md",
+    "comparison_sha256": "7664959f03e8aaff1c706d5f17aa9115da3302579e78c2a9fb4fbf9c1c339768",
+    "reviewed_commit": "7522957aaf402dd3d9eb29ac7c78e5fc74301117",
+    "date": "2026-12-11T12:10:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4841c520cf0de668dfbef25b6938d8cf2e7f2c59cbf4e930c6e1320460beef4e",
+    "comparison": "reviews/Static-Viscosity-Supersolution-Stability.codex.comparison.md",
+    "comparison_sha256": "3345ceaad0e49046452fcc8d85066451a14844a76c8b2fba6ac3feb512c5bef4",
+    "reviewed_commit": "3d226d45ec696cce2d8576199f012f366bce8955",
+    "date": "2026-12-11T15:04:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4841c520cf0de668dfbef25b6938d8cf2e7f2c59cbf4e930c6e1320460beef4e",
+    "comparison": "reviews/Static-Viscosity-Supersolution-Stability.antigravity.comparison.md",
+    "comparison_sha256": "d28825d425eb300cc475cfdd932b319a7474acee9963afda232a86ed184a5650",
+    "reviewed_commit": "ad3e88cd7934c0bb53d7d333839d5870b8057d3c",
+    "date": "2026-12-13T11:41:34+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "adb303373a367f68fc36fffc987ba25a1966676b269832b6fc9b9402ec72fe57",
+    "comparison": "reviews/Lipschitz-Left-Inverse-Derivative.codex.comparison.md",
+    "comparison_sha256": "d833053e0e695e1084231f75c287f68c348a9f542081ae606c66406625bc1680",
+    "reviewed_commit": "ed3927e81734c5d21820ec5310c64a73e07715ae",
+    "date": "2026-12-17T02:59:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "adb303373a367f68fc36fffc987ba25a1966676b269832b6fc9b9402ec72fe57",
+    "comparison": "reviews/Lipschitz-Left-Inverse-Derivative.antigravity.comparison.md",
+    "comparison_sha256": "0824183963281e1c2bfc8d8d8a2cbd17f63ce4fb725b0f71e41bd14d7b786b3f",
+    "reviewed_commit": "2027667b94a54e1b001b0ee6ab2f2b0989fb37d6",
+    "date": "2026-12-17T03:43:09+00:00"
+  }
+]

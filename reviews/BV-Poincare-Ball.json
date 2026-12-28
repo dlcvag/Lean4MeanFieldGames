@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e8b3e416e163b8fd849cb5250b409a2cf0264544bcde15329348255052e58f94",
+    "comparison": "reviews/BV-Poincare-Ball.comparison.md",
+    "comparison_sha256": "eabf29037ebbcab23e192c7cbdf6784a9248cd57cbbf6918dfd0d3c36c10acef",
+    "reviewed_commit": "608909f997ef9b4c8454e1491eeaba31a946da18",
+    "date": "2026-11-27T23:31:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e8b3e416e163b8fd849cb5250b409a2cf0264544bcde15329348255052e58f94",
+    "comparison": "reviews/BV-Poincare-Ball.claude.comparison.md",
+    "comparison_sha256": "e79a22f34d6be5da77d5f586a868c4f383e0973259472898a6ca5556cdf7d1ad",
+    "reviewed_commit": "0e671b72c0c4905cfb00187fef75c301600b512d",
+    "date": "2026-11-28T21:56:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e8b3e416e163b8fd849cb5250b409a2cf0264544bcde15329348255052e58f94",
+    "comparison": "reviews/BV-Poincare-Ball.comparison.md",
+    "comparison_sha256": "79f071cdcba087ffd3085d49e0431b17ebc47aad55d439959874ce5293874524",
+    "reviewed_commit": "e71048cda3e979f5d7052115170e7b3366a4a843",
+    "date": "2026-12-09T17:29:31+00:00"
+  }
+]

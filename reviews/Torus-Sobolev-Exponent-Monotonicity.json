@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5151d6f1e36f909adaa65844d485dcb0a95d68c0ceda1b36176f758bdeac1e7b",
+    "comparison": "reviews/Torus-Sobolev-Exponent-Monotonicity.comparison.md",
+    "comparison_sha256": "72517b521737750021eaafd5235a7717b3d0031f93358c241a48c03a2d809699",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5151d6f1e36f909adaa65844d485dcb0a95d68c0ceda1b36176f758bdeac1e7b",
+    "comparison": "reviews/Torus-Sobolev-Exponent-Monotonicity.codex.comparison.md",
+    "comparison_sha256": "468bb38ef23fd9bb74c2f3d02c5fe75b9e3158b3a2742317ebf52acfc16af5b0",
+    "reviewed_commit": "7fe753d4192d872bc985b8900213dc5234a1ae97",
+    "date": "2026-11-23T07:25:17+00:00"
+  }
+]

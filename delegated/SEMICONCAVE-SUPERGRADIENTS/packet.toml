@@ -1,0 +1,9 @@
+id = "SEMICONCAVE-SUPERGRADIENTS"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["SEMICONCAVE-SUPERGRADIENTS"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/SemiconcaveSupergradients.lean",
+  "docs/proposals/SEMICONCAVE-SUPERGRADIENTS.md",
+  "delegated/SEMICONCAVE-SUPERGRADIENTS/REPORT.md"
+]

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.DifferentialGame",
+  "solution_module": "PDEBase.Control.DifferentialGameDPP",
+  "theorem_names": [
+    "PDEBase.Control.lowerGameValue_dpp",
+    "PDEBase.Control.upperGameValue_dpp",
+    "PDEBase.Control.lowerGameValue_lipschitz",
+    "PDEBase.Control.upperGameValue_lipschitz",
+    "PDEBase.Control.abs_lowerGameValue_le",
+    "PDEBase.Control.abs_upperGameValue_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

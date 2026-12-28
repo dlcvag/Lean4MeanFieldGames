@@ -1,0 +1,36 @@
+label,section,kind,line,name
+Definition 1.1,1,definition,109,
+Proposition 1.2,1,proposition,130,The epigraph dictionary
+Definition 1.3,1,definition,154,Affine minorant
+Definition 2.1,2,definition,183,
+Theorem 2.2,2,theorem,192,Analytic Hahn--Banach
+Lemma 2.3,2,lemma,239,When the extension is continuous
+Corollary 2.4,2,corollary,252,Norm-preserving extension and norming functionals
+Lemma 3.1,3,lemma,280,
+Theorem 3.2,3,theorem,332,Separation with an open set
+Theorem 3.3,3,theorem,365,Strict separation of a point
+Corollary 3.4,3,corollary,386,Closed convex sets are intersections of half-spaces
+Definition 4.1,4,definition,451,
+Proposition 4.2,4,proposition,463,Optimality and monotonicity
+Theorem 4.4,4,theorem,512,Baire category theorem
+Lemma 4.5,4,lemma,533,An upper bound implies local Lipschitz continuity
+Theorem 4.6,4,theorem,557,Interior continuity
+Lemma 4.8,4,lemma,597,
+Theorem 4.9,4,theorem,632,Existence of an interior subgradient
+Proposition 4.10,4,proposition,653,The differentiable case
+Definition 5.1,5,definition,697,Convex conjugate
+Proposition 5.2,5,proposition,710,
+Theorem 6.1,6,theorem,749,Affine-minorant representation
+Theorem 6.3,6,theorem,821,Fenchel--Moreau
+Corollary 6.4,6,corollary,843,The greatest l.s.c. convex minorant
+Theorem 7.1,7,theorem,883,Fenchel equality
+Corollary 7.2,7,corollary,906,Inverse subgradient relation
+Definition 7.4,7,definition,947,
+Proposition 7.5,7,proposition,956,Approximate supporting affine functions
+Proposition 8.1,8,proposition,1000,
+Proposition 8.2,8,proposition,1056,
+Proposition 9.1,9,proposition,1099,Weak duality
+Theorem 9.2,9,theorem,1118,"Fenchel--Rockafellar, continuity qualification"
+Corollary 9.4,9,corollary,1254,Primal--dual optimality conditions
+Corollary 10.1,10,corollary,1322,
+Corollary 10.2,10,corollary,1356,A dual formula for distance

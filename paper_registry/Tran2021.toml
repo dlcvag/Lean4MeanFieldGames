@@ -1,0 +1,162 @@
+slug = "Tran2021"
+kind = "book"
+citekey = "tranHamiltonJacobiEquationsTheory2021"
+title = "Hamilton-Jacobi Equations: Theory and Applications"   # ASCII hyphen: an en dash here breaks the status edition's running head
+arxiv = ""
+source_file = "literature/books/Tran2021/Hamilton--Jacobi-AMS-Tran.pdf"
+source_sha256 = "3ff2fba926cd8fb9ea534143e71663887c0d69b1f20b2397b7bee0fac4bef084"
+inventory_file = "paper_registry/inventory/Tran2021.csv"
+reading_note = ""
+inventory_reviewed_at_sha = ""
+status = "candidate"
+notes = "The first book to be formalized as a package, by the owner's decision of 23 November 2026: see docs/BOOK_PACKAGES.md, docs/TRAN2021_PLAN.md and docs/inventories/Tran2021.md. Unlike the other records of kind book, this one is not only a coverage map. Supplied by the owner on 23 November 2026 as the author's LaTeX source with its compiled PDF (334 pages, created 30 November 2020; the preface is dated Fall 2020). It is the author's final source, not the publisher's file: it has no copyright page, and page numbers may differ from the printed AMS volume, so places are cited by source file and line, and by the theorem numbers of this PDF. The hash above is the PDF's. The hashes of the 18 LaTeX files and the bibliography are in paper_registry/inventory/Tran2021-sources.sha256. The source is in literature/books/Tran2021/, without the LaTeX build by-products. Year and series volume of the proposed bibliography entry are unchecked. No Lean exists yet, and no package folder: see docs/proposals/book-packages/Tran2021/."
+
+[[finding]]
+id = "TRAN-DEF-TEST-GRADIENT"
+kind = "source-error"
+status = "open"
+where = "Definition 1.5 (chapter1-HJ.tex, lines 316 to 331) and Definition 3.1 (chapter3-HJ.tex, lines 118 to 133)"
+summary = "Both definitions of viscosity sub- and supersolutions state the test inequality with the gradient of the solution, $H(Du(x_0,t_0))$, where the gradient of the test function, $D\\varphi(x_0,t_0)$ or $D\\psi(x_0,t_0)$, is meant: $u$ is only bounded and uniformly continuous, so $Du(x_0,t_0)$ need not exist. Definition 3.1 also drops the variable $x$ of the Hamiltonian of the equation it defines solutions of, $u_t + H(x,Du) = 0$."
+evidence = "The derivation immediately before Definition 1.5 (chapter1-HJ.tex, lines 296 to 303) ends with $\\varphi_t(x_0,t_0) + H(D\\varphi(x_0,t_0)) \\le 0$ and says that these criteria constitute the definition. Lemma 1.22 (line 1050), the proofs of Theorems 1.13 and 1.34, and Definition E.1 all use the gradient of the test function."
+convention_check = "Read the two subsections that lead to Definition 1.5 (lines 229 to 316) and the subsection that leads to Definition 3.1 (chapter3-HJ.tex, lines 105 to 117), and the notation appendix (appendix-HJ-notions.tex). None gives $Du$ a meaning at a point where $u$ is not differentiable. The equivalent definition by sub- and superdifferentials, Definition 1.9, is stated separately and uses $p \\in D^{\\pm}u(x)$."
+
+[[finding]]
+id = "TRAN-COR-2-48-SQUARE"
+kind = "source-error"
+status = "open"
+where = "Corollary 2.48 (chapter2-HJ.tex, lines 1812 to 1826) and its proof (lines 1828 to 1839)"
+summary = "The corollary gives the maximal viscosity solution of $\\lvert Du \\rvert = V(x)$ in $\\mathbb{R}^n \\setminus \\{0\\}$, $u(0) = 0$, as the infimum over $t > 0$ and absolutely continuous paths from $0$ to $x$ of $\\int_0^t \\bigl(\\tfrac14 \\lvert\\gamma'(s)\\rvert^2 + V(\\gamma(s))\\bigr)\\,ds$. Its proof rewrites the equation as $\\lvert Du\\rvert^2 = V(x)^2$ and uses the Lagrangian $\\tfrac14\\lvert v\\rvert^2 + V(x)^2$, so the formula the proof gives has $V(\\gamma(s))^2$ where the statement prints $V(\\gamma(s))$."
+evidence = "Take $V \\equiv c$ with $c > 0$. By Example 2.42 the maximal solution is $c\\lvert x\\rvert$. For a path from $0$ to $x$ in time $t$, Jensen's inequality gives $\\int_0^t \\tfrac14\\lvert\\gamma'\\rvert^2\\,ds \\ge \\lvert x\\rvert^2/(4t)$, with equality on the straight path at constant speed, so the printed formula equals $\\inf_{t>0}\\bigl(\\lvert x\\rvert^2/(4t) + ct\\bigr) = \\sqrt{c}\\,\\lvert x\\rvert$, which differs from $c\\lvert x\\rvert$ unless $c = 1$. With $V^2$ in the integrand the same computation gives $c\\lvert x\\rvert$. Computed by hand, not in Lean."
+convention_check = "Read Section 2.7 from the definition of the maximal subsolution (line 1485) to the corollary, and its proof. The hypotheses of the corollary are only that $V$ is bounded, uniformly continuous and nonnegative; nothing normalizes $V$ to take the values $0$ and $1$ only, and the proof itself writes $V(x)^2$."
+
+[[finding]]
+id = "TRAN-THM-2-52-ATTAINED"
+kind = "source-error"
+status = "open"
+where = "Theorem 2.52 (chapter2-HJ.tex, lines 1950 to 1953), whose proof is omitted (line 1956)"
+summary = "The theorem says that for every $\\mu \\ge \\mu_*(K)$ the maximal subsolution $m_\\mu(\\cdot, K)$ of $H(x, Du) = \\mu$ in $\\mathbb{R}^n \\setminus K$, $u \\le 0$ on $K$, is a viscosity solution off $K$. For an unbounded closed $K$ the infimum $\\mu_*(K)$ need not be attained, and at $\\mu = \\mu_*(K)$ the class of Definition 2.51 can be empty, so that $m_\\mu(\\cdot, K) \\equiv -\\infty$ and the statement does not apply. It holds when the class is nonempty, in particular for every $\\mu > \\mu_*(K)$; the formal statement adds that hypothesis."
+evidence = "Take $n = 1$, $K = \\mathbb{Z}$, $b(x) = 1/\\sqrt{1 + x^2}$ and $H(x, p) = (p - b(x))^2$, which satisfies con:H-maximal-sub-coercive. For $\\delta > 0$, $\\operatorname{asinh}(x) - \\delta\\lvert x\\rvert$ minus its maximum is Lipschitz, nonpositive and a subsolution at level $\\delta^2$ off $\\mathbb{Z}$, and no negative level has a Lipschitz subsolution since $H \\ge 0$, so $\\mu_*(K) = 0$. At $\\mu = 0$ a member of the class has $u' = b$ almost everywhere off $\\mathbb{Z}$, so by continuity $u = \\operatorname{asinh} + c$, which is positive at large integers. So the class is empty and no function is the maximal subsolution. Found independently by the Codex and Antigravity audits of Maximal-Subsolution-On-Set-Solution on 13 December 2026, with a second example in which $b(x) = 1/(1 + \\lvert x\\rvert)$. Computed by hand, not in Lean."
+convention_check = "Read Section 2.7 from the problem eq:max sub K (line 1914) to Theorem 2.54, and the proof of Theorem 2.39 (lines 1504 to 1522), which the book says the omitted proof follows: it applies the Perron method, which needs a subsolution in the class, and for $K = \\{0\\}$ the infimum $\\mu_*$ is attained by a compactness argument that uses the normalization at the single point $0$, which an unbounded $K$ does not allow. Nothing in the section restricts $K$ to be bounded."
+
+[[finding]]
+id = "TRAN-THM-2-53-PATHS"
+kind = "source-error"
+status = "open"
+where = "Theorem 2.53 (chapter2-HJ.tex, lines 1960 to 1969)"
+summary = "The theorem gives the maximal subsolution $m_\\mu(x, K)$ of $H(x, Du) = \\mu$ in $\\mathbb{R}^n \\setminus K$, $u \\le 0$ on $K$, for every $\\mu \\ge \\mu_*(K)$ and $x \\notin K$, as the infimum of $\\int_0^t (L(\\gamma, \\gamma') + \\mu)\\,ds$ over absolutely continuous paths with $\\gamma(0) \\in K$ and $\\gamma(t) = x$. The paths may pass through $K$, where the subsolutions satisfy no equation, and where $L + \\mu$ is negative such passages lower the action below $m_\\mu(x, K)$, so the formula needs a further hypothesis, even for compact $K$ and $\\mu = \\mu_* = \\mu_*(K)$. It holds under the added hypothesis $H(y, 0) \\le \\mu$ for all $y$, which is $L + \\mu \\ge 0$, and in particular in the front propagation case of Theorem 2.54."
+evidence = "Take $n = 1$, $H(p) = (p - 1)^2$, so $L(v) = v + v^2/4$, $K = [0, 2]$, $\\mu = 0$, which is $\\mu_*(K)$ and $\\mu_*$, and $x = -1$. A subsolution in the class has $u' = 1$ almost everywhere on $(-\\infty, 0)$ and $u(0) \\le 0$, so $m_0(-1, K) = -1$, attained by $\\min(x, 0)$ on $(-\\infty, 2]$ continued by $x - 2$. The straight path from $2$ to $-1$ in time $t$ has action $-3 + 9/(4t)$, so the infimum is at most $-3$. With $H(x, p) = p^2 + 2\\max(0, 1 - \\lvert x \\rvert)$, $K = [-1, 1]$, $\\mu = 0 = \\mu_*(K)$ and $x = 2$, the zero function is in the class while resting at $0$ for time $T$ costs $-2T$, so the infimum is $-\\infty$. Computed by hand, not in Lean."
+convention_check = "Read Section 2.7 from the problem eq:max sub K (line 1915) to Theorem 2.54, and the proof of Theorem 2.47, whose Step 1 integrates along the whole path an inequality that a subsolution off $K$ satisfies only off $K$. Nothing in the section restricts the paths to stay off $K$ after time $0$ or restricts $\\mu$ beyond $\\mu \\ge \\mu_*(K)$."
+
+[[finding]]
+id = "TRAN-DEF-2-22-AC"
+kind = "source-error"
+status = "open"
+where = "Definition 2.22 (chapter2-HJ.tex, lines 750 to 754) and Remark 2.23 (lines 756 to 759)"
+summary = "The value function of the Cauchy problem is defined as an infimum over paths $\\gamma$ with $\\gamma(t) = x$ and $\\gamma' \\in L^1([0,t])$, and Remark 2.23 says this is equivalent to $\\gamma$ being absolutely continuous on $[0,t]$, and so takes the infimum over absolutely continuous paths. The two are not equivalent in general, and the literal reading of the definition, with $\\gamma'$ an almost-everywhere derivative, gives a different value."
+evidence = "Take $n = 1$, $t = 1$, $x = 1$, $H(p) = p^2/2$, so $L(v) = v^2/2$, and $u_0(y) = \\min(\\lvert y \\rvert, 1)$, which satisfy the standing assumptions of Section 2.4. The Cantor function $\\gamma$ has $\\gamma(0) = 0$, $\\gamma(1) = 1$ and $\\gamma' = 0$ almost everywhere, so its action is $u_0(0) = 0$. Over absolutely continuous paths, the Cauchy-Schwarz inequality gives action at least $(1 - y)^2/2 + \\min(\\lvert y \\rvert, 1)$ from the starting point $y$, whose minimum is $1/2$, attained by the straight path from $0$. Computed by hand, and by a Codex audit on 10 December 2026; not in Lean."
+convention_check = "Read Section 2.4 from the assumptions (line 695) to the proof of Theorem 2.24 (line 812). The remark's second sentence says the infimum is over absolutely continuous paths, which is the reading the formalization uses, and the proof of Theorem 2.24 concatenates absolutely continuous paths. No convention makes $\\gamma'$ the distributional derivative of a path assumed absolutely continuous before the remark."
+
+[[finding]]
+id = "TRAN-THM-3-14-BOUNDED-CONVEX"
+kind = "source-error"
+status = "open"
+where = "Theorem 3.14, the Hopf formula (chapter3-HJ.tex, lines 687 to 700)"
+summary = "The theorem assumes (con:g-Lip-Hopf formula), $\\|u_0\\|_{L^\\infty} + \\|Du_0\\|_{L^\\infty} \\le C$, and then that $u_0$ is convex. A bounded convex function on $\\mathbb{R}^n$ is constant, so as printed the theorem covers only constant $u_0$, where the formula reduces to $u = c - tH(0)$. The Hopf formula is meant for convex Lipschitz $u_0$ that need not be bounded."
+evidence = "If $u_0$ is convex and not constant, there are $x$ and $v$ with $u_0(x+v) > u_0(x)$, and by convexity $u_0(x+kv) \\ge u_0(x) + k(u_0(x+v)-u_0(x))$ for every integer $k \\ge 1$, which is unbounded. Checked by hand, not in Lean."
+convention_check = "Read Section 3.4 from line 675 to the end of the proof of Theorem 3.14. The standing assumptions of the section are the two displays quoted, and nothing restricts the theorem to a class of unbounded solutions: the uniqueness the section relies on (line 694) is in the Lipschitz class with $u_0$ bounded."
+
+[[finding]]
+id = "TRAN-APP-C-CVX-CLASS"
+kind = "source-error"
+status = "open"
+where = "Appendix C, the class $\\mathrm{Cvx}(\\mathbb{R}^n)$ before Theorem C.1 (appendix-L-characterization.tex, lines 20 to 31)"
+summary = "The appendix defines $\\mathrm{Cvx}(\\mathbb{R}^n)$ as all lower semicontinuous convex $\\phi : \\mathbb{R}^n \\to \\mathbb{R} \\cup \\{\\pm\\infty\\}$ and says that the only one attaining $-\\infty$ is the constant $-\\infty$, and that $(\\phi^*)^* = \\phi$ on the class. Improper functions supported on a proper closed convex set are an exception to both. The intended class, that of Artstein-Avidan and Milman, is the lower semicontinuous convex functions that never take $-\\infty$, together with the constant $-\\infty$. The formal class is that one."
+evidence = "Take $\\phi(0) = -\\infty$ and $\\phi(x) = +\\infty$ for $x \\ne 0$. Its epigraph $\\{0\\} \\times \\mathbb{R}$ is closed and convex, so $\\phi$ is lower semicontinuous and convex, it attains $-\\infty$, and it isn't constant. Then $\\phi^* \\equiv +\\infty$ and $(\\phi^*)^* \\equiv -\\infty \\ne \\phi$. Checked by hand, not in Lean; the docstring of the Lean module of Appendix C's lemmas records the same example."
+convention_check = "Read the opening of Appendix C (lines 15 to 49) and the source it cites, Artstein-Avidan and Milman, whose class is the one the Lean uses. Nothing in the appendix restricts the class further, and the proofs of Lemmas C.2 to C.6 use $(\\phi^*)^* = \\phi$, which holds only on the restricted class."
+[[finding]]
+id = "TRAN-THM-3-16-PROJECTION-ONTO"
+kind = "deviation"
+status = "open"
+where = "Theorem 3.16 (chapter3-HJ.tex, lines 861 to 867) and its proof (lines 874 to 878), with the projections of (3.31) at lines 855 to 859"
+summary = "Theorem 3.16 takes any maps $\\pi_k : U \\to X_k \\cap U$ with $\\sup_{x \\in U} \\lvert \\pi_k(x) - x \\rvert < \\delta_k$ and assumes that $u_k \\circ \\pi_k \\to u$ locally uniformly. Its proof takes the maxima of $u_k - \\varphi$ over the grid points near $y$ and needs $u_k$ to be close to $u$ at those grid points, which the convergence of $u_k \\circ \\pi_k$ gives only at grid points that $\\pi_k$ reaches. The formal statement adds the hypothesis that each $\\pi_k$ reaches every point of $X_k \\cap U$. Then a grid point $z = \\pi_k(x)$ with $x \\in U$ has $\\lvert x - z \\rvert < \\delta_k$, and the uniform continuity of $u$ near $y$ gives the closeness. Nearest-point rounding to a lattice, and the shifted rounding $h_k(\\lfloor x/h_k \\rfloor + 1)$, satisfy it."
+evidence = "The note Monotone-Scheme-Convergence, the hypothesis that the projections reach every grid point (hpi_onto in Lean) of monotoneScheme_limit_isStaticViscositySolution in NumericsBase/Schemes/MonotoneSchemes.lean, and the lemma eventually_abs_sub_lt_on_grid there. Approved by the owner on 11 December 2026 in place of the earlier hypothesis that each $\\pi_k$ fixes the grid points, after Codex's audit of 11 December objected to that one."
+
+[[finding]]
+id = "TRAN-THM-4-28-CLOSURE"
+kind = "source-error"
+status = "open"
+where = "Theorem 4.28, condition (eq: H bar nonconvex simplest case 2) (chapter-periodic.tex, lines 1466 to 1473)"
+summary = "The condition asks $H_2 = H$ in $U$ and $H_2 < 0$ in $\\mathbb{R}^n \\setminus U$. With $H_2$ continuous and $H = 0$ on $\\partial U$ no such $H_2$ exists. The meant condition is $H_2 < 0$ off $\\overline{U}$."
+evidence = "Take $p_0 \\in \\partial U$. Since $U$ is open, $p_0 \\notin U$ and $p_0$ is a limit of points of $U$, where $H_2 = H$; so $H_2(p_0) = H(p_0) = 0$ by continuity, while the printed condition asks $H_2(p_0) < 0$. Checked by hand, not in Lean."
+convention_check = "Read the statement (lines 1466 to 1506) and the proof (lines 1513 to 1617). Step 4 of the proof uses only $p \\notin \\overline{U}$ (line 1611), and the radial example has $\\psi_2(1) = \\psi(1) = 0$ on $\\partial U$, so the closure reading is the one the book uses."
+
+[[finding]]
+id = "TRAN-THM-6-17-ORIGIN"
+kind = "source-error"
+status = "open"
+where = "Theorem 6.17, the displayed bound (chapter-convextorus.tex, lines 845 to 854)"
+summary = "The bound $|\\xi(t)/t - D\\overline{H}(p)| \\le C/|t|^{1/2}$ for all $t < 0$ does not extend to $t$ near $0$ when $\\xi(0) \\neq 0$. The meant bound is on $(\\xi(t) - \\xi(0))/t$, which is what the proof estimates."
+evidence = "For $H = \\frac12 |q|^2$, $v = 0$ and $\\xi(t) = x + tp$ with $x \\neq 0$, $|\\xi(t)/t - p| = |x|/|t|$, which exceeds $C/|t|^{1/2}$ for $|t| < |x|^2/C^2$. Checked by hand, not in Lean."
+convention_check = "Read the statement and the proof (lines 857 to 881): the proof sets $w = (\\xi(t) - \\xi(0))/t - D\\overline{H}(p)$ and bounds it, so the difference quotient is the reading the book uses."
+
+[[finding]]
+id = "TRAN-THM-6-26-TONELLI-HOMOGENEOUS"
+kind = "source-error"
+status = "open"
+where = "Theorem 6.26, hypotheses (chapter-convextorus.tex, lines 1354 to 1363), and Appendix G"
+summary = "The theorem assumes the Tonelli condition together with positive homogeneity of degree $k \\ge 1$ in $p$. These are compatible only for $k = 2$, so as printed the theorem is vacuous for $k \\neq 2$, including the front propagation case $k = 1$. The meant hypotheses are continuity, coercivity and convexity in $p$ with homogeneity, as in Appendix G and the source the book cites."
+evidence = "If $H(y, \\lambda p) = \\lambda^k H(y, p)$ then $D^2_{pp} H(y, \\lambda p) = \\lambda^{k-2} D^2_{pp} H(y, p)$, which leaves $[\\theta, \\theta^{-1}]$ as $\\lambda \\to 0$ or $\\infty$ unless $k = 2$; for $k = 1$ Euler's identity gives $D^2_{pp} H(y, p) p = 0$. Checked by hand, not in Lean."
+convention_check = "Read Appendix G (appendix-2d-rate.tex, lines 15 to 160): it works with $H$ smooth only away from $p = 0$ and with strictly convex level curves, so Tonelli is not the condition used."
+
+[[finding]]
+id = "TRAN-LEM-7-20-CONSTANT"
+kind = "source-error"
+status = "open"
+where = "Lemma 7.20 (chapter-weakkam.tex, lines 773 to 780) and its proof (lines 783 to 790)"
+summary = "The lemma says that for a closed measure $\\nu$ and every $f \\in C^1(\\mathbb{T}^n)$ the function $t \\mapsto \\int f(\\pi(\\Phi_t(x,v)))\\,d\\nu(x,v)$ is constant, where $\\Phi_t$ is the Euler-Lagrange flow. The proof computes only the derivative at $t = 0$, which is $\\int Df(x)\\cdot v\\,d\\nu = 0$ because $\\nu$ is closed; the measure $\\Phi_t$ pushes $\\nu$ to need not be closed, so the argument does not repeat at other times, and the function need not be constant. What the proof establishes, and the formalization states, is that the derivative vanishes at $t = 0$. Theorems 7.19 and 7.21 are true, but their printed proofs use the lemma. Owner's decision 5 of 13 December 2026: their statements are the book's, and they are proved by another route, in the packet TRAN-CLOSED-MEASURES (drafted 17 December 2026)."
+evidence = "Take $n = 1$, $L(x, v) = v^2/2 + \\cos 2\\pi x$, which satisfies the standing assumptions, $\\nu = \\delta_{(1/4, 0)}$, which is closed since $v = 0$ on its support, and $f(x) = \\cos 2\\pi x$. The Euler-Lagrange equation is $x'' = -2\\pi \\sin 2\\pi x$, so the orbit through $(1/4, 0)$ has $x'(0) = 0$ and $x''(0) = -2\\pi$, and $\\frac{d^2}{dt^2} f(x(t))$ at $t = 0$ is $-4\\pi^2\\cos(2\\pi x)\\,x'(0)^2 - 2\\pi \\sin(2\\pi x)\\,x''(0) = 4\\pi^2 \\ne 0$. So $t \\mapsto f(x(t))$ is not constant. Computed by hand, not in Lean."
+convention_check = "Read the subsection \"A relaxed problem\" from the definition of the holonomic measures (line 658) to the proof of Theorem 7.21 (line 812). The set $\\mathcal{F}$ of the lemma is the set of holonomic (closed) probability measures, with no invariance assumed, and nothing restricts $f$ or $\\nu$ further; the flow $\\Phi_t$ is the Euler-Lagrange flow of lines 314 to 324."
+
+[[finding]]
+id = "TRAN-LEM-7-17-INTEGRABILITY"
+kind = "deviation"
+status = "open"
+where = "Lemma 7.17 (chapter-weakkam.tex, lines 665 to 668) and its proof (lines 671 to 688), with the class of holonomic measures (lines 610 to 619)"
+summary = "The lemma says that every flow-invariant probability measure on $\\mathbb{T}^n \\times \\mathbb{R}^n$ is holonomic. The constraint $\\int v \\cdot D\\varphi(x)\\,d\\mu = 0$ needs $\\int \\lvert v\\rvert\\,d\\mu < \\infty$ to make sense, and the proof differentiates under the integral, which needs it too; an invariant probability measure need not have it. The formal statement adds the hypothesis $\\int \\lvert v\\rvert\\,d\\mu < \\infty$, and the definition of closed measures requires it (owner's decision 3 of 13 December 2026). Every measure of finite action satisfies it, so Theorems 7.18 and 7.19 are unaffected."
+evidence = "For $L(x, v) = \\frac12 v^2$ on $\\mathbb{T}^1$ the flow is $(x, v) \\mapsto (x + tv, v)$, and Lebesgue measure times $\\rho(v)\\,dv$ is invariant for every probability density $\\rho$, including $\\rho(v) = \\frac{1}{\\pi(1 + v^2)}$, for which $\\int \\lvert v\\rvert\\rho = \\infty$. The note Flow-Invariant-Measure-Closed and the target isClosedMeasure_of_isFlowInvariant in Challenges/PDEBase/Control/MatherMeasures.lean."
+convention_check = "Read the definition of the class $\\mathcal{F}$ (lines 610 to 619) and the standing assumptions (lines 17 to 31): nothing restricts the measures to compact support or finite moments; measures in $\\mathcal{P}(\\mathbb{T}^n \\times \\mathbb{R}^n)$ are arbitrary probability measures."
+
+[[finding]]
+id = "TRAN-THM-7-45-ALPHA-LIMIT"
+kind = "source-error"
+status = "open"
+where = "Theorem 7.45, proof (chapter-weakkam.tex, line 1985)"
+summary = "The proof asserts that a point $y$ of the projected Mather set lies in the $\\alpha$-limit set of the backward characteristic of $u$ from $y$, citing the construction in the proof of Theorem 7.9 and Remark 7.10. That construction concerns only the measure obtained as a limit of time averages along one characteristic, not an arbitrary Mather measure, so the claim is not justified as written. The theorem itself is true; a repair uses Lemma 7.12 (orbits in the Mather set are calibrated), Poincare recurrence for a Mather measure (almost every point of its support is recurrent), the density of recurrent points in the support, and the closedness of the projected Aubry set (Theorem 7.35)."
+evidence = "Remark 7.10 (lines 402 to 405) speaks of the support of the measure constructed in the proof of Theorem 7.9, which is built from a backward characteristic starting at an arbitrary point $x$. A Mather measure whose support contains $y$ need not arise from the characteristic from $y$. The note Projected-Mather-Subset-Aubry. Checked by hand, not in Lean."
+convention_check = "Read the proof of Theorem 7.9 (lines 355 to 397), Remark 7.10 and the proof of Theorem 7.45 (lines 1979 to 2005): no earlier result of the chapter states that points of the Mather set are $\\alpha$-limit points of their own backward characteristics, and no standing convention supplies it."
+
+[[finding]]
+id = "TRAN-BERNSTEIN-PHI-COERCIVE"
+kind = "source-error"
+status = "resolved"
+where = "Proofs of Theorem 7.22 (chapter-weakkam.tex, lines 993 to 996) and Lemma 7.25 (lines 1255 to 1258), and the existence of the solutions of eq:C1 asserted in Remark 7.27"
+summary = "The Bernstein steps end with $\\frac12 H(x_0, p)^2 + D_xH(x_0, p)\\cdot p \\le C$ and conclude $|p| \\le C$ from the standing assumption eq: H weak KAM. That needs $\\Phi(x, p) = \\frac12 H(x, p)^2 + D_xH(x, p)\\cdot p$ to be coercive in $p$ uniformly in $x$, which is an explicit hypothesis of Chapter 1 (Lec7-coercivity of H, chapter1-HJ.tex, line 1290) but does not follow from $H \\in C^2$ with $\\theta I \\le D^2_{pp}H \\le \\theta^{-1} I$: these bound no derivative of $D_xH$ in $p$, so $D_xH$ may grow arbitrarily fast in $p$. The targets whose proofs go through these Bernstein steps now assume the coercivity of $\\Phi$, as Chapter 1 does; whether they hold without it is not settled."
+evidence = "Take $n = 1$, a smooth bump $\\beta$ supported in $(-1/4, 1/4)$ with $\\beta(0) = 1$ and $|\\beta''| \\le B$, a constant $0 < a < 1/(2B)$, and $H(x, p) = p^2/2 + a\\sum_{k \\ge 1} \\beta(p - k)\\sin(2\\pi k^4 x)$. The sum is locally finite, so $H$ is smooth and $\\mathbb{Z}$-periodic in $x$, and $\\frac12 \\le H_{pp} \\le \\frac32$. At $p = k$ and $x$ with $\\cos(2\\pi k^4 x) = -1$, $\\Phi(x, k) = \\frac12 (k^2/2)^2 - 2\\pi a k^5 \\to -\\infty$, so $\\Phi$ is not coercive. Checked by hand, not in Lean. Resolved on 15 December 2026 by the owner's decision, which confirmed the finding: the targets whose proofs need the coercivity of $\\Phi$ assume it, with the predicate that states Chapter 1's Theorem 1.25. They are Theorem 7.22, Lemmas 7.24, 7.25 and 7.26 and the existence for eq:C1 and eq:C2 (Challenges/PDEBase/HamiltonJacobi/ViscousAdjoint.lean), and Theorems 7.23, 7.29 and 7.30 (ViscousAdjointMather.lean); the existence of the stationary adjoint density and of the backward adjoint kernel, and Lemma 7.28, are unchanged. Logged in docs/SPEC_CHANGES.md. The author has not been asked."
+convention_check = "Read the standing assumptions of Chapter 7 (eq: H weak KAM and eq: L weak KAM, lines 17 to 31), which are the only ones the section invokes, and the section from line 902 to line 1440: no growth condition on $D_xH$ is assumed or derived. Chapter 1's Theorem 1.25 states the coercivity of $\\Phi$ as a hypothesis, and Chapter 7 does not refer to it."
+
+[[finding]]
+id = "TRAN-LEM-7-24-REGULARITY"
+kind = "source-error"
+status = "open"
+where = "Lemma 7.24 and its proof (chapter-weakkam.tex, lines 1117 to 1140), and the smoothness asserted in Theorem 7.22 (line 951)"
+summary = "The proof of Lemma 7.24 differentiates eq: cell 0 ep twice in $x_i$, which uses four derivatives of $u^\\varepsilon$, and Theorem 7.22 says $u^\\varepsilon$ is smooth. Under the standing assumption $H \\in C^2$, $H(x, Du^\\varepsilon)$ is in general no better than $C^{1,\\alpha}$ for $u^\\varepsilon \\in C^{2,\\alpha}$, and elliptic regularity gives $u^\\varepsilon \\in C^{3,\\alpha}$ at best, not $C^4$. The formal statement takes classical $C^2$ solutions, as the owner decided on 13 December 2026 (decision 7), so a proof must regularize or argue weakly."
+evidence = "Schauder theory for $\\varepsilon\\Delta u = H(x, Du) - c$: if $H \\in C^2$ and $u \\in C^{2,\\alpha}$ then the right side is $C^{1,\\alpha}$ and $u \\in C^{3,\\alpha}$; one more step needs $H \\in C^{2,\\alpha}$ at least, and $C^4$ regularity of $u$ needs $H \\in C^{3}$ in general. Checked by hand, not in Lean."
+convention_check = "Read the standing assumptions (lines 17 to 31), which ask only $H \\in C^2$, and the statement and proof of Theorem 7.22 (lines 947 to 1035), which assert smoothness without proof; no section of Chapter 7 strengthens the regularity of $H$."
+
+[[finding]]
+id = "TRAN-THM-7-22-SOLUTION-NOTION"
+kind = "deviation"
+status = "open"
+where = "Theorem 7.22 (chapter-weakkam.tex, lines 947 to 960), the adjoint density after eq: adjoint 0 ep (lines 1044 to 1048) and the kernel of eq:sig (lines 1348 to 1350)"
+summary = "Theorem 7.22 asks for a solution $u^\\varepsilon \\in C(\\mathbb{T}^n)$ of the second-order equation eq: cell 0 ep without naming the solution notion, and then says it is smooth; the formalization takes classical $C^2$ solutions, so uniqueness of the constant and of $u^\\varepsilon$ up to constants is among classical solutions, which is weaker than among viscosity solutions. The existence and uniqueness of the nonnegative normalized solution $\\sigma^\\varepsilon$ of eq: adjoint 0 ep, the existence of the solutions of eq:C1 and eq:C2, and the existence and positivity of the kernel of eq:sig are asserted without proof; they are stated as separate targets (existsUnique_stationaryAdjointDensity, existsUnique_regularizedCauchySolution, exists_backwardAdjointKernel), so that the statements taking these objects as hypotheses are not vacuous. The adjoint equations are stated in weak form."
+evidence = "The notes Viscous-Cell-Solution, Viscous-Cell-Problem-Properties, Stationary-Adjoint-Density, Backward-Adjoint-Kernel and the three existence notes, and the owner's decisions of 13 December 2026 in docs/proposals/TRAN-CH7-STATEMENTS.md (decisions 7 and 8)."

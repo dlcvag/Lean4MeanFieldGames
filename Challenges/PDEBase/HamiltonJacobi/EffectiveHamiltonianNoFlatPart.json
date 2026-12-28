@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianNoFlatPart",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianNoFlatPart",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_half_sq_sub_no_flat_part"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

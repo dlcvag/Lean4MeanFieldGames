@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoIntegralProperties",
+  "solution_module": "AnalysisBase.Stochastic.ItoIntegralProperties",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.itoIntegral_add_itoIntegral",
+    "AnalysisBase.Stochastic.itoIntegral_const_mul_add",
+    "AnalysisBase.Stochastic.integral_itoIntegral",
+    "AnalysisBase.Stochastic.aestronglyMeasurable_itoIntegral"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

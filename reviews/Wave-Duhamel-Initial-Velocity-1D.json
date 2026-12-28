@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b52ad3d63c67cdec9f6aedc4587981cc961dc77fbda62dde9e31edd5edefe000",
+    "comparison": "reviews/Wave-Duhamel-Initial-Velocity-1D.codex.comparison.md",
+    "comparison_sha256": "681e206cebad9e846d783c697a70cef60503cdc9d3ac84b882f3e2cfb709ea58",
+    "reviewed_commit": "4e06a5ea527500c22d1396a92658f2c3f2b58018",
+    "date": "2026-12-04T13:35:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b52ad3d63c67cdec9f6aedc4587981cc961dc77fbda62dde9e31edd5edefe000",
+    "comparison": "reviews/Wave-Duhamel-Initial-Velocity-1D.claude.comparison.md",
+    "comparison_sha256": "88d557acfbf7c90ad3cec19f6b3583a2c846cd6c61f8b45ecde49b845a312072",
+    "reviewed_commit": "b769e959ebd46a141cc9d4ff8866fb6b384d34f0",
+    "date": "2026-12-20T08:46:20+00:00"
+  }
+]

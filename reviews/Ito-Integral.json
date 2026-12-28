@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "44ea7ff3a31d600e9d14c3b0605e24775d3d778ae9be4942ff9e6bcfc218ed15",
+    "comparison": "reviews/Ito-Integral.codex.comparison.md",
+    "comparison_sha256": "340570565ad438a9882d502c3e2daaf66be5d6d38986fca5ab749eeea0dcbac7",
+    "reviewed_commit": "17c1ccb58ff77f1e8a6bd755814b539a8948a77d",
+    "date": "2026-12-19T05:39:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "44ea7ff3a31d600e9d14c3b0605e24775d3d778ae9be4942ff9e6bcfc218ed15",
+    "comparison": "reviews/Ito-Integral.antigravity.comparison.md",
+    "comparison_sha256": "08cee44d98f7ae63d613f630a7da75b229e53675fa50d072fc45bb41eb0ce3c8",
+    "reviewed_commit": "c5be8e5814e63911eb6e2a199c2413d5ba4bfe83",
+    "date": "2026-12-19T06:57:47+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7e63977e3012e2fbf142f18ac69779be464ec154dc9085fe1b851e30e5dd9513",
+    "comparison": "reviews/Ito-Integral.codex.comparison.md",
+    "comparison_sha256": "99269c165efe25a189c5653730acd13d1c31feef4558ef4c0fb1ddc5745d4336",
+    "reviewed_commit": "8c533334a513ecadafb9548a6f991dae032b2c5c",
+    "date": "2026-12-19T07:25:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7e63977e3012e2fbf142f18ac69779be464ec154dc9085fe1b851e30e5dd9513",
+    "comparison": "reviews/Ito-Integral.antigravity.comparison.md",
+    "comparison_sha256": "90f1754e09b58c4581d78c2c58fcb5a8d0918ef983e5662db1978bff6abb0499",
+    "reviewed_commit": "a77ac3c2e5ff6d184a32d30d668c88b402c339f0",
+    "date": "2026-12-19T09:54:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7e63977e3012e2fbf142f18ac69779be464ec154dc9085fe1b851e30e5dd9513",
+    "comparison": "reviews/Ito-Integral.codex.comparison.md",
+    "comparison_sha256": "784ed622688589dbdc75a35c5c1d490fe4b2d0120c3a6c119d0aca7eb09ce567",
+    "reviewed_commit": "677ad7757a2b91e5ae7a341a665a2b1503452b6e",
+    "date": "2026-12-19T17:51:55+00:00"
+  }
+]

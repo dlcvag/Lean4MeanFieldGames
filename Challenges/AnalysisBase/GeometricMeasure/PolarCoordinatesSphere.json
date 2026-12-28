@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.PolarCoordinatesSphere",
+  "solution_module": "AnalysisBase.GeometricMeasure.PolarCoordinatesSphere",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.integrable_and_integral_eq_integral_sphere_euclideanHausdorffMeasure",
+    "AnalysisBase.GeometricMeasure.ae_hasDerivAt_integral_ball_eq_integral_sphere_euclideanHausdorffMeasure",
+    "AnalysisBase.GeometricMeasure.euclideanHausdorffMeasure_restrict_sphere_eq_map_toSphere"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

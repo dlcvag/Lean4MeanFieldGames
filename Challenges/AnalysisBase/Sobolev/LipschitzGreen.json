@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.LipschitzGreen",
+  "solution_module": "AnalysisBase.Sobolev.LipschitzGreen",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.integral_gradient_mul_value_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

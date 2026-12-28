@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e57d3877e78d2db771ca77708cd022120311c5df4d8a193c003aedd5226a67eb",
+    "comparison": "reviews/FGU-Limiting-Flux.comparison.md",
+    "reviewed_commit": "32c89800fc788be85cb19674e36fcaef01ec1e3b",
+    "date": "2026-11-04T03:51:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9977a8e44a1ce86137f97975a3141510933a45a13e9fa15ce3b4501019cf235e",
+    "comparison": "reviews/FGU-Limiting-Flux.comparison.md",
+    "comparison_sha256": "a7bb1c0d76b52e7cd81c83b30f22e9efa272b33c86d7d89fbebb67fa5fa6a4ac",
+    "reviewed_commit": "8f63ed1dfd27a887a73e08ef6ee9b8dea2a6e49b",
+    "date": "2026-11-10T22:06:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bd142314245a8358b9097a43d0f4b0f2b444a9e7929a0783b5bf92b756519980",
+    "comparison": "reviews/FGU-Limiting-Flux.antigravity.comparison.md",
+    "comparison_sha256": "0ceabf90a63dd98521e0e2340a24c19a134229c65973002b9b1c87a5aae8b886",
+    "reviewed_commit": "6f03c1eed60b68cf16387107b7b6ab7897f842ae",
+    "date": "2026-11-28T09:36:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bd142314245a8358b9097a43d0f4b0f2b444a9e7929a0783b5bf92b756519980",
+    "comparison": "reviews/FGU-Limiting-Flux.codex.comparison.md",
+    "comparison_sha256": "1ee3b889ae82c6289ca666256d08796a958d0beef94c7cb166135491f8f4a00b",
+    "reviewed_commit": "87c6dd052a630254591c7a921c14904cc5e58120",
+    "date": "2026-11-28T15:38:44+00:00"
+  }
+]

@@ -1,0 +1,9 @@
+id = "MONOTONE-BROWDER-MINTY"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["MONOTONE-BROWDER-MINTY"]
+allowed_paths = [
+  "lean/AnalysisBase/Monotone/BrowderMinty.lean",
+  "docs/proposals/MONOTONE-BROWDER-MINTY.md",
+  "delegated/MONOTONE-BROWDER-MINTY/REPORT.md",
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4bc724fa72bd9c27d72bbfdbef8d40ad8e819f12d93c0487c8bd657a1596139e",
+    "comparison": "reviews/Riemann-Problem-Initial-Data.comparison.md",
+    "comparison_sha256": "e78f4680f011b1dc38610e8ca2213c9763b0572ef2bd46a4d25b08a175b16798",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "4bc724fa72bd9c27d72bbfdbef8d40ad8e819f12d93c0487c8bd657a1596139e",
+    "comparison": "reviews/Riemann-Problem-Initial-Data.claude.comparison.md",
+    "comparison_sha256": "8b6526b0045260c6fc053807e6904490a8fb3e2c848386f91183fba22681b1c4",
+    "reviewed_commit": "00e143cca86456ab6523662afecd1d39d79c9eb1",
+    "date": "2026-11-29T13:56:46+00:00"
+  }
+]

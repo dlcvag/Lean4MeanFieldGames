@@ -1,0 +1,10 @@
+id = "TRAN-PERRON-CAUCHY"
+assigned_to = "antigravity"
+priority = 97
+tasks = ["TRAN-PERRON-CAUCHY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/ViscositySupremum.lean",
+  "lean/PDEBase/HamiltonJacobi/PerronCauchy.lean",
+  "docs/proposals/TRAN-PERRON-CAUCHY.md",
+  "delegated/TRAN-PERRON-CAUCHY/REPORT.md"
+]

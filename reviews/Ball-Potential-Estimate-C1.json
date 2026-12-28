@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "04671f4a622c6a8dd8e8841bf532e9a0b61852f997a23619ea6be205bb7da723",
+    "comparison": "reviews/Ball-Potential-Estimate-C1.comparison.md",
+    "comparison_sha256": "94428af6571fc9b67196a3405519cd27ff0b35df40d67c0b866a70b78ace0bd8",
+    "reviewed_commit": "2a2f23fb89c11d1a6a5d5b42f5e5d34279c58791",
+    "date": "2026-11-24T08:35:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "04671f4a622c6a8dd8e8841bf532e9a0b61852f997a23619ea6be205bb7da723",
+    "comparison": "reviews/Ball-Potential-Estimate-C1.claude.comparison.md",
+    "comparison_sha256": "5946f3837e300885e2cf238f0872d965f6202ba4d003bed0dcb059349af78f6c",
+    "reviewed_commit": "69b092a8e73410ec7b40fc50ce2e0206d1c3907a",
+    "date": "2026-11-27T07:40:48+00:00"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f2dcb99c5cb765d3d35dab4c99ee804a7eb2bedcee11f128c299462e2e03e705",
+    "comparison": "reviews/Distance-Duality.comparison.md",
+    "reviewed_commit": "75f8c219c59510016fac511e1d39344ae40c5a74",
+    "date": "2026-11-03T11:59:02+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "f2dcb99c5cb765d3d35dab4c99ee804a7eb2bedcee11f128c299462e2e03e705",
+    "date": "2026-11-03T12:41:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f2dcb99c5cb765d3d35dab4c99ee804a7eb2bedcee11f128c299462e2e03e705",
+    "comparison": "reviews/Distance-Duality.comparison.md",
+    "reviewed_commit": "079c1f03501cb2c4ef317d011780875caf69d779",
+    "date": "2026-11-03T18:06:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "43ecd7547e24c278a1856a88b7f879f62742fa4027a7bc105ed6967e89343236",
+    "comparison": "reviews/Distance-Duality.comparison.md",
+    "reviewed_commit": "2c19139e2e850842cb4f1edd92af49af4f80355e",
+    "date": "2026-11-10T14:06:26+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "43ecd7547e24c278a1856a88b7f879f62742fa4027a7bc105ed6967e89343236",
+    "comparison": "reviews/Distance-Duality.codex.comparison.md",
+    "comparison_sha256": "2798f8aff80c939a7c9e9e869e4245433394a62bc3a7ebc06a93fedf677cfd00",
+    "reviewed_commit": "754ca74f5174ef13140874cc7e2a40eb22fc60c9",
+    "date": "2026-11-27T07:44:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "aafc113d548c79646ae6bd18386c19fc7393c2daad0870b45a85700832c60e35",
+    "comparison": "reviews/Distance-Duality.codex.comparison.md",
+    "comparison_sha256": "459f5fc9259d8772c5fe6f06ebdba3bfc4b29a27396ae536004caa63c9327507",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "aafc113d548c79646ae6bd18386c19fc7393c2daad0870b45a85700832c60e35",
+    "comparison": "reviews/Distance-Duality.antigravity.comparison.md",
+    "comparison_sha256": "a3a34b65d4212c505082333cd0914b3ea234dd5a94448d324c4c91a618bfc08d",
+    "reviewed_commit": "68821e20c8bda7dd57c0ff51bb71a3010b1b96cd",
+    "date": "2026-11-27T18:55:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "aafc113d548c79646ae6bd18386c19fc7393c2daad0870b45a85700832c60e35",
+    "comparison": "reviews/Distance-Duality.codex.comparison.md",
+    "comparison_sha256": "5a3e890d766fef0dd9d94902db9e24ccfd9781b7c32cd9a77226d50b7d54ca9a",
+    "reviewed_commit": "ce05c18e6f87b5a1a1093efe47f500049d8916dc",
+    "date": "2026-12-08T19:36:21+00:00"
+  }
+]

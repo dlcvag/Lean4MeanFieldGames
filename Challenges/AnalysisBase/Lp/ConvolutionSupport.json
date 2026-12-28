@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.ConvolutionSupport",
+  "solution_module": "AnalysisBase.Lp.ConvolutionSupport",
+  "theorem_names": [
+    "AnalysisBase.Lp.integral_convolution_mul",
+    "AnalysisBase.Lp.essential_support",
+    "AnalysisBase.Lp.essential_support_convolution_subset"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

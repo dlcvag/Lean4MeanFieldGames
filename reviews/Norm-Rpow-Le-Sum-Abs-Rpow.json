@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "21cb7ff2d1e7d4f829c4a197845bad8a91e709271285a26cd1a1d5c86d7bd4b4",
+    "comparison": "reviews/Norm-Rpow-Le-Sum-Abs-Rpow.codex.comparison.md",
+    "comparison_sha256": "c014f7341a0bfc33e75b55325c3c834eeff2b93fd3dcf6600947588784414233",
+    "reviewed_commit": "f33b707d2827e807b983495380fa2dcefa31e194",
+    "date": "2026-12-15T04:32:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "21cb7ff2d1e7d4f829c4a197845bad8a91e709271285a26cd1a1d5c86d7bd4b4",
+    "comparison": "reviews/Norm-Rpow-Le-Sum-Abs-Rpow.antigravity.comparison.md",
+    "comparison_sha256": "a0fd5a8c351296619a309296b6f2348e6ecf743bdfe3403f54410f8702c64584",
+    "reviewed_commit": "a621efc5160d1b4c309839fbc1f0120b591e547a",
+    "date": "2026-12-15T11:16:57+00:00"
+  }
+]

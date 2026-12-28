@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6c4bbb158d4f6d76de6b941e15b3448e6d609e80ec59537b9a4e3534455aa64e",
+    "comparison": "reviews/Ergodic-LQG-MFG-Equilibrium-Iff.comparison.md",
+    "comparison_sha256": "2eb8c5ff0f6af37cf84b86fce87e758016a7fb00e3011088b231589464dd582e",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6c4bbb158d4f6d76de6b941e15b3448e6d609e80ec59537b9a4e3534455aa64e",
+    "comparison": "reviews/Ergodic-LQG-MFG-Equilibrium-Iff.codex.comparison.md",
+    "comparison_sha256": "f005c8603e39ef7e6267c72b6bbbc305421f5d83df8b28c7bdff6bc2abe823f4",
+    "reviewed_commit": "1b98b7d586724f6bab4c3eb4d9d32fb3569ddf06",
+    "date": "2026-12-05T10:07:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-a",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6c4bbb158d4f6d76de6b941e15b3448e6d609e80ec59537b9a4e3534455aa64e",
+    "comparison": "reviews/Ergodic-LQG-MFG-Equilibrium-Iff.claude.comparison.md",
+    "comparison_sha256": "f1c04ce7304faf4eb75817754f3b839e7aa9f7f2495e3db5c30c8c26846c8f15",
+    "reviewed_commit": "2213bfbc5df929e7e0ed8c430ca85776a5268947",
+    "date": "2026-12-05T14:17:03+00:00"
+  }
+]

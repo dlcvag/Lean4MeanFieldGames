@@ -1,0 +1,9 @@
+id = "MONOTONE-ROOT-C1"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["MONOTONE-ROOT-C1"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/MonotoneRootC1.lean",
+  "docs/proposals/MONOTONE-ROOT-C1.md",
+  "delegated/MONOTONE-ROOT-C1/REPORT.md"
+]

@@ -1,0 +1,2175 @@
+{
+  "note": "Clarkson-First-Inequality",
+  "lean": [
+    {
+      "name": "AnalysisBase.Lp.norm_add_rpow_add_norm_sub_rpow_le",
+      "module": "AnalysisBase.Lp.Clarkson",
+      "statement": "sha256:e95594841307d5a6bdd6cad38bf53db53d790fa6f4dc643be66aff0ca13f384b",
+      "proof_digest": "sha256:d8154f8717cdf01a5e8c7e7efb4677a5f3dc0966c2b6db838c1ad760eb61305d"
+    }
+  ],
+  "lean_digest": "sha256:d8154f8717cdf01a5e8c7e7efb4677a5f3dc0966c2b6db838c1ad760eb61305d",
+  "written_from": "sha256:d8154f8717cdf01a5e8c7e7efb4677a5f3dc0966c2b6db838c1ad760eb61305d",
+  "statement_needs": [
+    "Mathlib-AE-Strongly-Measurable",
+    "Mathlib-AE-Eq-Fun",
+    "Mathlib-AE-Eq-Fun-Cast",
+    "Mathlib-E-Lp-Norm",
+    "Mathlib-Lp"
+  ],
+  "proof_needs": [
+    "Mathlib-Lintegral",
+    "Notation"
+  ],
+  "theorems_used": [],
+  "references": [
+    {
+      "key": "brezisFunctionalAnalysisSobolev2010",
+      "locus": "Theorem 4.10, proof, Step 1, inequality (8), p. 95",
+      "pages": [
+        95,
+        95
+      ],
+      "relation": "generalized",
+      "deviations": "Brezis states it as $\\Vert \\tfrac{f+g}{2} \\Vert_p^p + \\Vert \\tfrac{f-g}{2} \\Vert_p^p \\le \\tfrac12 (\\Vert f \\Vert_p^p + \\Vert g \\Vert_p^p)$, which is this inequality divided by $2^p$, and assumes throughout Chapter 4 that the measure is $\\sigma$-finite (p. 89), which this note doesn't. Both are for real-valued functions.",
+      "anchor": "Clarkson's first inequality"
+    }
+  ],
+  "statement_upstream": [
+    "AddSubgroup",
+    "ENNReal",
+    "ENNReal.toReal",
+    "MeasurableSpace",
+    "MeasureTheory.AEEqFun",
+    "MeasureTheory.Lp",
+    "MeasureTheory.Measure",
+    "Real"
+  ],
+  "helpers": [
+    {
+      "name": "AnalysisBase.Lp.abs_rpow_eq_sq_rpow_half",
+      "covered_by": "Absolute powers as powers of squares"
+    },
+    {
+      "name": "AnalysisBase.Lp.eLpNorm_add_pow_add_eLpNorm_sub_pow_le",
+      "covered_by": "Clarkson's inequality for functions"
+    },
+    {
+      "name": "AnalysisBase.Lp.enorm_clarkson_p_ge_two",
+      "covered_by": "The same inequality in $[0, \\infty]$"
+    },
+    {
+      "name": "AnalysisBase.Lp.scalar_clarkson_p_ge_two",
+      "covered_by": "Clarkson's inequality for real numbers"
+    }
+  ],
+  "lemma_pages": [],
+  "proof_upstream": [
+    {
+      "name": "AEMeasurable.pow_const",
+      "module": "Mathlib.MeasureTheory.Group.Arithmetic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "AddCommGroup.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "AddCommGroup.toDivisionAddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "AddCommMonoid.toAddCommSemigroup",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "AddCommSemigroup.toAddCommMagma",
+      "module": "Mathlib.Algebra.Group.Semigroup",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "AddGroup.existsAddOfLE",
+      "module": "Mathlib.Algebra.Order.Monoid.Unbundled.ExistsOfLE",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "AddGroupWithOne.toAddGroup",
+      "module": "Mathlib.Data.Int.Cast.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "AddMonoid.toAddSemigroup",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "AddMonoid.toAddZeroClass",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "AddMonoidWithOne",
+      "module": "Mathlib.Data.Nat.Cast.Defs",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "AddSubgroup.add",
+      "module": "Mathlib.Algebra.Group.Subgroup.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "AddSubgroup.instSetLike",
+      "module": "Mathlib.Algebra.Group.Subgroup.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "AddSubgroup.sub",
+      "module": "Mathlib.Algebra.Group.Subgroup.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Bool",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "CommRing.toNonUnitalCommRing",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "DivInvOneMonoid.toInvOneClass",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "DivisionMonoid.toDivInvOneMonoid",
+      "module": "Mathlib.Algebra.Group.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "DivisionRing.toDivInvMonoid",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "DivisionSemiring.toGroupWithZero",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.hasMeasurablePow",
+      "module": "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instAdd",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instAddCommMonoidWithOne",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instCharZero",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instCommSemiring",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instIsOrderedRing",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instLE",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instOne",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instPartialOrder",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instPowReal",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.NNReal",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instTop",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.instZero",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.measurableSpace",
+      "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "ENNReal.ofNat_ne_top",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.ofReal_add",
+      "module": "Mathlib.Basic.ENNReal.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.ofReal_le_ofReal",
+      "module": "Mathlib.Basic.ENNReal.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.ofReal_le_ofReal_iff",
+      "module": "Mathlib.Basic.ENNReal.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.ofReal_mul",
+      "module": "Mathlib.Basic.ENNReal.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.ofReal_ofNat",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.ofReal_rpow_of_nonneg",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.NNReal",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.ofReal_toReal",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.rpow_ne_top_of_nonneg",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.NNReal",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.toReal_mono",
+      "module": "Mathlib.Basic.ENNReal.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "ENNReal.toReal_ofNat",
+      "module": "Mathlib.Basic.ENNReal.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Eq",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "Eq.mp",
+      "module": "Init.Core",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Eq.mpr",
+      "module": "Init.Core",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Eq.symm",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Eq.trans",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Even.pow_nonneg",
+      "module": "Mathlib.Algebra.Order.Ring.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "False",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "Field.toDivisionRing",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Field.toSemifield",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Filter.univ_mem'",
+      "module": "Mathlib.Order.Filter.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "FloorRing.toFloorSemiring",
+      "module": "Mathlib.Algebra.Order.Floor.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "FloorSemiring.instCharZero",
+      "module": "Mathlib.Algebra.Order.Floor.Defs",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "GroupWithZero.toDivInvMonoid",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "GroupWithZero.toDivisionMonoid",
+      "module": "Mathlib.Algebra.GroupWithZero.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "HPow",
+      "module": "Init.Prelude",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "Int",
+      "module": "Init.Data.Int.Basic",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "Int.negOfNat",
+      "module": "Init.Data.Int.Basic",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Int.rawCast",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "IsOrderedAddMonoid.toAddLeftMono",
+      "module": "Mathlib.Algebra.Order.Monoid.Defs",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "IsOrderedAddMonoid.toAddRightMono",
+      "module": "Mathlib.Algebra.Order.Monoid.Defs",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "IsStrictOrderedRing.toIsOrderedRing",
+      "module": "Mathlib.Algebra.Order.Ring.Defs",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "IsTopologicalRing.toIsSemitopologicalRing",
+      "module": "Mathlib.Topology.Algebra.Ring.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Lattice.toSemilatticeInf",
+      "module": "Mathlib.Order.Defs.Lattice",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsInt.of_raw",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsInt.to_isNat",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsInt.to_raw_eq",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsNNRat.den_nz",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsNNRat.of_raw",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsNNRat.to_isNat",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsNNRat.to_raw_eq",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsNat.of_raw",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsNat.to_isInt",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsNat.to_isNNRat",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.IsNat.to_raw_eq",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.instAddMonoidWithOne",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.instAddMonoidWithOne'",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.instAtLeastTwo",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isInt_add",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isInt_mul",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isInt_neg",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNNRat_add",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNNRat_div",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNNRat_inv_pos",
+      "module": "Mathlib.Tactic.NormNum.Inv",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNNRat_mul",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNat_add",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNat_eq_true",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNat_le_false",
+      "module": "Mathlib.Tactic.NormNum.Ineq",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNat_le_true",
+      "module": "Mathlib.Tactic.NormNum.Ineq",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNat_lt_true",
+      "module": "Mathlib.Tactic.NormNum.Ineq",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNat_mul",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Meta.NormNum.isNat_ofNat",
+      "module": "Mathlib.Tactic.NormNum.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.CancelDenoms.div_subst",
+      "module": "Mathlib.Tactic.CancelDenoms.Core",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.CancelDenoms.sub_subst",
+      "module": "Mathlib.Tactic.CancelDenoms.Core",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Linarith.add_lt_of_le_of_neg",
+      "module": "Mathlib.Tactic.Linarith.Lemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Linarith.add_lt_of_neg_of_le",
+      "module": "Mathlib.Tactic.Linarith.Lemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Linarith.add_neg",
+      "module": "Mathlib.Tactic.Linarith.Lemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Linarith.lt_irrefl",
+      "module": "Mathlib.Tactic.Linarith.Lemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Linarith.mul_neg",
+      "module": "Mathlib.Tactic.Linarith.Lemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Linarith.sub_neg_of_lt",
+      "module": "Mathlib.Tactic.Linarith.Lemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Linarith.sub_nonpos_of_le",
+      "module": "Mathlib.Tactic.Linarith.Lemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Linarith.zero_lt_one",
+      "module": "Mathlib.Tactic.Linarith.Lemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_congr",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_mul",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_overlap_pf",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_overlap_pf_zero",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_pf_add_gt",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_pf_add_lt",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_pf_add_overlap",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_pf_add_zero",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.add_pf_zero_add",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.atom_pf",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.atom_pf'",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.coeff_one",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.div_congr",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.div_pf",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.inv_single",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.mul_add",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.mul_congr",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.mul_pf_left",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.mul_pf_right",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.mul_pow_mul",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.mul_pp_pf_overlap",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.mul_zero",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.neg_add",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.neg_congr",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.neg_mul",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.neg_zero",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.one_pow",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.pow_add",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.pow_bit0",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.pow_congr",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.pow_nat",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.pow_one",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.pow_one_cast_of_isNat",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.pow_zero",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.single_pow",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.sub_congr",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.sub_pf",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.Common.zero_mul",
+      "module": "Mathlib.Tactic.Ring.Common",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.cast_pos",
+      "module": "Mathlib.Tactic.Ring.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.cast_zero",
+      "module": "Mathlib.Tactic.Ring.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.Ring.of_eq",
+      "module": "Mathlib.Tactic.Ring.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.RingNF.add_assoc_rev",
+      "module": "Mathlib.Tactic.Ring.RingNF",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.RingNF.int_rawCast_neg",
+      "module": "Mathlib.Tactic.Ring.RingNF",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.RingNF.mul_assoc_rev",
+      "module": "Mathlib.Tactic.Ring.RingNF",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.RingNF.nat_rawCast_1",
+      "module": "Mathlib.Tactic.Ring.RingNF",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mathlib.Tactic.RingNF.nnrat_rawCast",
+      "module": "Mathlib.Tactic.Ring.RingNF",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.AEEqFun.instAddGroup",
+      "module": "Mathlib.MeasureTheory.Function.AEEqFun",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.AEStronglyMeasurable.add",
+      "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.AEStronglyMeasurable.enorm",
+      "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.AEStronglyMeasurable.sub",
+      "module": "Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.Lp.aestronglyMeasurable",
+      "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.Lp.coeFn_add",
+      "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.Lp.coeFn_sub",
+      "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.Lp.eLpNorm_ne_top",
+      "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.Lp.instNorm",
+      "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.Lp.instNormedAddCommGroup",
+      "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.Lp.norm_def",
+      "module": "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.Measure.instFunLike",
+      "module": "Mathlib.MeasureTheory.Measure.MeasureSpaceDef",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.Measure.instOuterMeasureClass",
+      "module": "Mathlib.MeasureTheory.Measure.MeasureSpaceDef",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "MeasureTheory.eLpNorm'",
+      "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.eLpNorm_congr_ae",
+      "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.eLpNorm_eq_eLpNorm'",
+      "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.lintegral_add_left'",
+      "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Add",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.lintegral_const_mul'",
+      "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Add",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.lintegral_mono_ae",
+      "module": "Mathlib.MeasureTheory.Integral.Lebesgue.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "MeasureTheory.lintegral_rpow_enorm_eq_rpow_eLpNorm'",
+      "module": "Mathlib.MeasureTheory.Function.LpSeminorm.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Mul",
+      "module": "Init.Prelude",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "NNNorm.toENorm",
+      "module": "Mathlib.Analysis.Normed.Group.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NNRat.rawCast",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "NNReal.coe_le_coe",
+      "module": "Mathlib.Basic.NNReal.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "NNReal.coe_nonneg",
+      "module": "Mathlib.Basic.NNReal.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "NNReal.instPartialOrder",
+      "module": "Mathlib.Basic.NNReal.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NNReal.instPowReal",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.NNReal",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NNReal.instSemiring",
+      "module": "Mathlib.Basic.NNReal.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NNReal.rpow_add_le_mul_rpow_add_rpow",
+      "module": "Mathlib.Analysis.MeanInequalitiesPow",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "NPow.toPow",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Nat",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "Nat.cast_one",
+      "module": "Mathlib.Data.Nat.Cast.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Nat.cast_zero",
+      "module": "Mathlib.Data.Nat.Cast.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Nat.instAddMonoidWithOne",
+      "module": "Mathlib.Algebra.Ring.Nat",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Nat.instAtLeastTwoHAddOfNat",
+      "module": "Mathlib.Data.Nat.Init",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Nat.instCommSemiring",
+      "module": "Mathlib.Algebra.Ring.Nat",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Nat.instNeZeroSucc",
+      "module": "Init.Data.Nat.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Nat.instSemiring",
+      "module": "Mathlib.Algebra.Ring.Nat",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Nat.mul",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Nat.rawCast",
+      "module": "Mathlib.Tactic.NormNum.Result",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "Ne",
+      "module": "Init.Core",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "NonAssocSemiring.toAddCommMonoidWithOne",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NonUnitalCommRing.toNonUnitalCommSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NonUnitalSeminormedRing.toSeminormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Ring.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NormedAddCommGroup.toSeminormedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "NormedCommRing.toSeminormedCommRing",
+      "module": "Mathlib.Analysis.Normed.Ring.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "One.toOfNat1",
+      "module": "Init.Data.Zero",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Pi.instAdd",
+      "module": "Mathlib.Algebra.Notation.Pi.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Pi.instSub",
+      "module": "Mathlib.Algebra.Notation.Pi.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.add_rpow_le_rpow_add",
+      "module": "Mathlib.Analysis.MeanInequalitiesPow",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Real.commRing",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.enorm_eq_ofReal_abs",
+      "module": "Mathlib.Analysis.Normed.Group.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Real.instAdd",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instAddCommGroup",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instAddCommMonoid",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instAddGroup",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instAddMonoid",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instCommSemiring",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instDivInvMonoid",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instField",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instFloorRing",
+      "module": "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instIsOrderedAddMonoid",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Real.instIsOrderedRing",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Real.instIsStrictOrderedRing",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Real.instLE",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instLT",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instMonoid",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instMul",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instNatCast",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instOne",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instPow",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instPreorder",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instRing",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instSemigroup",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instStarOrderedRing",
+      "module": "Mathlib.Algebra.Order.Star.Real",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "Real.instSub",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.instZero",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.lattice",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.linearOrder",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.measurableSpace",
+      "module": "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.mul_rpow",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Real.normedAddCommGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Real",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.normedCommRing",
+      "module": "Mathlib.Analysis.Normed.Ring.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.partialOrder",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.pseudoMetricSpace",
+      "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Real.rpow_add",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Real.rpow_mul",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Real.rpow_nonneg",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Real.rpow_two",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "Real.semiring",
+      "module": "Mathlib.Basic.Real.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Ring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "Ring.toAddCommGroup",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Ring.toAddGroupWithOne",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Semifield.toDivisionSemiring",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "SeminormedAddCommGroup.toIsTopologicalAddGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Uniform",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "SeminormedAddCommGroup.toSeminormedAddGroup",
+      "module": "Mathlib.Analysis.Normed.Group.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "SeminormedAddGroup.toESeminormedAddMonoid",
+      "module": "Mathlib.Analysis.Normed.Group.Continuity",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "SeminormedAddGroup.toNNNorm",
+      "module": "Mathlib.Analysis.Normed.Group.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "SeminormedCommRing.toNonUnitalSeminormedCommRing",
+      "module": "Mathlib.Analysis.Normed.Ring.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Semiring.toNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Set.instMembership",
+      "module": "Mathlib.Data.Set.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "SetLike.instMembership",
+      "module": "Mathlib.Basic.SetLike.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "StarOrderedRing.toExistsAddOfLE",
+      "module": "Mathlib.Algebra.Order.Star.Basic",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "SubNegZeroMonoid.toNegZeroClass",
+      "module": "Mathlib.Algebra.Group.DivInvMonoid",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "SubtractionMonoid.toSubNegZeroMonoid",
+      "module": "Mathlib.Algebra.Group.Basic",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "Subtype",
+      "module": "Init.Prelude",
+      "kind": "structure",
+      "instance": false
+    },
+    {
+      "name": "True",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "instance": false
+    },
+    {
+      "name": "Zero.toOfNat0",
+      "module": "Init.Data.Zero",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "abs_nonneg",
+      "module": "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "absurd",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "add_nonneg",
+      "module": "Mathlib.Algebra.Order.Monoid.Unbundled.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "add_zero",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "congr",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "congrArg",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "congrFun'",
+      "module": "Init.Prelude",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "eq_self",
+      "module": "Init.SimpLemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "eq_true",
+      "module": "Init.SimpLemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "even_two_mul",
+      "module": "Mathlib.Algebra.Ring.Parity",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "id",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "inferInstance",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "instDistribLatticeOfLinearOrder",
+      "module": "Mathlib.Order.Lattice",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instDistribOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instHAdd",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instHDiv",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instHMul",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instHPow",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instHSub",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instIsTopologicalAddGroupReal",
+      "module": "Mathlib.Topology.Algebra.Ring.Real",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "instIsTopologicalRingReal",
+      "module": "Mathlib.Topology.Algebra.Ring.Real",
+      "kind": "theorem",
+      "instance": true
+    },
+    {
+      "name": "instMulZeroClassOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instMulZeroOneClassOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instOfNatAtLeastTwo",
+      "module": "Mathlib.Data.Nat.Cast.Defs",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instOfNatNat",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instStarRingReal",
+      "module": "Mathlib.Basic.Real.Star",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instTransEq",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instTransEq_1",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "instTransLE",
+      "module": "Mathlib.Order.Defs.PartialOrder",
+      "kind": "def",
+      "instance": true
+    },
+    {
+      "name": "le_of_lt",
+      "module": "Mathlib.Order.Defs.PartialOrder",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "le_of_not_gt",
+      "module": "Mathlib.Order.Defs.LinearOrder",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "le_trans",
+      "module": "Mathlib.Order.Defs.PartialOrder",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "lt_of_lt_of_le",
+      "module": "Mathlib.Order.Defs.PartialOrder",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "mul_assoc",
+      "module": "Mathlib.Algebra.Group.Semigroup",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "mul_le_mul_of_nonneg_left",
+      "module": "Mathlib.Algebra.Order.GroupWithZero.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "mul_nonneg",
+      "module": "Mathlib.Algebra.Order.GroupWithZero.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "mul_one",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "neg_neg_of_pos",
+      "module": "Mathlib.Algebra.Order.Group.Defs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "norm_nonneg",
+      "module": "Mathlib.Analysis.Normed.Group.Basic",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "of_eq_true",
+      "module": "Init.SimpLemmas",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "pow_one",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "rfl",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "instance": false
+    },
+    {
+      "name": "sq_abs",
+      "module": "Mathlib.Algebra.Order.Ring.Abs",
+      "kind": "theorem",
+      "instance": false
+    },
+    {
+      "name": "sq_nonneg",
+      "module": "Mathlib.Algebra.Order.Ring.Unbundled.Basic",
+      "kind": "theorem",
+      "instance": false
+    }
+  ],
+  "citations": [
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "Real.add_rpow_le_rpow_add",
+      "resolves_to": [
+        {
+          "name": "Real.add_rpow_le_rpow_add",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "NNReal.rpow_add_le_mul_rpow_add_rpow",
+      "resolves_to": [
+        {
+          "name": "NNReal.rpow_add_le_mul_rpow_add_rpow",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "eLpNorm_eq_eLpNorm'",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.eLpNorm_eq_eLpNorm'",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "lintegral_rpow_enorm_eq_rpow_eLpNorm'",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.lintegral_rpow_enorm_eq_rpow_eLpNorm'",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "lintegral_add_left'",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.lintegral_add_left'",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "lintegral_const_mul'",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.lintegral_const_mul'",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "lintegral_mono_ae",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.lintegral_mono_ae",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "Lp.aestronglyMeasurable",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.Lp.aestronglyMeasurable",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "Lp.norm_def",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.Lp.norm_def",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "Lp.eLpNorm_ne_top",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.Lp.eLpNorm_ne_top",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "Lp.coeFn_add",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.Lp.coeFn_add",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "place": "Standard results used",
+      "kind": "lean",
+      "target": "Lp.coeFn_sub",
+      "resolves_to": [
+        {
+          "name": "MeasureTheory.Lp.coeFn_sub",
+          "as": "upstream"
+        }
+      ],
+      "verified": true
+    }
+  ],
+  "unmentioned": [
+    "AEMeasurable.pow_const",
+    "ENNReal.ofNat_ne_top",
+    "ENNReal.ofReal_add",
+    "ENNReal.ofReal_le_ofReal",
+    "ENNReal.ofReal_le_ofReal_iff",
+    "ENNReal.ofReal_mul",
+    "ENNReal.ofReal_ofNat",
+    "ENNReal.ofReal_rpow_of_nonneg",
+    "ENNReal.ofReal_toReal",
+    "ENNReal.rpow_ne_top_of_nonneg",
+    "ENNReal.toReal_mono",
+    "ENNReal.toReal_ofNat",
+    "Even.pow_nonneg",
+    "Filter.univ_mem'",
+    "Mathlib.Meta.NormNum.IsInt.of_raw",
+    "Mathlib.Meta.NormNum.IsInt.to_isNat",
+    "Mathlib.Meta.NormNum.IsInt.to_raw_eq",
+    "Mathlib.Meta.NormNum.IsNNRat.den_nz",
+    "Mathlib.Meta.NormNum.IsNNRat.of_raw",
+    "Mathlib.Meta.NormNum.IsNNRat.to_isNat",
+    "Mathlib.Meta.NormNum.IsNNRat.to_raw_eq",
+    "Mathlib.Meta.NormNum.IsNat.of_raw",
+    "Mathlib.Meta.NormNum.IsNat.to_isInt",
+    "Mathlib.Meta.NormNum.IsNat.to_isNNRat",
+    "Mathlib.Meta.NormNum.IsNat.to_raw_eq",
+    "Mathlib.Meta.NormNum.instAtLeastTwo",
+    "Mathlib.Meta.NormNum.isInt_add",
+    "Mathlib.Meta.NormNum.isInt_mul",
+    "Mathlib.Meta.NormNum.isInt_neg",
+    "Mathlib.Meta.NormNum.isNNRat_add",
+    "Mathlib.Meta.NormNum.isNNRat_div",
+    "Mathlib.Meta.NormNum.isNNRat_inv_pos",
+    "Mathlib.Meta.NormNum.isNNRat_mul",
+    "Mathlib.Meta.NormNum.isNat_add",
+    "Mathlib.Meta.NormNum.isNat_eq_true",
+    "Mathlib.Meta.NormNum.isNat_le_false",
+    "Mathlib.Meta.NormNum.isNat_le_true",
+    "Mathlib.Meta.NormNum.isNat_lt_true",
+    "Mathlib.Meta.NormNum.isNat_mul",
+    "Mathlib.Meta.NormNum.isNat_ofNat",
+    "Mathlib.Tactic.CancelDenoms.div_subst",
+    "Mathlib.Tactic.CancelDenoms.sub_subst",
+    "Mathlib.Tactic.Linarith.add_lt_of_le_of_neg",
+    "Mathlib.Tactic.Linarith.add_lt_of_neg_of_le",
+    "Mathlib.Tactic.Linarith.add_neg",
+    "Mathlib.Tactic.Linarith.lt_irrefl",
+    "Mathlib.Tactic.Linarith.mul_neg",
+    "Mathlib.Tactic.Linarith.sub_neg_of_lt",
+    "Mathlib.Tactic.Linarith.sub_nonpos_of_le",
+    "Mathlib.Tactic.Linarith.zero_lt_one",
+    "Mathlib.Tactic.Ring.Common.add_congr",
+    "Mathlib.Tactic.Ring.Common.add_mul",
+    "Mathlib.Tactic.Ring.Common.add_overlap_pf",
+    "Mathlib.Tactic.Ring.Common.add_overlap_pf_zero",
+    "Mathlib.Tactic.Ring.Common.add_pf_add_gt",
+    "Mathlib.Tactic.Ring.Common.add_pf_add_lt",
+    "Mathlib.Tactic.Ring.Common.add_pf_add_overlap",
+    "Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero",
+    "Mathlib.Tactic.Ring.Common.add_pf_add_zero",
+    "Mathlib.Tactic.Ring.Common.add_pf_zero_add",
+    "Mathlib.Tactic.Ring.Common.atom_pf",
+    "Mathlib.Tactic.Ring.Common.atom_pf'",
+    "Mathlib.Tactic.Ring.Common.coeff_one",
+    "Mathlib.Tactic.Ring.Common.div_congr",
+    "Mathlib.Tactic.Ring.Common.div_pf",
+    "Mathlib.Tactic.Ring.Common.inv_single",
+    "Mathlib.Tactic.Ring.Common.mul_add",
+    "Mathlib.Tactic.Ring.Common.mul_congr",
+    "Mathlib.Tactic.Ring.Common.mul_pf_left",
+    "Mathlib.Tactic.Ring.Common.mul_pf_right",
+    "Mathlib.Tactic.Ring.Common.mul_pow_mul",
+    "Mathlib.Tactic.Ring.Common.mul_pp_pf_overlap",
+    "Mathlib.Tactic.Ring.Common.mul_zero",
+    "Mathlib.Tactic.Ring.Common.neg_add",
+    "Mathlib.Tactic.Ring.Common.neg_congr",
+    "Mathlib.Tactic.Ring.Common.neg_mul",
+    "Mathlib.Tactic.Ring.Common.neg_zero",
+    "Mathlib.Tactic.Ring.Common.one_pow",
+    "Mathlib.Tactic.Ring.Common.pow_add",
+    "Mathlib.Tactic.Ring.Common.pow_bit0",
+    "Mathlib.Tactic.Ring.Common.pow_congr",
+    "Mathlib.Tactic.Ring.Common.pow_nat",
+    "Mathlib.Tactic.Ring.Common.pow_one",
+    "Mathlib.Tactic.Ring.Common.pow_one_cast_of_isNat",
+    "Mathlib.Tactic.Ring.Common.pow_zero",
+    "Mathlib.Tactic.Ring.Common.single_pow",
+    "Mathlib.Tactic.Ring.Common.sub_congr",
+    "Mathlib.Tactic.Ring.Common.sub_pf",
+    "Mathlib.Tactic.Ring.Common.zero_mul",
+    "Mathlib.Tactic.Ring.cast_pos",
+    "Mathlib.Tactic.Ring.cast_zero",
+    "Mathlib.Tactic.Ring.of_eq",
+    "Mathlib.Tactic.RingNF.add_assoc_rev",
+    "Mathlib.Tactic.RingNF.int_rawCast_neg",
+    "Mathlib.Tactic.RingNF.mul_assoc_rev",
+    "Mathlib.Tactic.RingNF.nat_rawCast_1",
+    "Mathlib.Tactic.RingNF.nnrat_rawCast",
+    "MeasureTheory.AEStronglyMeasurable.add",
+    "MeasureTheory.AEStronglyMeasurable.enorm",
+    "MeasureTheory.AEStronglyMeasurable.sub",
+    "MeasureTheory.eLpNorm_congr_ae",
+    "NNReal.coe_le_coe",
+    "NNReal.coe_nonneg",
+    "Nat.cast_one",
+    "Nat.cast_zero",
+    "Real.enorm_eq_ofReal_abs",
+    "Real.mul_rpow",
+    "Real.rpow_add",
+    "Real.rpow_mul",
+    "Real.rpow_nonneg",
+    "Real.rpow_two",
+    "abs_nonneg",
+    "add_nonneg",
+    "add_zero",
+    "even_two_mul",
+    "le_of_lt",
+    "le_of_not_gt",
+    "le_trans",
+    "lt_of_lt_of_le",
+    "mul_assoc",
+    "mul_le_mul_of_nonneg_left",
+    "mul_nonneg",
+    "mul_one",
+    "neg_neg_of_pos",
+    "norm_nonneg",
+    "pow_one",
+    "sq_abs",
+    "sq_nonneg"
+  ]
+}

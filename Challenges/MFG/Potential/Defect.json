@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.MFG.Potential.Defect",
+  "solution_module": "MFG.Potential.Defect",
+  "theorem_names": [
+    "MFG.Potential.coupling_fenchel_defect_nonneg_and_eq_zero_iff",
+    "MFG.Potential.clipped_source_preserves_conjugate_and_identifies_coupling",
+    "MFG.Potential.hamiltonian_flux_defect_nonneg",
+    "MFG.Potential.hamiltonian_flux_defect_eq_zero_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

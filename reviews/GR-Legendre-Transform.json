@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a1b8a43b426f0573415299dd8563fd143bca8fec07a83174a7676573ab97b394",
+    "comparison": "reviews/GR-Legendre-Transform.comparison.md",
+    "comparison_sha256": "5e67b992f2e0c9f4db886377bb3914c54e764e21ed924178a09e384065cc36c8",
+    "reviewed_commit": "ad8e1d876ff33ec7f8fe4419a3cace7e34f0a6f2",
+    "date": "2026-12-01T07:56:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a1b8a43b426f0573415299dd8563fd143bca8fec07a83174a7676573ab97b394",
+    "comparison": "reviews/GR-Legendre-Transform.antigravity.comparison.md",
+    "comparison_sha256": "e1acf7ed6ce54affbef7b987b519ed5ebc7f5a426f0936335b5e67e5200ab5ec",
+    "reviewed_commit": "f97e14b21ca4880797d84170036fc54e4cc1b873",
+    "date": "2026-12-02T04:52:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a1b8a43b426f0573415299dd8563fd143bca8fec07a83174a7676573ab97b394",
+    "comparison": "reviews/GR-Legendre-Transform.antigravity.comparison.md",
+    "comparison_sha256": "1730946a5775b0a34847ed0ff33fbbe9fc6deb7d0005bc968dbcd2081c4b6e92",
+    "reviewed_commit": "60c60860691a5b852cae73c7e0efb419ff29bf0d",
+    "date": "2026-12-02T14:44:48+00:00"
+  }
+]

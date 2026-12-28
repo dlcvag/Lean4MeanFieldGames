@@ -1,0 +1,11 @@
+id = "BOX-TRACE-CONTRACT"
+assigned_to = "codex"
+tasks = ["BOX-TRACE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Interval-C1-Endpoint-Bound.md",
+  "vault/AnalysisBase/Sobolev/Box-C1-Face-Trace-Inequality.md",
+  "vault/AnalysisBase/Sobolev/Box-C1-Slice-Holder.md",
+  "Challenges/AnalysisBase/Sobolev/BoxTrace.lean",
+  "Challenges/AnalysisBase/Sobolev/BoxTrace.json",
+  "delegated/BOX-TRACE-CONTRACT/REPORT.md",
+]

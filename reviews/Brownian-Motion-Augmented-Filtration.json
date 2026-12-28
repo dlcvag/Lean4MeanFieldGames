@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8ba8d6715a330637c2c3e360b80510d166d9b07cac3ddef23063186dd34ae455",
+    "comparison": "reviews/Brownian-Motion-Augmented-Filtration.codex.comparison.md",
+    "comparison_sha256": "4eb149cba9c18909faa1bd874d23a9a1ac49d8403fff2db7df6932ea693485bd",
+    "reviewed_commit": "dc5309a62b33725699e9362d5ccc4d9b75b93c0d",
+    "date": "2026-12-19T05:58:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ba8d6715a330637c2c3e360b80510d166d9b07cac3ddef23063186dd34ae455",
+    "comparison": "reviews/Brownian-Motion-Augmented-Filtration.antigravity.comparison.md",
+    "comparison_sha256": "b60f00460b6fbd81ebe9354c67d64734a29d14129d087f77df94411de3eb0e93",
+    "reviewed_commit": "ee3c6694a7dc60673ec01aeb32a3c9b311766e32",
+    "date": "2026-12-19T07:44:08+00:00"
+  }
+]

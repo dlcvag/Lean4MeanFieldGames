@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "44b6549f81b67a64dacc8fa84763f213f95cb7714ccf8564f409cc161d85f1a2",
+    "comparison": "reviews/Torus-Weak-Gradient-Zero-On-Level-Set.comparison.md",
+    "comparison_sha256": "46808b7723683fb9ec40142ddedfc3374f73fc274420bc4b79a0930addd4a3ee",
+    "reviewed_commit": "c240617bf7b7cb75cb25a15597fd5e5aa9c01027",
+    "date": "2026-11-28T07:19:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "44b6549f81b67a64dacc8fa84763f213f95cb7714ccf8564f409cc161d85f1a2",
+    "comparison": "reviews/Torus-Weak-Gradient-Zero-On-Level-Set.claude.comparison.md",
+    "comparison_sha256": "a7f4957261a3ccc4d328cc46da568c22b979f62466cb19e59d4d8a4d619946d5",
+    "reviewed_commit": "f253cfade7e0a1d5f950200e3fd12045e661b313",
+    "date": "2026-11-28T21:33:51+00:00"
+  }
+]

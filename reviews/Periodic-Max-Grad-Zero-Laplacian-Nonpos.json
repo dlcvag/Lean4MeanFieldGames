@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "96a673fa9b437a4e84e7a77895d0aacc6b00181e1e690dac044e411f68fabb5b",
+    "comparison": "reviews/Periodic-Max-Grad-Zero-Laplacian-Nonpos.codex.comparison.md",
+    "comparison_sha256": "cdd718ee46c4874b538dcdf8021c881cbcc494ccd9e1652c63b821f730fabf8b",
+    "reviewed_commit": "4e06a5ea527500c22d1396a92658f2c3f2b58018",
+    "date": "2026-12-04T13:35:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "96a673fa9b437a4e84e7a77895d0aacc6b00181e1e690dac044e411f68fabb5b",
+    "comparison": "reviews/Periodic-Max-Grad-Zero-Laplacian-Nonpos.codex.comparison.md",
+    "comparison_sha256": "0b821bd04145e499718b9f158d87c14a70ea36fa956b11e69cce5cb991671dbb",
+    "reviewed_commit": "c0e1c61736d3ac712c6c3a2985899e1162e11942",
+    "date": "2026-12-06T12:09:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "96a673fa9b437a4e84e7a77895d0aacc6b00181e1e690dac044e411f68fabb5b",
+    "comparison": "reviews/Periodic-Max-Grad-Zero-Laplacian-Nonpos.codex.comparison.md",
+    "comparison_sha256": "4d8406002d0f6ac7d9055364e57952608471453d03c2067f3437fcc6de54da8c",
+    "reviewed_commit": "6107274b009f0263442b8a92137980a20059f51b",
+    "date": "2026-12-10T05:02:05+00:00"
+  }
+]

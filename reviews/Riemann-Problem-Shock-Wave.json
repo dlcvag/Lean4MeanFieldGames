@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6044b10c401902f6c2cce690f74018b221ce43c8173ebb46683be3714bfdc057",
+    "comparison": "reviews/Riemann-Problem-Shock-Wave.comparison.md",
+    "comparison_sha256": "dcbc90c7808ba3229a3cb50c15217607c43f4471c95a30d4225c7809252b051c",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9adecb5b9e6632a5d9da7b0f3a8d83d49ddbc07ce4158faf1e0b2f8bde792ec4",
+    "comparison": "reviews/Riemann-Problem-Shock-Wave.codex.comparison.md",
+    "comparison_sha256": "ec48b2b65957924d4dd8fb25fd0369f69226773cfa1954be156a5083c4f53b7e",
+    "reviewed_commit": "748931b5f801866d585d4f0500b75748605bf8f3",
+    "date": "2026-12-05T10:01:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9adecb5b9e6632a5d9da7b0f3a8d83d49ddbc07ce4158faf1e0b2f8bde792ec4",
+    "comparison": "reviews/Riemann-Problem-Shock-Wave.claude.comparison.md",
+    "comparison_sha256": "6f1672aad2f9d34da85cf5859d65170d7a7d7062bc6723f290d65fe87914c61b",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

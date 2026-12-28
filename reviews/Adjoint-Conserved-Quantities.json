@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "439154276b6e632037f9ff1864efef417d5f571ee5d293874c57faa33e11b17b",
+    "comparison": "reviews/Adjoint-Conserved-Quantities.codex.comparison.md",
+    "comparison_sha256": "8739a0dd03ffb32a4d59e052ab3cccb02627aaaa1171f2279452af97726abf60",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  }
+]

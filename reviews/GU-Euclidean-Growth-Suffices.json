@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7b0c8a812f2006f014735ce72c211b71c5f0086eb2be67b4466a0eb40876acab",
+    "comparison": "reviews/GU-Euclidean-Growth-Suffices.codex.comparison.md",
+    "comparison_sha256": "cada8c42199e2f426b323154c9a8d6ac27c33055789cb351323f5acfd085ee16",
+    "reviewed_commit": "8659b4c4a282d6d7c723a9242c98c88174900dca",
+    "date": "2026-12-26T20:09:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "75508e96736b7932d8ec055a8033b2dd0f383262d8b6085cd573dca341d85453",
+    "comparison": "reviews/GU-Euclidean-Growth-Suffices.codex.comparison.md",
+    "comparison_sha256": "2bfb6339b36808c0ce6042611c355561656a962fe5e9ffbfeed74561aecf0cf0",
+    "reviewed_commit": "e9e824138deca65a1cb2ef4b7b111fd2b9d8523f",
+    "date": "2026-12-26T20:49:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "75508e96736b7932d8ec055a8033b2dd0f383262d8b6085cd573dca341d85453",
+    "comparison": "reviews/GU-Euclidean-Growth-Suffices.antigravity.comparison.md",
+    "comparison_sha256": "6eab46b957e0251ffeb6f561c1ca4f20d43e71612f5ddf0a8069b2c669e3165e",
+    "reviewed_commit": "b335a017fc49a65c88bce2a38b47f1c86cc33ed1",
+    "date": "2026-12-26T21:54:53+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7ab04e734f9c507dece9c801181509dbcf17a9370e39d27f4e2bf40b00b08a77",
+    "comparison": "reviews/Self-Adjoint-Spectrum-Bounds.comparison.md",
+    "comparison_sha256": "e0435ecb1baff6cf3ed6c3c7cb3d334227c1cf177d3d014b5be5652fd421b699",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "7ab04e734f9c507dece9c801181509dbcf17a9370e39d27f4e2bf40b00b08a77",
+    "comparison": "reviews/Self-Adjoint-Spectrum-Bounds.claude.comparison.md",
+    "comparison_sha256": "ca43b84e5cebf02177bcec612f36c88a85a8b7e8590d57e9eaab1327d1fa3692",
+    "reviewed_commit": "c633caff70a6ac3c88f17880de3bed8291ff4435",
+    "date": "2026-11-28T23:31:40+00:00"
+  }
+]

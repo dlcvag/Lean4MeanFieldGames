@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.Papers.GomesRicciardi2026.MainTheorems",
+  "solution_module": "Papers.GomesRicciardi2026.MainTheorems",
+  "theorem_names": [
+    "GomesRicciardiChallenge.thm_mainalt_existence",
+    "GomesRicciardiChallenge.thm_mainalt_uniqueness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

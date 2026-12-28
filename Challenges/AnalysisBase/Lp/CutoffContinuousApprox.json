@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.CutoffContinuousApprox",
+  "solution_module": "AnalysisBase.Lp.CutoffContinuousApprox",
+  "theorem_names": [
+    "AnalysisBase.Lp.continuous_infDist_cutoff",
+    "AnalysisBase.Lp.infDist_cutoff_nonneg",
+    "AnalysisBase.Lp.infDist_cutoff_le_one",
+    "AnalysisBase.Lp.infDist_cutoff_of_mem",
+    "AnalysisBase.Lp.eventually_infDist_cutoff_eq_zero",
+    "AnalysisBase.Lp.exists_continuous_tendsto_ae_eqOn_of_measure_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

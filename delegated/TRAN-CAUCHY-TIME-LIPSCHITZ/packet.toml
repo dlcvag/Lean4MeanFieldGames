@@ -1,0 +1,9 @@
+id = "TRAN-CAUCHY-TIME-LIPSCHITZ"
+assigned_to = "antigravity"
+priority = 111
+tasks = ["TRAN-CAUCHY-TIME-LIPSCHITZ"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/CauchyLipschitz.lean",
+  "docs/proposals/TRAN-CAUCHY-TIME-LIPSCHITZ.md",
+  "delegated/TRAN-CAUCHY-TIME-LIPSCHITZ/REPORT.md"
+]

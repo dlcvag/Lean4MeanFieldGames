@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f31513b0b9e3239847c1969b782a4a6bcb177c79223bbe0181e1395925aa04b7",
+    "comparison": "reviews/Effective-Hamiltonian-Mechanical-Minimum.codex.comparison.md",
+    "comparison_sha256": "717d1c2087cf59855f003a049cd838a9e276b060bb9fd4e5da7746b942d5bf51",
+    "reviewed_commit": "b4a5112d18ed094cffe1e0d008f9c303443cd956",
+    "date": "2026-12-11T09:22:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f31513b0b9e3239847c1969b782a4a6bcb177c79223bbe0181e1395925aa04b7",
+    "comparison": "reviews/Effective-Hamiltonian-Mechanical-Minimum.antigravity.comparison.md",
+    "comparison_sha256": "0a63646d0d6466b1b756ef19b08ee602631e26c54d758d7aca33cd3289bb0f38",
+    "reviewed_commit": "d94e4db42ae7f2b91103c79680d29f2899cd7482",
+    "date": "2026-12-11T11:54:17+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4bab09a63340ff80c180315bf9ed72b0c16cc96ea93e7cdb1e435a4a8d7eee88",
+    "comparison": "reviews/Effective-Hamiltonian-Mechanical-Minimum.codex.comparison.md",
+    "comparison_sha256": "e4add48ff9cbd3c3acbf86718d6818b8a32455b5fcf02dcb185b80bdd9339ea6",
+    "reviewed_commit": "7dfe30226a85c88e0bf6690347b974e14d2e77d9",
+    "date": "2026-12-11T17:58:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4bab09a63340ff80c180315bf9ed72b0c16cc96ea93e7cdb1e435a4a8d7eee88",
+    "comparison": "reviews/Effective-Hamiltonian-Mechanical-Minimum.antigravity.comparison.md",
+    "comparison_sha256": "feac40c87c8cc855676d7009b55b29b2706b838c6164b76290571bdf677a29e0",
+    "reviewed_commit": "fa859170557f89441c7f8b844a2d6740c6cc28c9",
+    "date": "2026-12-11T18:34:43+00:00"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.Cylinder",
+  "solution_module": "AnalysisBase.Sobolev.Cylinder",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.Cylinder.weakGraph_isClosed",
+    "AnalysisBase.Sobolev.Cylinder.sobolevGraph_complete",
+    "AnalysisBase.Sobolev.Cylinder.sobolevGraph_reflexive",
+    "AnalysisBase.Sobolev.Cylinder.sobolevGraph_separableDual",
+    "AnalysisBase.Sobolev.Cylinder.ae_eq_zero_of_integral_c1PeriodicTest_interiorTime",
+    "AnalysisBase.Sobolev.Cylinder.HasWeakTimeDeriv.unique",
+    "AnalysisBase.Sobolev.Cylinder.HasWeakSpaceDeriv.unique",
+    "AnalysisBase.Sobolev.Cylinder.valueMap_injective"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

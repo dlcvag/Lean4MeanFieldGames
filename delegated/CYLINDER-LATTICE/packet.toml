@@ -1,0 +1,8 @@
+id = "CYLINDER-LATTICE"
+assigned_to = "antigravity"
+tasks = ["CYLINDER-LATTICE"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/CylinderLattice.lean",
+  "docs/proposals/CYLINDER-LATTICE.md",
+  "delegated/CYLINDER-LATTICE/REPORT.md",
+]

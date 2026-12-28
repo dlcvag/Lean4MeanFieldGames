@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-coupling",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5dab893d10c95be2ff66a85b5829e4b497ee0b0fa5d91d2d49664b5a2799d211",
+    "comparison": "reviews/Coupling-Endpoint.comparison.md",
+    "reviewed_commit": "2ba6f0978e6a656fadf4fa7c3349cba0ee37584e",
+    "date": "2026-11-04T05:36:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5d454d61cfdc8da24389cb81b92f89de105c846a4793b9dc5fa9fb09fda6446f",
+    "comparison": "reviews/Coupling-Endpoint.comparison.md",
+    "reviewed_commit": "90fc65b046ac1342b9a473e5e04d08e7d2d370ae",
+    "date": "2026-11-10T13:54:26+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "5d454d61cfdc8da24389cb81b92f89de105c846a4793b9dc5fa9fb09fda6446f",
+    "date": "2026-11-20T11:22:41+00:00"
+  }
+]

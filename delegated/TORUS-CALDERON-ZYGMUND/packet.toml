@@ -1,0 +1,14 @@
+id = "TORUS-CALDERON-ZYGMUND"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["TORUS-CALDERON-ZYGMUND"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's product rule for the Laplacian (`ContDiffAt.laplacian_fun_mul`, `TauCeti/Analysis/InnerProductSpace/Laplacian/Basic.lean`), which Mathlib lacks, in the new interface module `PDEBase/Interface/LaplacianProduct.lean`, so that the Hessian bound on the torus can expand the Laplacian of a cut-off periodic function; the file is created only if the proof uses it."
+allowed_paths = [
+  "lean/PDEBase/Elliptic/TorusCalderonZygmund.lean",
+  "lean/PDEBase/Elliptic/TorusCalderonZygmundLaplacian.lean",
+  "lean/PDEBase/Interface/LaplacianProduct.lean",
+  "docs/proposals/TORUS-CALDERON-ZYGMUND.md",
+  "bibliography/proposed.bib",
+  "delegated/TORUS-CALDERON-ZYGMUND/REPORT.md",
+]

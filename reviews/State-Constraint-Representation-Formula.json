@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d2f86c959a259f86e1ba018c3c6e0e627301dafbc8ef6a444b51d5977a8a65ac",
+    "comparison": "reviews/State-Constraint-Representation-Formula.codex.comparison.md",
+    "comparison_sha256": "dc97db11a3e470e1a2b852939389c1e4fe2ef6e5455d42b988d207a55afe3a50",
+    "reviewed_commit": "6131fafaa4f178b3bb0c7ec704759037717bf920",
+    "date": "2026-12-13T04:57:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d2f86c959a259f86e1ba018c3c6e0e627301dafbc8ef6a444b51d5977a8a65ac",
+    "comparison": "reviews/State-Constraint-Representation-Formula.antigravity.comparison.md",
+    "comparison_sha256": "5997f2933fce811b2b9f63ca860169c6c1e95e9b559b514370ac76902bac856b",
+    "reviewed_commit": "d62603376f3f7a82a5969ef66ed3b700db6bf13f",
+    "date": "2026-12-13T06:15:43+00:00"
+  }
+]

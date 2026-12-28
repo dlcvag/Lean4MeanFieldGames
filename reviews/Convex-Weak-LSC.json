@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "627151a927e4c7f751d71b990b2c61e0d1770240180fa9108834ea76a4b43e0e",
+    "comparison": "reviews/Convex-Weak-LSC.comparison.md",
+    "reviewed_commit": "73465493187e47288235c79317ba97e56c68c0ff",
+    "date": "2026-11-03T18:05:37+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "627151a927e4c7f751d71b990b2c61e0d1770240180fa9108834ea76a4b43e0e",
+    "date": "2026-11-03T18:17:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f3d7e54218e620678ff9abba5f58de9a2c33c0c0b5c28a982bd6233698aacc94",
+    "comparison": "reviews/Convex-Weak-LSC.comparison.md",
+    "comparison_sha256": "475eb58950d6ef52dd6d33c641a1205b6038d4bbce41dc00ed6380887a3c0ad6",
+    "reviewed_commit": "72799b82f298cba5aa098073e37b0e2a9c1b5eb1",
+    "date": "2026-11-10T16:13:13+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "f3d7e54218e620678ff9abba5f58de9a2c33c0c0b5c28a982bd6233698aacc94",
+    "date": "2026-11-20T03:48:21+00:00"
+  }
+]

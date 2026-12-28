@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "002868390b6c455836d4e642b0d55ebf8142afbd3d606941c22452b9cbf794e2",
+    "comparison": "reviews/Coordinate-Euclidean-Norm.comparison.md",
+    "comparison_sha256": "0a1d717d6f40347b560a8ddfa6d9f9ec60291d93d52f0786954537ebc3a43308",
+    "reviewed_commit": "cbb51a237d3b6ecfe267a7e79278195107575ff3",
+    "date": "2026-11-28T16:05:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "002868390b6c455836d4e642b0d55ebf8142afbd3d606941c22452b9cbf794e2",
+    "comparison": "reviews/Coordinate-Euclidean-Norm.claude.comparison.md",
+    "comparison_sha256": "dbfec31e3244fdd0cca6df77d1de6cdf59991767ccba45c8716f7b63c25690c5",
+    "reviewed_commit": "c2202a5167b65ae58ec4d98dcdff160e9378168f",
+    "date": "2026-11-28T22:44:14+00:00"
+  }
+]

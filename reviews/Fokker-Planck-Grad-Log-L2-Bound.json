@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d6c7db0f8585b7a7e34b3d29c177004ae92ce0dc39fe0eb63df6d112a205dfd",
+    "comparison": "reviews/Fokker-Planck-Grad-Log-L2-Bound.comparison.md",
+    "comparison_sha256": "469aaefeaf499a6b1b5c6b8df0211976551e1e152e323bf6ccebf6073ddcb4c1",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3d6c7db0f8585b7a7e34b3d29c177004ae92ce0dc39fe0eb63df6d112a205dfd",
+    "comparison": "reviews/Fokker-Planck-Grad-Log-L2-Bound.claude.comparison.md",
+    "comparison_sha256": "f1e0325919d434c34dc9815f4eddc246635b7c4220cb9317f413e339cb00839d",
+    "reviewed_commit": "594e83e253ee4d142f11d3c91e159def9b054b77",
+    "date": "2026-11-27T07:47:50+00:00"
+  }
+]

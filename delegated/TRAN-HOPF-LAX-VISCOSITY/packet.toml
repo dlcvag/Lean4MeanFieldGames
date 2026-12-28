@@ -1,0 +1,9 @@
+id = "TRAN-HOPF-LAX-VISCOSITY"
+assigned_to = "antigravity"
+priority = 90
+tasks = ["TRAN-HOPF-LAX-VISCOSITY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/HopfLaxViscosity.lean",
+  "docs/proposals/TRAN-HOPF-LAX-VISCOSITY.md",
+  "delegated/TRAN-HOPF-LAX-VISCOSITY/REPORT.md"
+]

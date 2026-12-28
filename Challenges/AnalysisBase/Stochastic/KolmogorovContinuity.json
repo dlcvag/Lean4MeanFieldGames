@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.KolmogorovContinuity",
+  "solution_module": "AnalysisBase.Stochastic.KolmogorovContinuity",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_continuous_version_real",
+    "AnalysisBase.Stochastic.exists_continuous_version",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.exists_continuous_version"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,10 @@
+id = "FRIEDMAN-WEAKLY-SINGULAR"
+assigned_to = "antigravity"
+priority = 63
+tasks = ["FRIEDMAN-WEAKLY-SINGULAR"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/WeaklySingularKernel.lean",
+  "lean/AnalysisBase/FunctionalAnalysis/WeaklySingularFredholm.lean",
+  "docs/proposals/FRIEDMAN-WEAKLY-SINGULAR.md",
+  "delegated/FRIEDMAN-WEAKLY-SINGULAR/REPORT.md"
+]

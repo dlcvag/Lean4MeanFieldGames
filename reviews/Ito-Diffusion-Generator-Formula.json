@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ac4e680a02f5454ffd244ebf25d437763f95587cd9ff376fc7d4581464127327",
+    "comparison": "reviews/Ito-Diffusion-Generator-Formula.codex.comparison.md",
+    "comparison_sha256": "28145a485d7232761b1ff0dc64ced1b16bd23cf1c8ab0f634c0ca75398ccc01e",
+    "reviewed_commit": "8dec156a9c03b605c9a7c92f7422b1e84b64bb38",
+    "date": "2026-12-19T06:55:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ac4e680a02f5454ffd244ebf25d437763f95587cd9ff376fc7d4581464127327",
+    "comparison": "reviews/Ito-Diffusion-Generator-Formula.antigravity.comparison.md",
+    "comparison_sha256": "fb7bf6a68ddbdc8e12e063964586232211bf8ba948bd2090a3ceb4994b5d17c6",
+    "reviewed_commit": "5c385c5bc594f299d7b17185b6f262dd5e2de6dd",
+    "date": "2026-12-19T08:54:48+00:00"
+  }
+]

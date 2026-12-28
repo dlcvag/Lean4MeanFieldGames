@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5f5802051068eda7723241b73ede4b0685a67b6707a1f1999a141a42957bda97",
+    "comparison": "reviews/Perspective-Gradient-Monotone.codex.comparison.md",
+    "comparison_sha256": "dc62d0125ad0d070349e7461fecbfd43d89074f1990c1d9f1c6fcd140821fbe7",
+    "reviewed_commit": "099c02e21e35d00aa915bb294e51e4edb1835939",
+    "date": "2026-12-11T19:40:28+00:00"
+  }
+]

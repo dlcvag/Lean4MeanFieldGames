@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "51706c039912494dc272548616ea5fbc367108d19312acef33be6d8a2b5e2dc7",
+    "comparison": "reviews/Periodic-Second-Order-HJB-Comparison.comparison.md",
+    "comparison_sha256": "5d42c200215ecccabd3464438f4a59802df64ce137a8989dc566a9ec488719a8",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "51706c039912494dc272548616ea5fbc367108d19312acef33be6d8a2b5e2dc7",
+    "comparison": "reviews/Periodic-Second-Order-HJB-Comparison.claude.comparison.md",
+    "comparison_sha256": "a828738c0aaa89836903056036d38c4e7bec0d0777068a16811604306bd54960",
+    "reviewed_commit": "d48885eb28de0e671678b51963cf60d3ccffae82",
+    "date": "2026-11-29T16:02:52+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "51706c039912494dc272548616ea5fbc367108d19312acef33be6d8a2b5e2dc7",
+    "comparison": "reviews/Periodic-Second-Order-HJB-Comparison.codex.comparison.md",
+    "comparison_sha256": "1aa2f8058f19e17d03ef97fd33235f9dee92ff07fb60cf204844db560b8e6692",
+    "reviewed_commit": "6107274b009f0263442b8a92137980a20059f51b",
+    "date": "2026-12-10T05:02:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "51706c039912494dc272548616ea5fbc367108d19312acef33be6d8a2b5e2dc7",
+    "comparison": "reviews/Periodic-Second-Order-HJB-Comparison.codex.comparison.md",
+    "comparison_sha256": "886d753cf122fc625477e55f10fc4a357d6fab46dc1382de3713839713d92b25",
+    "reviewed_commit": "de9d1de5a22a35ef5487d69859bfbf1b51a416b1",
+    "date": "2026-12-10T06:32:28+00:00"
+  }
+]

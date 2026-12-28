@@ -1,0 +1,16 @@
+id = "HEAT-CAUCHY-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["HEAT-CAUCHY-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Parabolic/Heat-Kernel-Smoothness-And-PDE.md",
+  "vault/PDEBase/Parabolic/Heat-Cauchy-Convolution.md",
+  "vault/PDEBase/Parabolic/Heat-Cauchy-Initial-Value-Problem.md",
+  "vault/PDEBase/Parabolic/Heat-Duhamel-Formula.md",
+  "vault/PDEBase/Parabolic/Heat-Duhamel-Nonhomogeneous-Problem.md",
+  "Challenges/PDEBase/Parabolic/HeatCauchy.lean",
+  "Challenges/PDEBase/Parabolic/HeatCauchy.json",
+  "Challenges/PDEBase/Parabolic/HeatDuhamel.lean",
+  "Challenges/PDEBase/Parabolic/HeatDuhamel.json",
+  "delegated/HEAT-CAUCHY-CONTRACT/REPORT.md",
+]

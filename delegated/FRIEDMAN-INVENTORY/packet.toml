@@ -1,0 +1,9 @@
+id = "FRIEDMAN-INVENTORY"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-INVENTORY"]
+allowed_paths = [
+  "paper_registry/inventory/Friedman1982.csv",
+  "paper_registry/inventory/Friedman1982-classified.csv",
+  "delegated/FRIEDMAN-INVENTORY/REPORT.md",
+]

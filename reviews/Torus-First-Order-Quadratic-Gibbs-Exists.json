@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9ad4e65058b0448920bd2a85ce5584b4d2ce1aef0eb434f4fd639f10ec7fbf1a",
+    "comparison": "reviews/Torus-First-Order-Quadratic-Gibbs-Exists.comparison.md",
+    "comparison_sha256": "83326606df40037fd3e2d91279fe1f1f8f3231b789bad6f675bd21618729c5ae",
+    "reviewed_commit": "4c291b871fd88be059252997c6a8757b083552a5",
+    "date": "2026-11-29T03:04:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9ad4e65058b0448920bd2a85ce5584b4d2ce1aef0eb434f4fd639f10ec7fbf1a",
+    "comparison": "reviews/Torus-First-Order-Quadratic-Gibbs-Exists.claude.comparison.md",
+    "comparison_sha256": "6df3ea50e9d92e12873a515802e764918ccc3a9b0de66e071a21bc9ccc8c19e4",
+    "reviewed_commit": "9c5dea06516e31914178f4aab12922e6475b7158",
+    "date": "2026-11-29T16:11:52+00:00"
+  }
+]

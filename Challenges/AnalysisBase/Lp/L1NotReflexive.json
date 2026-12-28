@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.L1NotReflexive",
+  "solution_module": "AnalysisBase.Lp.L1NotReflexive",
+  "theorem_names": [
+    "AnalysisBase.Lp.not_reflexive_l1_open"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

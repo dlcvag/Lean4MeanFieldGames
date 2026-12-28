@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.Uzawa",
+  "solution_module": "AnalysisBase.Convex.Uzawa",
+  "theorem_names": [
+    "AnalysisBase.Convex.strictConvexOn_lsc_coercive_of_strongly_monotone_deriv",
+    "AnalysisBase.Convex.uzawa_tendsto",
+    "AnalysisBase.Convex.norm_id_sub_smul_lt_one_of_symmetric_coercive",
+    "AnalysisBase.Convex.arrow_hurwicz_tendsto"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoDensity",
+  "solution_module": "AnalysisBase.Stochastic.ItoDensity",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.elementaryClosure_eq_itoClass",
+    "AnalysisBase.Stochastic.integral_sq_itoIntegral",
+    "AnalysisBase.Stochastic.tendsto_itoIntegral"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

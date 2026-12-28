@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8f2f812c704f186805e4750c54193a2398f4c3e8c096fbc144b08dbd670827cf",
+    "comparison": "reviews/FGU-Extended-Hamiltonian.comparison.md",
+    "reviewed_commit": "29444de3214b5c8997094cd96f0a8bd61e6155cd",
+    "date": "2026-11-04T03:51:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "238e3c97c0175f3a383784631b4492e75e9b99154d60cb73fe202836090b1ba5",
+    "comparison": "reviews/FGU-Extended-Hamiltonian.comparison.md",
+    "comparison_sha256": "de6676fb22a6bc7c8bba6a51c9901c883882c04d2423d8e294d1f53ded1b6c52",
+    "reviewed_commit": "d63d256cca9a58a21d28935f85359a82af4a906d",
+    "date": "2026-11-10T22:03:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cde5e0842d0a498b26b70a0e58ce661f1408830a65c2b5cc553e2b3c8ef85ca4",
+    "comparison": "reviews/FGU-Extended-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "330b4e3dff434a956c338722f1bdea42e465f1028719d2d23f46ff6f567e2abb",
+    "reviewed_commit": "c16789f951a842166623aac5497f448bc29a5600",
+    "date": "2026-11-28T09:29:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cde5e0842d0a498b26b70a0e58ce661f1408830a65c2b5cc553e2b3c8ef85ca4",
+    "comparison": "reviews/FGU-Extended-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "5a0f3976dda7c95d102feea473bffc5051eba5ead64e47137307c51e0e69de2d",
+    "reviewed_commit": "87c6dd052a630254591c7a921c14904cc5e58120",
+    "date": "2026-11-28T15:38:44+00:00"
+  }
+]

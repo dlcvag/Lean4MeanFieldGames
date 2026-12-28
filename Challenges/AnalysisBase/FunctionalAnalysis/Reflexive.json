@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.Reflexive",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.Reflexive",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.reflexive_prod",
+    "AnalysisBase.FunctionalAnalysis.reflexive_pi",
+    "AnalysisBase.FunctionalAnalysis.reflexive_of_isClosed",
+    "AnalysisBase.FunctionalAnalysis.exists_subseq_weakly_tendsto"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

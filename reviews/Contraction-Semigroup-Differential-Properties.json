@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0cb50219ce54da4d45be7ffe5e03bec613bfc9dcd9ead6053500b683f38a4d54",
+    "comparison": "reviews/Contraction-Semigroup-Differential-Properties.comparison.md",
+    "comparison_sha256": "aed66564505841db2faf9649f50d9db642cfaddcab7fcf718bdeae9710f420b7",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "0cb50219ce54da4d45be7ffe5e03bec613bfc9dcd9ead6053500b683f38a4d54",
+    "comparison": "reviews/Contraction-Semigroup-Differential-Properties.claude.comparison.md",
+    "comparison_sha256": "eb39ed4379629d122047f113e0d41088ac71b46f8f675542dc7c12a638e28582",
+    "reviewed_commit": "a92ebc6066bce523877a14137606aa1ab87f12ac",
+    "date": "2026-11-27T08:19:44+00:00"
+  }
+]

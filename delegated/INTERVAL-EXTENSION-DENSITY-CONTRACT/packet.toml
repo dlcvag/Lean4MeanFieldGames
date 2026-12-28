@@ -1,0 +1,12 @@
+id = "INTERVAL-EXTENSION-DENSITY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["INTERVAL-EXTENSION-DENSITY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Extension.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Cutoff-Product.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Density.md",
+  "Challenges/AnalysisBase/Sobolev/IntervalExtension.lean",
+  "Challenges/AnalysisBase/Sobolev/IntervalExtension.json",
+  "delegated/INTERVAL-EXTENSION-DENSITY-CONTRACT/REPORT.md",
+]

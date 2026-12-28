@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.IsaacsEquation",
+  "solution_module": "PDEBase.HamiltonJacobi.IsaacsEquation",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.upperGameValue_isViscositySolution",
+    "PDEBase.HamiltonJacobi.lowerGameValue_isViscositySolution",
+    "PDEBase.HamiltonJacobi.upperGameValue_unique",
+    "PDEBase.HamiltonJacobi.lowerGameValue_unique",
+    "PDEBase.HamiltonJacobi.upperGameValue_eq_lowerGameValue_of_minimax"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

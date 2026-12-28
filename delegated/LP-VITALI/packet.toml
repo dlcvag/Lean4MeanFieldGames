@@ -1,0 +1,9 @@
+id = "LP-VITALI"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["LP-VITALI"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/Vitali.lean",
+  "docs/proposals/LP-VITALI.md",
+  "delegated/LP-VITALI/REPORT.md",
+]

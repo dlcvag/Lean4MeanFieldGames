@@ -1,0 +1,9 @@
+id = "TRAN-PERIODIC-INTEGRAL-BOUND"
+assigned_to = "antigravity"
+priority = 114
+tasks = ["TRAN-PERIODIC-INTEGRAL-BOUND"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/PeriodicIntegralBound.lean",
+  "docs/proposals/TRAN-PERIODIC-INTEGRAL-BOUND.md",
+  "delegated/TRAN-PERIODIC-INTEGRAL-BOUND/REPORT.md"
+]

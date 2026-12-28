@@ -1,0 +1,11 @@
+id = "TORUS-W1INF-CONTRACT"
+assigned_to = "codex"
+tasks = ["TORUS-W1INF-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Torus-Sobolev-Translation-Estimate-Top.md",
+  "vault/AnalysisBase/Sobolev/Torus-Rellich-Compactness-Top.md",
+  "vault/AnalysisBase/Sobolev/Torus-Rellich-Subsequence-Top.md",
+  "Challenges/AnalysisBase/Sobolev/TorusLipschitz.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusLipschitz.json",
+  "delegated/TORUS-W1INF-CONTRACT/REPORT.md",
+]

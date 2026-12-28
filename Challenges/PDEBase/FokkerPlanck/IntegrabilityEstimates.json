@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.IntegrabilityEstimates",
+  "solution_module": "PDEBase.FokkerPlanck.IntegrabilityEstimates",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.fokker_planck_entropy_fisher_bound",
+    "PDEBase.FokkerPlanck.fokker_planck_power_gradient_bound",
+    "PDEBase.FokkerPlanck.torus_sobolev_subquadratic_power_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

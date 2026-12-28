@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "93bb5d56a5de343364ffb50bad26ea55ae2971111ca8434c310c22bd6be4d5d5",
+    "comparison": "reviews/Lipschitz-Boundary.comparison.md",
+    "comparison_sha256": "dd6e91bd6ea2e89bd476e3425dee09e7c9e31e1be9894f055a2149160fdf2cd1",
+    "reviewed_commit": "3745e351e57c4f5946b00f9afeef1d24e0db44e0",
+    "date": "2026-11-25T11:19:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "eadc7addbb0f07b6123a1800ee199d1a4cf3404c5a491cf9c2bdf5c63c5c18a9",
+    "comparison": "reviews/Lipschitz-Boundary.antigravity.comparison.md",
+    "comparison_sha256": "6bbd44e34b61ae4d9cf13a2494b075f94b5d7c83601147da6a069ebc067e6f7d",
+    "reviewed_commit": "fd7d9f2d12bd47fd05d7f2e53a690e0cb55d7831",
+    "date": "2026-12-03T04:41:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "eadc7addbb0f07b6123a1800ee199d1a4cf3404c5a491cf9c2bdf5c63c5c18a9",
+    "comparison": "reviews/Lipschitz-Boundary.comparison.md",
+    "comparison_sha256": "56b23445393a67413eb008f1053a647a0e449cce38fd7adb0c11049d0fd58cd6",
+    "reviewed_commit": "ee7a6b744df19860dd52a84566a08ee5720c46ae",
+    "date": "2026-12-03T11:23:34+00:00"
+  }
+]

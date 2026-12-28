@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d4a5106c559d4a630d22aa25342eeece44bc14ba68840db8bef3fc61742a66e2",
+    "comparison": "reviews/Torus-Fourier-Coefficient-Weak-Derivative.comparison.md",
+    "comparison_sha256": "57fbb4ecf9c398f506b1586529dd75d5e61cf37f7ad65bdaaf2a4d9185625036",
+    "reviewed_commit": "67ad5a6aac771487ddb27f0a7c54859faa1e9fd6",
+    "date": "2026-11-28T05:37:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d4a5106c559d4a630d22aa25342eeece44bc14ba68840db8bef3fc61742a66e2",
+    "comparison": "reviews/Torus-Fourier-Coefficient-Weak-Derivative.claude.comparison.md",
+    "comparison_sha256": "3a1e4392d3e2207bdd1eac0dfe74ed849b1b854a848fd13acb7fc521e5cc3dbf",
+    "reviewed_commit": "f666b35bc677d4c5b3fb6e43330e82997881490d",
+    "date": "2026-11-29T01:50:23+00:00"
+  }
+]

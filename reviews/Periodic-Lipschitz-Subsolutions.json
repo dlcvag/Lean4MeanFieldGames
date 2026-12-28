@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6179fa6fab866ec7415974691a8ea41c5ceaf01b8145933c6cea1a452ce11edf",
+    "comparison": "reviews/Periodic-Lipschitz-Subsolutions.codex.comparison.md",
+    "comparison_sha256": "baf64aa14dc56863dd884b8ee9da07cb117d228a7b922c146224fbb91cdfa6bf",
+    "reviewed_commit": "d7fc194e2d8c1b7ed08c9f40a044cc1c164fc1f4",
+    "date": "2026-12-13T04:55:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6179fa6fab866ec7415974691a8ea41c5ceaf01b8145933c6cea1a452ce11edf",
+    "comparison": "reviews/Periodic-Lipschitz-Subsolutions.antigravity.comparison.md",
+    "comparison_sha256": "8f46944063ccc4ab2b7a29d1eadd1eb8c75d2c22dc025e73f59012de83b4431f",
+    "reviewed_commit": "7c7d575ec5a95f87d6de76d24b6088e78a52155b",
+    "date": "2026-12-13T06:02:55+00:00"
+  }
+]

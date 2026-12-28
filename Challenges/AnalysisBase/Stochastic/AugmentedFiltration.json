@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.AugmentedFiltration",
+  "solution_module": "AnalysisBase.Stochastic.AugmentedFiltration",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsFilteredPreBrownianReal.of_sup_null",
+    "AnalysisBase.Stochastic.exists_isFilteredPreBrownianReal_natural_sup_null"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

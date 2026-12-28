@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.DominatedSubsequence",
+  "solution_module": "AnalysisBase.Lp.DominatedSubsequence",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_subseq_ae_tendsto_dominated"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

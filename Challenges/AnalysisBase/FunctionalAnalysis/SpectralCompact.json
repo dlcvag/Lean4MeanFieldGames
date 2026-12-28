@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.SpectralCompact",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.SpectralCompact",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.selfAdjoint_spectrum_bounds",
+    "AnalysisBase.FunctionalAnalysis.compact_selfAdjoint_has_hilbertBasis_of_eigenvectors",
+    "AnalysisBase.FunctionalAnalysis.isCompactOperator_of_summable_norm_sq_hilbertBasis",
+    "AnalysisBase.FunctionalAnalysis.hilbertSchmidt_integralOperator_isCompactOperator"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

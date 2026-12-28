@@ -1,0 +1,8 @@
+id = "GPS-SUB-PROOF-GRAPH"
+assigned_to = "antigravity"
+tasks = ["GPS-SUB-PROOF-GRAPH"]
+allowed_paths = [
+  "paper_registry/analysis/GomesPimentelSanchezMorgado2015-graph.md",
+  "paper_registry/analysis/GomesPimentelSanchezMorgado2015-graph.csv",
+  "delegated/GPS-SUB-PROOF-GRAPH/REPORT.md",
+]

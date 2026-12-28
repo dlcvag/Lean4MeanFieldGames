@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "dbbe7d3dd1d0376cf265b8c25bb722bb892444d3709eb8cb8f8965ee4c3ce1b1",
+    "comparison": "reviews/Front-Propagation-Minimal-Time-From-Set.antigravity.comparison.md",
+    "comparison_sha256": "70bd6051b24f285da78d3734c80d43489386dc7f4147990aee611849f11705f1",
+    "reviewed_commit": "35a78e537b8c3f93a136cea68419eb0b11473b87",
+    "date": "2026-12-13T04:21:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dbbe7d3dd1d0376cf265b8c25bb722bb892444d3709eb8cb8f8965ee4c3ce1b1",
+    "comparison": "reviews/Front-Propagation-Minimal-Time-From-Set.codex.comparison.md",
+    "comparison_sha256": "1ad23b18e1344d48fdf441936cde02728a815b830a26f38230196ac74ac608d6",
+    "reviewed_commit": "07ef34666e218d2a0cc5e6be59c7aee3fb118941",
+    "date": "2026-12-13T04:34:30+00:00"
+  }
+]

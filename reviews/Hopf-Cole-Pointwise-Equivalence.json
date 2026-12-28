@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8d8bc17e6ff901537698930dc91c6fbb6f242708a66d2e2c4a4d6ea358a00df6",
+    "comparison": "reviews/Hopf-Cole-Pointwise-Equivalence.comparison.md",
+    "comparison_sha256": "2a1a8319fa051f95da7f66464f7f5ca019f3cb0b3630b157befa823e6a54ce42",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8d8bc17e6ff901537698930dc91c6fbb6f242708a66d2e2c4a4d6ea358a00df6",
+    "comparison": "reviews/Hopf-Cole-Pointwise-Equivalence.claude.comparison.md",
+    "comparison_sha256": "865f8dd9792e53d14e9216c57c9b23b4fc907501ca2ff963270503912e7fedaa",
+    "reviewed_commit": "3d4b26ceeaf0cfe96ef0d2e1bf8049ca2c86c076",
+    "date": "2026-11-27T08:02:02+00:00"
+  }
+]

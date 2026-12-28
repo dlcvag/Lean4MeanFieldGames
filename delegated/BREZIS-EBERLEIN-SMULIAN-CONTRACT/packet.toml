@@ -1,0 +1,10 @@
+id = "BREZIS-EBERLEIN-SMULIAN-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["BREZIS-EBERLEIN-SMULIAN-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Eberlein-Smulian-Reflexive.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/EberleinSmulian.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/EberleinSmulian.json",
+  "delegated/BREZIS-EBERLEIN-SMULIAN-CONTRACT/REPORT.md",
+]

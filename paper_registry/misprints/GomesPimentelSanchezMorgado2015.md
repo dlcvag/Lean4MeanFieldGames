@@ -1,0 +1,22 @@
+# Misprints in Gomes, Pimentel and Sánchez-Morgado, *Time-Dependent Mean-Field Games in the Subquadratic Case*
+
+The rules are in section 10 of `plan.md`, "Misprints".
+
+**Record:** `paper_registry/GomesPimentelSanchezMorgado2015.toml`. **Source version:** `literature/papers/GomesPimentelSanchezMorgado2015/cpde_final.tex`, SHA-256 beginning `1d3a05fe183f`. Line numbers are of that file. It is the authors' file, so a misprint here may not be in the journal's version: none has been compared with it.
+
+**How this list was made.** Written on 23 November 2026, when the rule to keep these lists was added. It gathers what the repository had already recorded: the `[[finding]]` blocks of the record, `paper_registry/analysis/GomesPimentelSanchezMorgado2015-2016.md` and `GomesPimentelSanchezMorgado2015-graph.md` (section 7.2), the notes in `vault/Papers/GomesPimentelSanchezMorgado2015/`, and `docs/drafts/2026-11-18-gpsm-lemma-2-1.md`. Each row was then read at its lines in the source on 23 November 2026, and every row is there as described. **The paper was not read through for misprints.** One mechanical pass over the source, for labels defined twice, references to a missing label and doubled words, found nothing.
+
+| No. | Item | Place | Printed | Meant | How the reading was checked | Found | Finding |
+|---|---|---|---|---|---|---|---|
+| 1 | Proposition `imphc0`, proof | line 1513 | The time integral has `t^{ds/(2p)}` in the denominator | `(t − τ)^{ds/(2p)}`: the kernel is evaluated at `t − τ` on the line before | In context: lines 1509 to 1514 read. The value of the integral is the same after a shift | Analysis of early November 2026 | |
+| 2 | Proposition `imphc0`, proof | line 1513 | The same integral has no `dt` | With `dt` | In context | 23 November 2026, while checking row 1 | |
+| 3 | Lemma `lrsqc2` | lines 1598 to 1608 | Both estimates with constant `1` and no term for the terminal data | A constant `C`, and a term for the terminal data. Where Lemma `c92` uses the estimate, a constant appears | Not settled: it may be an omission and not a slip of the pen | Analysis of early November 2026 | `SUB-LRSQC2-CONSTANT` |
+| 4 | Corollary `cor2sec10` | statement, line 1857, and proof, line 1869 | The statement has `(4ζ − γζ)` in the first exponent, and the proof's display has `(2 + 2ζ − ζγ)` in the same place | One of the two. The analysis in `paper_registry/analysis/GomesPimentelSanchezMorgado2015-2016.md` computed the exponent and concluded that the statement is right and the proof's display is the slip. That computation was not redone here | In context: both lines read. Which is right: not rechecked | Analysis of early November 2026 | `SUB-COR2SEC10-EXPONENT` |
+| 5 | Proposition `p8p3`, proof | lines 2449 and 2451 | `\|Dρ^{ν/2}\|` without a square, in the identity and in the chain of inequalities | `\|Dρ^{ν/2}\|²`, as in the statement at line 2444 | In context: lines 2443 to 2455 read | Analysis of early November 2026 | |
+| 6 | Assumption `ah` (A1) | line 379 | "Futhermore" | "Furthermore" | In context | 23 November 2026, while writing the proposal `docs/proposals/GPSM-HAMILTONIAN-ASSUMPTIONS.md` | |
+| 7 | Section 2.2, the model Hamiltonian | line 546 | "`H` satisfies" A1, with no subscript | `H_s`, the Hamiltonian defined three lines above and named `H_s` in the rest of the section | In context: lines 540 to 606 read | 23 November 2026, while proposing the task `GPSM15-MODEL-HAMILTONIAN-INEQUALITIES` | |
+| 8 | Lemma `c91`, proof | line 1595 | "by combining Lemmas the Gagliardo-Nirenberg interpolation Theorem" | Without "Lemmas": a leftover of the two lemmas commented out above it (lines 1560 to 1585) | In context | 23 November 2026, while proposing the follow-up tasks | |
+
+Rows 6 to 8 were added after the list was first written, so the table is not in the source's order: by place they come before row 1 (rows 6 and 7) and between rows 2 and 3 (row 8).
+
+**Recorded elsewhere and not misprints.** The record's other two findings are about the mathematics: `SUB-A10-COMPUTATION` (an exponent range that rests on a computation not in the paper) and `SUB-MHOLDER-MORREY` (a Morrey step whose exponent condition is in doubt). The note `GPSM15-Admissible-Exponents` records that the paper's `a_υ` is undefined at `υ = 1`, which its range `υ ≤ 1` allows: an oversight in a range, listed there. The analysis also counts 17 commented-out labels, which do not print.

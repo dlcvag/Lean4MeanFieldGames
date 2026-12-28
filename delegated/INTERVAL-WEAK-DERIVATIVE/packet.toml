@@ -1,0 +1,8 @@
+id = "INTERVAL-WEAK-DERIVATIVE"
+assigned_to = "antigravity"
+tasks = ["INTERVAL-WEAK-DERIVATIVE"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/IntervalWeakDerivative.lean",
+  "docs/proposals/INTERVAL-WEAK-DERIVATIVE.md",
+  "delegated/INTERVAL-WEAK-DERIVATIVE/REPORT.md",
+]

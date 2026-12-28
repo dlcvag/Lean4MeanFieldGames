@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bbd0ca84387630298717e9ad5380fb51f305661793f76cd20915df95681e50b1",
+    "comparison": "reviews/Lp-Norm-Tendsto-Essential-Supremum.codex.comparison.md",
+    "comparison_sha256": "e0e8808c0a361773e9fbe1bfc66d8ae40d434e9ec413893e975884e24b63570f",
+    "reviewed_commit": "3799a0e6dcc85b88dcecc68b8f1cfde1169d4e64",
+    "date": "2026-12-11T11:10:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bbd0ca84387630298717e9ad5380fb51f305661793f76cd20915df95681e50b1",
+    "comparison": "reviews/Lp-Norm-Tendsto-Essential-Supremum.antigravity.comparison.md",
+    "comparison_sha256": "24e13e41ec0acc863d964d8955b429460143b8adc78f0bfac306b03c9212ef06",
+    "reviewed_commit": "e1e785a68c260adda2ee87b1ea18890fbb11fb91",
+    "date": "2026-12-11T14:35:30+00:00"
+  }
+]

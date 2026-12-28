@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "83222e2bfe01cdee55e43a7c14a8e37de28e1b83dd59eb335a9e1e6c7f14a347",
+    "comparison": "reviews/Delta-And-Affine-Functions.codex.comparison.md",
+    "comparison_sha256": "916f6bcc36a3cd193f53ac63458396be31ef97351fb50ff35b549d7fc5242df7",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "83222e2bfe01cdee55e43a7c14a8e37de28e1b83dd59eb335a9e1e6c7f14a347",
+    "comparison": "reviews/Delta-And-Affine-Functions.antigravity.comparison.md",
+    "comparison_sha256": "33d4e3cc2bf412f6795dad67be06cd417c98b07e563c469b79e2c5e0fd6e7d30",
+    "reviewed_commit": "3cc48f4c13860e0f84ea618f789317fd70047657",
+    "date": "2026-12-11T14:01:44+00:00"
+  }
+]

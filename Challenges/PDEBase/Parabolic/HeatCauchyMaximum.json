@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Parabolic.HeatCauchyMaximum",
+  "solution_module": "PDEBase.Parabolic.HeatCauchyMaximum",
+  "theorem_names": [
+    "PDEBase.Parabolic.heat_cauchy_maximum_principle",
+    "PDEBase.Parabolic.heat_cauchy_uniqueness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

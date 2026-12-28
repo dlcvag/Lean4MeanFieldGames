@@ -1,0 +1,32 @@
+# Build output and shared Mathlib
+/.lake/
+/examples/*/.lake/
+
+# Paper and book files: private, and backed up outside Git
+/literature/
+
+# A local text copy of a book, never committed
+/evans.txt
+
+# Generated output
+/book/_build/
+/book/AnalysisBase/**/*.tex
+/book/PDEBase/**/*.tex
+/book/NumericsBase/**/*.tex
+/book/MFG/**/*.tex
+/book/Papers/**/*.tex
+/vault/_generated/
+
+# Per-machine Obsidian state
+/vault/.obsidian/workspace*
+/vault/.obsidian/cache
+
+# System and tool files
+.DS_Store
+__pycache__/
+*.pyc
+/.claude/worktrees/
+/.claude/launch.json
+
+# The clickable review app, built from tools/macos/ (it holds this machine's path).
+/Lean4MFG Review.app/

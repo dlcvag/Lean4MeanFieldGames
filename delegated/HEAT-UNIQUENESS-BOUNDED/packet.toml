@@ -1,0 +1,10 @@
+id = "HEAT-UNIQUENESS-BOUNDED"
+assigned_to = "antigravity"
+priority = 48
+tasks = ["HEAT-UNIQUENESS-BOUNDED"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/HeatUniqueness.lean",
+  "lean/PDEBase/Parabolic/HeatCauchyMaximum.lean",
+  "docs/proposals/HEAT-UNIQUENESS-BOUNDED.md",
+  "delegated/HEAT-UNIQUENESS-BOUNDED/REPORT.md"
+]

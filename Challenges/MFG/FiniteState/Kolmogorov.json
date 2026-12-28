@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.MFG.FiniteState.Kolmogorov",
+  "solution_module": "MFG.FiniteState.Kolmogorov",
+  "theorem_names": [
+    "MFG.FiniteState.isCompact_and_convex_probSimplex",
+    "MFG.FiniteState.markovKernel_pushforward_mem_probSimplex",
+    "MFG.FiniteState.sum_mul_markovRateMatrix_eq_sum_stateDiff",
+    "MFG.FiniteState.kolmogorov_sum_eq_initial",
+    "MFG.FiniteState.kolmogorov_nonneg",
+    "MFG.FiniteState.kolmogorov_mem_probSimplex"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

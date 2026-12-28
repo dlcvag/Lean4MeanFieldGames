@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d84da4ce70a7aed164340f16287c0cd030b64ad2e0d3e3d125dc6bba33258277",
+    "comparison": "reviews/GU-Theorem-Weak-Is-Strong.comparison.md",
+    "comparison_sha256": "5a4aa372a98a841c2b7435cdf5e005060998eeca3b9a59788554b4923c26b2c1",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d7a41fab31e7643d2f7637a32d4109ea13b072a94eac88b9020863efbdf888d6",
+    "comparison": "reviews/GU-Theorem-Weak-Is-Strong.comparison.md",
+    "comparison_sha256": "ed76bd4c14995c77dc96afd959879df8a18f2a3afffadbdcffca503b831f6fcc",
+    "reviewed_commit": "e975d6692217c39888004dce9dd8458f4ba92bb0",
+    "date": "2026-11-24T20:38:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d7a41fab31e7643d2f7637a32d4109ea13b072a94eac88b9020863efbdf888d6",
+    "comparison": "reviews/GU-Theorem-Weak-Is-Strong.antigravity.comparison.md",
+    "comparison_sha256": "d360d8decea316546d4fa36dfe73249aaa5793063e7ead54cc8384e099f540f8",
+    "reviewed_commit": "b1f583f9e9e94e07ab9f9caae9024c69638f6c1d",
+    "date": "2026-11-27T23:19:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "dba620b26cf472af6926e7f728c20d1440d249bf20120bb724913c54c94aa43c",
+    "comparison": "reviews/GU-Theorem-Weak-Is-Strong.antigravity.comparison.md",
+    "comparison_sha256": "361e55e56254b934c85ab0d6c5ab5142af3af93f0530f3fb969e0d12f21d6c69",
+    "reviewed_commit": "9838485309c10d4faa9334a69785e73bb82cedb8",
+    "date": "2026-12-03T09:46:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dba620b26cf472af6926e7f728c20d1440d249bf20120bb724913c54c94aa43c",
+    "comparison": "reviews/GU-Theorem-Weak-Is-Strong.comparison.md",
+    "comparison_sha256": "15c1fe950c3348f4737470fc6ccfc66483270a0284f87f0b3554e048a12d97ff",
+    "reviewed_commit": "ce481e4cbd6f030ea864a37f80af17fb64de86a3",
+    "date": "2026-12-03T10:28:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "499be37ad40a4b72600d61c5d998ea338553c42438291c3d487df82b68e06e81",
+    "comparison": "reviews/GU-Theorem-Weak-Is-Strong.antigravity.comparison.md",
+    "comparison_sha256": "667d5b7d747fc8f76523e9be35d29ffcd2ad85593fd0fca1ada3b6aef1cbd7c7",
+    "reviewed_commit": "221aec4a17ddc7804607460d09c44f52015ad2db",
+    "date": "2026-12-03T22:38:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "499be37ad40a4b72600d61c5d998ea338553c42438291c3d487df82b68e06e81",
+    "comparison": "reviews/GU-Theorem-Weak-Is-Strong.comparison.md",
+    "comparison_sha256": "136521262cebe4bda65e26b10b1e832bc68004b2d8d01430f373e1c94a9941fd",
+    "reviewed_commit": "6e02dcc8e739e2ca00e8aabe5d1cf9c25deb907b",
+    "date": "2026-12-03T22:48:15+00:00"
+  }
+]

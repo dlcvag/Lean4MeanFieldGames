@@ -1,0 +1,11 @@
+id = "ET-PROJECTED-GRADIENT-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-PROJECTED-GRADIENT-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Projected-Gradient-Descent-Step.md",
+  "vault/AnalysisBase/Convex/Projected-Gradient-Minimizing-Sequence.md",
+  "Challenges/AnalysisBase/Convex/ProjectedGradient.lean",
+  "Challenges/AnalysisBase/Convex/ProjectedGradient.json",
+  "delegated/ET-PROJECTED-GRADIENT-CONTRACT/REPORT.md",
+]

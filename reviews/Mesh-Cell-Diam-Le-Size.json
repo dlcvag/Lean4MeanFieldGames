@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b0c4c3e6e1735f765f9fb0b249cd2c2db775fffd39c9617fbcc136d2e445bf23",
+    "comparison": "reviews/Mesh-Cell-Diam-Le-Size.codex.comparison.md",
+    "comparison_sha256": "e4030d4e3304ea1c08930ffdbcc78ba0677a0d004516b118ae86c9da86c06799",
+    "reviewed_commit": "2435154c6e653a800e6f1dbf64d730b944b48ce0",
+    "date": "2026-12-05T09:28:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "42daa5d3090f808171476bac96a43e2600c96770362a861119840afdaa9146b2",
+    "comparison": "reviews/Mesh-Cell-Diam-Le-Size.codex.comparison.md",
+    "comparison_sha256": "34a2bdfa3d3fe546ae2e484dd26432e7185ff237af1dd0a669c397f11037bc65",
+    "reviewed_commit": "17bd771e3d2e63685079543591cc3f2b7b58811a",
+    "date": "2026-12-20T16:24:23+00:00"
+  }
+]

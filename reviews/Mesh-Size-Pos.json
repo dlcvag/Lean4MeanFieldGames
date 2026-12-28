@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "aa4204ac36a4f3be338a22b157ece02ebc9db265ec2a7fead32ad04e2cabf1d2",
+    "comparison": "reviews/Mesh-Size-Pos.codex.comparison.md",
+    "comparison_sha256": "e5df80e2577465a8c3c911bbc9be0cc350a4c583741d3a680ce9a4c240a8eb97",
+    "reviewed_commit": "fd88a860d69399a6d682a42c630949e351a2a626",
+    "date": "2026-12-05T09:32:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ae3c96307c63cc4ebe980a18cdfabfc7f1b023f97d33ff58a86dcf4ad4f3e94b",
+    "comparison": "reviews/Mesh-Size-Pos.codex.comparison.md",
+    "comparison_sha256": "2b75b1d25d47815d1f283f0a30e31b0a4ca3d8d1833f360a0545c807d281122b",
+    "reviewed_commit": "11256300a2d9be45952afcbe14f86a762dafbf29",
+    "date": "2026-12-20T16:27:40+00:00"
+  }
+]

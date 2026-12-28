@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e0fd00af394f1f2b64e70949f3f121965d621c42e1f9ab16ad0b7588ce24c7a7",
+    "comparison": "reviews/Ito-Diffusion-Characteristic-Operator-Formula.codex.comparison.md",
+    "comparison_sha256": "2b1c627ffedebea252f695c40866d7a0a83565d1d72a8f3a6288fc1501f3bec6",
+    "reviewed_commit": "adb5e69bd2de844136cc8bae518dd4fe7b3cc38a",
+    "date": "2026-12-19T06:47:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e0fd00af394f1f2b64e70949f3f121965d621c42e1f9ab16ad0b7588ce24c7a7",
+    "comparison": "reviews/Ito-Diffusion-Characteristic-Operator-Formula.antigravity.comparison.md",
+    "comparison_sha256": "34c44a40e8babe19113499c35b507ee73bd11bf0e837dfb79c062c07d0a9a53b",
+    "reviewed_commit": "8171a6bd68c619bf1d556f23722541f9497760d3",
+    "date": "2026-12-19T08:50:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "56a9acf4463f49475828441d6848c8ede5a5ad75b69740c529a94221cb1bd88e",
+    "comparison": "reviews/Ito-Diffusion-Characteristic-Operator-Formula.codex.comparison.md",
+    "comparison_sha256": "4ec9b514d2c46b4ae47ba46f2d725ef3d361d284db46aaf15af606023ca72803",
+    "reviewed_commit": "b1fefec218fb3cb5a048adf247d25a69cdef5b9a",
+    "date": "2026-12-20T07:21:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "00a06927041643bc42c38e12db67b2c93e2f0202db4e7dbcf93b872892372dbb",
+    "comparison": "reviews/Ito-Diffusion-Characteristic-Operator-Formula.codex.comparison.md",
+    "comparison_sha256": "d085accaa13d1ab798a5b554a13e616b383ae27d2bdf83ffac813527eb2cbeb3",
+    "reviewed_commit": "b28d7554a716e7ec1d971444f11dfc54701d0bb2",
+    "date": "2026-12-20T09:10:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "00a06927041643bc42c38e12db67b2c93e2f0202db4e7dbcf93b872892372dbb",
+    "comparison": "reviews/Ito-Diffusion-Characteristic-Operator-Formula.antigravity.comparison.md",
+    "comparison_sha256": "96e3160ff989a62b78bcee1d6a5f12b73799938763e4781c60cd43356f3eb7c2",
+    "reviewed_commit": "9005725b9535b052244a357c3d3a3d07e76c6481",
+    "date": "2026-12-20T11:17:29+00:00"
+  }
+]

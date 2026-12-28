@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1a58145bacc7ec248825734e0f6d23ab58f158ec6219b0efab4fbaf50800b3aa",
+    "comparison": "reviews/Torus-Sobolev-Translation-Estimate.comparison.md",
+    "reviewed_commit": "39b9339042cfe188644011a560bf23177771820d",
+    "date": "2026-11-05T00:14:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d734796b3a3290306787ca650450669bee23a2df843d0d030452d683b5260468",
+    "comparison": "reviews/Torus-Sobolev-Translation-Estimate.comparison.md",
+    "comparison_sha256": "1a1df13b14f0dca61ff2072c364fbd4b14bdabd2aa1ab2a89b224cdd5778d666",
+    "reviewed_commit": "5ab6e8fbafab6552b025eba23b41e3c8e3f140f8",
+    "date": "2026-11-10T21:31:57+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "d734796b3a3290306787ca650450669bee23a2df843d0d030452d683b5260468",
+    "date": "2026-11-19T18:14:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d734796b3a3290306787ca650450669bee23a2df843d0d030452d683b5260468",
+    "comparison": "reviews/Torus-Sobolev-Translation-Estimate.comparison.md",
+    "comparison_sha256": "d881c52f55511675f9b320f993f113194a9ca923f5a614764bc1ae8d072c5d27",
+    "reviewed_commit": "52debae2b9a9fa6122e43208fb7bf520848148eb",
+    "date": "2026-12-08T13:55:23+00:00"
+  }
+]

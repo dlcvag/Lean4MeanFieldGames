@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8c46a2930614e2aa39176e495fca9d3bba3f30e0872f0b4d1a8e8f278db52ccf",
+    "comparison": "reviews/Weighted-Ratio-Density-Lp-Bound.comparison.md",
+    "comparison_sha256": "3da39efde74558ec056ca71088adf3df666f4e474a3f41aa42764fce41cfa737",
+    "reviewed_commit": "f240c15cd413cbb29c2342880c9c239eff6a7705",
+    "date": "2026-11-29T03:54:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-c",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8c46a2930614e2aa39176e495fca9d3bba3f30e0872f0b4d1a8e8f278db52ccf",
+    "comparison": "reviews/Weighted-Ratio-Density-Lp-Bound.claude.comparison.md",
+    "comparison_sha256": "7b64810cc648458499008777e23af8bfe6354b0e416554ad0f713eb0252d6650",
+    "reviewed_commit": "10452226b9cb9498b225f883c60e1213348d3b47",
+    "date": "2026-12-05T14:18:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "67ccd107fe689f7e804505e304930a84546ef78d6221a3119a520bd4d454468f",
+    "comparison": "reviews/Weighted-Ratio-Density-Lp-Bound.claude.comparison.md",
+    "comparison_sha256": "bec0499d37fccc926472039e7bd6c24f3764b2d0dad2636458fde0443d168f43",
+    "reviewed_commit": "2ce78546ffbedc355902fb3fd4b155014b49b05f",
+    "date": "2026-12-06T13:08:12+00:00"
+  }
+]

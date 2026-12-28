@@ -1,0 +1,8 @@
+id = "FGT-PROOF-GRAPH"
+assigned_to = "antigravity"
+tasks = ["FGT-PROOF-GRAPH"]
+allowed_paths = [
+  "paper_registry/analysis/FerreiraGomesTada2021-graph.md",
+  "paper_registry/analysis/FerreiraGomesTada2021-graph.csv",
+  "delegated/FGT-PROOF-GRAPH/REPORT.md",
+]

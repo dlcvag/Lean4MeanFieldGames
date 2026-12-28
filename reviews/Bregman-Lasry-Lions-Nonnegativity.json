@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ff8b842f7a1801f13468a061f19277c46f70195f6a72ff102b2f1dd824e0529c",
+    "comparison": "reviews/Bregman-Lasry-Lions-Nonnegativity.comparison.md",
+    "comparison_sha256": "da40f63478fe53790714d1456c49b2e6c9c5ffa7198e1a50bbaa4c8280151996",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ff8b842f7a1801f13468a061f19277c46f70195f6a72ff102b2f1dd824e0529c",
+    "comparison": "reviews/Bregman-Lasry-Lions-Nonnegativity.claude.comparison.md",
+    "comparison_sha256": "9b4b37bc2e697e6f7a19a5699e6fc6ad02e1d6231f64d9c6e68350a4db473479",
+    "reviewed_commit": "9ee683ed063457eeccac9db06f79c6b26e8ec462",
+    "date": "2026-11-27T08:16:07+00:00"
+  }
+]

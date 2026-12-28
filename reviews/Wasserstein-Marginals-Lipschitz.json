@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9921f1d6d3effbc6443a885e63142ba817e86a2824a91274dddb10c61c097816",
+    "comparison": "reviews/Wasserstein-Marginals-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "544c6736a3df96409087bec311bec23ec7fcf46593a4ee16ba7f6cafaa70d0d5",
+    "reviewed_commit": "407108ff528b533401b50bdec88a40d1c55c3441",
+    "date": "2026-12-19T00:15:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9921f1d6d3effbc6443a885e63142ba817e86a2824a91274dddb10c61c097816",
+    "comparison": "reviews/Wasserstein-Marginals-Lipschitz.antigravity.comparison.md",
+    "comparison_sha256": "5fc767275559aa390eca0c3df8c04d5a1a76fa10abb99e8edddaec67b40d221a",
+    "reviewed_commit": "2df1c2d4f0d4cdd17d67238e5c390dae178e4373",
+    "date": "2026-12-19T20:28:00+00:00"
+  }
+]

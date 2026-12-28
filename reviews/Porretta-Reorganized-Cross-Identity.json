@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "458889666adb5f2acaca7169890ca19ec00e63fad528150a655543a5d9f846d2",
+    "comparison": "reviews/Porretta-Reorganized-Cross-Identity.comparison.md",
+    "comparison_sha256": "7bdf7589aad281c3e6fe6761052a099d37705bee73f566785b940b432db2a0e0",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "458889666adb5f2acaca7169890ca19ec00e63fad528150a655543a5d9f846d2",
+    "comparison": "reviews/Porretta-Reorganized-Cross-Identity.claude.comparison.md",
+    "comparison_sha256": "3b71ad854ecccd86c086603c98fc2c375a0d37c16f46e87ea1c92fcc4c554692",
+    "reviewed_commit": "cf20def86a386a4119f5057a76352d48b664f5f8",
+    "date": "2026-11-29T13:36:28+00:00"
+  }
+]

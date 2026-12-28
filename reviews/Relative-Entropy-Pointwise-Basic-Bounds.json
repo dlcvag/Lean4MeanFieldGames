@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9060c4f17c688230a93e9ec7cb4c1c380b680ae427b061348e17cc94b52c9a1d",
+    "comparison": "reviews/Relative-Entropy-Pointwise-Basic-Bounds.codex.comparison.md",
+    "comparison_sha256": "80fdaea0f135c1bfdbed791271e3bd941184c0a39bd55ad904c61ce611093f9e",
+    "reviewed_commit": "e0fb544ec749422e3a56563904c88de0ee314dfe",
+    "date": "2026-12-18T23:25:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9060c4f17c688230a93e9ec7cb4c1c380b680ae427b061348e17cc94b52c9a1d",
+    "comparison": "reviews/Relative-Entropy-Pointwise-Basic-Bounds.antigravity.comparison.md",
+    "comparison_sha256": "791375fb8f85c2e6e36b5b1fbdb26efe403756760d5bf9ead7f6c1954607c255",
+    "reviewed_commit": "11085cd8a98abad9da3327416b9efbc7e8120a61",
+    "date": "2026-12-19T09:44:37+00:00"
+  }
+]

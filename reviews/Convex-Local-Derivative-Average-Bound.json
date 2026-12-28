@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fc01d68b1ac69cbf6a778bc9239422a012a209a392122d9047c4fc4da76f88e9",
+    "comparison": "reviews/Convex-Local-Derivative-Average-Bound.comparison.md",
+    "comparison_sha256": "dfe6079b923100fab20591c420c610161e2436b95cc82297f4059029108d09c0",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "fc01d68b1ac69cbf6a778bc9239422a012a209a392122d9047c4fc4da76f88e9",
+    "comparison": "reviews/Convex-Local-Derivative-Average-Bound.claude.comparison.md",
+    "comparison_sha256": "d84eddc8f5dece7a21b6a023eb8efbdb72ea8a71bab8493635566e2329e56a32",
+    "reviewed_commit": "586e89b00cca6cda997666ad0212104089048cf6",
+    "date": "2026-11-27T08:13:03+00:00"
+  }
+]

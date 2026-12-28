@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.BoundaryViscosity",
+  "solution_module": "PDEBase.HamiltonJacobi.BoundaryViscosity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isBoundaryViscositySolution_one_iff",
+    "PDEBase.HamiltonJacobi.example_E2_zero_solves_interior",
+    "PDEBase.HamiltonJacobi.example_E2_zero_not_stateConstraint",
+    "PDEBase.HamiltonJacobi.example_E2_exp_isStateConstraint",
+    "PDEBase.HamiltonJacobi.example_E4_no_classical_solution",
+    "PDEBase.HamiltonJacobi.example_E4_id_isDirichletViscositySolution",
+    "PDEBase.HamiltonJacobi.example_E6_deriv_one_ne_zero",
+    "PDEBase.HamiltonJacobi.example_E6_isNeumannViscositySolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

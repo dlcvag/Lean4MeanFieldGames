@@ -1,0 +1,9 @@
+id = "HARDY-INEQUALITY"
+assigned_to = "antigravity"
+priority = 98
+tasks = ["HARDY-INEQUALITY"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/HardyInequality.lean",
+  "docs/proposals/HARDY-INEQUALITY.md",
+  "delegated/HARDY-INEQUALITY/REPORT.md"
+]

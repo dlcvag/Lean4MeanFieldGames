@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.LagrangianOfHamiltonian",
+  "solution_module": "PDEBase.HamiltonJacobi.LagrangianOfHamiltonian",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_eq_iSup",
+    "PDEBase.HamiltonJacobi.convexOn_lagrangianOfHamiltonian",
+    "PDEBase.HamiltonJacobi.superlinear_lagrangianOfHamiltonian",
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_biconjugate",
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_bounded_on_ball",
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_uniformContinuousOn_ball",
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_uniform_superlinear",
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_tendsto_iInf_div_norm",
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_subdifferential_zero_bounded",
+    "PDEBase.HamiltonJacobi.lagrangianOfHamiltonian_subgradient_zero_bounded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

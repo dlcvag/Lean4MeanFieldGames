@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "11aeff050490f9a9429b1f07cb6b3b180c96b12338dd7d3063216bdf7af17dba",
+    "comparison": "reviews/Kolmogorov-Mass-Conservation.comparison.md",
+    "comparison_sha256": "98676da1a5c6ba474ed837b10481620ac30cdfef676d5df958c4fb0d6ab3605c",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "11aeff050490f9a9429b1f07cb6b3b180c96b12338dd7d3063216bdf7af17dba",
+    "comparison": "reviews/Kolmogorov-Mass-Conservation.codex.comparison.md",
+    "comparison_sha256": "006349f0d59c788638eac19f855198706868dda7209ddd64d21a214c54ea04b1",
+    "reviewed_commit": "4db4cafdda7bfafbeaf8d9e9f52ec1acf9635352",
+    "date": "2026-12-05T10:01:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "11aeff050490f9a9429b1f07cb6b3b180c96b12338dd7d3063216bdf7af17dba",
+    "comparison": "reviews/Kolmogorov-Mass-Conservation.codex.comparison.md",
+    "comparison_sha256": "12227b436ebb888d9b62539d3b26a91fae585ffa5d68074bd62ab9134d41df7f",
+    "reviewed_commit": "35d87d26c9fc700f30cb63b77efca34229ec71a8",
+    "date": "2026-12-05T14:58:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "11aeff050490f9a9429b1f07cb6b3b180c96b12338dd7d3063216bdf7af17dba",
+    "comparison": "reviews/Kolmogorov-Mass-Conservation.claude.comparison.md",
+    "comparison_sha256": "7b3db6012178440699b0cc581e5763cb49281e66158a96e5e8ede504c234aa52",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

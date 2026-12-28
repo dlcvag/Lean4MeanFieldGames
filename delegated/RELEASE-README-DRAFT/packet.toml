@@ -1,0 +1,9 @@
+id = "RELEASE-README-DRAFT"
+assigned_to = "codex"
+priority = 62
+tasks = ["RELEASE-README-DRAFT"]
+allowed_paths = [
+  "docs/drafts/2026-11-20-README.md",
+  "docs/drafts/2026-11-20-CONTRIBUTING.md",
+  "delegated/RELEASE-README-DRAFT/REPORT.md"
+]

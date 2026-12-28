@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6b0fbb2cf444e0f7994b0c57a44b989c53d33f951c38043ab1439806441eafe6",
+    "comparison": "reviews/Wave-Finite-Propagation-One-Dimensional.comparison.md",
+    "comparison_sha256": "4304e58e38b8e24e910b2616352a4695dc4fdbf2b5f1255edfb0d299d839c931",
+    "reviewed_commit": "f240c15cd413cbb29c2342880c9c239eff6a7705",
+    "date": "2026-11-29T03:54:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6b0fbb2cf444e0f7994b0c57a44b989c53d33f951c38043ab1439806441eafe6",
+    "comparison": "reviews/Wave-Finite-Propagation-One-Dimensional.claude.comparison.md",
+    "comparison_sha256": "ddb49a82d54acad221f7a70d91175b03f050fb8ae43fea85a5a6dc8f21b6c5fd",
+    "reviewed_commit": "8779fdaa536d1e939448fa260e2a142b438b6b0f",
+    "date": "2026-11-29T17:22:42+00:00"
+  }
+]

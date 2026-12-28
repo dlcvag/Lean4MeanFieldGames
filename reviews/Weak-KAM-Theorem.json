@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8757514ee12b5719201a4213af5dde54c430dc2d0410f5ba843066804001a904",
+    "comparison": "reviews/Weak-KAM-Theorem.codex.comparison.md",
+    "comparison_sha256": "aecc8a8af09d45d97027b0c6faac1faf482a2dc399f19b1762ad278249fca628",
+    "reviewed_commit": "a25ff97dc4e310124c844aac1a52b9bdf5650397",
+    "date": "2026-12-15T13:54:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8757514ee12b5719201a4213af5dde54c430dc2d0410f5ba843066804001a904",
+    "comparison": "reviews/Weak-KAM-Theorem.codex.comparison.md",
+    "comparison_sha256": "0baf6b4c26872f6d234f949b0428ee9349272215292858c78987d5ba18f64306",
+    "reviewed_commit": "9722c0ddc7f804b76df894e7de4e61e26146a632",
+    "date": "2026-12-15T14:05:57+00:00"
+  }
+]

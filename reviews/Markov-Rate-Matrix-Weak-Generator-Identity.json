@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2efa1e73a93d4a69ee622d0e59f689122a0f6445286d66948f55ec8e9a94b584",
+    "comparison": "reviews/Markov-Rate-Matrix-Weak-Generator-Identity.comparison.md",
+    "comparison_sha256": "e63bb97c8e06d34c2e648b64ce20b62cd8dd1d5d757e0bd8b2f84cd894d13925",
+    "reviewed_commit": "1136e25cd573151e9600afbdcca056dd912300d7",
+    "date": "2026-11-28T09:24:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2efa1e73a93d4a69ee622d0e59f689122a0f6445286d66948f55ec8e9a94b584",
+    "comparison": "reviews/Markov-Rate-Matrix-Weak-Generator-Identity.codex.comparison.md",
+    "comparison_sha256": "be2af94bd763e3b9af7859805fb88d158a074e47a2ed54d6162014814674c830",
+    "reviewed_commit": "4db4cafdda7bfafbeaf8d9e9f52ec1acf9635352",
+    "date": "2026-12-05T10:01:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2efa1e73a93d4a69ee622d0e59f689122a0f6445286d66948f55ec8e9a94b584",
+    "comparison": "reviews/Markov-Rate-Matrix-Weak-Generator-Identity.codex.comparison.md",
+    "comparison_sha256": "4fe24ab121687e3553a01351f4de31d86ade9fec2b340ec6fa9f127234d7dc97",
+    "reviewed_commit": "35d87d26c9fc700f30cb63b77efca34229ec71a8",
+    "date": "2026-12-05T14:58:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2efa1e73a93d4a69ee622d0e59f689122a0f6445286d66948f55ec8e9a94b584",
+    "comparison": "reviews/Markov-Rate-Matrix-Weak-Generator-Identity.claude.comparison.md",
+    "comparison_sha256": "6cb7274eab461ac5e7ec60f4102a03436dbc6c731f46457150d0a38f0f24a92b",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

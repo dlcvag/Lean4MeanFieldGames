@@ -1,0 +1,17 @@
+id = "FRIEDMAN-HILBERT-SCHMIDT-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-HILBERT-SCHMIDT-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Schmidt-Kernel-Conjugate-Transpose.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Schmidt-Kernel-Sections-Integrable.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Schmidt-Integral-Operator.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Schmidt-Kernel-Compact.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Schmidt-Kernel-Self-Adjoint.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Hilbert-Schmidt-Expansion.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/HilbertSchmidtKernel.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/HilbertSchmidtKernel.json",
+  "Challenges/AnalysisBase/FunctionalAnalysis/HilbertSchmidtExpansion.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/HilbertSchmidtExpansion.json",
+  "delegated/FRIEDMAN-HILBERT-SCHMIDT-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0a89f07ae2f7c1bd065c1a1f18ad7f87bf20988e4d089711059b07efff77d236",
+    "comparison": "reviews/Caratheodory-Measurable-Version.comparison.md",
+    "comparison_sha256": "614548be30950e2f438c6f53fe43736b6b2c60ed6c31b94258857a2a5218f4b8",
+    "reviewed_commit": "c34792965c5f714db02c51726e28f7fb7e31b7dd",
+    "date": "2026-11-30T19:00:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0a89f07ae2f7c1bd065c1a1f18ad7f87bf20988e4d089711059b07efff77d236",
+    "comparison": "reviews/Caratheodory-Measurable-Version.antigravity.comparison.md",
+    "comparison_sha256": "6bafbf0e756b5a37f5f62af5b526469d4c66569aa6095ec55e92fe57a7f6c232",
+    "reviewed_commit": "2a7c4f0cfb7fdc7c27ce5fed5c9f7a1727f0e1d4",
+    "date": "2026-12-03T04:40:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "87f6f36102477fa47535db77ba5308a61ff55d9f56080222c85e1e9cbe61243a",
+    "comparison": "reviews/Caratheodory-Measurable-Version.antigravity.comparison.md",
+    "comparison_sha256": "a91a96b5327cf215db13459d6d743ebc3969d70571b62c74fa5a7c0560a1d1e6",
+    "reviewed_commit": "2d591675128b9b6b803f9f017b5dc4f17b00382b",
+    "date": "2026-12-03T22:40:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "87f6f36102477fa47535db77ba5308a61ff55d9f56080222c85e1e9cbe61243a",
+    "comparison": "reviews/Caratheodory-Measurable-Version.comparison.md",
+    "comparison_sha256": "91dfc616cd7b46c8938dc9c7265b64978dcecc80ba42f5449d955d838f32cc02",
+    "reviewed_commit": "1fcf173af85735870ae7831cbf5e5385f27b5a7c",
+    "date": "2026-12-03T22:45:00+00:00"
+  }
+]

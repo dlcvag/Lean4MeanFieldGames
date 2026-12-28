@@ -1,0 +1,10 @@
+id = "LP-NORM-LIMITS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-NORM-LIMITS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Scheffe-Lemma.md",
+  "Challenges/AnalysisBase/Lp/Scheffe.lean",
+  "Challenges/AnalysisBase/Lp/Scheffe.json",
+  "delegated/LP-NORM-LIMITS-CONTRACT/REPORT.md",
+]

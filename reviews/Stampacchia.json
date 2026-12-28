@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "675042d5d607802f50ff705eb33e56b59d061e0236c1fb1d1535b686477a07a4",
+    "comparison": "reviews/Stampacchia.comparison.md",
+    "reviewed_commit": "e2b769a387448477a15ed2bb276dc5ce2aedb0c7",
+    "date": "2026-11-03T08:08:18+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "675042d5d607802f50ff705eb33e56b59d061e0236c1fb1d1535b686477a07a4",
+    "date": "2026-11-03T17:57:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "675042d5d607802f50ff705eb33e56b59d061e0236c1fb1d1535b686477a07a4",
+    "comparison": "reviews/Stampacchia.comparison.md",
+    "reviewed_commit": "4d01bbc191155ea6c461d0dc3c5933c1dbfb3b3c",
+    "date": "2026-11-03T18:07:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ad6a3302783589629ff5b72835f71dffc221950cf325a129691ca0f5e266b29",
+    "comparison": "reviews/Stampacchia.comparison.md",
+    "comparison_sha256": "12b024632a2305e1ec845fbcca8192ceaec100efda22e88f4bb794d0103092d1",
+    "reviewed_commit": "4c2e7b926c3a9dbc9bdb1e2c24094fcf9f61a62d",
+    "date": "2026-11-10T19:32:33+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "8ad6a3302783589629ff5b72835f71dffc221950cf325a129691ca0f5e266b29",
+    "date": "2026-11-19T18:14:02+00:00"
+  }
+]

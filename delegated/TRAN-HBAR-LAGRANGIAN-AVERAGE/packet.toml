@@ -1,0 +1,11 @@
+id = "TRAN-HBAR-LAGRANGIAN-AVERAGE"
+assigned_to = "antigravity"
+priority = 15
+tasks = ["TRAN-HBAR-LAGRANGIAN-AVERAGE"]
+allowed_paths = [
+  "lean/PDEBase/Control/CauchyValueZeroDataLipschitz.lean",
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianLagrangian.lean",
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianNoFlatPart.lean",
+  "docs/proposals/TRAN-HBAR-LAGRANGIAN-AVERAGE.md",
+  "delegated/TRAN-HBAR-LAGRANGIAN-AVERAGE/REPORT.md",
+]

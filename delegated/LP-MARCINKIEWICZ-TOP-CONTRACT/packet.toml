@@ -1,0 +1,10 @@
+id = "LP-MARCINKIEWICZ-TOP-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-MARCINKIEWICZ-TOP-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Marcinkiewicz-Interpolation-Top.md",
+  "Challenges/AnalysisBase/Lp/MarcinkiewiczTop.lean",
+  "Challenges/AnalysisBase/Lp/MarcinkiewiczTop.json",
+  "delegated/LP-MARCINKIEWICZ-TOP-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "94fc8cbf42f9b8aa1f14b2b32cb60e109e06ac49bb070b34cd93b3e44bec50d2",
+    "comparison": "reviews/Mathlib-Integral.claude.comparison.md",
+    "comparison_sha256": "079d4517d18e8ccf8162badcbd4951cb42e721f1f9db343011dc03912871454c",
+    "reviewed_commit": "8d6661072d246f7f9595c16755b2d27a4632272b",
+    "date": "2026-12-13T03:15:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "94fc8cbf42f9b8aa1f14b2b32cb60e109e06ac49bb070b34cd93b3e44bec50d2",
+    "comparison": "reviews/Mathlib-Integral.codex.comparison.md",
+    "comparison_sha256": "00eb7741a107ca89014c36699f936b419ff40e17ae57566cb6d2249a639ada95",
+    "reviewed_commit": "ead28e56e69127972a9364f8c47a79168b2b37e5",
+    "date": "2026-12-13T04:22:09+00:00"
+  }
+]

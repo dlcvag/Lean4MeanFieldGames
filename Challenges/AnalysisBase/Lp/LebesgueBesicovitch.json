@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.LebesgueBesicovitch",
+  "solution_module": "AnalysisBase.Lp.LebesgueBesicovitch",
+  "theorem_names": [
+    "AnalysisBase.Lp.ae_tendsto_average_closedBall",
+    "AnalysisBase.Lp.ae_tendsto_average_norm_sub_rpow"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

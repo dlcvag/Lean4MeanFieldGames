@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "cebf0e99bbedfc7f1b892362b310ee2e58c448fd9d554fba3df986115c80b471",
+    "comparison": "reviews/Saddle-Point-Coercive-Reflexive.comparison.md",
+    "comparison_sha256": "de4b10cb733645fd1b50aadbd3bfad4df05b1041004d1642764c0304814a41ad",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cebf0e99bbedfc7f1b892362b310ee2e58c448fd9d554fba3df986115c80b471",
+    "comparison": "reviews/Saddle-Point-Coercive-Reflexive.codex.comparison.md",
+    "comparison_sha256": "2c0b29e61d9d5459ed9f5e6172080430801ced2bdaa723815e3ec18acbe08945",
+    "reviewed_commit": "40803b79d74588aeb7ab533d9f09595ecb669a03",
+    "date": "2026-11-23T06:44:31+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+id = "FA-WEAK-TOPOLOGY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-WEAK-TOPOLOGY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Weak-Topology-Basis.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Finite-Dimensional-Weak-Eq-Norm.md",
+  "vault/AnalysisBase/FunctionalAnalysis/WeakStar-Convergence-Properties.md",
+  "vault/AnalysisBase/FunctionalAnalysis/WeakStar-Hyperplane-Closed-Iff.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/WeakTopologyBasics.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/WeakTopologyBasics.json",
+  "delegated/FA-WEAK-TOPOLOGY-CONTRACT/REPORT.md",
+]

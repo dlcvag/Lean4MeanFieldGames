@@ -1,0 +1,10 @@
+# The scope of release v0.1, as the tools read it. The words are in section 4 of
+# docs/RELEASE_CHECKLIST.md, which the owner accepted on 29 November 2026 and amended that day:
+# change the two together. Each key is a part, and each value lists its chapters or papers, by
+# the names of their folders under vault/.
+[v0_1]
+AnalysisBase = ["BoundedVariation", "FixedPoints", "TimeSpaces", "Convex", "FunctionalAnalysis", "Lp", "Sobolev"]
+NumericsBase = ["Schemes"]
+PDEBase = ["Control", "Elliptic", "FokkerPlanck", "HamiltonJacobi", "Parabolic"]
+MFG = ["LinearQuadratic", "Systems", "Weak", "TimeDependentExistence", "Uniqueness"]
+Papers = ["AlmadehBakaryanGomesUcer2026", "AshrafyanGomes2026", "FerreiraGomesUcer2025", "GomesRicciardi2026", "GomesUcer2026"]

@@ -1,0 +1,169 @@
+# The single list of parts and chapters. Each `folder` is the name at all four levels:
+#   lean/<library>/<folder>/   Challenges/<library>/<folder>/   vault/<library>/<folder>/
+#   book/<library>/<folder>/
+# `python3 tools/mfg.py doctor` checks existing folders against this file. Chapters are a map, not a
+# workload: a folder is created when a chapter gets content. Part III's folders are paper slugs, which
+# come from paper_registry/, not from this file.
+
+[[part]]
+id = "IA"
+title = "Foundations: analysis"
+library = "AnalysisBase"
+
+# `front = true` prints the chapter before Part I, as the book's front matter.
+[[part.chapter]]
+folder = "Notation"
+title = "Notation and conventions"
+front = true
+
+[[part.chapter]]
+folder = "Lp"
+title = "Measure theory and $L^p$ spaces"
+
+[[part.chapter]]
+folder = "FunctionalAnalysis"
+title = "Functional analysis"
+
+[[part.chapter]]
+folder = "GeometricMeasure"
+title = "Geometric measure theory"
+
+[[part.chapter]]
+folder = "Domains"
+title = "Domains and the torus"
+
+[[part.chapter]]
+folder = "Sobolev"
+title = "Sobolev spaces"
+
+[[part.chapter]]
+folder = "Holder"
+title = "Hölder spaces"
+
+[[part.chapter]]
+folder = "TimeSpaces"
+title = "Functions of time"
+
+[[part.chapter]]
+folder = "BoundedVariation"
+title = "Functions of bounded variation"
+
+[[part.chapter]]
+folder = "Convex"
+title = "Convex analysis"
+
+[[part.chapter]]
+folder = "FixedPoints"
+title = "Fixed points"
+
+[[part.chapter]]
+folder = "Monotone"
+title = "Monotone operators"
+
+[[part.chapter]]
+folder = "Transport"
+title = "Probability measures and optimal transport"
+
+[[part.chapter]]
+folder = "Stochastic"
+title = "Stochastic analysis"
+
+[[part]]
+id = "IB"
+title = "Foundations: PDE"
+library = "PDEBase"
+
+[[part.chapter]]
+folder = "Elliptic"
+title = "Elliptic equations"
+
+[[part.chapter]]
+folder = "Parabolic"
+title = "Parabolic equations"
+
+[[part.chapter]]
+folder = "Hyperbolic"
+title = "Hyperbolic equations"
+
+[[part.chapter]]
+folder = "FokkerPlanck"
+title = "Transport and Fokker–Planck equations"
+
+[[part.chapter]]
+folder = "Control"
+title = "Control and calculus of variations"
+
+[[part.chapter]]
+folder = "HamiltonJacobi"
+title = "Hamilton–Jacobi equations and viscosity solutions"
+
+[[part.chapter]]
+folder = "Nonlocal"
+title = "Nonlocal equations"
+
+[[part]]
+id = "IC"
+title = "Foundations: numerical analysis"
+library = "NumericsBase"
+
+[[part.chapter]]
+folder = "Galerkin"
+title = "Galerkin methods"
+
+[[part.chapter]]
+folder = "FiniteElements"
+title = "Finite elements: meshes, interpolation and error estimates"
+
+[[part.chapter]]
+folder = "Schemes"
+title = "Finite differences and monotone schemes"
+
+[[part]]
+id = "II"
+title = "Mean-field games"
+library = "MFG"
+
+[[part.chapter]]
+folder = "Systems"
+title = "MFG systems and hypotheses"
+
+[[part.chapter]]
+folder = "FiniteState"
+title = "Finite-state and discrete-time games"
+
+[[part.chapter]]
+folder = "Uniqueness"
+title = "Uniqueness"
+
+[[part.chapter]]
+folder = "StationaryExistence"
+title = "Stationary second-order existence"
+
+[[part.chapter]]
+folder = "TimeDependentExistence"
+title = "Time-dependent second-order existence"
+
+[[part.chapter]]
+folder = "Potential"
+title = "Potential games and variational structure"
+
+[[part.chapter]]
+folder = "Weak"
+title = "Weak solutions and monotonicity methods"
+
+[[part.chapter]]
+folder = "FirstOrder"
+title = "First-order games and vanishing viscosity"
+
+[[part.chapter]]
+folder = "LinearQuadratic"
+title = "Linear-quadratic games"
+
+[[part.chapter]]
+folder = "NPlayer"
+title = "The N-player limit"
+
+[[part]]
+id = "III"
+title = "Formalized papers"
+library = "Papers"

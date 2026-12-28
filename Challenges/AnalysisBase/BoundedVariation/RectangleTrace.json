@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.RectangleTrace",
+  "solution_module": "AnalysisBase.BoundedVariation.RectangleTrace",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.exists_rectangle_bv_traces",
+    "AnalysisBase.BoundedVariation.rectangle_bv_traces_unique",
+    "AnalysisBase.BoundedVariation.rectangle_bv_traces_of_contDiffOn"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

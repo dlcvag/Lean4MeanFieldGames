@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "af91180a18fb48d677cb81da77cebc8a4f6f6d78dc212500c2179795684f95bc",
+    "comparison": "reviews/Aubry-Set-Representation-Formula.codex.comparison.md",
+    "comparison_sha256": "79709963073f534ffc701715d609919896f57797d1d65dc6ac61210b23dbf696",
+    "reviewed_commit": "d7fc194e2d8c1b7ed08c9f40a044cc1c164fc1f4",
+    "date": "2026-12-13T04:55:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "af91180a18fb48d677cb81da77cebc8a4f6f6d78dc212500c2179795684f95bc",
+    "comparison": "reviews/Aubry-Set-Representation-Formula.antigravity.comparison.md",
+    "comparison_sha256": "e0e141370de48b48b3ec45bfd315ef61022dca8bbe6ba25bfa1bf21576bb7e42",
+    "reviewed_commit": "eee8ee8767ce83a6f059ea3c7c8d3372aefaef50",
+    "date": "2026-12-13T06:01:45+00:00"
+  }
+]

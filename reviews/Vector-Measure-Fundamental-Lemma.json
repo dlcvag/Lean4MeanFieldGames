@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "99042a830623c419e94194a2b748a50ba6c23c25487daddaa55555ac2405d6c8",
+    "comparison": "reviews/Vector-Measure-Fundamental-Lemma.codex.comparison.md",
+    "comparison_sha256": "e231c022ff0a5d9999dce6f1aec3e11eafe885c8de13aae5a176ed4c4b7acd06",
+    "reviewed_commit": "6e9c363f2a1023f3be6def33635940d09a7da339",
+    "date": "2026-12-10T21:59:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "99042a830623c419e94194a2b748a50ba6c23c25487daddaa55555ac2405d6c8",
+    "comparison": "reviews/Vector-Measure-Fundamental-Lemma.antigravity.comparison.md",
+    "comparison_sha256": "6874c236c4710135f9ad4356c66d971363d97decae2a99a87f8848ec16a4f13a",
+    "reviewed_commit": "c2fdb02cebd56fe3c3f757b892a8c391d63683a7",
+    "date": "2026-12-11T04:49:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "99042a830623c419e94194a2b748a50ba6c23c25487daddaa55555ac2405d6c8",
+    "comparison": "reviews/Vector-Measure-Fundamental-Lemma.codex.comparison.md",
+    "comparison_sha256": "026569859ea5cea86e8b6de75d0e7336bb0e2c146c137cf6c0c82892fa8ef109",
+    "reviewed_commit": "6bfd62f3c14100aba8d545f1c005b7ced7064186",
+    "date": "2026-12-11T06:45:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "99042a830623c419e94194a2b748a50ba6c23c25487daddaa55555ac2405d6c8",
+    "comparison": "reviews/Vector-Measure-Fundamental-Lemma.antigravity.comparison.md",
+    "comparison_sha256": "08c6693ff6d6286b43586f18c795339c28060c3b0085c5d8f75b193a20c4401f",
+    "reviewed_commit": "9a680f171fef7569e6d3a5006883616fbb281a36",
+    "date": "2026-12-11T10:21:49+00:00"
+  }
+]

@@ -1,0 +1,40 @@
+# Sections of the chapter "Convex analysis", in order. Each lists the Lean files whose notes it holds,
+# named from the chapter's folder; `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Proper convex functions and subgradients"
+files = ["Spec.Basic", "Interfaces", "Subgradients"]
+
+[[section]]
+title = "Differentiable convex functions"
+files = ["GateauxConvexity", "StrictMonotoneGradient", "ConvexGradientBound", "Subgradient"]
+
+[[section]]
+title = "The Fenchel conjugate and biconjugation"
+files = ["Conjugate", "Duality", "Biconjugation", "Calculus"]
+
+[[section]]
+title = "Conjugates of particular functions"
+files = ["AffineConstraint", "PowerConjugate", "GammaPower", "ConjugateOptimizer",
+  "CouplingPrimitive", "LegendreParameter", "Perspective", "IntegralConjugate"]
+
+[[section]]
+title = "Fenchel–Rockafellar duality"
+files = ["FenchelRockafellar", "Optimality"]
+
+[[section]]
+title = "Minimax theorems and saddle points"
+files = ["Minimax", "MinimaxCoercive", "SaddlePoints"]
+
+[[section]]
+title = "Lagrangian duality and constrained problems"
+files = ["Spec.Lagrangian", "Lagrangian", "PerturbationLagrangian", "ConeConstraints"]
+
+[[section]]
+title = "Variational principles and algorithms"
+files = ["WeakLowerSemicontinuity", "Ekeland", "EkelandTemamComplements", "ProjectedGradient", "Uzawa"]
+
+[[section]]
+title = "Fréchet sub- and superdifferentials"
+files = ["Spec.FrechetDifferentials", "FrechetDifferentials", "FrechetDifferentialsDensity",
+  "SupergradientLipschitz"]

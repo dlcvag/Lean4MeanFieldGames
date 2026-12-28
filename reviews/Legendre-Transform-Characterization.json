@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cb4d8b13abed78fb7d3d811688633ba6a48b8b14b5d64bb5139862d066b07df9",
+    "comparison": "reviews/Legendre-Transform-Characterization.codex.comparison.md",
+    "comparison_sha256": "88340526ee585c1ef282367de6e20675b7b0957f7cf73fb0de3e2b3001a065a2",
+    "reviewed_commit": "4f13021ecb6dfaa10f19af269c549410f1093425",
+    "date": "2026-12-11T09:55:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cb4d8b13abed78fb7d3d811688633ba6a48b8b14b5d64bb5139862d066b07df9",
+    "comparison": "reviews/Legendre-Transform-Characterization.antigravity.comparison.md",
+    "comparison_sha256": "d79325da3a7ef2debae65677f83fe3d21921187fcd5f8d9879b26d6182abf3b0",
+    "reviewed_commit": "a6dad4f79131984db6edbbe31457f5749dd29a10",
+    "date": "2026-12-11T13:00:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cb4d8b13abed78fb7d3d811688633ba6a48b8b14b5d64bb5139862d066b07df9",
+    "comparison": "reviews/Legendre-Transform-Characterization.codex.comparison.md",
+    "comparison_sha256": "8d467334d7e76514dfd41fcfe93954b81ebb49cb64c683826605da6f7d4331cb",
+    "reviewed_commit": "6131fafaa4f178b3bb0c7ec704759037717bf920",
+    "date": "2026-12-13T04:57:48+00:00"
+  }
+]

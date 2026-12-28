@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.AlmostPeriodicDiscounted",
+  "solution_module": "PDEBase.HamiltonJacobi.AlmostPeriodicDiscounted",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.IsAlmostPeriodicCoerciveHamiltonian.discounted_osc_small",
+    "PDEBase.HamiltonJacobi.IsAlmostPeriodicCoerciveHamiltonian.tendsto_discounted_osc"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

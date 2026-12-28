@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9b326e2ded002e472af8d93cfaaae537d7f4676780976fbd981a29129ebd6746",
+    "comparison": "reviews/Subdifferential.comparison.md",
+    "reviewed_commit": "a04c0be8639341a890db33b077e346bc7082e361",
+    "date": "2026-11-03T11:02:44+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "9b326e2ded002e472af8d93cfaaae537d7f4676780976fbd981a29129ebd6746",
+    "date": "2026-11-03T12:33:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9b326e2ded002e472af8d93cfaaae537d7f4676780976fbd981a29129ebd6746",
+    "comparison": "reviews/Subdifferential.comparison.md",
+    "reviewed_commit": "1b6720a39a24469236878b03e5cc973f76cd4a4a",
+    "date": "2026-11-03T18:07:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "19dd97f073e3a728b79c8446632fe3719d715bab2c42a3133dd74e7955dad899",
+    "comparison": "reviews/Subdifferential.comparison.md",
+    "reviewed_commit": "daa9c8ca23d117731e92093ab18252bf701f4c04",
+    "date": "2026-11-10T12:06:42+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "19dd97f073e3a728b79c8446632fe3719d715bab2c42a3133dd74e7955dad899",
+    "date": "2026-11-19T15:47:24+00:00"
+  }
+]

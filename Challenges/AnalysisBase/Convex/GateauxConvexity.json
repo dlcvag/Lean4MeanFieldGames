@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.GateauxConvexity",
+  "solution_module": "AnalysisBase.Convex.GateauxConvexity",
+  "theorem_names": [
+    "AnalysisBase.Convex.convexOn_iff_tangent_le",
+    "AnalysisBase.Convex.strictConvexOn_iff_tangent_lt",
+    "AnalysisBase.Convex.convexOn_iff_monotone_gateaux",
+    "AnalysisBase.Convex.strictConvexOn_iff_strictMono_gateaux"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

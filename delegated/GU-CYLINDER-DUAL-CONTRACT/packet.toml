@@ -1,0 +1,10 @@
+id = "GU-CYLINDER-DUAL-CONTRACT"
+assigned_to = "codex"
+tasks = ["GU-CYLINDER-DUAL-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Cylinder-Coefficient-Functional.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Coefficient-Functional-Norm-Bound.md",
+  "Challenges/AnalysisBase/Sobolev/CylinderDual.lean",
+  "Challenges/AnalysisBase/Sobolev/CylinderDual.json",
+  "delegated/GU-CYLINDER-DUAL-CONTRACT/REPORT.md",
+]

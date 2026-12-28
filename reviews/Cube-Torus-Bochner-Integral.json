@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1aadfc0da43872c0a290cd5276425e8c7a6cb673f6790c3b7fce425d11aae4b6",
+    "comparison": "reviews/Cube-Torus-Bochner-Integral.comparison.md",
+    "comparison_sha256": "82433a9c7d48b9df57d3f811c8ade515d9fc32e1b191e71fbc89197e08518577",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fcc7b18251222beb96281be0a8c4233b2d50dd389be6a0b822ab0e85a1ee933d",
+    "comparison": "reviews/Cube-Torus-Bochner-Integral.comparison.md",
+    "comparison_sha256": "6548234f4f75efa4113609dd6db922a239fc2e6bc5d1c4aaab83b02ec4969320",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "fcc7b18251222beb96281be0a8c4233b2d50dd389be6a0b822ab0e85a1ee933d",
+    "comparison": "reviews/Cube-Torus-Bochner-Integral.claude.comparison.md",
+    "comparison_sha256": "e3c4737fa3b8b767fa25eb6c5e78a5f2c8aca7c4caf11ea635a1816bee6367f4",
+    "reviewed_commit": "54179ce5e530ee8a164688d2c79579a2d06380a0",
+    "date": "2026-11-28T22:08:21+00:00"
+  }
+]

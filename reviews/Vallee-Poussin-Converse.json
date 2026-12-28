@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f567f7ae4dabbaf932ec0499beb010416017a40ec7c4b87e20e4136cdf4463ea",
+    "comparison": "reviews/Vallee-Poussin-Converse.comparison.md",
+    "reviewed_commit": "df1e5136ec4159b9b66391f9c439273c61012c60",
+    "date": "2026-11-03T18:06:05+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "f567f7ae4dabbaf932ec0499beb010416017a40ec7c4b87e20e4136cdf4463ea",
+    "date": "2026-11-03T18:21:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "bc9789cd75d0a4a1edd7d558937f6751981f579305988db6af6ba2f584000abe",
+    "comparison": "reviews/Vallee-Poussin-Converse.comparison.md",
+    "comparison_sha256": "5cc09d8e4d25966c0e36eccc8f89423c6d46be61e2488a83d5f05f6d2135af59",
+    "reviewed_commit": "20756ffc73389e44c4dd6cf77045aaf3d155b688",
+    "date": "2026-11-10T19:01:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bc9789cd75d0a4a1edd7d558937f6751981f579305988db6af6ba2f584000abe",
+    "comparison": "reviews/Vallee-Poussin-Converse.codex.comparison.md",
+    "comparison_sha256": "3d4c5cdb854b250963e59518425783a8d5f7282386a32137db62d9e459baec61",
+    "reviewed_commit": "9282af691b9311e6062e3cc070cbc09c52afd59b",
+    "date": "2026-11-27T13:03:35+00:00"
+  }
+]

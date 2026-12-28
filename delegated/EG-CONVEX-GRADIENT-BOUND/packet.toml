@@ -1,0 +1,9 @@
+id = "EG-CONVEX-GRADIENT-BOUND"
+assigned_to = "antigravity"
+priority = 8
+tasks = ["EG-CONVEX-GRADIENT-BOUND"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/ConvexGradientBound.lean",
+  "docs/proposals/EG-CONVEX-GRADIENT-BOUND.md",
+  "delegated/EG-CONVEX-GRADIENT-BOUND/REPORT.md",
+]

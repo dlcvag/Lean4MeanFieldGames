@@ -1,0 +1,8 @@
+id = "GU-CYLINDER-CONSUMERS"
+assigned_to = "codex"
+tasks = ["CYLINDER-GRADIENT-LP-INTEGRABILITY", "CYLINDER-QUOTIENT-LP-SEMINORM", "CYLINDER-QUOTIENT-MEASURE-PRESERVING"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/CylinderTransport.lean",
+  "docs/proposals/GU-CYLINDER-CONSUMERS.md",
+  "delegated/GU-CYLINDER-CONSUMERS/REPORT.md",
+]

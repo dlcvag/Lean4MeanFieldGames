@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5f706b7d63c83ab8fe5aa99b03ddab9513ee99c3a65e639dd403d9e852fa1719",
+    "comparison": "reviews/Periodic-Homogenization-Cauchy.codex.comparison.md",
+    "comparison_sha256": "6897cb925a6c67770a5a3becffa88cb233f9f47962b41132071074a28c372b9d",
+    "reviewed_commit": "b4a5112d18ed094cffe1e0d008f9c303443cd956",
+    "date": "2026-12-11T09:22:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5f706b7d63c83ab8fe5aa99b03ddab9513ee99c3a65e639dd403d9e852fa1719",
+    "comparison": "reviews/Periodic-Homogenization-Cauchy.antigravity.comparison.md",
+    "comparison_sha256": "5f2ce62e70d826de9d5f262b3767d05d7e73d487acb69778ddd054d2fff1a6d7",
+    "reviewed_commit": "f227cab7e2554844ebf06338ea1ff682e351dbbd",
+    "date": "2026-12-11T12:06:13+00:00"
+  }
+]

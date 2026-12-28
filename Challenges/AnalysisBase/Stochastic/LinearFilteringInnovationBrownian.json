@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.LinearFilteringInnovationBrownian",
+  "solution_module": "AnalysisBase.Stochastic.LinearFilteringInnovationBrownian",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.innovation_ae_eq",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.exists_continuous_normalizedInnovation",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.isBrownianReal_normalizedInnovation",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.linearClosedSpan_normalizedInnovation_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

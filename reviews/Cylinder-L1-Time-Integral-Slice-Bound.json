@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-cylinder",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3a0a2e09b3513bef342933e124e24db7f19dc58ddd8d4e0c48aa70a4a3460b8b",
+    "comparison": "reviews/Cylinder-L1-Time-Integral-Slice-Bound.comparison.md",
+    "reviewed_commit": "0b17e29736b505bbfeb000c28489a37c95868163",
+    "date": "2026-11-04T14:52:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "49131cf2e8faa4befbfff3bb5871e4a6bdf9f6ec55d37e3bd801be54856251dd",
+    "comparison": "reviews/Cylinder-L1-Time-Integral-Slice-Bound.comparison.md",
+    "comparison_sha256": "5f7064a2ebc29eb8927f741f0427d6bf4a7ad7e4dac3396cd8898beef5dea515",
+    "reviewed_commit": "602ab8248efc1720e3760dcca43c3b7a91225c98",
+    "date": "2026-11-10T20:12:17+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "49131cf2e8faa4befbfff3bb5871e4a6bdf9f6ec55d37e3bd801be54856251dd",
+    "date": "2026-11-19T10:19:25+00:00"
+  }
+]

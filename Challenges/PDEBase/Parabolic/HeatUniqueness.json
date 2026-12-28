@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.Parabolic.HeatUniqueness",
+  "solution_module": "PDEBase.Parabolic.HeatUniqueness",
+  "theorem_names": [
+    "PDEBase.Parabolic.heat_uniqueness_bounded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

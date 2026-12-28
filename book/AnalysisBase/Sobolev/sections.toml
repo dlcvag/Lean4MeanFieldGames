@@ -1,0 +1,49 @@
+# Sections of the chapter "Sobolev spaces", in order. Each lists the Lean files whose notes it holds,
+# named from the chapter's folder; `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Sobolev spaces on open sets"
+files = ["Interface.WholeSpace", "Interface.Boundary", "Interface.Interpolation",
+  "Spec.BoundaryInequality", "BoundaryInequality", "ZeroBoundaryParts", "LipschitzWeak",
+  "SobolevLines"]
+
+[[section]]
+title = "Inequalities for $C^1$ functions"
+files = ["BallPotentialEstimate", "MorreyC1", "SobolevInequalitiesC1", "BoxPoincare",
+  "BoxPoincareEndpoint", "BoxTrace", "BoxReflection", "BoxRellich"]
+
+[[section]]
+title = "Sobolev spaces on an interval"
+files = ["IntervalCalculus", "Spec.Interval", "IntervalBanach", "IntervalDual",
+  "IntervalExtension", "IntervalCharacterizations"]
+
+[[section]]
+title = "Extension, embeddings and compactness on Lipschitz domains"
+files = ["LipschitzExtension", "LipschitzMorrey", "LipschitzMorreyCompact", "LipschitzPoincare"]
+
+[[section]]
+title = "Traces on Lipschitz domains"
+files = ["Spec.LipschitzTrace", "LipschitzTraceTheorems", "LipschitzGreen"]
+
+[[section]]
+title = "The Sobolev space of the torus"
+files = ["Spec.Torus", "Torus", "TorusCube", "TorusDensity", "TorusPoincare", "TorusFourier"]
+# Two lemmas on the periodic cell, from the file of the cylinder's Green formulas.
+notes = ["Torus-C1-Integral-Partial-Derivative-Zero", "Torus-C1-Cell-Integration-By-Parts"]
+
+[[section]]
+title = "Chain rules and products on the torus"
+files = ["TorusLattice", "TorusChainRule", "TorusProducts"]
+
+[[section]]
+title = "Translations, compactness and embeddings on the torus"
+files = ["TorusLipschitz", "TorusDifferenceQuotients", "TorusRellich", "TorusSobolevEmbedding"]
+
+[[section]]
+title = "The Sobolev space of the cylinder"
+files = ["Spec.Cylinder", "Spec.CylinderTrace", "Cylinder", "CylinderGreen", "CylinderTransport",
+  "CylinderRepresentative", "CylinderDual"]
+
+[[section]]
+title = "Calculus, density and compactness on the cylinder"
+files = ["CylinderDensity", "CylinderLattice", "CylinderPoincare", "CylinderRellich"]

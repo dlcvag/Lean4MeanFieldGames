@@ -1,0 +1,11 @@
+id = "HARMONIC-MAXIMUM-CLASSICAL-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["HARMONIC-MAXIMUM-CLASSICAL-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/Harmonic-Weak-Maximum-Principle.md",
+  "vault/PDEBase/Elliptic/Harmonic-Dirichlet-Uniqueness.md",
+  "Challenges/PDEBase/Elliptic/HarmonicMaximum.lean",
+  "Challenges/PDEBase/Elliptic/HarmonicMaximum.json",
+  "delegated/HARMONIC-MAXIMUM-CLASSICAL-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "15df413af67f6724cea0a27c80b0bd51f6bfbb9b1f8921d587e234c3e29a4cd7",
+    "comparison": "reviews/Coercive-Operator.comparison.md",
+    "reviewed_commit": "6bd9d02ae18b3d627e169609f2dc46ffda1893bc",
+    "date": "2026-11-02T11:06:52+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "15df413af67f6724cea0a27c80b0bd51f6bfbb9b1f8921d587e234c3e29a4cd7",
+    "date": "2026-11-02T15:48:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "401a8967ab7195a8a1e7cdc255baf2df7f4c738b93c071f9b091304238a1cb07",
+    "comparison": "reviews/Coercive-Operator.comparison.md",
+    "comparison_sha256": "f1b2164a1d92c840fdc052dbecfc79c3c828c02c8947287c6667c8b492174998",
+    "reviewed_commit": "9f2fa8aec450eb51b20baf68b771bebd783b66aa",
+    "date": "2026-11-10T19:16:09+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "401a8967ab7195a8a1e7cdc255baf2df7f4c738b93c071f9b091304238a1cb07",
+    "date": "2026-11-19T18:12:33+00:00"
+  }
+]

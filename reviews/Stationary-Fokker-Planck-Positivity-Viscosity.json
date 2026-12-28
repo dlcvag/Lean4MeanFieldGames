@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c2c3a04dee1f9112ad161c4d075e34190c9cedbe228cbf34cee121cea30b4ac9",
+    "comparison": "reviews/Stationary-Fokker-Planck-Positivity-Viscosity.codex.comparison.md",
+    "comparison_sha256": "d9a72ef38d425a3e26a0e578cf57187f243772a25b09d8130be955823d5a9fd3",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  }
+]

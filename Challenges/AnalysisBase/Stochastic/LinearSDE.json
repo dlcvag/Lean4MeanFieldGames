@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.LinearSDE",
+  "solution_module": "AnalysisBase.Stochastic.LinearSDE",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.linear_sde_exp_neg_ae_eq",
+    "AnalysisBase.Stochastic.linear_sde_ae_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

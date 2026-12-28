@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.OptimalRate",
+  "solution_module": "PDEBase.HamiltonJacobi.OptimalRate",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.upper_rate_of_backwardCharacteristic_rate",
+    "PDEBase.HamiltonJacobi.homogenization_rate_one_dim",
+    "PDEBase.HamiltonJacobi.backwardCharacteristic_rate_one_dim"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

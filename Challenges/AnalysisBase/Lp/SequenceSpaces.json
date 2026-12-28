@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.SequenceSpaces",
+  "solution_module": "AnalysisBase.Lp.SequenceSpaces",
+  "theorem_names": [
+    "AnalysisBase.Lp.not_separableSpace_lp_infty",
+    "AnalysisBase.Lp.c0_dual_is_l1",
+    "AnalysisBase.Lp.endpoint_sequence_spaces_not_reflexive"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

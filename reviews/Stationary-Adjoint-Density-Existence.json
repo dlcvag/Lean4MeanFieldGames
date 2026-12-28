@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "206e8cae87cb72dae9327d605f0915a590d0fc8e11f09f1dc97e575c7413d421",
+    "comparison": "reviews/Stationary-Adjoint-Density-Existence.codex.comparison.md",
+    "comparison_sha256": "f7ec875b1aa86a0fcd419dff5bcae2b7a13708a18e3ceb44de591f970a5be456",
+    "reviewed_commit": "1224da9f3b8250f13f2a86b5cff857de0c1a60d7",
+    "date": "2026-12-13T11:18:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "206e8cae87cb72dae9327d605f0915a590d0fc8e11f09f1dc97e575c7413d421",
+    "comparison": "reviews/Stationary-Adjoint-Density-Existence.antigravity.comparison.md",
+    "comparison_sha256": "70aef946222f7d3c7e89e71513671bf915a5d39d3f23c6d7df2446b102e82266",
+    "reviewed_commit": "a30770de6072a7f57ade49b1775ea95b5c154613",
+    "date": "2026-12-13T12:43:05+00:00"
+  }
+]

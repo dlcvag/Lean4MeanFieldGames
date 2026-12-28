@@ -1,0 +1,9 @@
+id = "TRAN-GAME-VALUES"
+assigned_to = "antigravity"
+priority = 136
+tasks = ["TRAN-GAME-VALUES"]
+allowed_paths = [
+  "lean/PDEBase/Control/DifferentialGame.lean",
+  "docs/proposals/TRAN-GAME-VALUES.md",
+  "delegated/TRAN-GAME-VALUES/REPORT.md"
+]

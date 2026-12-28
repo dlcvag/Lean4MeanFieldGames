@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.MFG.TimeDependentExistence.FirstOrderEnergy",
+  "solution_module": "MFG.TimeDependentExistence.FirstOrderEnergy",
+  "theorem_names": [
+    "MFG.TimeDependentExistence.valueFunction_lower_bound",
+    "MFG.TimeDependentExistence.timeDependent_first_order_energy_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

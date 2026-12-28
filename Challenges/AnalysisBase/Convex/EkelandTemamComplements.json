@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.EkelandTemamComplements",
+  "solution_module": "AnalysisBase.Convex.EkelandTemamComplements",
+  "theorem_names": [
+    "AnalysisBase.Convex.exists_supporting_hyperplane_of_mem_frontier",
+    "AnalysisBase.Convex.ekeland_gateaux_sqrt",
+    "AnalysisBase.Convex.exists_cone_maximal",
+    "AnalysisBase.Convex.real_epigraph_biconjugate_eq_closure_convexHull"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,38 @@
+# Copy to paper_registry/<Slug>.toml. Field meanings are in section 10 of plan.md.
+slug = ""                 # [A-Z][A-Za-z0-9]*, used for folders. It never changes.
+kind = "paper"            # paper | book. A book has no Lean folder: see ROADMAP.md.
+citekey = ""              # A key in bibliography/mfgv10_nn.bib. It never appears in a path.
+title = ""                # As in the bibliography, in plain text. A paper's chapter prints it.
+arxiv = ""
+# Optional publication fields, checked against the bibliography entry:
+# publication_journal, publication_year, publication_volume, publication_number, publication_pages,
+# publication_doi, publication_status (published | preprint | to be confirmed by the owner), publication_note
+source_file = ""
+source_sha256 = ""
+inventory_file = ""       # Books: a CSV in paper_registry/inventory/.
+reading_note = ""
+inventory_reviewed_at_sha = ""
+status = "candidate"
+
+# [[external]]
+# repo = ""
+# commit = ""
+# note = ""
+
+# [[theorem]]
+# label = ""
+# required = true
+# note = ""
+# correspondence = "not-stated"   # exact | restricted | generalized | mismatch | not-stated
+# derivation = ""
+# informal_note = ""
+
+# [[finding]]                     # An erratum or a deviation. It prints in the status edition only.
+# id = ""                         # Capitals, digits and hyphens, unique in this record, as FGU-BOREL.
+# kind = "deviation"              # source-error | deviation | own-repair
+# status = "open"                 # open | confirmed-by-author | rejected | resolved
+# where = ""                      # A label or line in the source.
+# summary = ""                    # Neutral, in restricted Markdown: it's printed.
+# evidence = ""                   # What shows it: lines read, a computation, a Lean file.
+# convention_check = ""           # Required for source-error: how it was checked that no convention,
+#                                 # standing assumption or notation of the source supplies what's missing.

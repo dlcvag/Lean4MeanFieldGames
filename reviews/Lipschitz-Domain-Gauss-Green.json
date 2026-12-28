@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1c9b77492c8f4337763d2a7431221b5276199538a0ae031085c7cca682a5ab06",
+    "comparison": "reviews/Lipschitz-Domain-Gauss-Green.codex.comparison.md",
+    "comparison_sha256": "199bfe0f267fafdde8a7c149fca750b665b5877401ef2224e708b6c80db9d61d",
+    "reviewed_commit": "8fa8042296fa8aa7c3313abb466246d04fec2afc",
+    "date": "2026-12-06T10:26:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1c9b77492c8f4337763d2a7431221b5276199538a0ae031085c7cca682a5ab06",
+    "comparison": "reviews/Lipschitz-Domain-Gauss-Green.antigravity.comparison.md",
+    "comparison_sha256": "93fbf06164a719f0c0ba746e9712706ddb471f9289f95ff068dfcdd4d5bbe56f",
+    "reviewed_commit": "a04fd7d25acdce17d1dab8ba51e9973728aed8d1",
+    "date": "2026-12-06T15:42:02+00:00"
+  }
+]

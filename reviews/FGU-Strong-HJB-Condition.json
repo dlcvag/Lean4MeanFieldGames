@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fd9028c7c37538676828cad496564e593087b7f0610e2a13a46dcbacc2a660a4",
+    "comparison": "reviews/FGU-Strong-HJB-Condition.comparison.md",
+    "reviewed_commit": "1139d4d0bd54211863d991c32749fa81b0d8f1f7",
+    "date": "2026-11-04T03:51:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7b40eda76884fbbc1693348459296087a5ff5bdd6e1f7603d8d3206af47a7f28",
+    "comparison": "reviews/FGU-Strong-HJB-Condition.comparison.md",
+    "comparison_sha256": "d1fa6a64c7306d2d41bec5d1155e498da08fd0132d272bfdb56865643cbdaab8",
+    "reviewed_commit": "09d9c0554b8119c87a53ccda8093f4e3f833d0b1",
+    "date": "2026-11-10T22:26:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e62979686a804f927110b2aeabffda96dc13e4f648a5c9efec995594df37b13d",
+    "comparison": "reviews/FGU-Strong-HJB-Condition.antigravity.comparison.md",
+    "comparison_sha256": "d5258cca1e282ccdcb0302be57714fda927cb86cb64cf1e6f0ab056759c10211",
+    "reviewed_commit": "4d96a2c973dc67b7f2026fcbc7df69c1ae2654f2",
+    "date": "2026-11-28T15:49:52+00:00"
+  }
+]

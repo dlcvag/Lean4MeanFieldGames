@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4ac346d7b6b9015cdbe1976d9e094fdeda451391b5604561d4ccf6b9d03adbe5",
+    "comparison": "reviews/Transition-Density.codex.comparison.md",
+    "comparison_sha256": "c00ae4842bb9f2426d6db13e08927f6b70411b0e19834ba474898c834ca0c9e4",
+    "reviewed_commit": "17c1ccb58ff77f1e8a6bd755814b539a8948a77d",
+    "date": "2026-12-19T05:39:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4ac346d7b6b9015cdbe1976d9e094fdeda451391b5604561d4ccf6b9d03adbe5",
+    "comparison": "reviews/Transition-Density.antigravity.comparison.md",
+    "comparison_sha256": "734f6edb4b46926029f2b8bf77b18f914aeeab989cabbdb03115e2c73ccf846c",
+    "reviewed_commit": "7731d92d22a3eaf2d0967d4b21e077545e33cf97",
+    "date": "2026-12-19T06:56:09+00:00"
+  }
+]

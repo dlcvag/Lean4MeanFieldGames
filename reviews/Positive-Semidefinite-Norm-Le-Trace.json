@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c5c36643a5e5ff0f66b5cf82581c369b3d3c8207ee15ed85d2f00bea72e2e8a9",
+    "comparison": "reviews/Positive-Semidefinite-Norm-Le-Trace.codex.comparison.md",
+    "comparison_sha256": "1ceb575c87c31d81f1dc1a229f9a45b521f539dcd431f4756f0e5261fe8a5e0a",
+    "reviewed_commit": "b913aef416b6b4231ec27a8790796fc908388394",
+    "date": "2026-12-15T04:03:14+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c5c36643a5e5ff0f66b5cf82581c369b3d3c8207ee15ed85d2f00bea72e2e8a9",
+    "comparison": "reviews/Positive-Semidefinite-Norm-Le-Trace.antigravity.comparison.md",
+    "comparison_sha256": "7e528cc531e7506006b236cf4a4bcef090aa846ab9bde72c9dedd591f0429e7a",
+    "reviewed_commit": "c2dced9db81462bac1321e5d9d259270e17ab9d0",
+    "date": "2026-12-15T11:07:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c5c36643a5e5ff0f66b5cf82581c369b3d3c8207ee15ed85d2f00bea72e2e8a9",
+    "comparison": "reviews/Positive-Semidefinite-Norm-Le-Trace.codex.comparison.md",
+    "comparison_sha256": "555808fd4c51660fe2c815cea2312355ff7fbf0ca6175dd7d0b9305c65a9714e",
+    "reviewed_commit": "41cdc0c4d9de30fa4eaef3a1e0a6d70c28bf488f",
+    "date": "2026-12-15T17:36:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c5c36643a5e5ff0f66b5cf82581c369b3d3c8207ee15ed85d2f00bea72e2e8a9",
+    "comparison": "reviews/Positive-Semidefinite-Norm-Le-Trace.codex.comparison.md",
+    "comparison_sha256": "aa53dd572de06892205b24de3d088bc0a54b6be591a0a485537b63f1f4bf3c2c",
+    "reviewed_commit": "3c06efa9ca792bc608cdeced8668b41cd5ca0561",
+    "date": "2026-12-16T15:09:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c5c36643a5e5ff0f66b5cf82581c369b3d3c8207ee15ed85d2f00bea72e2e8a9",
+    "comparison": "reviews/Positive-Semidefinite-Norm-Le-Trace.antigravity.comparison.md",
+    "comparison_sha256": "98320c655ad21179710623eda9a70a860556881bcde3512311f0a578dcfe840d",
+    "reviewed_commit": "d50acce9e224a1aecf78c7ecc557d9ed0b1df897",
+    "date": "2026-12-20T11:42:29+00:00"
+  }
+]

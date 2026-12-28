@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianQuadraticVariation",
+  "solution_module": "AnalysisBase.Stochastic.BrownianQuadraticVariation",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.integral_sq_sum_mul_sq_inc_sub_sum_mul",
+    "AnalysisBase.Stochastic.tendsto_eLpNorm_sum_mul_sq_inc_sub_sum_mul"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

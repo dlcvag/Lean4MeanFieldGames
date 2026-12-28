@@ -1,0 +1,9 @@
+id = "TRAN-STATIC-LIPSCHITZ"
+assigned_to = "antigravity"
+priority = 104
+tasks = ["TRAN-STATIC-LIPSCHITZ"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/StaticLipschitz.lean",
+  "docs/proposals/TRAN-STATIC-LIPSCHITZ.md",
+  "delegated/TRAN-STATIC-LIPSCHITZ/REPORT.md"
+]

@@ -1,0 +1,11 @@
+id = "BREZIS-COMPLEMENTS-2"
+assigned_to = "antigravity"
+priority = 5
+tasks = ["BREZIS-COMPLEMENTS-2"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/ComplexConvexDuality.lean",
+  "lean/AnalysisBase/FunctionalAnalysis/ComplexStampacchia.lean",
+  "lean/AnalysisBase/FunctionalAnalysis/NumericalRangeConvex.lean",
+  "docs/proposals/BREZIS-COMPLEMENTS-2.md",
+  "delegated/BREZIS-COMPLEMENTS-2/REPORT.md",
+]

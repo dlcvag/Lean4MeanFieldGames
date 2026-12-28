@@ -1,0 +1,7 @@
+id = "GU-GAMMA-POWER"
+assigned_to = "codex"
+tasks = ["CONTINUOUS-NORM-RPOW-SMUL", "NORM-NORM-RPOW-SMUL", "INNER-NORM-RPOW-SMUL-SUB-NONNEG", "INNER-NORM-RPOW-SMUL-SUB-LOWER-BOUND"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/GammaPower.lean",
+  "delegated/GU-GAMMA-POWER/REPORT.md",
+]

@@ -1,0 +1,16 @@
+id = "VI-VANISHING-REGULARIZATION-CONTRACT"
+assigned_to = "antigravity"
+priority = 2
+tasks = ["VI-VANISHING-REGULARIZATION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Monotone/Weak-VI-Of-Strong-VI.md",
+  "vault/AnalysisBase/Monotone/IsMonotoneOperator-Add-Smul.md",
+  "vault/AnalysisBase/Monotone/Weak-VI-Of-Regularized-Weak-VI.md",
+  "vault/AnalysisBase/Monotone/Weak-VI-On-TestSet-Of-Regularized-Weak-VI.md",
+  "vault/AnalysisBase/Monotone/Weak-VI-Of-Regularized-Strong-VI.md",
+  "vault/AnalysisBase/Monotone/Exists-Weak-VI-Of-Regularized-Strong-VI.md",
+  "vault/AnalysisBase/Monotone/Exists-Strong-VI-Of-Regularized-Strong-VI.md",
+  "Challenges/AnalysisBase/Monotone/VanishingRegularization.lean",
+  "Challenges/AnalysisBase/Monotone/VanishingRegularization.json",
+  "delegated/VI-VANISHING-REGULARIZATION-CONTRACT/REPORT.md",
+]

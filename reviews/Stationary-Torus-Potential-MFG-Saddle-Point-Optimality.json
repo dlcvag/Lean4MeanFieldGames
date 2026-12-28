@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "47e4e76ac7f6339345cbf0173dbdb1d13a869b4b72501b40d37daf14935c5a72",
+    "comparison": "reviews/Stationary-Torus-Potential-MFG-Saddle-Point-Optimality.comparison.md",
+    "comparison_sha256": "23c7605d957690e85d67b0277b00d63e050cb5071331a475cb1eb9d338f6ae23",
+    "reviewed_commit": "4c291b871fd88be059252997c6a8757b083552a5",
+    "date": "2026-11-29T03:04:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "47e4e76ac7f6339345cbf0173dbdb1d13a869b4b72501b40d37daf14935c5a72",
+    "comparison": "reviews/Stationary-Torus-Potential-MFG-Saddle-Point-Optimality.codex.comparison.md",
+    "comparison_sha256": "91fe063e6ff88bfa3df642aa18b565bcdb411969a49a1720eb7a39b2a899cfaa",
+    "reviewed_commit": "2b77b2f213416f026b95b5384c6640c40d923d4b",
+    "date": "2026-12-05T09:50:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "47e4e76ac7f6339345cbf0173dbdb1d13a869b4b72501b40d37daf14935c5a72",
+    "comparison": "reviews/Stationary-Torus-Potential-MFG-Saddle-Point-Optimality.claude.comparison.md",
+    "comparison_sha256": "f9345662c43206f3d26666e6757fbc9b38ca33d744164634309f82c074f809e5",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

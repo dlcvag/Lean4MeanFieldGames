@@ -1,0 +1,10 @@
+id = "SOBOLEV-VECTOR-CHAIN-RULE"
+assigned_to = "antigravity"
+priority = 25
+tasks = ["SOBOLEV-VECTOR-CHAIN-RULE"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/OpenWeakVectorChainRule.lean",
+  "lean/AnalysisBase/Sobolev/OpenWeakVectorChainRuleAux.lean",
+  "docs/proposals/SOBOLEV-VECTOR-CHAIN-RULE.md",
+  "delegated/SOBOLEV-VECTOR-CHAIN-RULE/REPORT.md",
+]

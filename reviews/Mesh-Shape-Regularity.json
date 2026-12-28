@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c9970fd4fa7df19c9fbef5b5e04fe5ddc329ce182d3063a5f9f27d68abc076d8",
+    "comparison": "reviews/Mesh-Shape-Regularity.comparison.md",
+    "comparison_sha256": "43adc29a9e3efe1a33633538cc6378e510621b709ff173ceaf1642a0d047fc68",
+    "reviewed_commit": "7ab0e910f73b7e114bd474c7b63e18df9a40f037",
+    "date": "2026-11-28T23:16:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2309c6e20bd48dc6d981946a3613b9b4f60297fc9a39879de419d235b471ec5b",
+    "comparison": "reviews/Mesh-Shape-Regularity.codex.comparison.md",
+    "comparison_sha256": "296f946cd9878e36a7cbafb13b3cd21ee2a12f7e392cfa53755306d7af73d003",
+    "reviewed_commit": "61066298bac8c0f6a798d7bb458b92e716f2651b",
+    "date": "2026-12-20T16:31:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "85b1e4eaf84b1b814a238d33fa9cf32109b67747d7af7167d2f6ac7cb40869ea",
+    "comparison": "reviews/Mesh-Shape-Regularity.codex.comparison.md",
+    "comparison_sha256": "82d87a4726d8ecfa4979745df7d15d8a74e11f7e190e53313a22ce582278523a",
+    "reviewed_commit": "26b05a99eb783c737e754114f47442f00dc28574",
+    "date": "2026-12-20T21:35:15+00:00"
+  }
+]

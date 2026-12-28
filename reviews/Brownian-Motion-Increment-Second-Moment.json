@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c87e51383df36d6db163d2491fadef8de75a04902aa480bd4cccf7ba70061c08",
+    "comparison": "reviews/Brownian-Motion-Increment-Second-Moment.codex.comparison.md",
+    "comparison_sha256": "7a825bfabcd9aad7fad1e8e5428d586da2737d7d4a8e4624bfe9b42f3d0ca978",
+    "reviewed_commit": "bad935a3954b68ea52b4b99f3d94de93f06d7ce6",
+    "date": "2026-12-19T05:46:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c87e51383df36d6db163d2491fadef8de75a04902aa480bd4cccf7ba70061c08",
+    "comparison": "reviews/Brownian-Motion-Increment-Second-Moment.antigravity.comparison.md",
+    "comparison_sha256": "50ad63850463ec651dde03e60f87533ecbadacd322b7ac608061af21d24e1d9d",
+    "reviewed_commit": "76383bc5e6fbe910e638244371505c51f42af763",
+    "date": "2026-12-19T07:32:07+00:00"
+  }
+]

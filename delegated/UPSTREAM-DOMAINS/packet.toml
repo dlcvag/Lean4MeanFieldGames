@@ -1,0 +1,15 @@
+id = "UPSTREAM-DOMAINS"
+assigned_to = "antigravity"
+priority = 23
+tasks = ["UPSTREAM-DOMAINS"]
+allowed_paths = [
+  "docs/proposals/upstream/AnalysisBase/Domains/Mathlib-Add-Circle-Haar-Add-Circle.md",
+  "docs/proposals/upstream/AnalysisBase/Domains/Mathlib-Cont-Diff.md",
+  "docs/proposals/upstream/AnalysisBase/Domains/Mathlib-Measurable-Equiv.md",
+  "docs/proposals/upstream/AnalysisBase/Domains/Mathlib-Measure-Pi.md",
+  "docs/proposals/upstream/AnalysisBase/Domains/Mathlib-Unit-Add-Circle.md",
+  "docs/proposals/upstream/AnalysisBase/Domains/Mathlib-Unit-Add-Torus.md",
+  "docs/proposals/upstream/AnalysisBase/Domains/Mathlib-Unit-Add-Torus-Measurable-Equiv-Pi-Ioc.md",
+  "docs/proposals/upstream/AnalysisBase/Domains/Mathlib-Fderiv.md",
+  "delegated/UPSTREAM-DOMAINS/REPORT.md",
+]

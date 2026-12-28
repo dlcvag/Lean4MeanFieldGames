@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a7d7cbe50e4bbe79ca7ca3b1822a21ec1c094aa1f3a586a72664c7421c3d39fd",
+    "comparison": "reviews/Biconjugate-Greatest-Minorant.comparison.md",
+    "reviewed_commit": "ff10495e74eac103c25f946fff5d51030699cd46",
+    "date": "2026-11-03T11:58:42+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "a7d7cbe50e4bbe79ca7ca3b1822a21ec1c094aa1f3a586a72664c7421c3d39fd",
+    "date": "2026-11-03T12:38:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a7d7cbe50e4bbe79ca7ca3b1822a21ec1c094aa1f3a586a72664c7421c3d39fd",
+    "comparison": "reviews/Biconjugate-Greatest-Minorant.comparison.md",
+    "reviewed_commit": "ceaf3ba8ff0c5e4f495fbbbca1ac93957b87db37",
+    "date": "2026-11-03T18:06:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f2d0d0b9714c967d97435a07a9cc9a311f744f9208bc6472967b05df9c69548a",
+    "comparison": "reviews/Biconjugate-Greatest-Minorant.comparison.md",
+    "reviewed_commit": "8d42390c124e601862212e300e1f1d7be093fdd0",
+    "date": "2026-11-10T12:31:20+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "f2d0d0b9714c967d97435a07a9cc9a311f744f9208bc6472967b05df9c69548a",
+    "date": "2026-11-20T03:42:21+00:00"
+  }
+]

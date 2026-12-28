@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.DerivativeCriterion",
+  "solution_module": "AnalysisBase.Monotone.DerivativeCriterion",
+  "theorem_names": [
+    "AnalysisBase.Monotone.strongMonotone_iff_pairing_deriv",
+    "AnalysisBase.Monotone.strongMonotone_iff_fderiv_le",
+    "AnalysisBase.Monotone.isMonotoneOperator_iff_fderiv_nonneg",
+    "AnalysisBase.Monotone.strongMonotone_inner_iff_inner_fderiv_le",
+    "AnalysisBase.Monotone.inner_sub_nonneg_iff_inner_fderiv_nonneg"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

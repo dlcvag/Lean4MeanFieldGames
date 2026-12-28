@@ -1,0 +1,7 @@
+id = "TORUS-P-INFINITY-DISCLOSURE"
+assigned_to = "codex"
+tasks = ["TORUS-P-INFINITY-DISCLOSURE"]
+allowed_paths = [
+  "docs/proposals/TORUS-P-INFINITY-DISCLOSURE.md",
+  "delegated/TORUS-P-INFINITY-DISCLOSURE/REPORT.md",
+]

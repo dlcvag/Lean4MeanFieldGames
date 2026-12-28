@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ca9ee073fc4ef9c8de181b271be066bb46da06ed87cd325229b037c967b6e53d",
+    "comparison": "reviews/Lipschitz-Domain-Surface-Measure-Finite.comparison.md",
+    "comparison_sha256": "2617aef605d453bdf947b47abc58f178d87e673bf9c8fb126a592245f1eb3354",
+    "reviewed_commit": "82817f034905917e6e80e6c3021ebf76f9f61379",
+    "date": "2026-12-01T10:44:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "705ac3a78977ca8e5fc6dd7409dea4be74814398e5d61da8e7df3e3f699d7deb",
+    "comparison": "reviews/Lipschitz-Domain-Surface-Measure-Finite.antigravity.comparison.md",
+    "comparison_sha256": "fb5bfd30011c30521604cbbaf4bae4b555883427fe2483fa3efcd57ad46f99a0",
+    "reviewed_commit": "f44d1f31a0cc00db45f67471161b9ddd7a6c5e38",
+    "date": "2026-12-03T05:04:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "705ac3a78977ca8e5fc6dd7409dea4be74814398e5d61da8e7df3e3f699d7deb",
+    "comparison": "reviews/Lipschitz-Domain-Surface-Measure-Finite.comparison.md",
+    "comparison_sha256": "220f16b2f5f774545555f5b73e5eb51b8be52997614dce2df780befda40e6d2e",
+    "reviewed_commit": "c54a78a8a2ad1719e908b7c20eb42e9f91200227",
+    "date": "2026-12-03T12:19:56+00:00"
+  }
+]

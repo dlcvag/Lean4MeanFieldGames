@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "acba1dea0dd031080159288f20e3a04712ddb06735591fb5513d4bba31d2bd3e",
+    "comparison": "reviews/Fokker-Planck-Entropy-Dissipation.comparison.md",
+    "comparison_sha256": "bca21f2fc61573a841cd3ad05a1c7d3179046678265b2bd5941b3d49dc2bcce2",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "acba1dea0dd031080159288f20e3a04712ddb06735591fb5513d4bba31d2bd3e",
+    "comparison": "reviews/Fokker-Planck-Entropy-Dissipation.claude.comparison.md",
+    "comparison_sha256": "28a078c49ea69ed9813e3f590c385d6649c7ad18156500942ec1d9fcc0b56922",
+    "reviewed_commit": "594e83e253ee4d142f11d3c91e159def9b054b77",
+    "date": "2026-11-27T07:47:50+00:00"
+  }
+]

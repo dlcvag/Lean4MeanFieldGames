@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.WienerAlgebra",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.WienerAlgebra",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.wienerSummable_mono",
+    "AnalysisBase.FunctionalAnalysis.wienerNorm_mono",
+    "AnalysisBase.FunctionalAnalysis.wienerNorm_add_le",
+    "AnalysisBase.FunctionalAnalysis.wienerSummable_conv",
+    "AnalysisBase.FunctionalAnalysis.wienerNorm_conv_le",
+    "AnalysisBase.FunctionalAnalysis.wienerSummable_diffFourier",
+    "AnalysisBase.FunctionalAnalysis.wienerNorm_diffFourier_le",
+    "AnalysisBase.FunctionalAnalysis.realFourier_diffFourier",
+    "AnalysisBase.FunctionalAnalysis.realFourier_convFourier",
+    "AnalysisBase.FunctionalAnalysis.wienerSummable_expWiener",
+    "AnalysisBase.FunctionalAnalysis.realFourier_expWiener",
+    "AnalysisBase.FunctionalAnalysis.evalFourier_periodic",
+    "AnalysisBase.FunctionalAnalysis.evalFourier_real",
+    "AnalysisBase.FunctionalAnalysis.evalFourier_conv",
+    "AnalysisBase.FunctionalAnalysis.evalFourier_expWiener",
+    "AnalysisBase.FunctionalAnalysis.hasDerivAt_evalFourier"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

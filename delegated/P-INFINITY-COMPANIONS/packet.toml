@@ -1,0 +1,10 @@
+id = "P-INFINITY-COMPANIONS"
+assigned_to = "antigravity"
+priority = 80
+tasks = ["P-INFINITY-COMPANIONS"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/MinkowskiIntegralTop.lean",
+  "lean/AnalysisBase/Lp/NemytskiiTop.lean",
+  "docs/proposals/P-INFINITY-COMPANIONS.md",
+  "delegated/P-INFINITY-COMPANIONS/REPORT.md",
+]

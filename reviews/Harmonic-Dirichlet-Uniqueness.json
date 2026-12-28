@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "56b4cd6a31b44a28b9a0376895e8d6168cb258da83228fcbba367a12ed4b2e58",
+    "comparison": "reviews/Harmonic-Dirichlet-Uniqueness.comparison.md",
+    "comparison_sha256": "a8f6f960cd3cd82e507c06f00f6c9bedf2276a1d9c2768f0bd8de2ec01d1b680",
+    "reviewed_commit": "3af9336c4717ca0c13e5cc29a7758847c6fc1240",
+    "date": "2026-11-21T20:04:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "56b4cd6a31b44a28b9a0376895e8d6168cb258da83228fcbba367a12ed4b2e58",
+    "comparison": "reviews/Harmonic-Dirichlet-Uniqueness.claude.comparison.md",
+    "comparison_sha256": "1ada4116c5ebaf87059f1e1fb4014315d06ab9a891283a60c0cc5b4aba2ea5a5",
+    "reviewed_commit": "ca66156cad4433a26fdb9aa28a137ef93334f89c",
+    "date": "2026-11-27T07:52:03+00:00"
+  }
+]

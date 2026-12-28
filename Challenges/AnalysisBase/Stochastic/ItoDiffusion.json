@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoDiffusion",
+  "solution_module": "AnalysisBase.Stochastic.ItoDiffusion",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_isItoDiffusion",
+    "AnalysisBase.Stochastic.ae_eq_of_isItoDiffusion",
+    "AnalysisBase.Stochastic.exists_isItoDiffusion_shift",
+    "AnalysisBase.Stochastic.map_eq_map_of_isItoDiffusion",
+    "AnalysisBase.Stochastic.condExp_comp_ae_eq_of_isItoDiffusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

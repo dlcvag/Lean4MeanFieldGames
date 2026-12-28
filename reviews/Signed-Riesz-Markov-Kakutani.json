@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ada3a2ea796586cde9892be5d51409d6f30f48faa4822e45a1dcf200316f7134",
+    "comparison": "reviews/Signed-Riesz-Markov-Kakutani.antigravity.comparison.md",
+    "comparison_sha256": "4a8213c77887beefebaa45b7f158775212e8cbe1c11fe8583cc61e5ee964d4ab",
+    "reviewed_commit": "c369ee8c251cde0dfe64d778757e3c6dbdd293eb",
+    "date": "2026-12-01T10:55:06+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ada3a2ea796586cde9892be5d51409d6f30f48faa4822e45a1dcf200316f7134",
+    "comparison": "reviews/Signed-Riesz-Markov-Kakutani.comparison.md",
+    "comparison_sha256": "8bd13cefeb64093d380c747a85bd2d0163a710024b6ead33fbcc90343f0a1041",
+    "reviewed_commit": "49f5e1fda7de555feef06d25685dd4c94556f537",
+    "date": "2026-12-01T12:10:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ada3a2ea796586cde9892be5d51409d6f30f48faa4822e45a1dcf200316f7134",
+    "comparison": "reviews/Signed-Riesz-Markov-Kakutani.comparison.md",
+    "comparison_sha256": "55fc42b18351ce1853580aaf65b68870f4db67c5992ba39b5e5072e62374c489",
+    "reviewed_commit": "46326c1f4f2be49fd21d65b4a0e7f39ca0a1ab05",
+    "date": "2026-12-02T04:49:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ada3a2ea796586cde9892be5d51409d6f30f48faa4822e45a1dcf200316f7134",
+    "comparison": "reviews/Signed-Riesz-Markov-Kakutani.antigravity.comparison.md",
+    "comparison_sha256": "098fb66c766d0f0c8adc979296f306e936f0ec3556ad140b7ca9dc159a31c9a6",
+    "reviewed_commit": "4c7a842def7cfbf0f7fa389c3e9832e49e5f548c",
+    "date": "2026-12-03T04:43:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4c89e172d2146843714a48493ef45acecff5909aabf2a5aa943b7037a0ccf2f6",
+    "comparison": "reviews/Signed-Riesz-Markov-Kakutani.comparison.md",
+    "comparison_sha256": "0096d5215219b39c16b4848c907a2fe0c6800c6efed813a9de0e5df22208adf2",
+    "reviewed_commit": "2085335aeb502bfbe5aa497d7bf45c70bceb9916",
+    "date": "2026-12-03T14:06:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4c89e172d2146843714a48493ef45acecff5909aabf2a5aa943b7037a0ccf2f6",
+    "comparison": "reviews/Signed-Riesz-Markov-Kakutani.antigravity.comparison.md",
+    "comparison_sha256": "71c8f434953b8f24e0e287a435e804a128e317ead9df2259004f8be0daefba9d",
+    "reviewed_commit": "231e3f65fe99d4e83ea2c1a8d245a5d29ab62210",
+    "date": "2026-12-03T18:28:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4c89e172d2146843714a48493ef45acecff5909aabf2a5aa943b7037a0ccf2f6",
+    "comparison": "reviews/Signed-Riesz-Markov-Kakutani.codex.comparison.md",
+    "comparison_sha256": "50d97a3a1411d6cffdf1bc13edcd9635fd1e3072efe586aee5f4b95e978b5f43",
+    "reviewed_commit": "02324d8b17270713946b49935e3b7010686e7b5f",
+    "date": "2026-12-05T13:56:53+00:00"
+  }
+]

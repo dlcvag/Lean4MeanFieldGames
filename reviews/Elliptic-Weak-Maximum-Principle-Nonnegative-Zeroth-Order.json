@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "11c66b7aefa3a23105791f9d2e735b9b3c06b1da87901a32ca714d5023b2f81f",
+    "comparison": "reviews/Elliptic-Weak-Maximum-Principle-Nonnegative-Zeroth-Order.comparison.md",
+    "comparison_sha256": "c79c19343c6cd92e320243208264597ed40f3a8ffc4c5d4ca4cbcc9457e9ab53",
+    "reviewed_commit": "3319ce709defeed527fe37e64d0c4a8e8cfa92aa",
+    "date": "2026-11-17T18:40:21+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "11c66b7aefa3a23105791f9d2e735b9b3c06b1da87901a32ca714d5023b2f81f",
+    "date": "2026-11-19T18:16:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "11c66b7aefa3a23105791f9d2e735b9b3c06b1da87901a32ca714d5023b2f81f",
+    "comparison": "reviews/Elliptic-Weak-Maximum-Principle-Nonnegative-Zeroth-Order.comparison.md",
+    "comparison_sha256": "8da39db6f47f6353d4b75786e97f455ad0b5feb555f63843924c2d1a82db5a51",
+    "reviewed_commit": "15578e0b362e71cd1c88e093002bee89462d73b1",
+    "date": "2026-12-10T02:48:05+00:00"
+  }
+]

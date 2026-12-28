@@ -1,0 +1,10 @@
+id = "HEAT-KERNEL-LP-ESTIMATES"
+assigned_to = "antigravity"
+priority = 93
+tasks = ["HEAT-KERNEL-LP-ESTIMATES"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/HeatKernelIntegrals.lean",
+  "lean/PDEBase/Parabolic/HeatSmoothing.lean",
+  "docs/proposals/HEAT-KERNEL-LP-ESTIMATES.md",
+  "delegated/HEAT-KERNEL-LP-ESTIMATES/REPORT.md"
+]

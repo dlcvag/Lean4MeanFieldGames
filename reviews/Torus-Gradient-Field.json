@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "380cf8c65f282ca5647c679b77b5b1a9c5d13def25304eb9601198f2b0e59f49",
+    "comparison": "reviews/Torus-Gradient-Field.antigravity.comparison.md",
+    "comparison_sha256": "4416ba8cf061c22178f611ebd8d4382d5e2f380acd097b099cd2e55f095ca098",
+    "reviewed_commit": "66b07930b083c6f0ce74ff20d1459ccff95c53d4",
+    "date": "2026-12-13T02:31:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "380cf8c65f282ca5647c679b77b5b1a9c5d13def25304eb9601198f2b0e59f49",
+    "comparison": "reviews/Torus-Gradient-Field.codex.comparison.md",
+    "comparison_sha256": "225ba48888bf984af5c63988ebbaffd1cfaf134e29aa44dff99bf6d93959429d",
+    "reviewed_commit": "f230528c030dbf446c9544fc9e2f4bacd8be9c89",
+    "date": "2026-12-13T02:31:18+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.AdjointComplements",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.AdjointComplements",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.second_adjoint_extends",
+    "AnalysisBase.FunctionalAnalysis.bounded_inverse_iff_adjoint_bounded_inverse"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

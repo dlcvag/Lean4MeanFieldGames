@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.AlmostPeriodic",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.AlmostPeriodic",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.isAlmostPeriodic_of_periodic_scale",
+    "AnalysisBase.FunctionalAnalysis.isAlmostPeriodic_of_isPeriodic",
+    "AnalysisBase.FunctionalAnalysis.isAlmostPeriodic_sum_of_periodic_scale"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

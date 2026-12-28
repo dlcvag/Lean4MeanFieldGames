@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.KolmogorovBackwardUniqueness",
+  "solution_module": "AnalysisBase.Stochastic.KolmogorovBackwardUniqueness",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.hasGeneratorAt_of_isItoDiffusion_of_bounded",
+    "AnalysisBase.Stochastic.eq_integral_comp_of_kolmogorov_backward"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

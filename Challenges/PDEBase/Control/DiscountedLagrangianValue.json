@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.DiscountedLagrangianValue",
+  "solution_module": "PDEBase.Control.DiscountedLagrangianValue",
+  "theorem_names": [
+    "PDEBase.Control.discountedLagrangianAdmissible_zero",
+    "PDEBase.Control.discountedLagrangianAction_ge",
+    "PDEBase.Control.discountedLagrangianValue_bddBelow",
+    "PDEBase.Control.discountedLagrangianValue_le_action",
+    "PDEBase.Control.discountedLagrangianValue_bounds",
+    "PDEBase.Control.discountedLagrangianAction_split",
+    "PDEBase.Control.discountedLagrangianValue_le_segment",
+    "PDEBase.Control.discountedLagrangianValue_dpp",
+    "PDEBase.Control.exists_abs_le_discountedLagrangianValue",
+    "PDEBase.Control.exists_lipschitzWith_discountedLagrangianValue"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

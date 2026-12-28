@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "64bfd568f80e68b581c122345955ce4e6efc44be662ea2362e0dcfcfe4a36963",
+    "comparison": "reviews/Sqrt-Sinh-Turnpike-Bound.codex.comparison.md",
+    "comparison_sha256": "78d6925192310ab06f4297d3d1fa5a9b0788752def76391c6d87289f0bdc3942",
+    "reviewed_commit": "695a4a05e09718c8bb22b1b677b95ec855ce070d",
+    "date": "2026-12-16T19:54:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "64bfd568f80e68b581c122345955ce4e6efc44be662ea2362e0dcfcfe4a36963",
+    "comparison": "reviews/Sqrt-Sinh-Turnpike-Bound.antigravity.comparison.md",
+    "comparison_sha256": "0ebdd1df99a18140716378122233531a3e2e3570774ae95b4ef4f00440652efd",
+    "reviewed_commit": "267bf385570bab4af1f8bc4d0f5196e1b77a2988",
+    "date": "2026-12-17T14:15:16+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+id = "TAUCETI-STRONG-MAXIMUM-INTERFACE"
+assigned_to = "antigravity"
+priority = 33
+tasks = ["TAUCETI-STRONG-MAXIMUM-INTERFACE"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's Hopf lemma and strong maximum principle (Evans, Section 6.4.2) in the new interface module `Interface/StrongMaximum.lean`."
+allowed_paths = [
+  "lean/PDEBase/Interface/StrongMaximum.lean",
+  "docs/SPEC_CHANGES.md",
+  "docs/proposals/TAUCETI-STRONG-MAXIMUM-INTERFACE.md",
+  "delegated/TAUCETI-STRONG-MAXIMUM-INTERFACE/REPORT.md"
+]

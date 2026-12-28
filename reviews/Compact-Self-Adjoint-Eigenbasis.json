@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9c7f74f28c1394d567deff15afb7191412a031781d88ccbb757e7a8328429266",
+    "comparison": "reviews/Compact-Self-Adjoint-Eigenbasis.comparison.md",
+    "comparison_sha256": "bc4bf288b3f35c2d137f4dbb065ba0dec5db85794e5b4f4a872311b8c130c515",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9c7f74f28c1394d567deff15afb7191412a031781d88ccbb757e7a8328429266",
+    "comparison": "reviews/Compact-Self-Adjoint-Eigenbasis.claude.comparison.md",
+    "comparison_sha256": "f047f583ee3c41f818bade2c9a3122dc7dd3e4ff9124f761830f98cd068b7b5e",
+    "reviewed_commit": "14667366af8e16ffc092b3be5072adf692b4d07c",
+    "date": "2026-11-27T07:24:00+00:00"
+  }
+]

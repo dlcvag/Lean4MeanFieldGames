@@ -1,0 +1,7 @@
+id = "LQ-PLAN"
+assigned_to = "antigravity"
+tasks = ["LQ-PLAN"]
+allowed_paths = [
+  "docs/LQ_PLAN.md",
+  "delegated/LQ-PLAN/REPORT.md",
+]

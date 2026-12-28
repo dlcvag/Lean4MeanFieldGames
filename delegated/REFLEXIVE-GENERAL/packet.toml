@@ -1,0 +1,4 @@
+id = "REFLEXIVE-GENERAL"
+assigned_to = "antigravity"
+tasks = ["MILMAN-PETTIS", "EBERLEIN-SMULIAN"]
+allowed_paths = ["lean/AnalysisBase/FunctionalAnalysis/ReflexiveGeneral.lean", "lean/AnalysisBase/FunctionalAnalysis/MilmanPettis.lean", "delegated/REFLEXIVE-GENERAL/REPORT.md"]

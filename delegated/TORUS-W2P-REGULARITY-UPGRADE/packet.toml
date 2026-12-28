@@ -1,0 +1,9 @@
+id = "TORUS-W2P-REGULARITY-UPGRADE"
+assigned_to = "antigravity"
+priority = 25
+tasks = ["TORUS-W2P-REGULARITY-UPGRADE"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/TorusW2pRegularity.lean",
+  "docs/proposals/TORUS-W2P-REGULARITY-UPGRADE.md",
+  "delegated/TORUS-W2P-REGULARITY-UPGRADE/REPORT.md",
+]

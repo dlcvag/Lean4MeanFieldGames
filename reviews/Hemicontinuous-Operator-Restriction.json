@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a1deff10d64cd46edc05053401e08f3448e0bb0efca10f1219ac32fe2a880cdd",
+    "comparison": "reviews/Hemicontinuous-Operator-Restriction.comparison.md",
+    "comparison_sha256": "a90c3142ac4db965172192ec0ccc69b72b564d8988b4106da9ae49be247064a8",
+    "reviewed_commit": "2a2f23fb89c11d1a6a5d5b42f5e5d34279c58791",
+    "date": "2026-11-24T08:35:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a1deff10d64cd46edc05053401e08f3448e0bb0efca10f1219ac32fe2a880cdd",
+    "comparison": "reviews/Hemicontinuous-Operator-Restriction.codex.comparison.md",
+    "comparison_sha256": "288e53e0d011ec2aa4710b819a5597a8626cc1bbb6fda4819739d13588bfbb6c",
+    "reviewed_commit": "89b12f2730f4135cd990193851ba49a096015e8d",
+    "date": "2026-12-05T09:43:02+00:00"
+  }
+]

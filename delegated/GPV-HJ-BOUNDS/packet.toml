@@ -1,0 +1,9 @@
+id = "GPV-HJ-BOUNDS"
+assigned_to = "antigravity"
+priority = 57
+tasks = ["GPV-HJ-BOUNDS"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/ClassicalBounds.lean",
+  "docs/proposals/GPV-HJ-BOUNDS.md",
+  "delegated/GPV-HJ-BOUNDS/REPORT.md"
+]

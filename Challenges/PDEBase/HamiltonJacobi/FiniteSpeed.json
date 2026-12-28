@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.FiniteSpeed",
+  "solution_module": "PDEBase.HamiltonJacobi.FiniteSpeed",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.finite_speed_of_propagation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

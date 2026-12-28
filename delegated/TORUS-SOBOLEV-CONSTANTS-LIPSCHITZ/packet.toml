@@ -1,0 +1,8 @@
+id = "TORUS-SOBOLEV-CONSTANTS-LIPSCHITZ"
+assigned_to = "antigravity"
+tasks = ["TORUS-SOBOLEV-CONSTANTS-LIPSCHITZ"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusLipschitz.lean",
+  "docs/proposals/TORUS-SOBOLEV-CONSTANTS-LIPSCHITZ.md",
+  "delegated/TORUS-SOBOLEV-CONSTANTS-LIPSCHITZ/REPORT.md",
+]

@@ -1,0 +1,12 @@
+id = "BD-KERNEL-RIGID"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["BD-KERNEL-RIGID", "BD-POINCARE-KORN"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/DeformationRigid.lean",
+  "lean/AnalysisBase/BoundedVariation/DeformationRigidLocal.lean",
+  "lean/AnalysisBase/BoundedVariation/DeformationStructure.lean",
+  "lean/AnalysisBase/BoundedVariation/DeformationPoincareKorn.lean",
+  "docs/proposals/BD-KERNEL-RIGID.md",
+  "delegated/BD-KERNEL-RIGID/REPORT.md",
+]

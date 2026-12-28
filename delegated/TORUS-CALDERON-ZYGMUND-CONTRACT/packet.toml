@@ -1,0 +1,14 @@
+id = "TORUS-CALDERON-ZYGMUND-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["TORUS-CALDERON-ZYGMUND-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/Torus-Calderon-Zygmund-Hessian-Smooth.md",
+  "vault/PDEBase/Elliptic/Torus-Calderon-Zygmund-Hessian.md",
+  "vault/PDEBase/Elliptic/Torus-W2p-Gradient-Interpolation.md",
+  "vault/PDEBase/Elliptic/Torus-W2p-Elliptic-Estimate.md",
+  "vault/PDEBase/Elliptic/Torus-W2p-Elliptic-Estimate-Continuous.md",
+  "Challenges/PDEBase/Elliptic/TorusCalderonZygmund.lean",
+  "Challenges/PDEBase/Elliptic/TorusCalderonZygmund.json",
+  "delegated/TORUS-CALDERON-ZYGMUND-CONTRACT/REPORT.md",
+]

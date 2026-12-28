@@ -1,0 +1,9 @@
+id = "CARATHEODORY-FUNCTIONS"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["CARATHEODORY-FUNCTIONS"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/CaratheodoryFunctions.lean",
+  "docs/proposals/CARATHEODORY-FUNCTIONS.md",
+  "delegated/CARATHEODORY-FUNCTIONS/REPORT.md",
+]

@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.HittingDistribution",
+  "solution_module": "AnalysisBase.Stochastic.HittingDistribution",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isStoppingTime_firstExitTime_of_isOpen",
+    "AnalysisBase.Stochastic.isStoppingTime_firstExitTime",
+    "AnalysisBase.Stochastic.indicator_firstExitTime_shift",
+    "AnalysisBase.Stochastic.firstExitTime_eq_of_closure_subset",
+    "AnalysisBase.Stochastic.mem_frontier_of_firstExitTime_eq",
+    "AnalysisBase.Stochastic.aemeasurable_firstExitTime",
+    "AnalysisBase.Stochastic.aemeasurable_comp_firstExitTime",
+    "AnalysisBase.Stochastic.ae_firstExitTime_ne_top_of_isItoDiffusion",
+    "AnalysisBase.Stochastic.integral_comp_firstExitTime_eq_integral_frontier"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

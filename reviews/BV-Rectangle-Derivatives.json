@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bf2c2255108faadfd0f200d0c222bdf1f86956d2a21867d5be0b7b509f8724f6",
+    "comparison": "reviews/BV-Rectangle-Derivatives.codex.comparison.md",
+    "comparison_sha256": "32232ba5a5899dcdbd8e8fee5f7c1f9fe5bc59ec1d29c099e8d0b9855c49dca1",
+    "reviewed_commit": "bfc1de8d062c54c611b187242ec7173679100116",
+    "date": "2026-12-11T19:48:15+00:00"
+  }
+]

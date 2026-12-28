@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8ab336d46357913c3a7f7e1cd6c32de13b8c225c9f4aee946349aa7fcd92f98d",
+    "comparison": "reviews/GR-Box-And-Cylinder.comparison.md",
+    "comparison_sha256": "69f2f960d6536d46fc2b330d8faa97d2a9a6b82b2ee554ed2e41f0bdbec477ed",
+    "reviewed_commit": "ad8e1d876ff33ec7f8fe4419a3cace7e34f0a6f2",
+    "date": "2026-12-01T07:56:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ab336d46357913c3a7f7e1cd6c32de13b8c225c9f4aee946349aa7fcd92f98d",
+    "comparison": "reviews/GR-Box-And-Cylinder.antigravity.comparison.md",
+    "comparison_sha256": "13e956223809ab4c6a8361368bdee24fcb66f4b3587917f812565d2bc2182bb6",
+    "reviewed_commit": "da54975a892e6be2ad4fcfaad8a89052d7b8aacf",
+    "date": "2026-12-02T04:33:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ab336d46357913c3a7f7e1cd6c32de13b8c225c9f4aee946349aa7fcd92f98d",
+    "comparison": "reviews/GR-Box-And-Cylinder.antigravity.comparison.md",
+    "comparison_sha256": "3ea2065112bedc43b98c5076be555bce9aa3b4cdc930aadb24f08784d89724a7",
+    "reviewed_commit": "43881237cd62d7c1b5e97cc9e0f823d61d8ed604",
+    "date": "2026-12-02T14:30:48+00:00"
+  }
+]

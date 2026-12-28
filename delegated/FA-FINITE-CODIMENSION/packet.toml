@@ -1,0 +1,8 @@
+id = "FA-FINITE-CODIMENSION"
+assigned_to = "antigravity"
+tasks = ["FA-FINITE-CODIMENSION"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/FiniteCodimension.lean",
+  "docs/proposals/FA-FINITE-CODIMENSION.md",
+  "delegated/FA-FINITE-CODIMENSION/REPORT.md",
+]

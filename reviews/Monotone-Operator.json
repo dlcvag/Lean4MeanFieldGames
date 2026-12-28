@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "38eb8175e5a182748c96584753e384d191c057b775079e6d779509862c470670",
+    "comparison": "reviews/Monotone-Operator.comparison.md",
+    "reviewed_commit": "f9820b2077ba9573a313b5ba2e103d39ef2eb1ee",
+    "date": "2026-11-02T11:06:53+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "38eb8175e5a182748c96584753e384d191c057b775079e6d779509862c470670",
+    "date": "2026-11-02T15:48:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "919d8b356b595adec4a8cd8c94fe9175a053c000a76692743e2dbbff772151db",
+    "comparison": "reviews/Monotone-Operator.comparison.md",
+    "comparison_sha256": "003d27145d519853aca84edee6e3cb240a92f7ceb72c55dbad7c413f15921646",
+    "reviewed_commit": "d499964a681e04108d703257326605ddda043cb3",
+    "date": "2026-11-10T19:21:19+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "919d8b356b595adec4a8cd8c94fe9175a053c000a76692743e2dbbff772151db",
+    "date": "2026-11-19T18:12:39+00:00"
+  }
+]

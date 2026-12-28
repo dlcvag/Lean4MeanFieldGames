@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.PowerIteration",
+  "solution_module": "PDEBase.FokkerPlanck.PowerIteration",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.powerIteration_kappa_eq",
+    "PDEBase.FokkerPlanck.powerIteration_kappa_bounds",
+    "PDEBase.FokkerPlanck.powerIteration_exponents_valid",
+    "PDEBase.FokkerPlanck.powerIteration_exponents_exist",
+    "PDEBase.FokkerPlanck.fokker_planck_power_identity",
+    "PDEBase.FokkerPlanck.fokker_planck_power_diff_ineq",
+    "PDEBase.FokkerPlanck.fokker_planck_power_diff_ineq_one_top",
+    "PDEBase.FokkerPlanck.fokker_planck_power_diff_ineq_top_one",
+    "PDEBase.FokkerPlanck.fokker_planck_power_interpolation",
+    "PDEBase.FokkerPlanck.fokker_planck_power_sobolev_interpolation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

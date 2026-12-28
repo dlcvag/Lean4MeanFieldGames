@@ -1,0 +1,11 @@
+id = "BOX-REFLECTION-CONTRACT"
+assigned_to = "codex"
+tasks = ["BOX-REFLECTION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Box-Even-Reflection.md",
+  "vault/AnalysisBase/Sobolev/Box-Odd-Reflection-C1.md",
+  "vault/AnalysisBase/Sobolev/Box-Higher-Order-Reflection-C1.md",
+  "Challenges/AnalysisBase/Sobolev/BoxReflection.lean",
+  "Challenges/AnalysisBase/Sobolev/BoxReflection.json",
+  "delegated/BOX-REFLECTION-CONTRACT/REPORT.md",
+]

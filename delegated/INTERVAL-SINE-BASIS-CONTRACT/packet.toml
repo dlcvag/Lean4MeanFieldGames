@@ -1,0 +1,13 @@
+id = "INTERVAL-SINE-BASIS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["INTERVAL-SINE-BASIS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Sine-Hilbert-Basis.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Interval-Dirichlet-Eigenvalues.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SineBasis.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SineBasis.json",
+  "Challenges/AnalysisBase/FunctionalAnalysis/IntervalDirichletEigenvalues.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/IntervalDirichletEigenvalues.json",
+  "delegated/INTERVAL-SINE-BASIS-CONTRACT/REPORT.md",
+]

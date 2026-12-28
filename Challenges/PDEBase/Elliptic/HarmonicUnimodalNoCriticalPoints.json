@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.Elliptic.HarmonicUnimodalNoCriticalPoints",
+  "solution_module": "PDEBase.Elliptic.HarmonicUnimodalNoCriticalPoints",
+  "theorem_names": [
+    "PDEBase.Elliptic.holomorphic_unimodal_deriv_ne_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

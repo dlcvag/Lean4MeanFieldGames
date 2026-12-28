@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bb0a06d3857279211c94d22e397a6333cbb03f3c3b1e14b3a20c0c1414227ebf",
+    "comparison": "reviews/Convex-NonnegCone.comparison.md",
+    "comparison_sha256": "9a4fb7b3752c3949890503ab5d83a14a2f1ed0f4c86e6a5ce8b31a4fed943a94",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bb0a06d3857279211c94d22e397a6333cbb03f3c3b1e14b3a20c0c1414227ebf",
+    "comparison": "reviews/Convex-NonnegCone.comparison.md",
+    "comparison_sha256": "02c69a307543bf5d29245d0daecd4bcfba127a1b156d6b889bb062ade1968a40",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "bb0a06d3857279211c94d22e397a6333cbb03f3c3b1e14b3a20c0c1414227ebf",
+    "comparison": "reviews/Convex-NonnegCone.claude.comparison.md",
+    "comparison_sha256": "27525dc25ffc2db5b98b3115bf19c2e6e7cf0125b31fb3e57e7e22b0379b7f71",
+    "reviewed_commit": "c52dc393949d40164fc862b161b07aabbc3d534f",
+    "date": "2026-12-04T13:24:37+00:00"
+  }
+]

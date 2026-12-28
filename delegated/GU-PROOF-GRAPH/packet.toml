@@ -1,0 +1,4 @@
+id = "GU-PROOF-GRAPH"
+assigned_to = "codex"
+tasks = ["GU-PROOF-GRAPH"]
+allowed_paths = ["paper_registry/analysis/GomesUcer2026-graph.md", "paper_registry/analysis/GomesUcer2026-graph.csv", "delegated/GU-PROOF-GRAPH/REPORT.md"]

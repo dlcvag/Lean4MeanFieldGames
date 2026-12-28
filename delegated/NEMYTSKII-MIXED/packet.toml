@@ -1,0 +1,10 @@
+id = "NEMYTSKII-MIXED"
+assigned_to = "antigravity"
+priority = 4
+tasks = ["NEMYTSKII-MIXED"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/NemytskiiMixed.lean",
+  "lean/AnalysisBase/Convex/StrictMonotoneGradient.lean",
+  "docs/proposals/NEMYTSKII-MIXED.md",
+  "delegated/NEMYTSKII-MIXED/REPORT.md",
+]

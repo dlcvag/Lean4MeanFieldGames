@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.MFG.Systems.ExtendedInverse",
+  "solution_module": "MFG.Systems.ExtendedInverse",
+  "theorem_names": [
+    "MFG.Systems.existsUnique_isExtendedInverse",
+    "MFG.Systems.g_extendedInverse",
+    "MFG.Systems.monotone_extendedInverse",
+    "MFG.Systems.continuous_extendedInverse",
+    "MFG.Systems.complementarity_iff_eq_extendedInverse",
+    "MFG.Systems.extendedInverse_rpow_bounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

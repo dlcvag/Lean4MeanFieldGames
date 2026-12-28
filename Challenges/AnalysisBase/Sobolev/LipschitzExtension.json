@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.LipschitzExtension",
+  "solution_module": "AnalysisBase.Sobolev.LipschitzExtension",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.exists_extensionL_of_hasLipschitzBoundary",
+    "AnalysisBase.Sobolev.dense_contDiff_hasCompactSupport_of_hasLipschitzBoundary",
+    "AnalysisBase.Sobolev.exists_eLpNorm_le_of_hasLipschitzBoundary",
+    "AnalysisBase.Sobolev.isCompactOperator_valueL_of_hasLipschitzBoundary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-spec",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1982c821b64957ad3bd6b5525cc582badfb4ef99876524214e21b9774061677b",
+    "comparison": "reviews/Cylinder-Gradient-Lp-Integrability.comparison.md",
+    "reviewed_commit": "7edf5d074970b7159343908b7598954bda013970",
+    "date": "2026-11-04T15:37:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "be094b2cd118b5b6b05d78c580e9b310707064abdb63c7ad5a5b5077a6ffc134",
+    "comparison": "reviews/Cylinder-Gradient-Lp-Integrability.comparison.md",
+    "comparison_sha256": "e2e9a058950d1aab3003b3a00b5343b838d769b604abc3e819fb6ca5a7251bbe",
+    "reviewed_commit": "6fd8182655e227a3d1692286e01b1bb5e4bf0a76",
+    "date": "2026-11-10T20:10:00+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "be094b2cd118b5b6b05d78c580e9b310707064abdb63c7ad5a5b5077a6ffc134",
+    "date": "2026-11-19T10:19:19+00:00"
+  }
+]

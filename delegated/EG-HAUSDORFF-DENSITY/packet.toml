@@ -1,0 +1,9 @@
+id = "EG-HAUSDORFF-DENSITY"
+assigned_to = "antigravity"
+priority = 54
+tasks = ["EG-HAUSDORFF-DENSITY"]
+allowed_paths = [
+  "lean/AnalysisBase/GeometricMeasure/HausdorffDensity.lean",
+  "docs/proposals/EG-HAUSDORFF-DENSITY.md",
+  "delegated/EG-HAUSDORFF-DENSITY/REPORT.md"
+]

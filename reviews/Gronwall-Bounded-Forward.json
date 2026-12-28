@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6e57095f4aac39a9c34414e23aae8870ea2e825a4c24f4ac578d51f5965a8e0f",
+    "comparison": "reviews/Gronwall-Bounded-Forward.codex.comparison.md",
+    "comparison_sha256": "9bb90181877ecad4ad5e855fee47ba888229806ab0bf386d13c8776512aa83d9",
+    "reviewed_commit": "f33b707d2827e807b983495380fa2dcefa31e194",
+    "date": "2026-12-15T04:32:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6e57095f4aac39a9c34414e23aae8870ea2e825a4c24f4ac578d51f5965a8e0f",
+    "comparison": "reviews/Gronwall-Bounded-Forward.antigravity.comparison.md",
+    "comparison_sha256": "9b6764c65c86a85de041d47c5fbf1bd376895f6f1e996254ba3389c875150fdf",
+    "reviewed_commit": "5385554792179709b960d7196eb6c7df506b7865",
+    "date": "2026-12-15T12:03:57+00:00"
+  }
+]

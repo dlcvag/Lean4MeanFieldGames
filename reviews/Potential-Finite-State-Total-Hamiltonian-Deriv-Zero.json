@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d392ddf40e06b3b9cbbc1a0bc28d2c29e3f83b90da9a5796066e6f9fb0e1ea1",
+    "comparison": "reviews/Potential-Finite-State-Total-Hamiltonian-Deriv-Zero.comparison.md",
+    "comparison_sha256": "3961bb38a05c1c0054d23b1c1e2c32efa07d3c3dc72639e5494f7323cb8f9c31",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d392ddf40e06b3b9cbbc1a0bc28d2c29e3f83b90da9a5796066e6f9fb0e1ea1",
+    "comparison": "reviews/Potential-Finite-State-Total-Hamiltonian-Deriv-Zero.codex.comparison.md",
+    "comparison_sha256": "04e61ad32f1c12d6b04431c25e3c5cfb6ded276c99727841f68becc830b4b3a2",
+    "reviewed_commit": "4db4cafdda7bfafbeaf8d9e9f52ec1acf9635352",
+    "date": "2026-12-05T10:01:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3d392ddf40e06b3b9cbbc1a0bc28d2c29e3f83b90da9a5796066e6f9fb0e1ea1",
+    "comparison": "reviews/Potential-Finite-State-Total-Hamiltonian-Deriv-Zero.claude.comparison.md",
+    "comparison_sha256": "08785d1351946e9c51f6b593b9a6e0483d3e82b0d5a880ae9cd6d35ff420758d",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

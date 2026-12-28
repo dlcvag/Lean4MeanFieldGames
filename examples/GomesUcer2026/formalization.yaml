@@ -1,0 +1,109 @@
+# Written by `python3 tools/mfg.py papers --write` from docs/ledger.csv and paper_registry/GomesUcer2026.toml.
+# Don't edit it by hand.
+schema: "lean4mfg-formalization/1"
+paper:
+  slug: "GomesUcer2026"
+  title: "Existence and Structure for First-Order Time-Dependent Mean-Field Games with Local Couplings"
+  citekey: "gomesExistenceStructureFirstOrder2026"
+  arxiv: "2606.28378"
+  source_file: "literature/papers/GomesUcer2026/arxiv-2606.28378/src/main.tex"
+  source_sha256: "22ae0be3fb4f3500aed25132af45ccd2bd0af6571927a2e857539dd50932231f"
+lean:
+  toolchain: "leanprover/lean4:v4.35.0"
+  mathlib: "074063781836922cb02701cd12943c9f51731afa"
+  permitted_axioms: ["propext", "Classical.choice", "Quot.sound"]
+package: "examples/GomesUcer2026"
+challenge_configurations: ["examples/GomesUcer2026/Challenges/Papers/GomesUcer2026/MainTheorems.json", "examples/GomesUcer2026/Challenges/Papers/GomesUcer2026/Supplementary.json"]
+verify: "python3 tools/mfg.py verify-paper GomesUcer2026"
+results:
+  - note: "GU-Distributional-HJ-Equivalence"
+    title: "The distributional Hamilton–Jacobi inequality and the pair of conditions"
+    declaration: "TimeDependentMFGChallenge.Supplementary.hjDistributional_iff"
+    solution_module: "Papers.GomesUcer2026.Supplementary"
+    challenge_module: "Challenges.Papers.GomesUcer2026.Supplementary"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: []
+  - note: "GU-Euclidean-Growth-Suffices"
+    title: "The growth assumptions with the Euclidean norm suffice"
+    declaration: "TimeDependentMFGChallenge.Supplementary.exists_powerGrowth_of_euclidean"
+    solution_module: "Papers.GomesUcer2026.Supplementary"
+    challenge_module: "Challenges.Papers.GomesUcer2026.Supplementary"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: []
+  - note: "GU-MFG-Iff-VI"
+    title: "MFG-solutions and VI-solutions are the same, with the integrability bounds"
+    declaration: "TimeDependentMFGChallenge.Supplementary.isMFGSolution_iff_isVISolution"
+    solution_module: "Papers.GomesUcer2026.Supplementary"
+    challenge_module: "Challenges.Papers.GomesUcer2026.Supplementary"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: []
+  - note: "GU-Theorem-Maximal-U-Exists"
+    title: "Maximal MFG-solutions (Theorem 1.8)"
+    declaration: "TimeDependentMFGChallenge.Theorems.maximal_u_exists"
+    solution_module: "Papers.GomesUcer2026.MainTheorems"
+    challenge_module: "Challenges.Papers.GomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+  - note: "GU-Theorem-Strong-Exists"
+    title: "Existence of a maximal MFG-solution (Corollary 1.9)"
+    declaration: "TimeDependentMFGChallenge.Theorems.strong_exists"
+    solution_module: "Papers.GomesUcer2026.MainTheorems"
+    challenge_module: "Challenges.Papers.GomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+  - note: "GU-Theorem-Weak-Exists"
+    title: "Existence of VI-solutions (Theorem 1.5)"
+    declaration: "TimeDependentMFGChallenge.Theorems.weak_exists"
+    solution_module: "Papers.GomesUcer2026.MainTheorems"
+    challenge_module: "Challenges.Papers.GomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+  - note: "GU-Theorem-Weak-Is-Strong"
+    title: "Equivalence of VI-solutions and MFG-solutions (Theorem 1.6)"
+    declaration: "TimeDependentMFGChallenge.Theorems.weak_is_strong"
+    solution_module: "Papers.GomesUcer2026.MainTheorems"
+    challenge_module: "Challenges.Papers.GomesUcer2026.MainTheorems"
+    proof: "proof checked"
+    challenge_check: "pass"
+    review: "approved"
+    correspondence: ["exact"]
+divergences: []
+witnesses: []
+witness_modules: []
+definitions:
+  total: 30
+  approved: 30
+findings:
+  - id: "GU-EQUIVALENT-CONDITIONS"
+    kind: "source-error"
+    status: "open"
+  - id: "GU-STRONG-IS-WEAK-INTEGRABILITY"
+    kind: "source-error"
+    status: "open"
+  - id: "GU-UNPROVED-LEMMAS"
+    kind: "source-error"
+    status: "resolved"
+  - id: "GU-BOREL-H"
+    kind: "deviation"
+    status: "resolved"
+  - id: "GU-REMEDY-BOUND-QUANTIFIERS"
+    kind: "own-repair"
+    status: "open"
+  - id: "GU-TRIPLE-DEVIATION-QUANTIFIERS"
+    kind: "own-repair"
+    status: "open"
+  - id: "GU-MFG-SOLUTION-H-INTEGRABILITY"
+    kind: "deviation"
+    status: "open"

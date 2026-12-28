@@ -1,0 +1,10 @@
+id = "ET-CONVEX-ELEMENTARY"
+assigned_to = "antigravity"
+priority = 70
+tasks = ["ET-CONVEX-ELEMENTARY"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/ExtendedRealConvexity.lean",
+  "lean/AnalysisBase/Convex/MinimaxCriteria.lean",
+  "docs/proposals/ET-CONVEX-ELEMENTARY.md",
+  "delegated/ET-CONVEX-ELEMENTARY/REPORT.md"
+]

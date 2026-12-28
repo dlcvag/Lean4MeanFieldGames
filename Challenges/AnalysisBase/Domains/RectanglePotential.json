@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.RectanglePotential",
+  "solution_module": "AnalysisBase.Domains.RectanglePotential",
+  "theorem_names": [
+    "AnalysisBase.Domains.rect_potential_c1_and_partials",
+    "AnalysisBase.Domains.rect_potential_contDiffOn_two",
+    "AnalysisBase.Domains.rect_potential_unique_up_to_const",
+    "AnalysisBase.Domains.rect_poincare_lemma"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

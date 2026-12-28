@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CorrectorExamples",
+  "solution_module": "PDEBase.HamiltonJacobi.CorrectorExamples",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.example_cell_nonuniqueness_quadratic",
+    "PDEBase.HamiltonJacobi.example_cell_nonuniqueness_cos",
+    "PDEBase.HamiltonJacobi.existsUnique_ybar_ex3",
+    "PDEBase.HamiltonJacobi.example_cell_nonuniqueness_cos_nonzero",
+    "PDEBase.HamiltonJacobi.cell_1d_deriv_eq_of_ge_mean",
+    "PDEBase.HamiltonJacobi.cell_1d_unique_up_to_const_of_ge_mean",
+    "PDEBase.HamiltonJacobi.cell_1d_primitive_isSolution_of_ge_mean",
+    "PDEBase.HamiltonJacobi.example_almostperiodic_linear_correctors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

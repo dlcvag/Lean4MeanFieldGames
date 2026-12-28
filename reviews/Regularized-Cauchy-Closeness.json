@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "41d6094f41f82b6cb3d2ef2b2b7e5cec096afc609f7bf10340a9232318e46ed3",
+    "comparison": "reviews/Regularized-Cauchy-Closeness.codex.comparison.md",
+    "comparison_sha256": "5ed415760436169ce98c4f4d67098137238626a85e673734244d4ca9ce71b2a0",
+    "reviewed_commit": "1224da9f3b8250f13f2a86b5cff857de0c1a60d7",
+    "date": "2026-12-13T11:18:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "991a8af0be5c3a49e85252db1c6c55ac19118f2244efd33ae8e128a3b1cacd2d",
+    "comparison": "reviews/Regularized-Cauchy-Closeness.codex.comparison.md",
+    "comparison_sha256": "1c599e01f1894866abe391555ba29e0aa165a2d9d17b017ff3b74311a10811c4",
+    "reviewed_commit": "0ddd40fe06fb06e478a2de7e995c5c785061f4c3",
+    "date": "2026-12-13T11:59:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "991a8af0be5c3a49e85252db1c6c55ac19118f2244efd33ae8e128a3b1cacd2d",
+    "comparison": "reviews/Regularized-Cauchy-Closeness.antigravity.comparison.md",
+    "comparison_sha256": "ed51b0a1a81e5d0eb54f81245cdb2ca1676c6e87b1f18c798066502659020209",
+    "reviewed_commit": "381fe0e554d3b2623052caa82e6cadb17785b842",
+    "date": "2026-12-13T12:35:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "277b2e614cbdae88b31de6e0c5e1d50ae65f36e5ca2b0c6f83d76ff941f321b4",
+    "comparison": "reviews/Regularized-Cauchy-Closeness.antigravity.comparison.md",
+    "comparison_sha256": "de0ba5ee1bc4af583dcf09a10ebc6fa1f04eb3cbdc1482380a39f26411b6c168",
+    "reviewed_commit": "235725797f0468a671a7e4ecc3af5540d0d1588a",
+    "date": "2026-12-15T03:56:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "277b2e614cbdae88b31de6e0c5e1d50ae65f36e5ca2b0c6f83d76ff941f321b4",
+    "comparison": "reviews/Regularized-Cauchy-Closeness.codex.comparison.md",
+    "comparison_sha256": "23c784b785ba8cc94e781a9fb5250dbd04190ce14100615d0ab95f413054c1c7",
+    "reviewed_commit": "edfee9bbbee5669ea9b36d2bbe89aa49e2982354",
+    "date": "2026-12-15T03:56:42+00:00"
+  }
+]

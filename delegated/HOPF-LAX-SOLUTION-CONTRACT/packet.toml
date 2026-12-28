@@ -1,0 +1,11 @@
+id = "HOPF-LAX-SOLUTION-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["HOPF-LAX-SOLUTION-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/HamiltonJacobi/Hopf-Lax-Solves-Hamilton-Jacobi.md",
+  "vault/PDEBase/HamiltonJacobi/Hopf-Lax-Ae-Solution.md",
+  "Challenges/PDEBase/HamiltonJacobi/HopfLaxSolution.lean",
+  "Challenges/PDEBase/HamiltonJacobi/HopfLaxSolution.json",
+  "delegated/HOPF-LAX-SOLUTION-CONTRACT/REPORT.md",
+]

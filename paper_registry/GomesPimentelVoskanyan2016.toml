@@ -1,0 +1,40 @@
+slug = "GomesPimentelVoskanyan2016"
+kind = "book"
+citekey = "GPV"
+title = "Regularity Theory for Mean-Field Game Systems"
+arxiv = ""
+source_file = "literature/books/GomesPimentelVoskanyan2016.pdf"
+source_sha256 = "fdfa8cb3064de5942af3262db40b466c7c8ed1515c4c8c7acc75b9d6cccbe1e9"
+inventory_file = "paper_registry/inventory/GomesPimentelVoskanyan2016.csv"
+reading_note = "GPV-Regularity-SpringerBriefs"
+inventory_reviewed_at_sha = ""
+status = "candidate"
+notes = "Background for the Pimentel papers. Not a formalization target at present."
+
+[[finding]]
+id = "GPV-4-24-STANDING"
+kind = "deviation"
+status = "open"
+where = "Lemma 4.24, p. 47"
+summary = "The lemma bounds $\\int \\rho^q = \\int \\theta^q m^q$ by $C \\int \\theta^p m + C \\int m^r$, with $q = pr/(r+p-1) > 1$ and $r > 1$ as in (4.38) and (4.39). It does not state the range of $p$ or the sign of $\\theta$. The formal statement takes $p > 1$, the exponent of the power $\\theta^p$ in Lemma 4.22 and (4.36), and $\\theta \\ge 0$ almost everywhere, so that $\\theta^q$ makes sense and $\\rho = \\theta m$ is a density, and gives the constant $C = 1$. Without these assumptions the estimate fails: for $r = 2$, $p = -2$ and $\\theta$ a large constant, the left side grows like $\\theta^4$ and the right side does not."
+evidence = "The Fidelity section of the note Weighted-Ratio-Density-Lp-Bound and the project audit of 21 November 2026. The first assumption is supplied by the proof, where $p = q/a$ with $q > 1$ and $0 < a < 1$; the sign of $\theta$ was not found stated."
+convention_check = "Read Lemmas 4.22 to 4.24 on pp. 46 and 47 and the proof of Lemma 4.24. Recorded as a deviation: the proof supplies $p > 1$, and $\\theta \\ge 0$ is the natural reading for a density quotient, so the printed lemma is read with these standing assumptions."
+
+[[finding]]
+id = "GPV-3-17-FACTOR"
+kind = "source-error"
+status = "open"
+where = "Lemma 3.17, p. 30"
+summary = "The displayed inequality of Lemma 3.17 has the term $\\varphi'(u)|Du|^\\gamma$, while its hypothesis (3.27) on p. 27 has $\\frac{1}{\\gamma}|Du|^\\gamma$ and the proof multiplies (3.27) by $\\varphi'(u)$. With the factor $\\frac{1}{\\gamma}$ the lemma holds. As printed it fails for $d = 1$, $T = 1$, $\\gamma = 2$, $\\varphi(r) = r$, $u(x, t) = 6 + 5\\sin(2\\pi x)$ and $V(x, t) = -20\\pi^2\\sin(2\\pi x) - 50\\pi^2\\cos^2(2\\pi x)$, which satisfy every hypothesis of the lemma, with (3.27) holding with equality at every time: at $t = 1/2$ the left side of the display is $\\int|Du|^2 = 50\\pi^2$ and the right side is $\\int|V| \\le 45\\pi^2$. (Until 12 December 2026 the record gave a witness that satisfied (3.27) only at one time; the Codex audit objected that it was not a subsolution on any time interval.)"
+evidence = "Lean: PDEBase.HamiltonJacobi.gpv_lemma_3_17_printed_false (the negation of the printed display, for a witness satisfying all its hypotheses) and PDEBase.HamiltonJacobi.subsolution_integral_identity (the inequality with the factor $1/\\gamma$). Note Subsolution-Integral-Identity; row 3 of paper_registry/misprints/GomesPimentelVoskanyan2016.md."
+convention_check = "Read (3.27) on p. 27 and Lemma 3.17 and the start of Proposition 3.18 on p. 30. No convention absorbs constant factors into $|Du|^\\gamma$: (3.27) and (3.28) write $\\frac{1}{\\gamma}$ explicitly, the lemma's display has no unspecified constant, and its proof is a direct multiplication of (3.27) by $\\varphi'(u)$. Proposition 3.18, which applies the lemma, keeps a constant $c_\\gamma$ in front of the gradient term."
+
+[[finding]]
+id = "GPV-3-12-TORUS"
+kind = "source-error"
+status = "open"
+where = "Proposition 3.12 and (3.30), pp. 27-28"
+summary = "Proposition 3.12 bounds $\\|u\\|_{L^\\infty(\\mathbb{T}^d \\times [0, T])}$ by $C + C\\|V\\|_{L^p}^{\\theta}$ with $\\theta = \\frac{\\gamma' p}{d + \\gamma' p} < 1$. For $V = -K$ and $u(x, t) = K(T - t)$, which satisfy (3.28) with equality, $u \\ge 0$ and $u_T = 0$, the left side is $KT$ and the right side is $C + C(KT^{1/p})^\\theta$, so no constant works as $K \\to \\infty$. In (3.30) the $L^{p'}(\\mathbb{T}^d)$ norm of the periodized Gaussian is bounded by the $\\mathbb{R}^d$ value $C\\sigma^{-d/p}$; on the torus it is at most $C(1 + \\sigma^{-d/p})$, and the bound holds with an added term $C\\|V\\|_{L^p}$."
+evidence = "Lean: PDEBase.HamiltonJacobi.gpv_prop_3_12_printed_false (for every $d \\ge 1$, $T > 0$, $\\gamma > 1$, $p > d + 1$ and every $C$) and PDEBase.HamiltonJacobi.subsolution_control_bound (the bound with the linear term); PDEBase.HamiltonJacobi.subsolution_control_bound_top proves the endpoint $p = \\infty$, where the bound is linear in $\\|V\\|_{L^\\infty}$. Note Subsolution-Control-Bound; row 4 of paper_registry/misprints/GomesPimentelVoskanyan2016.md."
+convention_check = "Read §3.4, pp. 27-28, and the standing assumptions of Chapter 3. Nothing restricts the size or sign of $V$ (Proposition 3.12 asks only that $V$ be continuous), $C$ depends only on $\\|u_T\\|_{L^\\infty}$, $\\gamma$, $p$, $T$ and $d$, and the counterexample has $u_T = 0$; no normalization such as $\\|V\\|_{L^p} \\ge 1$, under which the two bounds would agree, is stated."
+

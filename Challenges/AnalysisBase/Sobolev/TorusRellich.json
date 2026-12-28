@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusRellich",
+  "solution_module": "AnalysisBase.Sobolev.TorusRellich",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.norm_torusTranslate_value_sub_le",
+    "AnalysisBase.Sobolev.torus_rellich_compact",
+    "AnalysisBase.Sobolev.torus_rellich_subsequence",
+    "AnalysisBase.Sobolev.torus_rellich_subsequence_weak_gradient",
+    "AnalysisBase.Sobolev.torus_exists_of_strong_weak_limit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

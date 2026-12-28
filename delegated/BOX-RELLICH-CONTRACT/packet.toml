@@ -1,0 +1,10 @@
+id = "BOX-RELLICH-CONTRACT"
+assigned_to = "codex"
+tasks = ["BOX-RELLICH-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Box-Rellich-Totally-Bounded.md",
+  "vault/AnalysisBase/Sobolev/Box-Rellich-Subsequence.md",
+  "Challenges/AnalysisBase/Sobolev/BoxRellich.lean",
+  "Challenges/AnalysisBase/Sobolev/BoxRellich.json",
+  "delegated/BOX-RELLICH-CONTRACT/REPORT.md",
+]

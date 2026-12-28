@@ -1,0 +1,10 @@
+id = "ABGU-EXISTENCE-MAIN"
+assigned_to = "claude"
+priority = 7
+tasks = ["ABGU-EXISTENCE-MAIN", "ABGU-MAIN-EXAMPLE-STATIONARY", "ABGU-MAIN-EXISTENCE-WEAK", "ABGU-MAIN-LINKING-MFP-TO-POTENTIAL", "ABGU-MAIN-LINKING-POTENTIAL-TO-MFP", "ABGU-MAIN-UNIQUENESS-ASSOCIATED", "ABGU-MAIN-UNIQUENESS-MFP"]
+allowed_paths = [
+  "examples/AlmadehBakaryanGomesUcer2026/lean/Papers/AlmadehBakaryanGomesUcer2026/Existence/Main.lean",
+  "examples/AlmadehBakaryanGomesUcer2026/lean/Papers/AlmadehBakaryanGomesUcer2026/MainTheorems.lean",
+  "delegated/ABGU-EXISTENCE-MAIN/PROPOSAL.md",
+  "delegated/ABGU-EXISTENCE-MAIN/REPORT.md",
+]

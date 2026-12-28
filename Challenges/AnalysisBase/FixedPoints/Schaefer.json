@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FixedPoints.Schaefer",
+  "solution_module": "AnalysisBase.FixedPoints.Schaefer",
+  "theorem_names": [
+    "AnalysisBase.FixedPoints.schaefer_fixed_point_convex",
+    "AnalysisBase.FixedPoints.schaefer_fixed_point"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "03785328211c4f0e9cdbfc49fd28cb2e62b5d70fbe8d366c774c64e223e3c135",
+    "comparison": "reviews/Fokker-Planck-Divergence-Bound-Step.codex.comparison.md",
+    "comparison_sha256": "23a82a864cdf408896e4a1b0e1649dcceed06c38ab45ee9df1bad2fa1d4d79da",
+    "reviewed_commit": "b87c66faa58766b964a9a1aef85d2ddcfb6d6418",
+    "date": "2026-12-11T19:53:18+00:00"
+  }
+]

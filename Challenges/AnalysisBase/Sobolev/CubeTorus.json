@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.CubeTorus",
+  "solution_module": "AnalysisBase.Sobolev.TorusCube",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.Torus.hasWeakDeriv_cubeToTorus_iff",
+    "AnalysisBase.Sobolev.Torus.exists_w1p_of_cube",
+    "AnalysisBase.Sobolev.Torus.exists_periodic_cube_representatives"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

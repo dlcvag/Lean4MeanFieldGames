@@ -1,0 +1,10 @@
+id = "PHO-POLYNOMIAL-JETS"
+assigned_to = "antigravity"
+priority = 152
+tasks = ["PHO-POLYNOMIAL-JETS"]
+allowed_paths = [
+  "lean/AnalysisBase/Holder/PolynomialJets.lean",
+  "docs/proposals/PHO-POLYNOMIAL-JETS.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-POLYNOMIAL-JETS/REPORT.md"
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3483b3f6b28081f6b38cd6633b1f0fa5fe63f874c4fbfa0d72c43047d877c434",
+    "comparison": "reviews/Discrete-Time-Markov-Kernel.comparison.md",
+    "comparison_sha256": "c4428185f9876e499767dca90a01134538f4edb9fc16816efda684479377bc4b",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3483b3f6b28081f6b38cd6633b1f0fa5fe63f874c4fbfa0d72c43047d877c434",
+    "comparison": "reviews/Discrete-Time-Markov-Kernel.claude.comparison.md",
+    "comparison_sha256": "14941c37c075c04fc0ae9885afe7a955d405d67c49f4db7592846134da55793a",
+    "reviewed_commit": "94663d85582b70c6b7da5bc39786ac095188de4a",
+    "date": "2026-11-28T20:10:09+00:00"
+  }
+]

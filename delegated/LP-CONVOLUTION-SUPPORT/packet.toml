@@ -1,0 +1,8 @@
+id = "LP-CONVOLUTION-SUPPORT"
+assigned_to = "antigravity"
+tasks = ["LP-CONVOLUTION-SUPPORT"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/ConvolutionSupport.lean",
+  "docs/proposals/LP-CONVOLUTION-SUPPORT.md",
+  "delegated/LP-CONVOLUTION-SUPPORT/REPORT.md",
+]

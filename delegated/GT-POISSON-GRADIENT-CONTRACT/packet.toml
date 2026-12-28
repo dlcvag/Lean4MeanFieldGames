@@ -1,0 +1,12 @@
+id = "GT-POISSON-GRADIENT-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GT-POISSON-GRADIENT-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/GT-Poisson-Cube-Gradient-Estimate.md",
+  "vault/PDEBase/Elliptic/GT-Poisson-Gradient-Estimate.md",
+  "vault/PDEBase/Elliptic/GT-Poisson-Gradient-Log-Lipschitz.md",
+  "Challenges/PDEBase/Elliptic/PoissonGradientEstimates.lean",
+  "Challenges/PDEBase/Elliptic/PoissonGradientEstimates.json",
+  "delegated/GT-POISSON-GRADIENT-CONTRACT/REPORT.md",
+]

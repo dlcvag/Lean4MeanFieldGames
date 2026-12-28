@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4791840fb8539a791f07cb1a811498bf5fec6be4bfe37d95aa3673f83f448297",
+    "comparison": "reviews/Effective-Hamiltonian-Flat-Part.codex.comparison.md",
+    "comparison_sha256": "ecbdd41844e92a2b5e5b52c9ff9a252619e9ac8eabe6ea688c9a6721d74a2afa",
+    "reviewed_commit": "624ecb296f3e20e5cce1d943a02d25da1c026bd4",
+    "date": "2026-12-13T04:48:49+00:00"
+  }
+]

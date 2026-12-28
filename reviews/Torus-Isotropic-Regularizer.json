@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e363d30c94be01f0d4f9cb562ec91133fbd45598176f1785dcccd8863d53e9db",
+    "comparison": "reviews/Torus-Isotropic-Regularizer.codex.comparison.md",
+    "comparison_sha256": "b5caa78710ed94c1466c769bade4af7e07b7b5430143cbd9c2db94f241390a10",
+    "reviewed_commit": "f230528c030dbf446c9544fc9e2f4bacd8be9c89",
+    "date": "2026-12-13T02:31:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e363d30c94be01f0d4f9cb562ec91133fbd45598176f1785dcccd8863d53e9db",
+    "comparison": "reviews/Torus-Isotropic-Regularizer.antigravity.comparison.md",
+    "comparison_sha256": "43dc22479c7df1f36f3d3c3e348b5eb810ed1b2f7bcc1aa1562a18089901a022",
+    "reviewed_commit": "2bf4c48fdfba7ed1f11a2e7c0dd00ff0d106bd37",
+    "date": "2026-12-13T02:38:48+00:00"
+  }
+]

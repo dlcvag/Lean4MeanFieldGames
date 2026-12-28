@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.TimeSpaces.SemigroupGenerator",
+  "solution_module": "AnalysisBase.TimeSpaces.SemigroupGenerator",
+  "theorem_names": [
+    "AnalysisBase.TimeSpaces.contractionSemigroup_differential_properties",
+    "AnalysisBase.TimeSpaces.semigroupGenerator_dense_and_isClosed"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

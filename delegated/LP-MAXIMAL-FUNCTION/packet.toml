@@ -1,0 +1,8 @@
+id = "LP-MAXIMAL-FUNCTION"
+assigned_to = "antigravity"
+tasks = ["LP-MAXIMAL-FUNCTION"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/MaximalFunction.lean",
+  "docs/proposals/LP-MAXIMAL-FUNCTION.md",
+  "delegated/LP-MAXIMAL-FUNCTION/REPORT.md",
+]

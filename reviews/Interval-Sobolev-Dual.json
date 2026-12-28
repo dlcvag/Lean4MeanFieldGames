@@ -1,0 +1,101 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b4f872bb39457f5ed4f6e341cced51cdada8042090cf0e6d364ccd001459aabe",
+    "comparison": "reviews/Interval-Sobolev-Dual.comparison.md",
+    "comparison_sha256": "6e169dcca89e8672d02347315a8d6ef30066d85d21f1a31bdff26c8e097455c3",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b4f872bb39457f5ed4f6e341cced51cdada8042090cf0e6d364ccd001459aabe",
+    "comparison": "reviews/Interval-Sobolev-Dual.comparison.md",
+    "comparison_sha256": "71cf449cd0327e43974e957e7223ecd94f7a319c6a8b049fff77041477be438f",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "68cf5a018250cf061f5bf524a166c43eb843f110e20fcef4a85ad5c620a92698",
+    "comparison": "reviews/Interval-Sobolev-Dual.comparison.md",
+    "comparison_sha256": "029e8754d30511d502903df76bd1c315ff5d26af7a747d9e1c0f2c4c28602f93",
+    "reviewed_commit": "64108a316d259faf0465d590470504110377e991",
+    "date": "2026-12-03T03:39:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "68cf5a018250cf061f5bf524a166c43eb843f110e20fcef4a85ad5c620a92698",
+    "comparison": "reviews/Interval-Sobolev-Dual.comparison.md",
+    "comparison_sha256": "7c238cdb624f3b7d778316d4f3097aa141f40ce583147cdf24e0ccf9ec30ff27",
+    "reviewed_commit": "f229504905f09c486553f9e47ffae8bd9b8d8511",
+    "date": "2026-12-03T09:54:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "68cf5a018250cf061f5bf524a166c43eb843f110e20fcef4a85ad5c620a92698",
+    "comparison": "reviews/Interval-Sobolev-Dual.comparison.md",
+    "comparison_sha256": "fc2ea230648c3bf08414e3aa98a51758bfe8cfbdd29265fef9bdb2795596516a",
+    "reviewed_commit": "42c320824a2a2fbf3293f724dbe01f8bef91fdfd",
+    "date": "2026-12-03T16:42:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "68cf5a018250cf061f5bf524a166c43eb843f110e20fcef4a85ad5c620a92698",
+    "comparison": "reviews/Interval-Sobolev-Dual.claude.comparison.md",
+    "comparison_sha256": "9294bbbc9f066eb791534c79c5d6f29f8d4178e146a89d90bc4e55807e5aad45",
+    "reviewed_commit": "4686d7e9a88042e73a68d89579d485f91a0c66f3",
+    "date": "2026-12-03T16:49:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-m1m2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f980873dc37baa029c99a767b8be8769fb853279d45c4eebc191b8500a5449f0",
+    "comparison": "reviews/Interval-Sobolev-Dual.claude.comparison.md",
+    "comparison_sha256": "087da474979e53ea38363c085fde0f11bf2cb1400bfdcca407092f1254a70cb3",
+    "reviewed_commit": "421189f68a13edef7d5fcf21c62e7361130e2a51",
+    "date": "2026-12-05T08:48:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f980873dc37baa029c99a767b8be8769fb853279d45c4eebc191b8500a5449f0",
+    "comparison": "reviews/Interval-Sobolev-Dual.claude.comparison.md",
+    "comparison_sha256": "d03f6dfaf32265a70cc3152b63b6113b85d05e194b6f0cbbc05e55bd68335b8f",
+    "reviewed_commit": "7c0e427d73d237e1241b15dd4449b7785eeb1ad2",
+    "date": "2026-12-07T10:35:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f980873dc37baa029c99a767b8be8769fb853279d45c4eebc191b8500a5449f0",
+    "comparison": "reviews/Interval-Sobolev-Dual.codex.comparison.md",
+    "comparison_sha256": "9e7caef627c0133cd33a4a2ad704b74863fb70d0615b140d71fd62803482349e",
+    "reviewed_commit": "840eba2e36236d7f511f2a0224c4a8ca91819ca0",
+    "date": "2026-12-07T12:14:41+00:00"
+  }
+]

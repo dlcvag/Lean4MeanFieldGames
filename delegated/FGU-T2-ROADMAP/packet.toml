@@ -1,0 +1,7 @@
+id = "FGU-T2-ROADMAP"
+assigned_to = "codex"
+tasks = ["FGU-T2-ROADMAP"]
+allowed_paths = [
+  "docs/FGU_T2_ROADMAP.md",
+  "delegated/FGU-T2-ROADMAP/REPORT.md",
+]

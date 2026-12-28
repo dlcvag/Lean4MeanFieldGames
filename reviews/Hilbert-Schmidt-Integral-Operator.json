@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ac67119a47797e624226e4304f89f4088ce2188908c45fd97789cf1295c2ee4c",
+    "comparison": "reviews/Hilbert-Schmidt-Integral-Operator.comparison.md",
+    "comparison_sha256": "c583a793f7906d53eb80c817752083d27c694299c0e2625b8a16409c758667f2",
+    "reviewed_commit": "420fbdbffb0f1eba95cd68368a060fc153a25508",
+    "date": "2026-11-28T19:17:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ac67119a47797e624226e4304f89f4088ce2188908c45fd97789cf1295c2ee4c",
+    "comparison": "reviews/Hilbert-Schmidt-Integral-Operator.claude.comparison.md",
+    "comparison_sha256": "6d0036511ecb47a5fd03c4739372da7d714ed2225a8c2607b56c3fbfcf3216d1",
+    "reviewed_commit": "eef8350b73c9d9d65aa213f4f70ebe0e761c1be0",
+    "date": "2026-11-29T12:08:22+00:00"
+  }
+]

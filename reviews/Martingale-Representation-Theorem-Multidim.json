@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b0916fb12631127ff2a7c4b03a3594b2d0b777ffc17af3157ec8b95eb678a2b4",
+    "comparison": "reviews/Martingale-Representation-Theorem-Multidim.codex.comparison.md",
+    "comparison_sha256": "7c7452b30c209ffecfbb1284c41465f7ea4d167ba9548d2b2595aa57309c6537",
+    "reviewed_commit": "ce0c5e60ad49b05510921faa7adb6f3371343452",
+    "date": "2026-12-19T07:32:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b0916fb12631127ff2a7c4b03a3594b2d0b777ffc17af3157ec8b95eb678a2b4",
+    "comparison": "reviews/Martingale-Representation-Theorem-Multidim.antigravity.comparison.md",
+    "comparison_sha256": "ba869d68164734c54aeebd381f7df3511809778aa7d289eb2bd0fd4d94b723b4",
+    "reviewed_commit": "9613f878043630781dd62cd559c8ff4954ab2910",
+    "date": "2026-12-19T09:19:25+00:00"
+  }
+]

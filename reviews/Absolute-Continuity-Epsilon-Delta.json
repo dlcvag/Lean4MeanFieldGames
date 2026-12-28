@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bc3c644c3bcfb83aa6ca19d9fb6cad81ef9656c782202cecdadd954a76bbae59",
+    "comparison": "reviews/Absolute-Continuity-Epsilon-Delta.comparison.md",
+    "comparison_sha256": "d9d4d5db0fdadc138d524afb92ce25dd476886d3ce41f301c87ee0fae7b22df9",
+    "reviewed_commit": "2a2f23fb89c11d1a6a5d5b42f5e5d34279c58791",
+    "date": "2026-11-24T08:35:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "bc3c644c3bcfb83aa6ca19d9fb6cad81ef9656c782202cecdadd954a76bbae59",
+    "comparison": "reviews/Absolute-Continuity-Epsilon-Delta.claude.comparison.md",
+    "comparison_sha256": "dccc2da06d1f0b734231ace0bf62ddf0a66158efb86bdc86d78441c1219bcb78",
+    "reviewed_commit": "ce10fdeffddca0d36c4c0735436612b697715f0a",
+    "date": "2026-11-27T08:07:08+00:00"
+  }
+]

@@ -1,0 +1,17 @@
+id = "GPV-STATIONARY-DENSITY-ESTIMATES-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["GPV-STATIONARY-DENSITY-ESTIMATES-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/StationaryExistence/GPV-Lemma-7-2-Value-Bound.md",
+  "vault/MFG/StationaryExistence/GPV-Lemma-7-2-Unit-Mass.md",
+  "vault/MFG/StationaryExistence/GPV-Lemma-7-2-Nonnegativity.md",
+  "vault/MFG/StationaryExistence/GPV-Proposition-7-3-Identity.md",
+  "vault/MFG/StationaryExistence/GPV-Proposition-7-3.md",
+  "vault/MFG/StationaryExistence/GPV-Proposition-7-4.md",
+  "Challenges/MFG/StationaryExistence/CongestionDensityBounds.lean",
+  "Challenges/MFG/StationaryExistence/CongestionDensityBounds.json",
+  "Challenges/MFG/StationaryExistence/LogarithmicDensityBound.lean",
+  "Challenges/MFG/StationaryExistence/LogarithmicDensityBound.json",
+  "delegated/GPV-STATIONARY-DENSITY-ESTIMATES-CONTRACT/REPORT.md",
+]

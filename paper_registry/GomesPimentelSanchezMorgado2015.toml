@@ -1,0 +1,697 @@
+slug = "GomesPimentelSanchezMorgado2015"
+kind = "paper"
+citekey = "gomesTimeDependentMeanFieldGames2015"
+title = "Time-Dependent Mean-Field Games in the Subquadratic Case"
+arxiv = "1310.4766"
+publication_journal = "Communications in Partial Differential Equations"
+publication_year = "2015"
+publication_volume = "40"
+publication_number = "1"
+publication_pages = "40-76"
+publication_doi = "10.1080/03605302.2014.903574"
+publication_status = "published"
+publication_note = "Crossref confirmed (online 14 October 2014, issue January 2015)"
+source_file = "literature/papers/GomesPimentelSanchezMorgado2015/cpde_final.tex"
+source_sha256 = "1d3a05fe183ffbbf91cf6dd1075aeb1a48363e535f016a8296d4944e26ecf8c8"
+reading_note = ""
+inventory_reviewed_at_sha = ""
+status = "candidate"
+notes = "Subquadratic. Its A10 exponent range rests on a Mathematica computation in Pimentel's thesis, not found locally. The inventory below was written on 11 November 2026 from this version by an agent and is not reviewed. Items marked required are the theorems announced in the introduction (Theorems 1.1 to 1.3, 10.1, 11.1 and 13.1 and Lemma 1.1) and the regularized system, assumptions A1 to A10 and definitions needed to state them, including Lemma 2.1 because A10 refers to its bound. Assumptions are numbered A1 to A10 in order of appearance (coerca is A7, alphaimp is A10); other items are numbered by section with separate counters for each kind, and several have no label and are given by line range. Uniqueness in Theorem 1.1 and existence for the regularized system are quoted, not proved, and the explicit exponent in Lemma 2.1 rests on a computation not in the paper."
+
+[[theorem]]
+label = "teo:intro1"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 1.1, the main result: under assumptions A1 to A10 the system with initial-terminal data has a unique classical solution (u,m). Existence is proved in Section 14 from the uniform estimates; the uniqueness is quoted from Lasry and Lions without proof (lines 275 to 279)."
+
+[[theorem]]
+label = "lines 289 to 298"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered: the regularized system, with g replaced by g_eps(m) = eta_eps * g(eta_eps * m) for a symmetric mollifier, and the statement that it has solutions for each eps by standard arguments, cited to Cardaliaguet and a thesis rather than proved. Every estimate of Sections 3 to 13 is for this system."
+
+[[theorem]]
+label = "cpp2"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 1.2: if m is bounded in L^infinity(0,T;L^{beta_0}), p > d/2 with conjugate q, kappa = (d+2q-dq)/(q((theta-1)d+2)) and r = 1/kappa, then the integral of m^{beta_n}, beta_n = theta^n beta_0, is at most C + C times the r_n-th power of the L^r(0,T;L^p) norm of |D_pH|^2, with r_n = r(theta^n-1)/(theta-1). Proved in Section 7 by induction from Proposition 7.3."
+
+[[theorem]]
+label = "l8421"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 1.1: under A1 to A7, if d/2 < b(a-1)/a then the sup norm of u_eps is at most C + C times the L^a(0,T;L^b) norm of g_eps(m_eps). Proved in Section 8 as the second assertion of Proposition 8.1."
+
+[[theorem]]
+label = "c92"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 1.3: under A1 to A9, for 1 < p, r < infinity the L^r(0,T;L^p) norm of D2 u_eps is bounded by c times the corresponding norm of g_eps(m_eps) plus c times the sup norm of u to the power gamma/(2-gamma) plus C. Proved in Section 9 from Lemmas 9.2 and 9.3 by Young."
+
+[[theorem]]
+label = "ah"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A1 (assumptions are numbered A1 to A10 in order of appearance): H is smooth on the torus times R^d with d > 2, strictly convex and superlinear in p, and at least 1; the data u_0 and m_0 are smooth with m_0 nonnegative of integral one. The dimension restriction d > 2 is part of this assumption."
+
+[[theorem]]
+label = "ag"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A2: g is nonnegative and increasing on the nonnegative reals."
+
+[[theorem]]
+label = "lines 389 to 390"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered: from A2, g is the derivative of a convex increasing function G. G appears in Proposition 4.1."
+
+[[theorem]]
+label = "lines 392 to 405"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered definitions: the Legendre transform L(x,v) = sup_p of (-p.v - H(x,p)) and hat L(x,p) = D_pH p - H, with hat L(x,p) = L(x,-D_pH(x,p)). Needed to state A3."
+
+[[theorem]]
+label = "aele"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A3: hat L is bounded below by c H - C for some positive constants c and C."
+
+[[theorem]]
+label = "ag2"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A4: g(m) = m^alpha for some alpha > 0."
+
+[[theorem]]
+label = "strong"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A5: |D_xH| and |D_xx H| are at most C H + C, and for every symmetric matrix M and delta > 0, tr(D_px H M) is at most delta tr(D_pp H M^2) + C_delta H."
+
+[[theorem]]
+label = "bcc"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A6: the initial density m_0 is bounded below by a positive constant kappa_0."
+
+[[theorem]]
+label = "coerca"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A7: subquadratic growth H <= C|p|^gamma + C for some gamma with 1 + 1/(d+1) < gamma < 2."
+
+[[theorem]]
+label = "dphs"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A8: |D_pH| <= C|p|^{gamma-1} + C with the same range of gamma."
+
+[[theorem]]
+label = "asbdpph"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A9: |D_xp H|^2 <= C H and, for symmetric M, |D_pp H M|^2 <= C tr(D_pp H M M). The second part bounds the eigenvalues of D_pp H."
+
+[[theorem]]
+label = "techlemma"
+required = true
+note = "GPSM15-Lemma-Parameters"
+correspondence = "restricted"
+derivation = "The formal statement covers exponents strictly below the displayed bound, where the paper claims a range reaching strictly above it. It also chooses beta_0 of Section 10 with the other parameters, takes the dimension real, and states the ranges of gamma and alpha that the paper leaves to its assumptions A7 and A4."
+informal_note = "Lemma 2.1: for d > 2 and 1 < gamma < 2 there is an explicit lower bound alpha_{gamma,d} for admissible exponents, given by a displayed rational function of d and gamma, such that for alpha below it all the parameters of Sections 7 to 10 can be chosen to satisfy the listed constraints. The proof is a Mathematica computation referred to a thesis, so it is not in the paper. It is required because A10 refers to this bound."
+
+[[theorem]]
+label = "lines 527 to 532"
+required = false
+note = "GPSM15-Remark-Threshold"
+correspondence = "generalized"
+derivation = "The same inequality, for a real dimension greater than 2."
+informal_note = "Unnumbered remark after Lemma 2.1: for d > 2 and 1 < gamma < 2 the displayed bound in the lemma exceeds 2/(d-2). No proof is given; it is what makes the result an improvement on the quadratic range."
+
+[[theorem]]
+label = "alphaimp"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A10: 0 < alpha < alpha_{gamma,d}, the bound of Lemma 2.1."
+
+[[theorem]]
+label = "lines 540 to 606"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered example: the Hamiltonian a(x)(1+|p|^2)^{gamma/2} + V(x), with positive C^2 functions a and V and 1 < gamma < 2, is checked to satisfy A1 to A3, A5, A8 and A9 by direct computation. It shows the assumptions are not vacuous. The checks are sketched, with some of the algebra in comments."
+
+[[theorem]]
+label = "plb"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.1 (stochastic Lax-Hopf estimate): for any smooth drift b and solution zeta of the forward Fokker-Planck equation with drift b, the integral of u against the initial datum is at most the integral of (L(y,b)+g_eps(m)) zeta plus a terminal term. Used with b = 0 in Corollary 3.1, Proposition 8.1 and others."
+
+[[theorem]]
+label = "lines 678 to 695"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 3.1: two consequences of Proposition 3.1 with b = 0, one with the heat solution mu started at m_0, and one with Lebesgue measure. The first is used in Proposition 4.1."
+
+[[theorem]]
+label = "pehm"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 4.1 (first-order estimate): the space-time integral of c H(x,Du) m + G(eta_eps * m) is at most C T + C times the oscillation of u at time T. Uses A1 to A3. It does not need positivity of g."
+
+[[theorem]]
+label = "capu"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 4.1: under A1 to A4 the space-time integral of (eta_eps * m)^{alpha+1} + H(x,Du) m is at most C. Used in Proposition 5.2 and Section 10."
+
+[[theorem]]
+label = "plest"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 5.1: if g is nonnegative then u_eps(x,t) is at least the minimum of u at time T plus M (t - T), with M the maximum of H(x,0). The proof is a one-line appeal to the maximum principle."
+
+[[theorem]]
+label = "P41"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 5.2: under A1 to A4 the space-time integral of H(x,Du) is at most C plus the integral of u(.,T) - u(.,0). From integrating the equation and Corollary 4.1."
+
+[[theorem]]
+label = "lines 867 to 873"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Remark 5.1: from Proposition 5.2 and H >= 0, the integral of u(.,0) is at most C plus the integral of u(.,T). No later use is cited."
+
+[[theorem]]
+label = "c4p1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 5.1: under A1 to A4 the integral of H(x,Du) is at most C plus the oscillation of u at T, and the L^1 norm of u(.,0) is at most C + 3 times the sup norm of u at T. From Propositions 5.1 and 5.2."
+
+[[theorem]]
+label = "elsoe1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 6.1 (second-order estimate): under A1 to A6, the space-time integral of g'(eta*m)|D(eta*m)|^2 + tr(D_pp H (D2u)^2) m is bounded by terms at the endpoint times, with the data m_0 smooth. Uses A5 and Proposition 4.1."
+
+[[theorem]]
+label = "mhjr"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 6.1: under A1 to A6 the integral of g'(eta*m)|D(eta*m)|^2 is at most C, and the time integral of the (alpha+1)-th power of the L^{(2^*/2)(alpha+1)} norm of eta*m is at most C. By Sobolev. Used in Lemmas 10.1 and 10.3."
+
+[[theorem]]
+label = "ctpt"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 6.2: under A1 to A9, the space-time integral of |div D_pH|^2 m is at most C. From Propositions 6.1 and 4.1 and A9. Used in Theorem 7.1."
+
+[[theorem]]
+label = "ent-prod"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 7.1: for a C^2 function phi, the time derivative of the integral of phi(m) plus the integral of div(D_pH) phi^* (m), phi^*(z) = -z phi'(z) + phi(z), equals minus the integral of phi''(m)|Dm|^2. The proof is omitted as an elementary computation."
+
+[[theorem]]
+label = "em"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 7.1: under A1 to A9 and d > 2, the L^infinity(0,T;L^r) norm of m_eps is bounded uniformly in eps for every 1 <= r < 2^*/2. Proved by an iteration of exponents using Corollary 6.2 and Sobolev. Supplies the hypothesis of Theorem 1.2."
+
+[[theorem]]
+label = "DmaL2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 7.1: for -1/2 <= beta <= 0 the space-time integral of m^{beta-1}|Dm|^2 is at most C. From the proof of Theorem 7.1. Used in Proposition 12.2."
+
+[[theorem]]
+label = "lem-ent-prod"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 7.1: for beta > 1, the time derivative of the integral of m^beta is at most C times the integral of |D_pH|^2 m^beta minus c times the integral of |D(m^{beta/2})|^2. From Proposition 7.1 with phi = m^beta."
+
+[[theorem]]
+label = "lpp1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 7.2: the form of Lemma 7.1 with the first term bounded by the L^p norm of |D_pH|^2 times the L^q norm of m^beta, 1/p+1/q = 1."
+
+[[theorem]]
+label = "def:def1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition 7.1: for a fixed beta_0 in [1, d/(d-2)) and theta > 1, the sequence beta_{n+1} = theta beta_n."
+
+[[theorem]]
+label = "lpp2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 7.3: Hoelder interpolation of the L^q norm of m^{beta_{n+1}} between L^{beta_n} and L^{2^* beta_{n+1}/2} for 1 < q < d/(d-2), with the exponent kappa of Theorem 1.2."
+
+[[theorem]]
+label = "lpp3"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 7.4: a Sobolev bound for the L^{2^*} norm of m^{beta_{n+1}/2} to the power 2(1-kappa) by the Dirichlet integral and a lower-order term."
+
+[[theorem]]
+label = "lpp4"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 7.5: for every delta the L^q norm of m^{beta_{n+1}} is at most C + delta times the square of the L^{2^*} norm of m^{beta_{n+1}/2}. By interpolation with the L^1 norm 1 and Young."
+
+[[theorem]]
+label = "ppp1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 7.2: combining Lemmas 7.3 to 7.5, the L^q norm of m^{beta_{n+1}} is bounded by a power of the integral of m^{beta_n} times C + C times a power of the Dirichlet integral of m^{beta_{n+1}/2}."
+
+[[theorem]]
+label = "ppp2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 7.3: the time derivative of the integral of m^{beta_{n+1}} is at most C + C times the r-th power of the L^p norm of |D_pH|^2 times the theta-th power of the integral of m^{beta_n}, with r kappa = 1. The step used to prove Theorem 1.2 by induction."
+
+[[theorem]]
+label = "imphc0"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 8.1: if p > d/2 then u_eps is bounded above pointwise by a heat-kernel term and C times the L^infinity(0,T;L^p) norm of g_eps(m); and with 1/r+1/s = 1 and p/s > d/2, by C times the L^r(0,T;L^p) norm. From Proposition 3.1 and heat kernel bounds. The second assertion gives Lemma 1.1."
+
+[[theorem]]
+label = "imphc"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 8.1: Proposition 8.1 for g = m^alpha, with the bound in terms of the alpha-th power of the L^{alpha p} norm of eta*m, and a constant bound when alpha p <= 1. Stated under A1 to A6; no later use is cited."
+
+[[theorem]]
+label = "imphc2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 8.2: the mixed-norm version of Corollary 8.1 when p(r-1)/r > d/2. No later use is cited."
+
+[[theorem]]
+label = "c91"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 9.1, set in red in the source: for u in W^{2,p}, the L^{gamma p} norm of Du is at most C times the square roots of the L^p norm of D2 u and the sup norm of u. The proof cites Gagliardo-Nirenberg and Hoelder; no lower-order term appears in the statement."
+
+[[theorem]]
+label = "lrsqc2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 9.2: for the heat equation satisfied by u, the L^r(0,T;L^p) norms of u_t and D2 u are bounded by those of g_eps(m) and H, 1 < p, r < infinity; plus an L^infinity(0,T;L^2) bound for Du. By standard parabolic theory, cited to Ladyzhenskaya and Lieberman."
+
+[[theorem]]
+label = "lrsqc3"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 9.3: under A1 to A9, the L^r(0,T;L^p) norm of H(x,Du) is at most c times the gamma/2-th powers of the norm of D2 u and of the sup norm of u, plus C. From A7 and Lemma 9.1."
+
+[[theorem]]
+label = "lines 1664 to 1670"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered definitions at the start of Section 10: for beta_0 in [1, 2^*/2), upsilon in [0,1] and theta > 1, the exponents b_upsilon and a_upsilon given by the displayed formulas. Used throughout Section 10."
+
+[[theorem]]
+label = "lemma2sec10"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 10.1: with a_upsilon, b_upsilon as above and p > d/2, r = p(d(theta-1)+2)/(2p-d), the L^{a_upsilon}(0,T;L^{b_upsilon}) norm of m_eps is at most C + C times a power of the L^r(0,T;L^p) norm of |D_pH|^2. From Corollary 6.1 and Theorem 1.2 by Hoelder."
+
+[[theorem]]
+label = "lemma1sec10"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 10.2: if condition (b/a)((a-alpha)/alpha) > d/2 on a_upsilon and b_upsilon holds, the sup norm of u_eps is at most C + C times the L^{a/alpha}(0,T;L^{b/alpha}) norm of g_eps(m). An application of Proposition 8.1; the paper calls it Lemma imphc0."
+
+[[theorem]]
+label = "lem:newint"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 10.3: with an interpolation parameter zeta in [0,1] and exponents defined by the displayed relations, the L^r-tilde(0,T;L^p-tilde) norm of g_eps is bounded by the zeta-th power of the L^{a/alpha}(0,T;L^{b/alpha}) norm, and the sup norm of u is at most C + C times the former. From Corollary 6.1, Lemma 1.1 and Hoelder."
+
+[[theorem]]
+label = "lemma03sec10"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 10.4: for p > d/2 and r as in Lemma 10.1, the L^r(0,T;L^p) norm of |D_pH|^2 is at most C + C times a power of the L^F(0,T;L^G) norm of Du, with F, G defined by interpolation relations through lambda. From A8, Hoelder and Proposition 4.1."
+
+[[theorem]]
+label = "lemma3sec10"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 10.5: under the constraints of Lemmas 10.2 to 10.4 and F/gamma = a/alpha, G/gamma = b/alpha, the L^F(0,T;L^G) norm of Du is bounded by two powers of the L^{a/alpha}(0,T;L^{b/alpha}) norm of g_eps plus C. From Theorem 1.3, a Gagliardo-Nirenberg step and Lemma 10.3."
+
+[[theorem]]
+label = "cor1sec10"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 10.1: under (b/a)((a-alpha)/alpha) > d/2, the L^{a/alpha}(0,T;L^{b/alpha}) norm of g_eps(m) is at most C + C times a power of the L^r(0,T;L^p) norm of |D_pH|^2. From Lemma 10.1."
+
+[[theorem]]
+label = "cor2sec10"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 10.2: under the constraints of Lemma 10.5, the L^F(0,T;L^G) norm of Du is at most C plus C times two powers of itself, with the displayed exponents. From Lemma 10.5, Corollary 10.1, A8 and Lemma 10.4. An open finding concerns one of the exponents."
+
+[[theorem]]
+label = "lemma4sec10"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 10.6: under A1 to A10 the L^F(0,T;L^G) norm of Du_eps is at most C, uniformly in eps. Concludes from Corollary 10.2 once the two exponent conditions (the labels 7sec10 and 8sec10) are below one, which is where Lemma 2.1 enters."
+
+[[theorem]]
+label = "teosec10"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 10.1, the main integrability estimate announced in the introduction: under A1 to A10, m_eps is bounded in L^infinity(0,T;L^beta) uniformly in eps for every beta > 1. From Theorem 1.2 and Lemma 10.6."
+
+[[theorem]]
+label = "sec10final"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 10.3: under A1 to A10, Du_eps and D2 u_eps are bounded in L^r(0,T;L^p) uniformly in eps for all p, r > 1. From Theorem 10.1, Proposition 8.1, Theorem 1.3 and Gagliardo-Nirenberg."
+
+[[theorem]]
+label = "teo1sec13"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 11.1 (the label says 13): under A1 to A10, Du_eps is bounded in L^infinity of space-time uniformly in eps. Proved by the nonlinear adjoint method applied to the heat equation u_t + Laplace u = f with f in every L^a, using Corollary 10.3 and Theorem 10.1 implicitly."
+
+[[theorem]]
+label = "ent-prod2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 12.1: the version of Proposition 7.1 for the convolution eta_delta * m, delta in {0, eps}. Proof sketched in one sentence."
+
+[[theorem]]
+label = "firstreg"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 12.2: under A1 to A10, for every beta > 0, eta_delta * m is bounded in L^infinity(0,T;L^beta), its beta-th power has gradient in L^2 and the gradient of its logarithm is in L^2, uniformly in eps and delta. Uses that Du is bounded (Theorem 11.1)."
+
+[[theorem]]
+label = "freg"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 12.1: under A1 to A10, D2 u_eps and u_t are bounded in L^r of space-time for every finite r, uniformly in eps. From Theorem 11.1, Proposition 12.2 and parabolic regularity."
+
+[[theorem]]
+label = "uregular"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 12.2: under A1 to A10, D3 u, D(u_t) are bounded in L^2 and D2 u in L^infinity(0,T;L^2), uniformly in eps. By differentiating the equation once; used for compactness of Du in Section 14."
+
+[[theorem]]
+label = "mregular"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 12.3: under A1 to A10, D2 m and m_t are bounded in L^2 and Dm in L^infinity(0,T;L^2), uniformly in eps. From the Fokker-Planck equation as a heat equation with divergence right-hand side."
+
+[[theorem]]
+label = "mholder"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 12.4 (called a Proposition in an open finding): there is r-bar > d such that Dm, D2 m, m_t are bounded in L^{r-bar}, hence m is Hoelder continuous with exponent 1 - d/r-bar, uniformly in eps. Proved by raising the integrability exponent by the factor 1 + 2/d until it passes d, then Morrey. Used in Section 14."
+
+[[theorem]]
+label = "m+regular"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 12.5: under A1 to A10, D3 m and D(m_t) are bounded in L^2 and D2 m in L^infinity(0,T;L^2), uniformly in eps. By differentiating the Fokker-Planck equation. No later use is cited."
+
+[[theorem]]
+label = "lines 2339 to 2373"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered, used as results: the logarithm w = ln m satisfies the equation w_t = div D_pH + D_pH.Dw + |Dw|^2 + Laplace w, has a stochastic control representation, and so satisfies a Lax-Hopf lower bound for any smooth drift b. Used in Corollary 13.1 and Proposition 13.1."
+
+[[theorem]]
+label = "imphk"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 13.1: for r > d, w = ln m is bounded below by minus C minus C times the L^2(0,t;L^r) norm of div D_pH plus a heat-kernel average of w at time zero. From the Lax-Hopf estimate with b = 0."
+
+[[theorem]]
+label = "lines 2402 to 2413"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered proposition: for the adjoint equation with drift D_pH + 2Dw and terminal Dirac datum, w(x_0,t) equals the integral of (div D_pH - |Dw|^2) rho plus the initial term. Proved by multiplying and integrating by parts."
+
+[[theorem]]
+label = "c8p"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 13.2: for r > d with conjugate q, the integral of |Dw|^2 rho is at most C + C times the L^2(0,t;L^q) norm of rho. From Corollary 13.1 and the formula above."
+
+[[theorem]]
+label = "p8p3"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 13.2: for nu < 1, the square of the L^2 norm of D(rho^{nu/2}) is at most C + delta_1 times the integral of |Dw|^2 rho. The proof writes the left side without the square in several places."
+
+[[theorem]]
+label = "cor:cor153"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 13.3: for r > d, the integral of |D rho^{nu/2}|^2 is at most C + C delta times the L^2(0,t;L^q) norm of rho. From Corollary 13.2 and Proposition 13.2."
+
+[[theorem]]
+label = "prop:prop153"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 13.3: with mu = (1-1/q)/(nu - 2/2^*), if 2 mu < 1 the L^2(0,t;L^q) norm of rho is at most C + C times the 2 mu power of the L^2 norm of D rho^{nu/2}. By interpolation and Sobolev."
+
+[[theorem]]
+label = "lines 2521 to 2529"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered remark: for r the conjugate exponent of q, mu = 1/(r(nu - 1 + 2/d)), so 2 mu < 1 for nu close to 1 when r > d; in general the condition is nu > 2/r + 2/2^*. Used as condition (nubound) in Corollary 13.4."
+
+[[theorem]]
+label = "c8p14"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 13.4: for r > d and nu satisfying the bound above, the L^2(0,T;L^q) norm of rho, the integral of |Dw|^2 rho and the square of the L^2 norm of D rho^{nu/2} are all bounded by C. From Corollaries 13.2 and 13.3 and Proposition 13.3."
+
+[[theorem]]
+label = "mLip"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 13.1, announced in the introduction: under A1 to A10, ln m_eps is Lipschitz, uniformly in eps, so m_eps is bounded above and below. Proved by the adjoint method for w = ln m. It is not cited in Section 14."
+
+[[theorem]]
+label = "lemma01sec17"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 14.1: u_eps is bounded in a Hoelder space on the cylinder uniformly in eps and, along a subsequence, converges in that space. From Du bounded, u_t in every L^p, Morrey and Arzela-Ascoli."
+
+[[theorem]]
+label = "lemma1sec17"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 14.2: m_eps converges, along a subsequence, in a Hoelder space on the cylinder. From Corollary 12.4 and Arzela-Ascoli."
+
+[[theorem]]
+label = "cor1sec17"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 14.1: the limit m is a weak solution of the Fokker-Planck equation with drift D_pH(x,Du). From the convergence of Du_eps in L^2 (Corollary 12.2) and Lemmas 14.1 and 14.2."
+
+# Errata and deviations (section 10 of plan.md). Each is open until the author judges it.
+
+[[finding]]
+id = "SUB-A10-COMPUTATION"
+kind = "source-error"
+status = "open"
+where = "Assumption A10, label alphaimp, lines 534 to 538, and Lemma techlemma, lines 516 to 525"
+summary = "The exponent range in A10 rests on Lemma techlemma, whose proof is a Mathematica computation, referred to Pimentel's doctoral thesis. The thesis isn't available here. A coarse numerical search supports the displayed bound, but doesn't verify it, and the remark after the lemma, that the bound exceeds $2/(d-2)$, has no proof in the paper."
+evidence = "Lines 516 to 538 and 1876 to 1895 of cpde_final.tex, and the reference list of the published version."
+convention_check = "Searched for Mathematica, PIM and thesis. The derivation isn't in the paper: the proof of techlemma is a reference to the thesis. Checked on 3 November 2026 by reading the tex, as recorded here, not by the author."
+
+[[finding]]
+id = "SUB-LRSQC2-CONSTANT"
+kind = "source-error"
+status = "open"
+where = "Lemma lrsqc2, lines 1598 to 1608"
+summary = "The estimate is stated with constant $1$ and no term for the terminal data. Where Lemma c92 uses it, at lines 1642 to 1657, a constant appears without comment."
+evidence = "Lines 1587 to 1660 of cpde_final.tex, and assumption A1 at lines 366 to 380, which fixes smooth terminal data."
+convention_check = "Searched for generic, change from line to line, independent of, normaliz, constant, terminal and u(x,T). The paper has no convention on generic constants or normalization. Checked on 3 November 2026 by reading the tex, as recorded here, not by the author."
+
+[[finding]]
+id = "SUB-COR2SEC10-EXPONENT"
+kind = "source-error"
+status = "open"
+where = "Corollary cor2sec10, lines 1850 to 1874"
+summary = "The first exponent in the statement contains $(4\\zeta - \\gamma\\zeta)/(2-\\gamma)$, while the intermediate step at line 1869 has $(2 + 2\\zeta - \\zeta\\gamma)/(2-\\gamma)$ in the same place. Lemma lemma4sec10 repeats the statement's form. One of them may be a misprint."
+evidence = "Lines 1850 to 1895 of cpde_final.tex."
+convention_check = "No convention or remark relates the two forms. Checked on 3 November 2026 by reading the tex, as recorded here, not by the author."
+
+[[finding]]
+id = "SUB-MHOLDER-MORREY"
+kind = "source-error"
+status = "open"
+where = "Proposition mholder, lines 2239 to 2273"
+summary = "It asserts some $\\bar r > d$ and concludes Hoelder continuity of $m$ in space and time, with exponent $1 - d/\\bar r$, by Morrey's theorem. On the cylinder of dimension $d+1$ a Morrey embedding would seem to need $\\bar r > d + 1$, or a parabolic form of the embedding, and neither is stated."
+evidence = "Lines 2155 to 2320 of cpde_final.tex. The iteration stops at the first exponent above $d$, and line 2312 says only $\\bar r > d \\ge 2$."
+convention_check = "Nothing in the paper assumes $\\bar r > d + 1$ or states a parabolic Morrey embedding. Checked on 3 November 2026 by reading the tex, as recorded here, not by the author."

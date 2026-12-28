@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.AugmentedFiltrationMultidim",
+  "solution_module": "AnalysisBase.Stochastic.AugmentedFiltrationMultidim",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsFilteredPreBrownianMotion.of_sup_null",
+    "AnalysisBase.Stochastic.exists_isFilteredPreBrownianMotion_natural_sup_null",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.martingale_natural_sup_null",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.martingale_norm_sq_sub_natural_sup_null"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

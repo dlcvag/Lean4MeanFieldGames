@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusLipschitz",
+  "solution_module": "AnalysisBase.Sobolev.TorusLipschitz",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.norm_torusTranslate_value_sub_le_top",
+    "AnalysisBase.Sobolev.torus_rellich_compact_top",
+    "AnalysisBase.Sobolev.torus_rellich_subsequence_top"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

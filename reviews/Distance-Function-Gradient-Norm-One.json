@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ad668351e4f02552ed8b2f28ca6bbe7fe1761e40d27258f0cd7e9282a2470614",
+    "comparison": "reviews/Distance-Function-Gradient-Norm-One.codex.comparison.md",
+    "comparison_sha256": "ea1ea81a467e3360083e67dcdc049224e2ebbe0972dfc9e67414016b1f0d2eb6",
+    "reviewed_commit": "ed3927e81734c5d21820ec5310c64a73e07715ae",
+    "date": "2026-12-17T02:59:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ad668351e4f02552ed8b2f28ca6bbe7fe1761e40d27258f0cd7e9282a2470614",
+    "comparison": "reviews/Distance-Function-Gradient-Norm-One.antigravity.comparison.md",
+    "comparison_sha256": "61b7437d51ac82f01bfcb1766a8cda4b94c507c02efae200b446cff0fa564522",
+    "reviewed_commit": "8434ec01fd55d7ea77b6613284b53f155f3e9ec0",
+    "date": "2026-12-17T03:40:12+00:00"
+  }
+]

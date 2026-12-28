@@ -1,0 +1,4 @@
+id = "KOLMOGOROV-RIESZ"
+assigned_to = "antigravity"
+tasks = ["KOLMOGOROV-RIESZ"]
+allowed_paths = ["lean/AnalysisBase/Lp/KolmogorovRiesz.lean", "lean/AnalysisBase/Lp/KolmogorovRieszForward.lean", "lean/AnalysisBase/Lp/Mollification.lean", "lean/AnalysisBase/Lp/Translation.lean", "delegated/KOLMOGOROV-RIESZ/REPORT.md"]

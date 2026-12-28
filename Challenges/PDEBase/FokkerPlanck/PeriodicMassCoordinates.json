@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.PeriodicMassCoordinates",
+  "solution_module": "PDEBase.FokkerPlanck.PeriodicMassCoordinates",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.exists_periodic_mass_coordinates",
+    "PDEBase.FokkerPlanck.periodic_mass_coordinates_dictionary",
+    "PDEBase.FokkerPlanck.mass_mul_jacobian_time_deriv_eq_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

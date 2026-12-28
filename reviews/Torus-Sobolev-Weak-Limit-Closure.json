@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "02311710ffffd59fe64e25cab1efa4b06b8b53fcbc3ed225a8ae034b36eb4277",
+    "comparison": "reviews/Torus-Sobolev-Weak-Limit-Closure.comparison.md",
+    "reviewed_commit": "f1c3420954b824bbfdb844d541333d681c2b5315",
+    "date": "2026-11-04T16:01:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "130244388a39305c84b4f54afc5fe4ea1bf3c54e49fb63708d18288ab708ddd6",
+    "comparison": "reviews/Torus-Sobolev-Weak-Limit-Closure.comparison.md",
+    "comparison_sha256": "b572283118f140dbeb0da95553e7d058a2c44d9f5273634e3676568c1822c800",
+    "reviewed_commit": "ba37095e328da43c7619107433b88dc32ec72802",
+    "date": "2026-11-10T21:34:33+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "130244388a39305c84b4f54afc5fe4ea1bf3c54e49fb63708d18288ab708ddd6",
+    "date": "2026-11-19T18:15:01+00:00"
+  }
+]

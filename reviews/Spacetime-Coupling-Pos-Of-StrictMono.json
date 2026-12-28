@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e6102f99c5ee0f44a54f0de877be4e698868e85907d86c9e793947a467806e03",
+    "comparison": "reviews/Spacetime-Coupling-Pos-Of-StrictMono.comparison.md",
+    "comparison_sha256": "37bbc2199409b4f67bf25facf7b573be248897ba753f98b627c9e116c07f8aa8",
+    "reviewed_commit": "9bc1bd7784b73be8905fde2b6d9b78ef9394d12c",
+    "date": "2026-11-29T02:00:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e6102f99c5ee0f44a54f0de877be4e698868e85907d86c9e793947a467806e03",
+    "comparison": "reviews/Spacetime-Coupling-Pos-Of-StrictMono.codex.comparison.md",
+    "comparison_sha256": "b15382fc2628cca07c98837374d507b89cdb4ce0036f11dca489c6e2bab1b37e",
+    "reviewed_commit": "5a16634d4221351228732e226a549f5e1eed7963",
+    "date": "2026-12-05T09:49:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-d",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e6102f99c5ee0f44a54f0de877be4e698868e85907d86c9e793947a467806e03",
+    "comparison": "reviews/Spacetime-Coupling-Pos-Of-StrictMono.claude.comparison.md",
+    "comparison_sha256": "05c16cc791b1ba44ad8e405088ca1535b78aa4729b6bf170e329bf0bd427803e",
+    "reviewed_commit": "304eece5a07efc20c6064023bb65c0a09e3a944c",
+    "date": "2026-12-05T14:22:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e6102f99c5ee0f44a54f0de877be4e698868e85907d86c9e793947a467806e03",
+    "comparison": "reviews/Spacetime-Coupling-Pos-Of-StrictMono.codex.comparison.md",
+    "comparison_sha256": "4d9dcc771a68b347e0802b1007bf70cc228cff80a5336c0ac3a540ae47f24011",
+    "reviewed_commit": "6107274b009f0263442b8a92137980a20059f51b",
+    "date": "2026-12-10T05:02:05+00:00"
+  }
+]

@@ -1,0 +1,7 @@
+id = "FINITE-STATE-PLAN"
+assigned_to = "antigravity"
+tasks = ["FINITE-STATE-PLAN"]
+allowed_paths = [
+  "docs/FINITE_STATE_PLAN.md",
+  "delegated/FINITE-STATE-PLAN/REPORT.md",
+]

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.NormingField",
+  "solution_module": "AnalysisBase.Lp.NormingField",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_norming_field"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

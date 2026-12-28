@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4d402de2a0446e1561e7b2306a6f0895e3f2b8f6ba23b22f2cc14e40bc0a93d",
+    "comparison": "reviews/Quadratic-Sup-Convolution-Properties.codex.comparison.md",
+    "comparison_sha256": "65cf1cbfa63ce81cbd75a7a451f13e36d2cac76ecbde5caa12bd3a82fdc23d64",
+    "reviewed_commit": "26bd6c9a7dd6f7d53b2320b6cab6e61c15f5ddf5",
+    "date": "2026-12-11T09:59:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c4d402de2a0446e1561e7b2306a6f0895e3f2b8f6ba23b22f2cc14e40bc0a93d",
+    "comparison": "reviews/Quadratic-Sup-Convolution-Properties.antigravity.comparison.md",
+    "comparison_sha256": "b99e23e535393151f6b6a98e78a1badf5565a997cc744a43f45baeead032981d",
+    "reviewed_commit": "145ddad236de3f6d61b0e760250bb2c920ab6cbe",
+    "date": "2026-12-11T13:36:22+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4d402de2a0446e1561e7b2306a6f0895e3f2b8f6ba23b22f2cc14e40bc0a93d",
+    "comparison": "reviews/Quadratic-Sup-Convolution-Properties.codex.comparison.md",
+    "comparison_sha256": "d973ac3a8fafb2e79b7fa33dace10b2b88200bd0efe344b225fe5ce2d673ba99",
+    "reviewed_commit": "6131fafaa4f178b3bb0c7ec704759037717bf920",
+    "date": "2026-12-13T04:57:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1772407239f98a59a3d25ef89032736c52b02b0557664cbc897a5376c2519ed9",
+    "comparison": "reviews/Quadratic-Sup-Convolution-Properties.codex.comparison.md",
+    "comparison_sha256": "477e1c730b6e01a2c51ff28f506dea0894951789cd6748934889f33ebdee4a46",
+    "reviewed_commit": "5ec689f8f3a6a26167f799a57508ef7c64c1e9f7",
+    "date": "2026-12-14T07:28:11+00:00"
+  }
+]

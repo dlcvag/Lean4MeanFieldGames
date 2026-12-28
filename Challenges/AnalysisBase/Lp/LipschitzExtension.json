@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.LipschitzExtension",
+  "solution_module": "AnalysisBase.Lp.LipschitzExtension",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_lipschitzWith_extension"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

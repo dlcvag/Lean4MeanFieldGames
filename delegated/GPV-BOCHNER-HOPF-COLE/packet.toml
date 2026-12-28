@@ -1,0 +1,10 @@
+id = "GPV-BOCHNER-HOPF-COLE"
+assigned_to = "antigravity"
+priority = 32
+tasks = ["GPV-BOCHNER-HOPF-COLE"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/BochnerIdentity.lean",
+  "lean/PDEBase/HamiltonJacobi/HopfCole.lean",
+  "docs/proposals/GPV-BOCHNER-HOPF-COLE.md",
+  "delegated/GPV-BOCHNER-HOPF-COLE/REPORT.md"
+]

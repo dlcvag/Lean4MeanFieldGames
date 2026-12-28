@@ -1,0 +1,7 @@
+id = "HJ-PLAN"
+assigned_to = "antigravity"
+tasks = ["HJ-PLAN"]
+allowed_paths = [
+  "docs/HAMILTON_JACOBI_PLAN.md",
+  "delegated/HJ-PLAN/REPORT.md",
+]

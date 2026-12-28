@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.MFG.Uniqueness.StationaryValue",
+  "solution_module": "MFG.Uniqueness.StationaryValue",
+  "theorem_names": [
+    "MFG.Uniqueness.periodic_max_grad_zero_laplacian_nonpos",
+    "MFG.Uniqueness.stationary_discounted_hjb_comparison",
+    "MFG.Uniqueness.stationary_discounted_hjb_unique",
+    "MFG.Uniqueness.stationary_ergodic_hjb_unique_lambda",
+    "MFG.Uniqueness.stationary_mfg_unique_grad_and_u_mod_const"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

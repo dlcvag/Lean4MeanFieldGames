@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "29f7ecc98cec28802318b54da168b751910b82f9ee0d2fcdaf78dd40adac246a",
+    "comparison": "reviews/GR-Even-Hamiltonian.comparison.md",
+    "comparison_sha256": "06d463ac0643bacae51f01c2edf047ed0c0cfd947ec895e1a9f0c8f83b88ecd0",
+    "reviewed_commit": "ad8e1d876ff33ec7f8fe4419a3cace7e34f0a6f2",
+    "date": "2026-12-01T07:56:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "29f7ecc98cec28802318b54da168b751910b82f9ee0d2fcdaf78dd40adac246a",
+    "comparison": "reviews/GR-Even-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "30fa782b8f38bde63d69a5df4273817658ed20706da0bb3446d49ebd0ff085ab",
+    "reviewed_commit": "cafe785d076d282189697577cdff5dc558a248f4",
+    "date": "2026-12-02T04:42:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "29f7ecc98cec28802318b54da168b751910b82f9ee0d2fcdaf78dd40adac246a",
+    "comparison": "reviews/GR-Even-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "011b612a0ad3ce1d060ac519f036942e7153e29c821558797d6a765d5e8ad772",
+    "reviewed_commit": "591885c1514b950d36bb6e780fbb3952a26fb626",
+    "date": "2026-12-02T14:38:07+00:00"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9cf4b6e2131dbd7b383b9d270e74c7eb10fac8ea98b034e3c301ba245d3f8607",
+    "comparison": "reviews/AG-Relaxed-Energy-Lebesgue.codex.comparison.md",
+    "comparison_sha256": "21896f82029d1091f70589e84b3cfb673d1295802cabfc5351f5c2d08cc619f3",
+    "reviewed_commit": "b2b3ce795b4754c66a253cddf9e7dcc872da04bf",
+    "date": "2026-12-21T07:09:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a320ba09334b0337ad4c835c904d62afad510bd64236e54a9a9b1b85cf440e67",
+    "comparison": "reviews/AG-Relaxed-Energy-Lebesgue.codex.comparison.md",
+    "comparison_sha256": "849e37d5d32eab2c704177e73dae4acd93af641e5cde1761866128706287c3b6",
+    "reviewed_commit": "b1fb3a96ff56b4ef35dd92bf295fb89546d6f9c1",
+    "date": "2026-12-21T12:41:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a320ba09334b0337ad4c835c904d62afad510bd64236e54a9a9b1b85cf440e67",
+    "comparison": "reviews/AG-Relaxed-Energy-Lebesgue.antigravity.comparison.md",
+    "comparison_sha256": "35e3e1df1b86ace6782cec432699fa8f5b34bb9dffc85d423ce8ccbdf0ebecac",
+    "reviewed_commit": "df6510a64db6fb4ae8689c45af005d21ed33c54a",
+    "date": "2026-12-21T20:29:44+00:00"
+  }
+]

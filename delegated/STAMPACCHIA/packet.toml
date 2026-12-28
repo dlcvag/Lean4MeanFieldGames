@@ -1,0 +1,5 @@
+id = "STAMPACCHIA"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["STAMPACCHIA"]
+allowed_paths = ["lean/AnalysisBase/Monotone/Stampacchia.lean", "delegated/STAMPACCHIA/REPORT.md"]

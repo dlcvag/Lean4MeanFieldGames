@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "84cf21b142b748aaf41614f8dc3c43906ca9ef5c1d802ace4b65dce724d5ea46",
+    "comparison": "reviews/Periodic-Action-Minimizer-Initial-Cost.codex.comparison.md",
+    "comparison_sha256": "40d1afcf3007439bda8d60d790c6449cc15133e11d6aad6458c8c3cf46f49ede",
+    "reviewed_commit": "26bd6c9a7dd6f7d53b2320b6cab6e61c15f5ddf5",
+    "date": "2026-12-11T09:59:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "84cf21b142b748aaf41614f8dc3c43906ca9ef5c1d802ace4b65dce724d5ea46",
+    "comparison": "reviews/Periodic-Action-Minimizer-Initial-Cost.antigravity.comparison.md",
+    "comparison_sha256": "b54ab069ca8818381945538958873b196310d63613850013454439dfb62519be",
+    "reviewed_commit": "c65866a116d886ca430b4972cd76170106697256",
+    "date": "2026-12-11T13:32:09+00:00"
+  }
+]

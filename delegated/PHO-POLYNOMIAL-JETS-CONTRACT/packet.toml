@@ -1,0 +1,14 @@
+id = "PHO-POLYNOMIAL-JETS-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["PHO-POLYNOMIAL-JETS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Holder/Polarization-Symmetric-Multilinear.md",
+  "vault/AnalysisBase/Holder/Iterated-FDeriv-Diagonal-Norm-Bound.md",
+  "vault/AnalysisBase/Holder/Polynomial-Rigidity-Taylor.md",
+  "vault/AnalysisBase/Holder/Polynomial-Vanishing-On-Open-Set.md",
+  "vault/AnalysisBase/Holder/Polynomial-Markov-Inverse-Estimate.md",
+  "Challenges/AnalysisBase/Holder/PolynomialJets.lean",
+  "Challenges/AnalysisBase/Holder/PolynomialJets.json",
+  "delegated/PHO-POLYNOMIAL-JETS-CONTRACT/REPORT.md",
+]

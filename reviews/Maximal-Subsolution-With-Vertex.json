@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "113dc123efde9edbfa68e5e9456bbe4e02c80c35a692739b5459b1cefe47ad1c",
+    "comparison": "reviews/Maximal-Subsolution-With-Vertex.codex.comparison.md",
+    "comparison_sha256": "0ba1ec436be8563bee9e36589572f6f7634c0cd1ddec37f664d2dbffc3db35e2",
+    "reviewed_commit": "d484c778e641f96fceab02048db341cdf0fea7ab",
+    "date": "2026-12-10T16:30:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c918bb5df0a16750bdf2a2fd9b01cd0c51544ea812ed21a4e9d4e465cca46307",
+    "comparison": "reviews/Maximal-Subsolution-With-Vertex.codex.comparison.md",
+    "comparison_sha256": "c7204c7302ce8b9dc2d7ebd2340bac09c33d1081509655ad102c5a482edca2cd",
+    "reviewed_commit": "caafd5fd987a856b1334cb37e6401398438f9a41",
+    "date": "2026-12-10T17:36:09+00:00"
+  }
+]

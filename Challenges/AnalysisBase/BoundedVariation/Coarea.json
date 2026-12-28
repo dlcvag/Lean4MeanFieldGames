@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.Coarea",
+  "solution_module": "AnalysisBase.BoundedVariation.Coarea",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.bv_levelSet_perimeter_measurable",
+    "AnalysisBase.BoundedVariation.bv_coarea_formula",
+    "AnalysisBase.BoundedVariation.bv_coarea_converse"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

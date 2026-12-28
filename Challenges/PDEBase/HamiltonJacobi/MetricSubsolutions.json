@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.MetricSubsolutions",
+  "solution_module": "PDEBase.HamiltonJacobi.MetricSubsolutions",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.lipschitzWith_of_isStaticViscositySubsolution_sub",
+    "PDEBase.HamiltonJacobi.metricSubsolution_self",
+    "PDEBase.HamiltonJacobi.metricSubsolution_lipschitzWith",
+    "PDEBase.HamiltonJacobi.metricSubsolution_le_mul_dist",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_of_punctured",
+    "PDEBase.HamiltonJacobi.metricSubsolution_bddAbove",
+    "PDEBase.HamiltonJacobi.metricSubsolution_eq_sSup_punctured",
+    "PDEBase.HamiltonJacobi.metricSubsolution_isStaticViscositySubsolution",
+    "PDEBase.HamiltonJacobi.metricSubsolution_triangle",
+    "PDEBase.HamiltonJacobi.metricSubsolution_exists_lipschitzWith",
+    "PDEBase.HamiltonJacobi.metricSubsolution_isStaticViscositySupersolution",
+    "PDEBase.HamiltonJacobi.metricSubsolution_isStaticViscositySolution",
+    "PDEBase.HamiltonJacobi.maximalSubsolution_isStaticViscositySolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

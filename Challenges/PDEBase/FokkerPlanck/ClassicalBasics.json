@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.ClassicalBasics",
+  "solution_module": "PDEBase.FokkerPlanck.ClassicalBasics",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.transport_mass_conservation",
+    "PDEBase.FokkerPlanck.fokker_planck_mass_conservation",
+    "PDEBase.FokkerPlanck.transport_nonneg",
+    "PDEBase.FokkerPlanck.fokker_planck_nonneg"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

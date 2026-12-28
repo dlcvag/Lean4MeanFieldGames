@@ -1,0 +1,13 @@
+id = "LASRY-LIONS-CLASSICAL"
+assigned_to = "antigravity"
+priority = 42
+tasks = ["LASRY-LIONS-CLASSICAL"]
+allowed_paths = [
+  "lean/MFG/Uniqueness/LasryLionsMonotone.lean",
+  "lean/MFG/Uniqueness/StationaryDensity.lean",
+  "lean/MFG/Uniqueness/StationaryValue.lean",
+  "lean/MFG/Uniqueness/TimeDependentComparison.lean",
+  "lean/MFG/Uniqueness/TimeDependent.lean",
+  "docs/proposals/LASRY-LIONS-CLASSICAL.md",
+  "delegated/LASRY-LIONS-CLASSICAL/REPORT.md"
+]

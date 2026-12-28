@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c351a320b6358890130d1c79d68d960a6841d35c9340a1fa948a92f61c375c8c",
+    "comparison": "reviews/Torus-Ladyzhenskaya-Inequality.codex.comparison.md",
+    "comparison_sha256": "5d04499b5500078483dce7d1e479225e7e1f68b9e03a3e7022b44cf4a85b842b",
+    "reviewed_commit": "e0fb544ec749422e3a56563904c88de0ee314dfe",
+    "date": "2026-12-18T23:25:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c351a320b6358890130d1c79d68d960a6841d35c9340a1fa948a92f61c375c8c",
+    "comparison": "reviews/Torus-Ladyzhenskaya-Inequality.antigravity.comparison.md",
+    "comparison_sha256": "0cc77e2bda7455e6de708d387d27bdb229b80b5c7be68c91f6e8a00fc87c869a",
+    "reviewed_commit": "6915e89fd051c6b51fae401341cf46d95ec09593",
+    "date": "2026-12-19T09:39:32+00:00"
+  }
+]

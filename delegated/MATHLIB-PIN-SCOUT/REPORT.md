@@ -1,0 +1,23 @@
+# MATHLIB-PIN-SCOUT Report
+
+## What was done
+
+1. **Verified branch and read-only store invariants:** Confirmed `git branch --show-current` is `work/MATHLIB-PIN-SCOUT` inside `~/WorkLocal/lean4mfg/delegated/MATHLIB-PIN-SCOUT` (baseline `0199b38d1c334d2a8f6f5aa31301946b363c2aed`, Mathlib `v4.35.0` at `56a005855ea17e0b0958f73ec801ae140b0a1679`). No `lake update`, toolchain edit, or Mathlib store modification was performed; only `docs/MATHLIB_PIN_SCOUT.md` and `delegated/MATHLIB-PIN-SCOUT/REPORT.md` were written.
+2. **Surveyed upstream releases, full Git trees, and open PRs online:**
+   - Checked GitHub releases and tags for `leanprover/lean4`, `leanprover-community/mathlib4`, and `TauCetiProject/TauCeti`: `v4.35.0` (`2026-10-13`) remains the latest stable release; `v4.36.0-rc1` (`2026-10-16`) and `v4.36.0-rc2` (`2026-10-28`) are pre-releases.
+   - Downloaded the complete recursive Git trees of `v4.36.0-rc2` (`9d581dfff2e4`, `10,803` blobs) and `master` (`e1545ebed975`, `2026-11-12`, `10,861` blobs) into a scratch directory outside the repository, diffed them against `v4.35.0`, and performed declaration-by-declaration comparison across all `344` modified/new files in `Analysis/`, `MeasureTheory/`, `Probability/`, `Topology/`, and `Data/EReal/`.
+   - Queried open `leanprover-community/mathlib4` PRs across Sobolev spaces, distributions, BV/vector measures, convex conjugates/subgradients, weak topologies, $L^p$ spaces, spectral theory, and fixed points.
+3. **Mapped every addition, breaking change, and deprecation to Lean4MFG files and plans:** Scanned both this clone and current `main` (read-only) to list exact affected modules and planning docs in `docs/MATHLIB_PIN_SCOUT.md`.
+
+## What I am unsure of
+
+1. **Which open PRs will land before stable `v4.36.0` is cut:** In particular, PR `#45868` (`feat(Geometry/Convex): add subgradients`, opened `2026-11-10`, non-draft) and PR `#42103` (`IsFiniteMeasure μ.variation` in finite dimensions) are active on `master` review queues; whether they land in `v4.36.0` or `v4.37.0` determines whether the `v4.36.0` upgrade pass needs to consider `Spec/Convex/Basic.lean` migration (`plan.md` §12 step 6).
+2. **`CheckChallenge.lean` sensitivity to `{_ : MeasurableSpace α}` binder order on `UniformIntegrable` / `UnifIntegrable`:** Upstream removed the unused `{_ : MeasurableSpace α}` binder before `f` on `UnifIntegrable` and `UniformIntegrable` (since `[MeasurableSpace α]` is already an instance parameter before `μ : Measure α`). Whether existing challenges in `Challenges/AnalysisBase/Lp/{ValleePoussin,DunfordPettis}.lean` elaborate with identical `withoutNames type` without touching `Challenges/` can only be verified by compiling against the new store during the actual `Mathlib-upgrade` task.
+3. **Upstream `EllipticPDE` release cadence for `v4.36.0`:** While `TauCeti` already tags `v4.36.0-rc1` and `v4.36.0-rc2`, `EllipticPDE` is pinned at `v0.2.0` (`v4.35.0`), so upgrading the shared manifest at `v4.36.0` may require either a new `EllipticPDE` release or carrying local compatibility fixes alongside the existing `Morrey.lean:546` one-liner.
+
+## Anything that surprised me
+
+1. **`UniformIntegrable` changed from a `def` (`∧` + `∃ C : ℝ≥0, …`) to a `structure` (`unifIntegrable`, `iSup_eLpNorm_lt`):** Even though no mathematical theorem in `lean/AnalysisBase/Lp/` was superseded, this upstream refactoring both breaks anonymous-constructor proof syntax in `lean/AnalysisBase/Lp/DunfordPettis.lean:157` and alters a Mathlib definition inside the public statement dependency closure of `ValleePoussin` and `DunfordPettis`.
+2. **PR `#45868` (opened two days ago, `2026-11-10`) introduces `Convexity.IsProper` and `Convexity.subdifferential` on `WithBot (WithTop R)`:** For `R = ℝ`, `WithBot (WithTop ℝ)` is `EReal`, matching the exact representation chosen in `lean/AnalysisBase/Spec/Convex/Basic.lean`, while still leaving Fenchel `conjugate`, Fenchel–Moreau, Fenchel–Rockafellar, and `infConvolution` absent from Mathlib.
+3. **The Kolmogorov extension theorem just landed on `master` (`Mathlib/MeasureTheory/Constructions/KolmogorovExtension.lean`):** Post-`v4.36.0-rc2` `master` now provides `projectiveLimit` and `isProbabilityMeasure_projectiveLimit` for projective probability families, removing a classic prerequisite for `AnalysisBase/Stochastic` and `MARKOV-PROBE`.
+4. **Scale of the November 2026 `enorm` → `eNorm` / `nnnorm` → `nnNorm` rename:** Out of `344` changed files in our analytical slice, `230` had zero public declaration changes (pure module-system/proof edits), and the vast majority of the `114` remaining files were `eNorm`/`nnNorm` camelCase renames with `@[deprecated]` aliases that touch `34` Lean4MFG files on `main`.

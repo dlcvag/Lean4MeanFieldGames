@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "963c7c8b14965d7150f519a9b93667d7962905608b6eaaedb5d21d1b5655a5f0",
+    "comparison": "reviews/Euler-Lagrange-Curve-Existence-Uniqueness.codex.comparison.md",
+    "comparison_sha256": "c80ade2379bd3776256fe22df3ef87da43f0166751cb20375077005ecdd7f3bc",
+    "reviewed_commit": "ab8cb97bb933ae996ee4b6bef52e4f2e0b5e4c56",
+    "date": "2026-12-13T11:23:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "963c7c8b14965d7150f519a9b93667d7962905608b6eaaedb5d21d1b5655a5f0",
+    "comparison": "reviews/Euler-Lagrange-Curve-Existence-Uniqueness.antigravity.comparison.md",
+    "comparison_sha256": "78381af84c9b07bb25b930664b033ce477ba11be7ce535f7a34efb3672717ba5",
+    "reviewed_commit": "3c5baf06a34d32e87e742526bd161db3640331fd",
+    "date": "2026-12-13T12:59:47+00:00"
+  }
+]

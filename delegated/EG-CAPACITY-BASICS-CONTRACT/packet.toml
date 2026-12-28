@@ -1,0 +1,17 @@
+id = "EG-CAPACITY-BASICS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["EG-CAPACITY-BASICS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Capacity-Space-Gagliardo-Nirenberg.md",
+  "vault/AnalysisBase/Sobolev/Capacity-Space-Lattice.md",
+  "vault/AnalysisBase/Sobolev/Capacity-Space-Countable-Sup.md",
+  "vault/AnalysisBase/Sobolev/Capacity-Outer-Measure.md",
+  "vault/AnalysisBase/Sobolev/Capacity-Geometric-Properties.md",
+  "vault/AnalysisBase/Sobolev/P-Capacity.md",
+  "Challenges/AnalysisBase/Sobolev/Capacity.lean",
+  "Challenges/AnalysisBase/Sobolev/Capacity.json",
+  "Challenges/AnalysisBase/Sobolev/CapacitySpace.lean",
+  "Challenges/AnalysisBase/Sobolev/CapacitySpace.json",
+  "delegated/EG-CAPACITY-BASICS-CONTRACT/REPORT.md",
+]

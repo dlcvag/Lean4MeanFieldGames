@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "16f3c9ce944531b071f936c10ce70f239806ac2d2a4b308cf828084e257453a3",
+    "comparison": "reviews/Spectral-Mapping-Spectrum.comparison.md",
+    "comparison_sha256": "20ee2c35d731cd1e45816bcb23fbb9504c60d50eec59b8e6758766bfdf7c2b56",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "16f3c9ce944531b071f936c10ce70f239806ac2d2a4b308cf828084e257453a3",
+    "comparison": "reviews/Spectral-Mapping-Spectrum.codex.comparison.md",
+    "comparison_sha256": "0b65bca427a5c682835b3829968f41db4d12424b6a521b630571082e7371ac15",
+    "reviewed_commit": "40803b79d74588aeb7ab533d9f09595ecb669a03",
+    "date": "2026-11-23T06:44:31+00:00"
+  }
+]

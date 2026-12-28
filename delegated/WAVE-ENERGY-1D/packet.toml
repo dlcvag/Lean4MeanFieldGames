@@ -1,0 +1,9 @@
+id = "WAVE-ENERGY-1D"
+assigned_to = "codex"
+priority = 49
+tasks = ["WAVE-ENERGY-1D"]
+allowed_paths = [
+  "lean/PDEBase/Hyperbolic/WaveEnergy.lean",
+  "docs/proposals/WAVE-ENERGY-1D.md",
+  "delegated/WAVE-ENERGY-1D/REPORT.md"
+]

@@ -1,0 +1,8 @@
+id = "LP-SEQUENCE-SPACES"
+assigned_to = "antigravity"
+tasks = ["LP-SEQUENCE-SPACES"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/SequenceSpaces.lean",
+  "docs/proposals/LP-SEQUENCE-SPACES.md",
+  "delegated/LP-SEQUENCE-SPACES/REPORT.md",
+]

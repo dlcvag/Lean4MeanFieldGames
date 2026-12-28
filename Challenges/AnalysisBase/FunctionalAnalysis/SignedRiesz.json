@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.SignedRiesz",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.SignedRiesz",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.signed_riesz_representation",
+    "AnalysisBase.FunctionalAnalysis.signed_riesz_norm",
+    "AnalysisBase.FunctionalAnalysis.coordinate_riesz_representation",
+    "AnalysisBase.FunctionalAnalysis.coordinate_signed_integral_exists"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

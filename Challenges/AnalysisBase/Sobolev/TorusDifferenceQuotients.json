@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusDifferenceQuotients",
+  "solution_module": "AnalysisBase.Sobolev.TorusDifferenceQuotients",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.torus_differenceQuotient_criterion",
+    "AnalysisBase.Sobolev.torus_differenceQuotient_tendsto",
+    "AnalysisBase.Sobolev.torus_sobolev_iff_translation_lipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

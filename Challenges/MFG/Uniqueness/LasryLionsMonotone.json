@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.MFG.Uniqueness.LasryLionsMonotone",
+  "solution_module": "MFG.Uniqueness.LasryLionsMonotone",
+  "theorem_names": [
+    "MFG.Uniqueness.bregman_lasryLions_identity",
+    "MFG.Uniqueness.bregman_lasryLions_nonneg",
+    "MFG.Uniqueness.lasryLions_antitone_in_m",
+    "MFG.Uniqueness.lasryLions_dpH_monotone_in_p",
+    "MFG.Uniqueness.periodic_cell_laplacian_ibp_c2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

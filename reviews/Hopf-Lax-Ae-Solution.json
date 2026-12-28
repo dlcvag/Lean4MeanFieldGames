@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f591e047a5f9ff23bf78127427015a95f87d7b5785518ba337e549ba3517101f",
+    "comparison": "reviews/Hopf-Lax-Ae-Solution.comparison.md",
+    "comparison_sha256": "ee4a40bf8353238a762d173a469d83004c1ac3110cecc65e185a2b80c34d55a8",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f591e047a5f9ff23bf78127427015a95f87d7b5785518ba337e549ba3517101f",
+    "comparison": "reviews/Hopf-Lax-Ae-Solution.claude.comparison.md",
+    "comparison_sha256": "784c5dcbc06c934c93821b353e4ae484da629ebac025553cc5ab782b13cbd7e5",
+    "reviewed_commit": "a92ebc6066bce523877a14137606aa1ab87f12ac",
+    "date": "2026-11-27T08:19:44+00:00"
+  }
+]

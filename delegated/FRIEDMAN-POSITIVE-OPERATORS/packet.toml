@@ -1,0 +1,9 @@
+id = "FRIEDMAN-POSITIVE-OPERATORS"
+assigned_to = "antigravity"
+priority = 66
+tasks = ["FRIEDMAN-POSITIVE-OPERATORS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/PositiveOperators.lean",
+  "docs/proposals/FRIEDMAN-POSITIVE-OPERATORS.md",
+  "delegated/FRIEDMAN-POSITIVE-OPERATORS/REPORT.md"
+]

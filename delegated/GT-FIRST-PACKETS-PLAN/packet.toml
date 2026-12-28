@@ -1,0 +1,8 @@
+id = "GT-FIRST-PACKETS-PLAN"
+assigned_to = "codex"
+priority = 72
+tasks = ["GT-FIRST-PACKETS-PLAN"]
+allowed_paths = [
+  "docs/GT_PACKETS_PLAN.md",
+  "delegated/GT-FIRST-PACKETS-PLAN/REPORT.md"
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9015f159a458eed417fbde8262212e7630b41a5fa0164ce88b9aecfcc529ac95",
+    "comparison": "reviews/AG-Influx-Asymptotics.codex.comparison.md",
+    "comparison_sha256": "a17d8c800c732274d3a90cabea2793d5c7767e6788af9384c42ee8aa868d01cd",
+    "reviewed_commit": "71f7f733f6e3afcdf29187620293c2529e436f95",
+    "date": "2026-12-08T12:34:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9015f159a458eed417fbde8262212e7630b41a5fa0164ce88b9aecfcc529ac95",
+    "comparison": "reviews/AG-Influx-Asymptotics.antigravity.comparison.md",
+    "comparison_sha256": "93329519beb561c484a7d246c115670e1454a914ed688cbcefa1bfd303e2e0e1",
+    "reviewed_commit": "3b3f36ef43d0dc4a73deaedda7d4d28849fe61ca",
+    "date": "2026-12-08T12:40:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7cc068b6ee00fcf5b521a5ffd094a993a7624c759af1ec0d8555a01bfecd177c",
+    "comparison": "reviews/AG-Influx-Asymptotics.antigravity.comparison.md",
+    "comparison_sha256": "e1eadb8ae0a9b2bc50c114072ffdd7920ccd06165c30a78563f57a858a51294b",
+    "reviewed_commit": "0d84c4d9c280f1773834a280b6d986a0ab0a9563",
+    "date": "2026-12-15T10:49:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7cc068b6ee00fcf5b521a5ffd094a993a7624c759af1ec0d8555a01bfecd177c",
+    "comparison": "reviews/AG-Influx-Asymptotics.codex.comparison.md",
+    "comparison_sha256": "cf3fe1abd740073bc9e3e71ec1c891d603f7709c23adf0e346d1953952101462",
+    "reviewed_commit": "bceaa00c4477df576b0792d047ae367ba4e4720e",
+    "date": "2026-12-15T10:51:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3bff6bffabefd18443accbbb12055c1caaa386667b0b54af3214309de104d1f5",
+    "comparison": "reviews/AG-Influx-Asymptotics.codex.comparison.md",
+    "comparison_sha256": "0f699cbc10d31b1afd49603896ad1241b54fa5007e61f1481ba3c0c51fd0f33a",
+    "reviewed_commit": "32ea52a02595cfb0568d89f023da5905b4d0b37b",
+    "date": "2026-12-21T17:42:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3bff6bffabefd18443accbbb12055c1caaa386667b0b54af3214309de104d1f5",
+    "comparison": "reviews/AG-Influx-Asymptotics.antigravity.comparison.md",
+    "comparison_sha256": "0d2126447d79ee0348b64f1f89d5942323239a45ebfc6229b3f18c521586b5a3",
+    "reviewed_commit": "b685b5e63a4a9f2c1c29e0d06217f05ef463f55e",
+    "date": "2026-12-21T20:18:00+00:00"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "553032187ec6aa1a817877be3ac742b30c89fce4a40280437c1166a656472f20",
+    "comparison": "reviews/Vanishing-Viscosity-Limit.comparison.md",
+    "comparison_sha256": "9530d66513382c7656fde689dbaa095071e6e5338f86c33baa3cb55be2789423",
+    "reviewed_commit": "42f78db7ad48c6e05ebf498eb771b40ce26e6df4",
+    "date": "2026-12-01T10:37:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "14b6a742672726c35ef253a12e07f990a6b2148df3ec543b2045adf8954c731b",
+    "comparison": "reviews/Vanishing-Viscosity-Limit.comparison.md",
+    "comparison_sha256": "be55b8624b9f8ddf26d0f43494271c390d16fd134e32ea0c5676a401f1947038",
+    "reviewed_commit": "b97f4e9397f969fdafec7603119e347b7de7d9bb",
+    "date": "2026-12-03T22:36:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "14b6a742672726c35ef253a12e07f990a6b2148df3ec543b2045adf8954c731b",
+    "comparison": "reviews/Vanishing-Viscosity-Limit.codex.comparison.md",
+    "comparison_sha256": "f685625037c1e0e01809c00a7385390ff69b7d531125d7e912f4d7227c041ad0",
+    "reviewed_commit": "f3e3666170c610d0ce6ef48797f7f6b9aa1b66d2",
+    "date": "2026-12-03T22:38:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "14b6a742672726c35ef253a12e07f990a6b2148df3ec543b2045adf8954c731b",
+    "comparison": "reviews/Vanishing-Viscosity-Limit.codex.comparison.md",
+    "comparison_sha256": "a7bbca35ecbe1cd5728cd3548c1a3946a75eced8ae100027942729feb0e024f1",
+    "reviewed_commit": "994a7bedfb53c43d0f1117e0c701d47d75afa2fe",
+    "date": "2026-12-09T19:30:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "14b6a742672726c35ef253a12e07f990a6b2148df3ec543b2045adf8954c731b",
+    "comparison": "reviews/Vanishing-Viscosity-Limit.codex.comparison.md",
+    "comparison_sha256": "f8eeee4fdd6c7a96d2c99f0b960aaf52fb10378feeee777fd246187eaa32495d",
+    "reviewed_commit": "a1ac771d7e8164a46397b554a73e85c64b028188",
+    "date": "2026-12-10T11:16:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "14b6a742672726c35ef253a12e07f990a6b2148df3ec543b2045adf8954c731b",
+    "comparison": "reviews/Vanishing-Viscosity-Limit.comparison.md",
+    "comparison_sha256": "558d5b213dfd8556f96edcb4a0723065b43e420a072784c9c12e201e19b2dc34",
+    "reviewed_commit": "8120abae2d9c90cae775a23aaee5c9164bc00878",
+    "date": "2026-12-10T15:57:11+00:00"
+  }
+]

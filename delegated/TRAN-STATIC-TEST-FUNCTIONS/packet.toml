@@ -1,0 +1,9 @@
+id = "TRAN-STATIC-TEST-FUNCTIONS"
+assigned_to = "antigravity"
+priority = 102
+tasks = ["TRAN-STATIC-TEST-FUNCTIONS"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/StaticViscosityTest.lean",
+  "docs/proposals/TRAN-STATIC-TEST-FUNCTIONS.md",
+  "delegated/TRAN-STATIC-TEST-FUNCTIONS/REPORT.md"
+]

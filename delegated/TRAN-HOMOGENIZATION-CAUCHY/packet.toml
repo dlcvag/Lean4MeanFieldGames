@@ -1,0 +1,9 @@
+id = "TRAN-HOMOGENIZATION-CAUCHY"
+assigned_to = "claude"
+priority = 150
+tasks = ["TRAN-HOMOGENIZATION-CAUCHY"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/PeriodicHomogenization.lean",
+  "docs/proposals/TRAN-HOMOGENIZATION-CAUCHY.md",
+  "delegated/TRAN-HOMOGENIZATION-CAUCHY/REPORT.md"
+]

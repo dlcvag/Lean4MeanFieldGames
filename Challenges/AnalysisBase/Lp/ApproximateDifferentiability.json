@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.ApproximateDifferentiability",
+  "solution_module": "AnalysisBase.Lp.ApproximateDifferentiability",
+  "theorem_names": [
+    "AnalysisBase.Lp.hasApproxFDerivAt_iff_hasApproxLimit",
+    "AnalysisBase.Lp.HasApproxFDerivAt.unique",
+    "AnalysisBase.Lp.ae_hasApproxFDerivAt_zero_of_nullMeasurableSet",
+    "AnalysisBase.Lp.ae_hasApproxFDerivAt_zero",
+    "AnalysisBase.Lp.ae_hasApproxFDerivAt_zero_of_eq_zero",
+    "AnalysisBase.Lp.ae_eq_zero_of_hasApproxFDerivAt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

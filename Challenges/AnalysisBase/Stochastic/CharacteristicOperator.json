@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.CharacteristicOperator",
+  "solution_module": "AnalysisBase.Stochastic.CharacteristicOperator",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.HasCharacteristicOperatorAt.unique",
+    "AnalysisBase.Stochastic.isTrap_iff_ae_firstExitTime_singleton_eq_top",
+    "AnalysisBase.Stochastic.isTrap_of_isItoDiffusion",
+    "AnalysisBase.Stochastic.exists_lintegral_firstExitTime_lt_top_of_not_isTrap",
+    "AnalysisBase.Stochastic.hasCharacteristicOperatorAt_of_isItoDiffusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

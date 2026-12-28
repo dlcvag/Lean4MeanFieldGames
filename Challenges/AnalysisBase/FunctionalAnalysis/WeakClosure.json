@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.WeakClosure",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.WeakClosure",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_tendsto_convexHull_tail_of_weakly_tendsto",
+    "AnalysisBase.FunctionalAnalysis.exists_tendsto_convexHull_initial_of_weakly_tendsto",
+    "AnalysisBase.FunctionalAnalysis.le_liminf_of_weakly_tendsto_of_convexOn"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

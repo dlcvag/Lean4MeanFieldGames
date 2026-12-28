@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-4",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f83f051fb86d0c29427cde37df4c694cbf25edd16601ed5b9a9caeeef93b0ce9",
+    "comparison": "reviews/Mathlib-Normed-Space-Inclusion-In-Double-Dual.claude.comparison.md",
+    "comparison_sha256": "6cbb21a1dc1f7dd51bd4a2203aa962e7a87450ff1a5234a5d654a2f10e8b86b3",
+    "reviewed_commit": "f23e00855733967f07f4024dc91b700f5e176b6f",
+    "date": "2026-12-13T03:15:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f83f051fb86d0c29427cde37df4c694cbf25edd16601ed5b9a9caeeef93b0ce9",
+    "comparison": "reviews/Mathlib-Normed-Space-Inclusion-In-Double-Dual.codex.comparison.md",
+    "comparison_sha256": "d016fc6791511bbc1727b1a2e48674cad6c0bb1e9bbd065e1a5ba6c245266136",
+    "reviewed_commit": "ead28e56e69127972a9364f8c47a79168b2b37e5",
+    "date": "2026-12-13T04:22:09+00:00"
+  }
+]

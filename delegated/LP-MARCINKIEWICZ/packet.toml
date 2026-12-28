@@ -1,0 +1,8 @@
+id = "LP-MARCINKIEWICZ"
+assigned_to = "antigravity"
+tasks = ["LP-MARCINKIEWICZ"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/Marcinkiewicz.lean",
+  "docs/proposals/LP-MARCINKIEWICZ.md",
+  "delegated/LP-MARCINKIEWICZ/REPORT.md",
+]

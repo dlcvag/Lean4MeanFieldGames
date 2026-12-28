@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BrezisSobolevCalculus",
+  "solution_module": "AnalysisBase.Sobolev.BrezisCrosswalk",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.w1p_exists_comp_contDiff",
+    "AnalysisBase.Sobolev.w1p_exists_comp_c1Diffeo"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

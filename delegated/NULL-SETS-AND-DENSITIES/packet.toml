@@ -1,0 +1,9 @@
+id = "NULL-SETS-AND-DENSITIES"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["NULL-SETS-AND-DENSITIES"]
+allowed_paths = [
+  "lean/AnalysisBase/Transport/NullSetsAndDensities.lean",
+  "docs/proposals/NULL-SETS-AND-DENSITIES.md",
+  "delegated/NULL-SETS-AND-DENSITIES/REPORT.md"
+]

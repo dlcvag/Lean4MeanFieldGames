@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b1ed13e582519ee14a6acdf7580eea8ecbb936b0608846a47672ca37ff2e7634",
+    "comparison": "reviews/Regularized-Cauchy-Gradient-Bound.codex.comparison.md",
+    "comparison_sha256": "5796b6eb5c85d67d37c8ead66cbe038154907a16fd2ad9808cda162be615af69",
+    "reviewed_commit": "1224da9f3b8250f13f2a86b5cff857de0c1a60d7",
+    "date": "2026-12-13T11:18:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5ec93bfd6bf43054d30e0a20ba7e95b02ac1d45f72699bbf8551e1164676c4ef",
+    "comparison": "reviews/Regularized-Cauchy-Gradient-Bound.codex.comparison.md",
+    "comparison_sha256": "4dedd9bddef63f07c1e78871eb1e357bab5ad870d8cef4a58713f0a3f15231ce",
+    "reviewed_commit": "0ddd40fe06fb06e478a2de7e995c5c785061f4c3",
+    "date": "2026-12-13T11:59:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5ec93bfd6bf43054d30e0a20ba7e95b02ac1d45f72699bbf8551e1164676c4ef",
+    "comparison": "reviews/Regularized-Cauchy-Gradient-Bound.antigravity.comparison.md",
+    "comparison_sha256": "6da6f42940806773c7706037f9d92cf9c5c8b693f56468b8b87c28d15c38d871",
+    "reviewed_commit": "d686cb29389c60a99149cdb756de65605649fbdb",
+    "date": "2026-12-13T12:39:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9f665cc42e0febc19d30b5f6f323e6e9de18b928e7d64df2be40640b2428c121",
+    "comparison": "reviews/Regularized-Cauchy-Gradient-Bound.antigravity.comparison.md",
+    "comparison_sha256": "6bbfe3500491738afd4521f241cdfd9db9eb685ba7cb8520e1b25f6d33173f38",
+    "reviewed_commit": "166a262ebf5de0e3a430c9aa352a23282e18e990",
+    "date": "2026-12-15T03:54:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9f665cc42e0febc19d30b5f6f323e6e9de18b928e7d64df2be40640b2428c121",
+    "comparison": "reviews/Regularized-Cauchy-Gradient-Bound.codex.comparison.md",
+    "comparison_sha256": "3b657c246aa3e46ab860b4c703238c2b7f5e2f6b4266be5dc3371654c33be470",
+    "reviewed_commit": "edfee9bbbee5669ea9b36d2bbe89aa49e2982354",
+    "date": "2026-12-15T03:56:42+00:00"
+  }
+]

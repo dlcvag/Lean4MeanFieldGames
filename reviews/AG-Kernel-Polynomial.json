@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d18a582f547d5804f3d4be51a60a3674a3fbc82ab9e1c9908244b92797301f95",
+    "comparison": "reviews/AG-Kernel-Polynomial.codex.comparison.md",
+    "comparison_sha256": "c7b7c54c76c1e83924057e806a8bfa633c9eb2a217eece15bc9adddade027624",
+    "reviewed_commit": "df251973ad463a2fea0b0ce2be8b1f2665954e6a",
+    "date": "2026-12-08T12:42:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d18a582f547d5804f3d4be51a60a3674a3fbc82ab9e1c9908244b92797301f95",
+    "comparison": "reviews/AG-Kernel-Polynomial.antigravity.comparison.md",
+    "comparison_sha256": "9328a8fb18ba3aab9aaa50407652d225a1bc5bd919d54f3fc3e2bbe864baa88b",
+    "reviewed_commit": "63a024f5444087e650d7c418283715ef3508b7f3",
+    "date": "2026-12-08T13:15:22+00:00"
+  }
+]

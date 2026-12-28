@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "29a19071fed4a07cd7854ca3836dcb31642bd607dfdfa540519aa69625566cfd",
+    "comparison": "reviews/Viscous-Adjoint-Mather-Measure.codex.comparison.md",
+    "comparison_sha256": "08384eec4ea31df37c1ae01e098f2f1acf86cb3ffc924bf12950bd6c05d33dd5",
+    "reviewed_commit": "4110f6e4732d899d4f2012e3c2c97aa4135d8e15",
+    "date": "2026-12-13T18:38:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "29a19071fed4a07cd7854ca3836dcb31642bd607dfdfa540519aa69625566cfd",
+    "comparison": "reviews/Viscous-Adjoint-Mather-Measure.antigravity.comparison.md",
+    "comparison_sha256": "d3897113839ae1d91b7c58fae72d268fc8fa4dd81c96d8e69397984e4700f7f5",
+    "reviewed_commit": "8ae5639f00785f0eb49a25c52e9415acbcf2a6a5",
+    "date": "2026-12-14T02:23:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2090080343af2574a42c57fe59a7c67e3d7510b5b3f1d6663cb9df443325f9ad",
+    "comparison": "reviews/Viscous-Adjoint-Mather-Measure.codex.comparison.md",
+    "comparison_sha256": "bdfcd73be5d37e8d87d52285797d5a5d96a881347d5e541473b2037bcf5605cd",
+    "reviewed_commit": "edfee9bbbee5669ea9b36d2bbe89aa49e2982354",
+    "date": "2026-12-15T03:56:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2090080343af2574a42c57fe59a7c67e3d7510b5b3f1d6663cb9df443325f9ad",
+    "comparison": "reviews/Viscous-Adjoint-Mather-Measure.antigravity.comparison.md",
+    "comparison_sha256": "a5a5714aeb0779efa93f8856d16c42034d4e607f3158e5b5d51ed915c431a487",
+    "reviewed_commit": "9fdcb6494c2a51e3d1cbe5220cc6233ee85a21c4",
+    "date": "2026-12-15T03:57:59+00:00"
+  }
+]

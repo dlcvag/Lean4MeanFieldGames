@@ -1,0 +1,9 @@
+id = "HEAT-BLOWUP-INTERVAL"
+assigned_to = "antigravity"
+priority = 52
+tasks = ["HEAT-BLOWUP-INTERVAL"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/SemilinearBlowUp.lean",
+  "docs/proposals/HEAT-BLOWUP-INTERVAL.md",
+  "delegated/HEAT-BLOWUP-INTERVAL/REPORT.md"
+]

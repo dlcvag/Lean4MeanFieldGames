@@ -1,0 +1,9 @@
+id = "LP-MARCINKIEWICZ-TOP"
+assigned_to = "antigravity"
+priority = 117
+tasks = ["LP-MARCINKIEWICZ-TOP"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/MarcinkiewiczTop.lean",
+  "docs/proposals/LP-MARCINKIEWICZ-TOP.md",
+  "delegated/LP-MARCINKIEWICZ-TOP/REPORT.md"
+]

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.CouplingPrimitive",
+  "solution_module": "AnalysisBase.Convex.CouplingPrimitive",
+  "theorem_names": [
+    "AnalysisBase.Convex.coupling_primitive",
+    "AnalysisBase.Convex.coupling_endpoint",
+    "AnalysisBase.Convex.continuous_coupling_primitive",
+    "AnalysisBase.Convex.continuous_halfLine_conjugate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

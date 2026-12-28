@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "380b3fa6da846473d82769bf99966e2fa9ef661ce943a877c1d7c1ee6b027d37",
+    "comparison": "reviews/Cylinder-Time-Positive-Part.comparison.md",
+    "comparison_sha256": "c30277ad2b9ff4efbe165550241e14c0de2eb9f5e9af3fa0ae938e2dc4214169",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "380b3fa6da846473d82769bf99966e2fa9ef661ce943a877c1d7c1ee6b027d37",
+    "comparison": "reviews/Cylinder-Time-Positive-Part.claude.comparison.md",
+    "comparison_sha256": "69d0c06d0caa89bd6937e08c3712b36817a1188149a68be40231eccbc782d075",
+    "reviewed_commit": "b7eb45ef63938ac40626af076ae3602d1b889b8b",
+    "date": "2026-11-27T10:36:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "380b3fa6da846473d82769bf99966e2fa9ef661ce943a877c1d7c1ee6b027d37",
+    "comparison": "reviews/Cylinder-Time-Positive-Part.codex.comparison.md",
+    "comparison_sha256": "002930a9cc94daaeb7f2b067890bbb31561138d0c818e17eb6193795ecd4876b",
+    "reviewed_commit": "319fb1ed1ee264e3889be2ebcb9c90b79effe201",
+    "date": "2026-12-09T11:07:49+00:00"
+  }
+]

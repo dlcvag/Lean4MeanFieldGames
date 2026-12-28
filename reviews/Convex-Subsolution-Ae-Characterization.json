@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ef89f3205f1cc293e3df3c3f9280d4e507a8324a49dd624bbeb0902d00f8027b",
+    "comparison": "reviews/Convex-Subsolution-Ae-Characterization.codex.comparison.md",
+    "comparison_sha256": "84b1b0a9462a9affee769d8d56afc9ce1f7fc36031c02c533ced6656b10bf05b",
+    "reviewed_commit": "9d8c06f0fd9e0ff7934a9bb9b9ee709830c67078",
+    "date": "2026-12-10T16:33:03+00:00"
+  }
+]

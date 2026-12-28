@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "627e70197dbd02ec9b7e016907555999ce0c20e82dd15dc201b40fc40325832e",
+    "comparison": "reviews/Bernstein-Coercivity.codex.comparison.md",
+    "comparison_sha256": "02a640281bf0821aeb1a32861238a9c354879d1429c2ec153b194b2bc8a4424d",
+    "reviewed_commit": "5663be41193e9a725d5058aceb8beb98441b73ef",
+    "date": "2026-12-11T07:56:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "627e70197dbd02ec9b7e016907555999ce0c20e82dd15dc201b40fc40325832e",
+    "comparison": "reviews/Bernstein-Coercivity.antigravity.comparison.md",
+    "comparison_sha256": "824a0063ac2b0439bc0beed293ab573c5c7d2902a75e48e88a91734412efd384",
+    "reviewed_commit": "42a2ad1bd47dbcdc35b5b81ff7c4e024d17c591f",
+    "date": "2026-12-11T11:06:07+00:00"
+  }
+]

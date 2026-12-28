@@ -1,0 +1,12 @@
+id = "HEAT-BLOWUP-INTERVAL-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["HEAT-BLOWUP-INTERVAL-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Parabolic/Riccati-Blowup-Time-Bound.md",
+  "vault/PDEBase/Parabolic/Semilinear-Heat-Blowup-Time-Bound.md",
+  "vault/PDEBase/Parabolic/Semilinear-Heat-No-Global-Solution-Interval.md",
+  "Challenges/PDEBase/Parabolic/SemilinearBlowUp.lean",
+  "Challenges/PDEBase/Parabolic/SemilinearBlowUp.json",
+  "delegated/HEAT-BLOWUP-INTERVAL-CONTRACT/REPORT.md",
+]

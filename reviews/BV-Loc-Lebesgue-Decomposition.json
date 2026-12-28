@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3fbb7664bdee572887bf93a02f351276fb6147b80ef5305ae36c535dbdd5d3d7",
+    "comparison": "reviews/BV-Loc-Lebesgue-Decomposition.codex.comparison.md",
+    "comparison_sha256": "a7036adb05ec12e8bcaa259b26f3d52a4b93d2b6c8b2a3207034576c08cbff78",
+    "reviewed_commit": "896699b4e6f5403e3b749440e1ed7db708626e55",
+    "date": "2026-12-17T03:21:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3fbb7664bdee572887bf93a02f351276fb6147b80ef5305ae36c535dbdd5d3d7",
+    "comparison": "reviews/BV-Loc-Lebesgue-Decomposition.antigravity.comparison.md",
+    "comparison_sha256": "1899ab681548ba25afd24dbe84da23ac21458b8943447c2d5649c4e128886245",
+    "reviewed_commit": "43c0c306908e0a018e385b45bf7ed0fd71ae7800",
+    "date": "2026-12-17T03:49:06+00:00"
+  }
+]

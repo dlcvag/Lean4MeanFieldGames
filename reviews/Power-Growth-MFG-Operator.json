@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "48b9322b7ac8276be20b9f6d6f270990e5c236c73ed3088069d481a7869e4013",
+    "comparison": "reviews/Power-Growth-MFG-Operator.codex.comparison.md",
+    "comparison_sha256": "56e98a0918c30d315f231c9389198a9366570450ea98bccb75d7ca577ed95a0f",
+    "reviewed_commit": "f230528c030dbf446c9544fc9e2f4bacd8be9c89",
+    "date": "2026-12-13T02:31:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "48b9322b7ac8276be20b9f6d6f270990e5c236c73ed3088069d481a7869e4013",
+    "comparison": "reviews/Power-Growth-MFG-Operator.antigravity.comparison.md",
+    "comparison_sha256": "9b5f1292957a9f3830a9ff44b81ea147d744d8c2fe996bd1d81d142e040b6b1f",
+    "reviewed_commit": "a04859531531c7186611e8cef8017c7bb65b8838",
+    "date": "2026-12-13T02:55:42+00:00"
+  }
+]

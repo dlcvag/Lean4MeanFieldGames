@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "66e70a4f187e0870a32aef6524fe700bd295fb99c568422b20fe6cc8ed79b6cc",
+    "comparison": "reviews/Biconjugate-Epigraph-Closed-Convex-Hull.comparison.md",
+    "comparison_sha256": "83981b27e47d1223c131be95c8da3b44af84744876fe75042b607d15e264ece4",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "66e70a4f187e0870a32aef6524fe700bd295fb99c568422b20fe6cc8ed79b6cc",
+    "comparison": "reviews/Biconjugate-Epigraph-Closed-Convex-Hull.codex.comparison.md",
+    "comparison_sha256": "9dd33e7de12f23d80f014e1f4b8bb52cef3aad79c2ffc4a2e944c74e1f5bebc9",
+    "reviewed_commit": "356489a4a0d17c833aaf88c8abd02a44e9d1d9d4",
+    "date": "2026-11-22T21:23:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "66e70a4f187e0870a32aef6524fe700bd295fb99c568422b20fe6cc8ed79b6cc",
+    "comparison": "reviews/Biconjugate-Epigraph-Closed-Convex-Hull.codex.comparison.md",
+    "comparison_sha256": "25889f5f5f81f3eebb6c2c3699f3c35b782d859a753f0c01131b673fddb7b6b7",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  }
+]

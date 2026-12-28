@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f3692435ebda934e47b1e5c59581ce5073ff07e606fb23d8b8f08c6a64aa6414",
+    "comparison": "reviews/Lax-Oleinik-Minimizer.codex.comparison.md",
+    "comparison_sha256": "42b18c555b07be361d63b4ecfc8813d065628b2e8b565183b9b1be342b1f6a20",
+    "reviewed_commit": "a25ff97dc4e310124c844aac1a52b9bdf5650397",
+    "date": "2026-12-15T13:54:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f3692435ebda934e47b1e5c59581ce5073ff07e606fb23d8b8f08c6a64aa6414",
+    "comparison": "reviews/Lax-Oleinik-Minimizer.codex.comparison.md",
+    "comparison_sha256": "6fb4d93195113798833b9f1e0cbd3ed443ded8b524854c30bd00bee9958ebe19",
+    "reviewed_commit": "9722c0ddc7f804b76df894e7de4e61e26146a632",
+    "date": "2026-12-15T14:05:57+00:00"
+  }
+]

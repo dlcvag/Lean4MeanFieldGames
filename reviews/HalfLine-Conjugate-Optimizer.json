@@ -1,0 +1,33 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-coupling",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "486a97bc2227e754a4e8f1eae9c71b02f9d9d428132b7d650115fa7fb613d604",
+    "comparison": "reviews/HalfLine-Conjugate-Optimizer.comparison.md",
+    "reviewed_commit": "7a11fcbf330b304a305dd902d7030672f98963a7",
+    "date": "2026-11-04T05:38:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "283bbc904f76a2d0ba2820473513266d090277ce099cb6699618e8b0723c8cd0",
+    "comparison": "reviews/HalfLine-Conjugate-Optimizer.comparison.md",
+    "reviewed_commit": "f73155cf4d841dd729f322542d86c168f34c3e40",
+    "date": "2026-11-10T14:22:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "283bbc904f76a2d0ba2820473513266d090277ce099cb6699618e8b0723c8cd0",
+    "comparison": "reviews/HalfLine-Conjugate-Optimizer.claude.comparison.md",
+    "comparison_sha256": "0d8975e6d755ea83036f3fb3debc6ebb2ae899ed7d7b2d627fac9ba027b4af5d",
+    "reviewed_commit": "586e89b00cca6cda997666ad0212104089048cf6",
+    "date": "2026-11-27T08:13:03+00:00"
+  }
+]

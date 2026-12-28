@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.Papers.FerreiraGomesUcer2025.Exact",
+  "solution_module": "Papers.FerreiraGomesUcer2025.Exact.Main",
+  "theorem_names": [
+    "StationaryMFGExact.tendsto_extendedH",
+    "StationaryMFGExact.exists_strongSolution_of_powerGrowth",
+    "StationaryMFGExact.exists_strongSolution_of_congestionGrowth",
+    "StationaryMFGExact.exists_weakSolution_of_weakGrowth"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

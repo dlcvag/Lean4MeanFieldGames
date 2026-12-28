@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.BoxIntegrationByParts",
+  "solution_module": "AnalysisBase.Domains.BoxIntegrationByParts",
+  "theorem_names": [
+    "AnalysisBase.Domains.box_gauss_green",
+    "AnalysisBase.Domains.box_integration_by_parts",
+    "AnalysisBase.Domains.box_integration_by_parts_zero_boundary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

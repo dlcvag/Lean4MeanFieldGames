@@ -1,0 +1,14 @@
+id = "LP-NORM-AS-SUPREMUM-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-NORM-AS-SUPREMUM-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Lp-Pairing-Bound.md",
+  "vault/AnalysisBase/Lp/Lp-Pairing-Supremum-Attained.md",
+  "vault/AnalysisBase/Lp/Lp-Pairing-Approximate-Supremum-Infinity.md",
+  "vault/AnalysisBase/Lp/Lp-Norm-Least-Upper-Bound.md",
+  "vault/AnalysisBase/Lp/Lp-Norm-As-Supremum.md",
+  "Challenges/AnalysisBase/Lp/NormAsSupremum.lean",
+  "Challenges/AnalysisBase/Lp/NormAsSupremum.json",
+  "delegated/LP-NORM-AS-SUPREMUM-CONTRACT/REPORT.md",
+]

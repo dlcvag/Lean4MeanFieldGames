@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "4f52b85ec7ce09c14ee196d03f1651c43beaafcfc80a3b671efdf921f4f30371",
+    "comparison": "reviews/Closed-Range-Theorem.comparison.md",
+    "comparison_sha256": "95282af72e732fe97cd87c03099d92dbb6c4dbb9aedc850527e042f3f4e3101b",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4f52b85ec7ce09c14ee196d03f1651c43beaafcfc80a3b671efdf921f4f30371",
+    "comparison": "reviews/Closed-Range-Theorem.codex.comparison.md",
+    "comparison_sha256": "c5066eee505c7de1a3636cb20b0b34ed7f0e99c810b3c3b054ae88db64eaa935",
+    "reviewed_commit": "356489a4a0d17c833aaf88c8abd02a44e9d1d9d4",
+    "date": "2026-11-22T21:23:21+00:00"
+  }
+]

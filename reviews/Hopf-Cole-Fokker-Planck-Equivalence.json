@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2c5cc0d5d6e022843545c755676e0723fb64ade6c5f7c8ae433f4447beb8df4d",
+    "comparison": "reviews/Hopf-Cole-Fokker-Planck-Equivalence.comparison.md",
+    "comparison_sha256": "4819d708e58cb93c582a36bb52735c218e9f5f5ff92a44f19ce2a392f40a8773",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2c5cc0d5d6e022843545c755676e0723fb64ade6c5f7c8ae433f4447beb8df4d",
+    "comparison": "reviews/Hopf-Cole-Fokker-Planck-Equivalence.claude.comparison.md",
+    "comparison_sha256": "22613040de7d8742ff249ead715107cd3a96ed45c019f00098a5854d31df6f98",
+    "reviewed_commit": "3d4b26ceeaf0cfe96ef0d2e1bf8049ca2c86c076",
+    "date": "2026-11-27T08:02:02+00:00"
+  }
+]

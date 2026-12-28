@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.RegionUnderGraph",
+  "solution_module": "AnalysisBase.Lp.RegionUnderGraph",
+  "theorem_names": [
+    "AnalysisBase.Lp.nullMeasurableSet_regionUnderGraph"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

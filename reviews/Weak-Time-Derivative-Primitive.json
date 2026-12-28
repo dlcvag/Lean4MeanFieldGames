@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4a2b1c3fc85605b106af9aeedb6cd9f98936b320189de466a4245174b75efcd",
+    "comparison": "reviews/Weak-Time-Derivative-Primitive.codex.comparison.md",
+    "comparison_sha256": "6d3e36e2cab6785b893962a6cf00ed5931b8aa3aca02a3986fbe706b9a0aae56",
+    "reviewed_commit": "f2ea567afc191909d5d4a3b9b6a224d94326ac3a",
+    "date": "2026-12-14T06:32:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c4a2b1c3fc85605b106af9aeedb6cd9f98936b320189de466a4245174b75efcd",
+    "comparison": "reviews/Weak-Time-Derivative-Primitive.antigravity.comparison.md",
+    "comparison_sha256": "0e8fdfca65e4b6188fab3081344ed7189d455362fa6ca76cd5c9f0c4ee39b942",
+    "reviewed_commit": "957f324ba90e3adfa1f317f9854a59f1026af95b",
+    "date": "2026-12-15T07:22:32+00:00"
+  }
+]

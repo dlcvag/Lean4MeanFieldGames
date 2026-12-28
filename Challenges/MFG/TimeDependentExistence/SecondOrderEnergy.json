@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.MFG.TimeDependentExistence.SecondOrderEnergy",
+  "solution_module": "MFG.TimeDependentExistence.SecondOrderEnergy",
+  "theorem_names": [
+    "MFG.TimeDependentExistence.timeDependent_second_order_energy_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

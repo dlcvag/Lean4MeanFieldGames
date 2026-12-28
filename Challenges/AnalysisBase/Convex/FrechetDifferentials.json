@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.FrechetDifferentials",
+  "solution_module": "AnalysisBase.Convex.FrechetDifferentials",
+  "theorem_names": [
+    "AnalysisBase.Convex.frechetSuperdiff_eq_neg_frechetSubdiff_neg",
+    "AnalysisBase.Convex.convex_frechetSuperdiff",
+    "AnalysisBase.Convex.convex_frechetSubdiff",
+    "AnalysisBase.Convex.frechetSuperdiff_nonempty_and_frechetSubdiff_nonempty_iff_differentiableAt",
+    "AnalysisBase.Convex.frechetSuperdiff_and_frechetSubdiff_eq_singleton_gradient",
+    "AnalysisBase.Convex.isSupergradient_iff_limsup_ereal_le_zero",
+    "AnalysisBase.Convex.isSubgradient_iff_zero_le_liminf_ereal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

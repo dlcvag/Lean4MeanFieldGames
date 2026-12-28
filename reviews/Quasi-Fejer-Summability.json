@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2ac2802289a7f579ca53728d3ff8de43a8067a4884eb8b7595e59dbdb0e14495",
+    "comparison": "reviews/Quasi-Fejer-Summability.codex.comparison.md",
+    "comparison_sha256": "894ed995a68318c03dc4fb87aa7c47f97621e52286b821685844afdedb2922e7",
+    "reviewed_commit": "0e75fe7a406e4803e7330f5a2d7761261bcbefc0",
+    "date": "2026-12-13T15:30:15+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2ac2802289a7f579ca53728d3ff8de43a8067a4884eb8b7595e59dbdb0e14495",
+    "comparison": "reviews/Quasi-Fejer-Summability.codex.comparison.md",
+    "comparison_sha256": "31940db02896ece69edf43bbe19e028781363709f98f61298ca201220945fe0b",
+    "reviewed_commit": "ab0d7034e5fe7da474c24a02d506cc6956ab62b7",
+    "date": "2026-12-15T14:35:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2ac2802289a7f579ca53728d3ff8de43a8067a4884eb8b7595e59dbdb0e14495",
+    "comparison": "reviews/Quasi-Fejer-Summability.antigravity.comparison.md",
+    "comparison_sha256": "ab5dd2ca4d23686e6fb328fc494e433d8408338b3c9f54c7d47561298484e338",
+    "reviewed_commit": "f569ff6912687cc7aade68088247b504dbe823f2",
+    "date": "2026-12-15T17:03:01+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2ac2802289a7f579ca53728d3ff8de43a8067a4884eb8b7595e59dbdb0e14495",
+    "comparison": "reviews/Quasi-Fejer-Summability.codex.comparison.md",
+    "comparison_sha256": "7d931e3735168ad39f15f6bc3fc5b376185bd42e2ba27ba9c94b6a6e92f40845",
+    "reviewed_commit": "41cdc0c4d9de30fa4eaef3a1e0a6d70c28bf488f",
+    "date": "2026-12-15T17:36:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2f892518f3fa8cc339e028fa4f422e63ab495808dc83e44956b98dfed179c843",
+    "comparison": "reviews/Quasi-Fejer-Summability.codex.comparison.md",
+    "comparison_sha256": "0bd9d24736132f268adb216088f258248c2b0b2346a5b280ef556b7652a942c9",
+    "reviewed_commit": "070e769870de611f31cd81298dfce6e09bdc2d97",
+    "date": "2026-12-16T03:24:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2f892518f3fa8cc339e028fa4f422e63ab495808dc83e44956b98dfed179c843",
+    "comparison": "reviews/Quasi-Fejer-Summability.antigravity.comparison.md",
+    "comparison_sha256": "04872f6148110249ef52dff3dc9dafdbdc2aaacad215bae140f3ab60db3ae183",
+    "reviewed_commit": "09a4020dfad37643d37cff4df425a81bc85ecac9",
+    "date": "2026-12-16T09:53:47+00:00"
+  }
+]

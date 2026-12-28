@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.CaratheodoryVersion",
+  "solution_module": "AnalysisBase.Lp.CaratheodoryVersion",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_measurable_ae_eq_of_caratheodory",
+    "AnalysisBase.Lp.aemeasurable_section_of_aemeasurable_prod"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

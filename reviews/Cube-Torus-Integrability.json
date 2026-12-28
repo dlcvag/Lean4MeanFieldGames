@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "79b6563a6001e2fea32b974ae0cc6da8525ca05078c1b2e5be17fe0ff5108b4d",
+    "comparison": "reviews/Cube-Torus-Integrability.comparison.md",
+    "comparison_sha256": "a388a2d892dc9fb5a112d7100814d77acd7c2485c5be9911200b6346cac19e84",
+    "reviewed_commit": "a7b1440bb27ddb326cff281d59a54ec263764ae7",
+    "date": "2026-11-24T11:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "79b6563a6001e2fea32b974ae0cc6da8525ca05078c1b2e5be17fe0ff5108b4d",
+    "comparison": "reviews/Cube-Torus-Integrability.codex.comparison.md",
+    "comparison_sha256": "ddfd7aa9049f70972ed1e1bef4de2bd9cbe9a17c4dbb6f987d26c6b630ea5147",
+    "reviewed_commit": "8b2c411958c9361d31ec49d7e5b72d1a350ae574",
+    "date": "2026-12-05T09:37:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "79b6563a6001e2fea32b974ae0cc6da8525ca05078c1b2e5be17fe0ff5108b4d",
+    "comparison": "reviews/Cube-Torus-Integrability.claude.comparison.md",
+    "comparison_sha256": "2b7052a3c8fa6abbae7961314e959d5082b03bea888bbf014c31a229a7f9378c",
+    "reviewed_commit": "318a6626a534bd4d759af8466498c2e14e85c890",
+    "date": "2026-12-13T02:43:12+00:00"
+  }
+]

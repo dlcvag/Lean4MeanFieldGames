@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "002cfc18f36112d51c5167f479cfc31770abad0c3534e06ccee48401e52cdb0b",
+    "comparison": "reviews/Lasry-Lions-Antitone-In-Density.comparison.md",
+    "comparison_sha256": "b9fe3d5bd3343ef5e94c3443d9eb220489479780e9448fe4cce691c2ac28013e",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "002cfc18f36112d51c5167f479cfc31770abad0c3534e06ccee48401e52cdb0b",
+    "comparison": "reviews/Lasry-Lions-Antitone-In-Density.codex.comparison.md",
+    "comparison_sha256": "7475011d1cd935a3349ca74a6118bb4724e603ab4ffb923143bcb4a0a9110593",
+    "reviewed_commit": "b38cc4beffd2e7934571bffea1016c53204a2b3e",
+    "date": "2026-12-04T13:40:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-d",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "002cfc18f36112d51c5167f479cfc31770abad0c3534e06ccee48401e52cdb0b",
+    "comparison": "reviews/Lasry-Lions-Antitone-In-Density.claude.comparison.md",
+    "comparison_sha256": "c26ab3d5a1eb14793652c56d1f55e0a9a2ad751824481a232360860ee244ca75",
+    "reviewed_commit": "d18db184cd770eb62e889eb32d564329927e89e4",
+    "date": "2026-12-05T14:23:23+00:00"
+  }
+]

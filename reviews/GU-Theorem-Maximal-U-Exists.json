@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "81622bcce4f70022d3dfc47aed41b826d3aa61fc2cfefb7e4768fc03a10244d0",
+    "comparison": "reviews/GU-Theorem-Maximal-U-Exists.comparison.md",
+    "comparison_sha256": "caed02ed2c11fcfa8e2b05e2a43c35b51e33119844293cbe9a0f0f55417b0043",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1113e0744af64dcf753b641a8f4749c252354a65b291f7e44444935afbe6df97",
+    "comparison": "reviews/GU-Theorem-Maximal-U-Exists.comparison.md",
+    "comparison_sha256": "cf988cc8335f00969529c936b91dd10157185d1315a7a44f759b24cdc35f5759",
+    "reviewed_commit": "e975d6692217c39888004dce9dd8458f4ba92bb0",
+    "date": "2026-11-24T20:38:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1113e0744af64dcf753b641a8f4749c252354a65b291f7e44444935afbe6df97",
+    "comparison": "reviews/GU-Theorem-Maximal-U-Exists.antigravity.comparison.md",
+    "comparison_sha256": "589f5d5a628f8386a319dd31f62d082e903f746dad508d9960ab2e4710a9bf61",
+    "reviewed_commit": "e0e403e5bc588637961707e8346a30e5bc8bfacd",
+    "date": "2026-11-27T23:01:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "29e192dbe09ad8dd7ac85fe8765ec143c94fabcad9a83002f063246a49167cbd",
+    "comparison": "reviews/GU-Theorem-Maximal-U-Exists.antigravity.comparison.md",
+    "comparison_sha256": "437c27b11cee6dc9fc20b843427a1477fd0fbea4c21c8ad944aa79ca6701fcf7",
+    "reviewed_commit": "124fcd61cefe9d1a97c8f5e34614138cffaa5e0e",
+    "date": "2026-12-03T09:47:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "29e192dbe09ad8dd7ac85fe8765ec143c94fabcad9a83002f063246a49167cbd",
+    "comparison": "reviews/GU-Theorem-Maximal-U-Exists.comparison.md",
+    "comparison_sha256": "600a29c7c5b4f5fe19adeb4024df2de33f84f9daf0cc405e32900d7c6619a463",
+    "reviewed_commit": "ce481e4cbd6f030ea864a37f80af17fb64de86a3",
+    "date": "2026-12-03T10:28:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5a3705faa9e8ee413eafa1bc7d3365468c37e18db0bfb183bb7bad043da6dd87",
+    "comparison": "reviews/GU-Theorem-Maximal-U-Exists.antigravity.comparison.md",
+    "comparison_sha256": "d65278cbe84b6cef1945669b12cc7c73db178a7dbfcd693a730040258468f880",
+    "reviewed_commit": "dd96b96524188a90de1438a56cee7d5f07d02c2c",
+    "date": "2026-12-03T22:39:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5a3705faa9e8ee413eafa1bc7d3365468c37e18db0bfb183bb7bad043da6dd87",
+    "comparison": "reviews/GU-Theorem-Maximal-U-Exists.comparison.md",
+    "comparison_sha256": "81b853ff271042dc54f384e75bb19316b037a7231f782239e1aee7d8cff6c604",
+    "reviewed_commit": "6e02dcc8e739e2ca00e8aabe5d1cf9c25deb907b",
+    "date": "2026-12-03T22:48:15+00:00"
+  }
+]

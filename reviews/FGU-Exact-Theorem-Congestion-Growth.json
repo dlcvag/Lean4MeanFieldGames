@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3d0b913a3cdbb252559b2ecc1cfd485ec42a1d717fa2c354b2aa9fb54165b10a",
+    "comparison": "reviews/FGU-Exact-Theorem-Congestion-Growth.codex.comparison.md",
+    "comparison_sha256": "deb4531d368a6892aa7b7220e46732382200a681d4011b8bcf6f4804ba9d407a",
+    "reviewed_commit": "427de72ae5ec894a080cdcd708eef7edb32ab29e",
+    "date": "2026-12-26T19:01:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e52f69908735173a25135a201229392a8b88d8bf714cd4d71a96e9d7da451c4e",
+    "comparison": "reviews/FGU-Exact-Theorem-Congestion-Growth.codex.comparison.md",
+    "comparison_sha256": "1e836ecd1927e3f46e57ff7982cd68cdcf55c97d411504b829bfd7fdd8fab66a",
+    "reviewed_commit": "8659b4c4a282d6d7c723a9242c98c88174900dca",
+    "date": "2026-12-26T20:09:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e52f69908735173a25135a201229392a8b88d8bf714cd4d71a96e9d7da451c4e",
+    "comparison": "reviews/FGU-Exact-Theorem-Congestion-Growth.antigravity.comparison.md",
+    "comparison_sha256": "24dee706f9aaf9c196740f0ce5d48fbb34bbaa7689bfa66c4e29c35b226d5cb5",
+    "reviewed_commit": "1323bae4bb71e02de128fb383aca2e20a64f0724",
+    "date": "2026-12-26T21:47:29+00:00"
+  }
+]

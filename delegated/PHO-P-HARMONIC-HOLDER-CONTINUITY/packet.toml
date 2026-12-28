@@ -1,0 +1,14 @@
+id = "PHO-P-HARMONIC-HOLDER-CONTINUITY"
+assigned_to = "antigravity"
+priority = 163
+tasks = ["PHO-P-HARMONIC-HOLDER-CONTINUITY"]
+writes_interface = true
+writes_interface_reason = "Restates the Mathlib or TauCeti results this task needs in `lean/PDEBase/Interface/DeGiorgi.lean`, so that library statements can use them."
+allowed_paths = [
+  "lean/PDEBase/Elliptic/PHarmonicLocalBounds.lean",
+  "lean/PDEBase/Interface/DeGiorgi.lean",
+  "docs/proposals/PHO-P-HARMONIC-HOLDER-CONTINUITY.md",
+  "bibliography/proposed.bib",
+  "docs/SPEC_CHANGES.md",
+  "delegated/PHO-P-HARMONIC-HOLDER-CONTINUITY/REPORT.md"
+]

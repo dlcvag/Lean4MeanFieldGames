@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.CharacteristicOperatorCircle",
+  "solution_module": "AnalysisBase.Stochastic.CharacteristicOperatorCircle",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isItoDiffusion_brownian_circle",
+    "AnalysisBase.Stochastic.hasCharacteristicOperatorAt_brownian_circle"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

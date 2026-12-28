@@ -1,0 +1,7 @@
+id = "UNBOUNDED-OPERATORS-PLAN"
+assigned_to = "antigravity"
+tasks = ["UNBOUNDED-OPERATORS-PLAN"]
+allowed_paths = [
+  "docs/UNBOUNDED_OPERATORS_PLAN.md",
+  "delegated/UNBOUNDED-OPERATORS-PLAN/REPORT.md",
+]

@@ -1,0 +1,13 @@
+id = "FA-FINITE-CODIMENSION-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-FINITE-CODIMENSION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Finite-Dimensional-Dual-Iff.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Finite-Dimensional-Subspace-Complemented.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Finite-Codimensional-Closed-Complemented.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Finite-Defect-Complement-Criterion.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/FiniteCodimension.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/FiniteCodimension.json",
+  "delegated/FA-FINITE-CODIMENSION-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,8 @@
+id = "FA-KREIN-SMULIAN"
+assigned_to = "antigravity"
+tasks = ["FA-KREIN-SMULIAN"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/KreinSmulian.lean",
+  "docs/proposals/FA-KREIN-SMULIAN.md",
+  "delegated/FA-KREIN-SMULIAN/REPORT.md",
+]

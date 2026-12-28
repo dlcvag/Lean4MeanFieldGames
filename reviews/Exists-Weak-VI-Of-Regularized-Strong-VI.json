@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8d491c0dab5ed132d1cba707a9ed58407ef1706a89a7286d803ca56ee6cd244d",
+    "comparison": "reviews/Exists-Weak-VI-Of-Regularized-Strong-VI.comparison.md",
+    "comparison_sha256": "d8869b2f32e403e91277d92387e42fcbfffc43cb11a3ad54cdfe710816c58b9c",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8d491c0dab5ed132d1cba707a9ed58407ef1706a89a7286d803ca56ee6cd244d",
+    "comparison": "reviews/Exists-Weak-VI-Of-Regularized-Strong-VI.codex.comparison.md",
+    "comparison_sha256": "961f6aee1ef216012a39f3fcad9f797ff37137cd03554f985ec4d70a9a006abd",
+    "reviewed_commit": "89b12f2730f4135cd990193851ba49a096015e8d",
+    "date": "2026-12-05T09:43:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8d491c0dab5ed132d1cba707a9ed58407ef1706a89a7286d803ca56ee6cd244d",
+    "comparison": "reviews/Exists-Weak-VI-Of-Regularized-Strong-VI.claude.comparison.md",
+    "comparison_sha256": "8b4ace1283f1c772594725c25f4293cd866138c306bf123e197ba7367cbb2d94",
+    "reviewed_commit": "696e2d4bdc9a375b401ddd9b3104119201c48f8d",
+    "date": "2026-12-20T11:24:13+00:00"
+  }
+]

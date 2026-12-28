@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.QuasiFejer",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.QuasiFejer",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.quasi_fejer_frequently",
+    "AnalysisBase.FunctionalAnalysis.quasi_fejer",
+    "AnalysisBase.FunctionalAnalysis.stepsize_example"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

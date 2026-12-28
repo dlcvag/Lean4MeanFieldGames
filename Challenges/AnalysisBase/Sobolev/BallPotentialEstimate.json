@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BallPotentialEstimate",
+  "solution_module": "AnalysisBase.Sobolev.BallPotentialEstimate",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.ball_potential_estimate_c1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

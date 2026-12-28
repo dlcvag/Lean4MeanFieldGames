@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "518210948515bc8b8a553609b41bc04da5b4a645c8e0c8fe6bd2126913505efe",
+    "comparison": "reviews/Almost-Periodic-Hamiltonian.codex.comparison.md",
+    "comparison_sha256": "10b9319f1b2bd9441e9d27ed7ad6ab4a92678292906f31bb968ad680343909c5",
+    "reviewed_commit": "1bfe86131f35cd36d3a0b623c6de0f5c50490a68",
+    "date": "2026-12-11T09:27:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "518210948515bc8b8a553609b41bc04da5b4a645c8e0c8fe6bd2126913505efe",
+    "comparison": "reviews/Almost-Periodic-Hamiltonian.antigravity.comparison.md",
+    "comparison_sha256": "cbef45e6895a752e53ff344f184526d0ef952fcbe878fa1fc19c42954d013344",
+    "reviewed_commit": "c7dac4566e1181b5110c6edb1859c65892a47bb8",
+    "date": "2026-12-11T12:40:23+00:00"
+  }
+]

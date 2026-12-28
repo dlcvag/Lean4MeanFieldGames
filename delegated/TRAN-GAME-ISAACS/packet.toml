@@ -1,0 +1,9 @@
+id = "TRAN-GAME-ISAACS"
+assigned_to = "claude"
+priority = 138
+tasks = ["TRAN-GAME-ISAACS"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/IsaacsEquation.lean",
+  "docs/proposals/TRAN-GAME-ISAACS.md",
+  "delegated/TRAN-GAME-ISAACS/REPORT.md"
+]

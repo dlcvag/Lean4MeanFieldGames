@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a3ed20a4ea39c5b8e204b7b65d79a1b1651d2ad694a6168ac1d4f110c0530f70",
+    "comparison": "reviews/Morrey-Inequality-C1.comparison.md",
+    "comparison_sha256": "05a8e88f9bb9b78aaa85d3ef3ae7f41168be9415ae05018be07935112970a36d",
+    "reviewed_commit": "931bd058074b0c47b2f784e19faaf43ac4eaf4c4",
+    "date": "2026-11-17T18:18:15+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "a3ed20a4ea39c5b8e204b7b65d79a1b1651d2ad694a6168ac1d4f110c0530f70",
+    "date": "2026-11-19T10:39:38+00:00"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.Elliptic.IntervalMaximumPrinciple",
+  "solution_module": "PDEBase.Elliptic.IntervalMaximumPrinciple",
+  "theorem_names": [
+    "PDEBase.Elliptic.interval_neumann_maximum_principle",
+    "PDEBase.Elliptic.interval_neumann_sign",
+    "PDEBase.Elliptic.interval_neumann_linfty_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

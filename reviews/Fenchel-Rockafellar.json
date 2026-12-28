@@ -1,0 +1,82 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cee9aea8349100028acc8aa1f6641c801d8be074e6eef5a265a23b06ea7907de",
+    "comparison": "reviews/Fenchel-Rockafellar.comparison.md",
+    "reviewed_commit": "1ecb8aa36337545d80ff599d8903953482a83d64",
+    "date": "2026-11-03T11:02:26+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "cee9aea8349100028acc8aa1f6641c801d8be074e6eef5a265a23b06ea7907de",
+    "date": "2026-11-03T12:41:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cee9aea8349100028acc8aa1f6641c801d8be074e6eef5a265a23b06ea7907de",
+    "comparison": "reviews/Fenchel-Rockafellar.comparison.md",
+    "reviewed_commit": "fc527cb34dad24121387c5d4ce00e60d3a7a666b",
+    "date": "2026-11-03T18:07:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "63746e94a571157ca7d20a790c6a189d8a64dfcd9c4a4a06141de62b76f1d1c0",
+    "comparison": "reviews/Fenchel-Rockafellar.comparison.md",
+    "reviewed_commit": "ae0b635bd11545714556523e7b1cd7a2dd1ff15f",
+    "date": "2026-11-10T14:15:50+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "63746e94a571157ca7d20a790c6a189d8a64dfcd9c4a4a06141de62b76f1d1c0",
+    "comparison": "reviews/Fenchel-Rockafellar.codex.comparison.md",
+    "comparison_sha256": "8a0d3e9ee8610e93088ba1ee9d20a051cf3a327519b75e31df6493731f17eef8",
+    "reviewed_commit": "754ca74f5174ef13140874cc7e2a40eb22fc60c9",
+    "date": "2026-11-27T07:44:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5ffc3caa9d1dcc2bbe53eb561e7f3018245566c2aed7096f7d1e2169a89a35e4",
+    "comparison": "reviews/Fenchel-Rockafellar.codex.comparison.md",
+    "comparison_sha256": "3c3f13bb9a3061119e42e32def6cd712bffe9a52a58e4bd335b8907d74ef01b9",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5ffc3caa9d1dcc2bbe53eb561e7f3018245566c2aed7096f7d1e2169a89a35e4",
+    "comparison": "reviews/Fenchel-Rockafellar.antigravity.comparison.md",
+    "comparison_sha256": "e2ee64b54cf39c16faa092efcb22c54e216732ffa0ccfdca3973ff7579601c25",
+    "reviewed_commit": "2f02a0a4662804c574d1414f69b659f5e0cd96e6",
+    "date": "2026-11-27T19:04:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5ffc3caa9d1dcc2bbe53eb561e7f3018245566c2aed7096f7d1e2169a89a35e4",
+    "comparison": "reviews/Fenchel-Rockafellar.codex.comparison.md",
+    "comparison_sha256": "df0e64c161e09f19a0920dab5b9bec1b9fbf3882b44e979940c7f4d5e31106e3",
+    "reviewed_commit": "ce05c18e6f87b5a1a1093efe47f500049d8916dc",
+    "date": "2026-12-08T19:36:21+00:00"
+  }
+]

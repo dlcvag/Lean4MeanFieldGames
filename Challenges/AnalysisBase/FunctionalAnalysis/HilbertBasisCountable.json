@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.HilbertBasisCountable",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.HilbertBasisCountable",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_countable_orthonormal_basis"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

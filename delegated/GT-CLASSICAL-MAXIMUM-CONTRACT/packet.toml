@@ -1,0 +1,16 @@
+id = "GT-CLASSICAL-MAXIMUM-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GT-CLASSICAL-MAXIMUM-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/GT-Weak-Maximum-Principle.md",
+  "vault/PDEBase/Elliptic/GT-Weak-Maximum-Principle-Nonpos-Zeroth-Order.md",
+  "vault/PDEBase/Elliptic/GT-Comparison-And-Uniqueness.md",
+  "vault/PDEBase/Elliptic/GT-Apriori-Bound.md",
+  "vault/PDEBase/Elliptic/GT-Apriori-Bound-General-Zeroth-Order.md",
+  "Challenges/PDEBase/Elliptic/ClassicalMaximumPrinciple.lean",
+  "Challenges/PDEBase/Elliptic/ClassicalMaximumPrinciple.json",
+  "Challenges/PDEBase/Elliptic/ClassicalAprioriBounds.lean",
+  "Challenges/PDEBase/Elliptic/ClassicalAprioriBounds.json",
+  "delegated/GT-CLASSICAL-MAXIMUM-CONTRACT/REPORT.md",
+]

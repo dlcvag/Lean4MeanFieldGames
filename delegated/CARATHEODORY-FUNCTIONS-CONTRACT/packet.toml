@@ -1,0 +1,11 @@
+id = "CARATHEODORY-FUNCTIONS-CONTRACT"
+assigned_to = "codex"
+tasks = ["CARATHEODORY-FUNCTIONS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Caratheodory-Jointly-Measurable.md",
+  "vault/AnalysisBase/Lp/Scorza-Dragoni.md",
+  "vault/AnalysisBase/Lp/Caratheodory-Infimum-Measurable.md",
+  "Challenges/AnalysisBase/Lp/CaratheodoryFunctions.lean",
+  "Challenges/AnalysisBase/Lp/CaratheodoryFunctions.json",
+  "delegated/CARATHEODORY-FUNCTIONS-CONTRACT/REPORT.md",
+]

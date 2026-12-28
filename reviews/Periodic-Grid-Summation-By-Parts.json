@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0b822a04e4685df90d626c2ea7b1f8697b8a52d19f3f10e2ab3463a55061a9b0",
+    "comparison": "reviews/Periodic-Grid-Summation-By-Parts.codex.comparison.md",
+    "comparison_sha256": "3481e269d9e875c7cda9d8b40389dd0fabe2133e53be2b4e5a113c3942d03bb3",
+    "reviewed_commit": "3197c0890ff53b747f9a5bcd9971a15b797083a8",
+    "date": "2026-12-16T19:11:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0b822a04e4685df90d626c2ea7b1f8697b8a52d19f3f10e2ab3463a55061a9b0",
+    "comparison": "reviews/Periodic-Grid-Summation-By-Parts.antigravity.comparison.md",
+    "comparison_sha256": "bfaece0b221ff615aced56f16bffc27ead778bdd3bf04861a0d54a0bf572e987",
+    "reviewed_commit": "9b18347c7a9fa3e3162c317eb92eb470d2e757c7",
+    "date": "2026-12-17T14:37:56+00:00"
+  }
+]

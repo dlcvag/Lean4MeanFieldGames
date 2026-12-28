@@ -1,0 +1,13 @@
+id = "FA-SEQUENCE-DUALS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-SEQUENCE-DUALS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Annihilator-Dimension-Codimension.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Preannihilator-Dimension-Codimension.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Lp-Sequences-Separable.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Convergent-Sequences-Dual.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SequenceDuals.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SequenceDuals.json",
+  "delegated/FA-SEQUENCE-DUALS-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,10 @@
+id = "PHO-LOCALLY-UNIFORM-ASCOLI"
+assigned_to = "antigravity"
+priority = 155
+tasks = ["PHO-LOCALLY-UNIFORM-ASCOLI"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/LocallyUniformAscoli.lean",
+  "docs/proposals/PHO-LOCALLY-UNIFORM-ASCOLI.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-LOCALLY-UNIFORM-ASCOLI/REPORT.md"
+]

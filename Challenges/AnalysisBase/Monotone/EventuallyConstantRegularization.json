@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.EventuallyConstantRegularization",
+  "solution_module": "AnalysisBase.Monotone.EventuallyConstantRegularization",
+  "theorem_names": [
+    "AnalysisBase.Monotone.weak_vi_on_testSet_of_eventually_eq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1336882b01751a383bf891a6108bf9d4989dbba5d630da19c4d81cb553529b08",
+    "comparison": "reviews/Variation-Seminorm.comparison.md",
+    "comparison_sha256": "f1281ebfb2767dba092eff9b5d3b9de0eb1fd9e771a88e290cbf53e6b0f7c7db",
+    "reviewed_commit": "501364cbe3c26a03d0020d81d289dc528bbfd22a",
+    "date": "2026-11-28T00:00:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1336882b01751a383bf891a6108bf9d4989dbba5d630da19c4d81cb553529b08",
+    "comparison": "reviews/Variation-Seminorm.claude.comparison.md",
+    "comparison_sha256": "7af7d68871967080b93c42e6851db4e7c0bae8b7f6587a665f46dee5f09a55a6",
+    "reviewed_commit": "fab88770cd5d7e8f87ae7eadb290e83fe38a209d",
+    "date": "2026-11-28T21:11:35+00:00"
+  }
+]

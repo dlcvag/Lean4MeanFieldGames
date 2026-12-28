@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9f3f25ea2804888a46f1c3a9dbaeb0458d310ddf72f7b7c69f56f2f4e4fe3758",
+    "comparison": "reviews/Kakutani-Reflexive-Iff-Weakly-Compact-Ball.comparison.md",
+    "comparison_sha256": "a792db073222ecc549d6e1a5bb44df3bea73ea3cfb0bb4b029f079f73ce45179",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9f3f25ea2804888a46f1c3a9dbaeb0458d310ddf72f7b7c69f56f2f4e4fe3758",
+    "comparison": "reviews/Kakutani-Reflexive-Iff-Weakly-Compact-Ball.codex.comparison.md",
+    "comparison_sha256": "6e5a373223d99337f6dc004019b7eca469ad3251f962afba2ea9ab0beaaad3e8",
+    "reviewed_commit": "1dcd1df4b168c32c2120165a56c9fbf31d68138c",
+    "date": "2026-11-23T04:30:15+00:00"
+  }
+]

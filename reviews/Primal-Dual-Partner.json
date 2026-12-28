@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e4ac1ec3f1add6773400eb2b69b232acff69633b775420084e397bab3db97ef0",
+    "comparison": "reviews/Primal-Dual-Partner.comparison.md",
+    "reviewed_commit": "1ccdf32e887e970e12f8dccee41e5886f0127234",
+    "date": "2026-11-03T11:58:50+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "e4ac1ec3f1add6773400eb2b69b232acff69633b775420084e397bab3db97ef0",
+    "date": "2026-11-03T17:56:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e4ac1ec3f1add6773400eb2b69b232acff69633b775420084e397bab3db97ef0",
+    "comparison": "reviews/Primal-Dual-Partner.comparison.md",
+    "reviewed_commit": "994fe3fdf8fa52c8bbe92727e671cd454dad7334",
+    "date": "2026-11-03T18:06:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d94d5d4885071f5d8c4f83001cac700a95c8034e90cb93776e7002a4c0ef3b6e",
+    "comparison": "reviews/Primal-Dual-Partner.comparison.md",
+    "reviewed_commit": "85501b97316d03bd5fd853385e8ae9b05096597c",
+    "date": "2026-11-10T14:59:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d94d5d4885071f5d8c4f83001cac700a95c8034e90cb93776e7002a4c0ef3b6e",
+    "comparison": "reviews/Primal-Dual-Partner.codex.comparison.md",
+    "comparison_sha256": "b60fba030e44a64bee86dd5fd6f6afd2c30e0f3a12dd460e63438c239395826f",
+    "reviewed_commit": "dae77b1e4f04cfb2dd91fc0193e544a9d6edcc13",
+    "date": "2026-11-27T10:24:03+00:00"
+  }
+]

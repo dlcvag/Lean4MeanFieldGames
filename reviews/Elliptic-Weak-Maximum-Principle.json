@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "566bbf9a72349dddc919b0ac8cb55d49317dd779f2a00f062b8678e2738bc2ab",
+    "comparison": "reviews/Elliptic-Weak-Maximum-Principle.comparison.md",
+    "comparison_sha256": "c27f6783d69e0e038e659b0aee74d5b660b2920ede6409d47c80967e55013a98",
+    "reviewed_commit": "cc3899143d1094eb0473254dced678ee1eb9afd4",
+    "date": "2026-11-17T18:35:02+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "566bbf9a72349dddc919b0ac8cb55d49317dd779f2a00f062b8678e2738bc2ab",
+    "date": "2026-11-19T18:15:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "566bbf9a72349dddc919b0ac8cb55d49317dd779f2a00f062b8678e2738bc2ab",
+    "comparison": "reviews/Elliptic-Weak-Maximum-Principle.comparison.md",
+    "comparison_sha256": "770bfbcd463e2ab09daa011ac5c7492b4676baa9caa019135bebb38f47fdc1ab",
+    "reviewed_commit": "a5162c8bc5d421520f6dccf365fe60e1a80dbfca",
+    "date": "2026-12-10T02:47:26+00:00"
+  }
+]

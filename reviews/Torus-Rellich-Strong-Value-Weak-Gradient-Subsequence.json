@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a87f8c35b07fa434bf9d3718b1161875b358432eadce059b52c2f85c90ab62ac",
+    "comparison": "reviews/Torus-Rellich-Strong-Value-Weak-Gradient-Subsequence.comparison.md",
+    "reviewed_commit": "10bb57de2fc5425810bbe81db5c08639edee1fc8",
+    "date": "2026-11-04T15:51:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a87f8c35b07fa434bf9d3718b1161875b358432eadce059b52c2f85c90ab62ac",
+    "comparison": "reviews/Torus-Rellich-Strong-Value-Weak-Gradient-Subsequence.comparison.md",
+    "reviewed_commit": "aa8bba9e5173dc66d73ea8232dc2920b2761026f",
+    "date": "2026-11-05T00:15:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5c587a4ced20106a10ab5f36d646d4abf53e9e4c18b45412db2f556d71821dfc",
+    "comparison": "reviews/Torus-Rellich-Strong-Value-Weak-Gradient-Subsequence.comparison.md",
+    "comparison_sha256": "1b28de1bc2782dab669a2b8d9dc9e35569ba462dea629696129587cae6db2094",
+    "reviewed_commit": "6814434a464b6dd801d3f889054b66a4ef05bbbe",
+    "date": "2026-11-10T21:01:49+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "5c587a4ced20106a10ab5f36d646d4abf53e9e4c18b45412db2f556d71821dfc",
+    "date": "2026-11-19T15:55:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5c587a4ced20106a10ab5f36d646d4abf53e9e4c18b45412db2f556d71821dfc",
+    "comparison": "reviews/Torus-Rellich-Strong-Value-Weak-Gradient-Subsequence.comparison.md",
+    "comparison_sha256": "18ca398ca5422be58dcf581c7918e11d559034d8a1d6750de4af08b581e7c1e0",
+    "reviewed_commit": "05929e7102b951e384e46453abc528337537e088",
+    "date": "2026-12-08T13:53:52+00:00"
+  }
+]

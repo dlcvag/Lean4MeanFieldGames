@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1f7109582ed704113d4c0b0aeb9641ec6f7cdfa7ffb60f5cef9708bbbb3dd5a4",
+    "comparison": "reviews/Notation.claude.comparison.md",
+    "comparison_sha256": "eef6a6ef9c36507f12c7f8e150b0fd011d4e977d430b41518f7290696b2ff72a",
+    "reviewed_commit": "ab75c1e4c3399ea0ca107fd031eeb3ea29001c90",
+    "date": "2026-12-20T11:25:00+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b1c69aba898f10303febfa5ea6c095683c5f691dfa3ddd8977fe57580145198b",
+    "comparison": "reviews/Notation.codex.comparison.md",
+    "comparison_sha256": "7bd6f88b2d0ee60b259ad52fe05d6a3bd90c1d7f354f4b2049bee68fe0a13178",
+    "reviewed_commit": "91a94645b17b50a934ec2bf233ab71e4ca459638",
+    "date": "2026-12-20T12:13:15+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9a3bfc92e1f14ff289fd0f1e58787f6a5e9c45e0a64d20c44b52ae03ed9ac3ec",
+    "comparison": "reviews/Notation.codex.comparison.md",
+    "comparison_sha256": "57d3310f6f5bca50b528dbd22a1ba6bba924a0bcd1000495c2cfdb7c9bfcd536",
+    "reviewed_commit": "afa91d1e47c2ee5a1900ac4cfe1f37729c77edbb",
+    "date": "2026-12-20T16:30:25+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dc78881cfe622be557bb00476af6d1008bb1e540e3c73d32653aabff4564e121",
+    "comparison": "reviews/Notation.codex.comparison.md",
+    "comparison_sha256": "cd079229ecc84b4dadb5c2e82872b99ad7dbcc2e86bea908a0799aca2cd3f449",
+    "reviewed_commit": "d780e685aad5d622f2e6e6056481d13279dce906",
+    "date": "2026-12-20T21:46:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a43ba66564a616e246e4e157bf154f472384bcbc65899b6e768bb16733774cb1",
+    "comparison": "reviews/Notation.codex.comparison.md",
+    "comparison_sha256": "a455afefa931a581ea511556e8a10ae87b61f4f361053cc959dd31184b6bba14",
+    "reviewed_commit": "e6ba0c6220795b98f82102ba438115bda967d315",
+    "date": "2026-12-21T04:35:48+00:00"
+  }
+]

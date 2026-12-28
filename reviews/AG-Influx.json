@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6cd55e3f973e35f6e8c550d9f89d6d9b6a27a5f31b385f1cdad03ed0cb23fe56",
+    "comparison": "reviews/AG-Influx.codex.comparison.md",
+    "comparison_sha256": "dea963a0b105bc25cf9ed147a264551c005162475a0ecbbe2b78d8cf9bdc3f8c",
+    "reviewed_commit": "df251973ad463a2fea0b0ce2be8b1f2665954e6a",
+    "date": "2026-12-08T12:42:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6cd55e3f973e35f6e8c550d9f89d6d9b6a27a5f31b385f1cdad03ed0cb23fe56",
+    "comparison": "reviews/AG-Influx.antigravity.comparison.md",
+    "comparison_sha256": "64c5b7658cebb628edf5c4e68233e5bc60d5adeeb26ed3249adb07115aeac447",
+    "reviewed_commit": "5f831135090aeef337b9d75af0d7ceb3296b6820",
+    "date": "2026-12-08T13:14:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2c3fa9cf1829f33690aa8246c96cfc7f94dcb64b01469b64e090f8a06df0e91b",
+    "comparison": "reviews/AG-Influx.antigravity.comparison.md",
+    "comparison_sha256": "ca05614c606b577b785e301975aeff6094dd111eb46377fa0752ff0f8e0e5c80",
+    "reviewed_commit": "b1e851fbe57fbb72a5f988401fc4200e72921993",
+    "date": "2026-12-09T17:42:40+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2c3fa9cf1829f33690aa8246c96cfc7f94dcb64b01469b64e090f8a06df0e91b",
+    "comparison": "reviews/AG-Influx.codex.comparison.md",
+    "comparison_sha256": "4bc69d7b4c28b598bc8c16f5f5696fc24ddf8f43b349bdcefa092e17a1ebb1fe",
+    "reviewed_commit": "7b25b64d617dd61f74e4b9fb00074d6441a1542a",
+    "date": "2026-12-09T19:30:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2c3fa9cf1829f33690aa8246c96cfc7f94dcb64b01469b64e090f8a06df0e91b",
+    "comparison": "reviews/AG-Influx.codex.comparison.md",
+    "comparison_sha256": "a5c53c29f574a2835dd2d02d0fba755ac4871c20a8fe1a6a63a79b4f2fcf23be",
+    "reviewed_commit": "03515f3a174657a5b7443184be10cf70df01df6f",
+    "date": "2026-12-10T06:31:13+00:00"
+  }
+]

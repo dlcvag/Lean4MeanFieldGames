@@ -1,0 +1,13 @@
+id = "FA-CLOSED-RANGE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-CLOSED-RANGE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Closed-Sum-Distance-Estimate.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Closed-Range-Theorem.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Surjective-Iff-Adjoint-Bounded-Below.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Adjoint-Surjective-Iff-Bounded-Below.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/ClosedRange.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/ClosedRange.json",
+  "delegated/FA-CLOSED-RANGE-CONTRACT/REPORT.md",
+]

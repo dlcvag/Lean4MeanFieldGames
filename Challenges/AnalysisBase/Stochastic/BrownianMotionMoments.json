@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianMotionMoments",
+  "solution_module": "AnalysisBase.Stochastic.BrownianMotionMoments",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.memLp_eval",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.integrable_eval",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.integral_eval",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.integrable_inner_sub_start",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.integral_inner_sub_start",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.integral_norm_sub_start_sq",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.integral_inner_sub_sub_eq_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

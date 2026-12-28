@@ -1,0 +1,9 @@
+id = "TRAN-EIKONAL-DISTANCE"
+assigned_to = "antigravity"
+priority = 124
+tasks = ["TRAN-EIKONAL-DISTANCE"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EikonalDistance.lean",
+  "docs/proposals/TRAN-EIKONAL-DISTANCE.md",
+  "delegated/TRAN-EIKONAL-DISTANCE/REPORT.md"
+]

@@ -1,0 +1,8 @@
+id = "FA-SPECTRAL-COMPACT"
+assigned_to = "antigravity"
+tasks = ["FA-SPECTRAL-COMPACT"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/SpectralCompact.lean",
+  "docs/proposals/FA-SPECTRAL-COMPACT.md",
+  "delegated/FA-SPECTRAL-COMPACT/REPORT.md",
+]

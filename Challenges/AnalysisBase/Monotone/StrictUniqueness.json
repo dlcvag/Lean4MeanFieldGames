@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.StrictUniqueness",
+  "solution_module": "AnalysisBase.Monotone.StrictUniqueness",
+  "theorem_names": [
+    "AnalysisBase.Monotone.vi_univ_iff_eq_zero",
+    "AnalysisBase.Monotone.vi_unique_of_strictlyMonotone",
+    "AnalysisBase.Monotone.isHemicontinuousOperator_of_continuousOn_finiteDim",
+    "AnalysisBase.Monotone.isCoerciveOperator_of_rpow_lower_bound_at"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

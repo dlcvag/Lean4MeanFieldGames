@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.EulerLagrange",
+  "solution_module": "PDEBase.Control.EulerLagrange",
+  "theorem_names": [
+    "PDEBase.Control.euler_lagrange_equations",
+    "PDEBase.Control.hamiltons_ode"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

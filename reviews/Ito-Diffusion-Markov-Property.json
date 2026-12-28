@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4bbea641980a4752974888dcabf83babce351711beedfc8ba63a83861ea21fbf",
+    "comparison": "reviews/Ito-Diffusion-Markov-Property.codex.comparison.md",
+    "comparison_sha256": "df21e60b79c8c9279571cd8ea7652853ad614d0a64c09fa559a09133f1f6508c",
+    "reviewed_commit": "79b58e0d4546e288aefd2a62b25bda6746bba255",
+    "date": "2026-12-19T07:40:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4bbea641980a4752974888dcabf83babce351711beedfc8ba63a83861ea21fbf",
+    "comparison": "reviews/Ito-Diffusion-Markov-Property.antigravity.comparison.md",
+    "comparison_sha256": "bf12c072fad12a601cce2467edac8175dd61a180e80f3a7e3b941c83533c4c2b",
+    "reviewed_commit": "6e69f18a8908f634b80c36957676f62c9d1840ad",
+    "date": "2026-12-19T09:22:06+00:00"
+  }
+]

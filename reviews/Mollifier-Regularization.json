@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d3bda1eff515d3f151cf341112e4d9a630a83752345e2997632a34da90992a6a",
+    "comparison": "reviews/Mollifier-Regularization.codex.comparison.md",
+    "comparison_sha256": "04183c197221c1a0327eebb7756d1e08945db7393009940ba22f681c14bae7d0",
+    "reviewed_commit": "1224da9f3b8250f13f2a86b5cff857de0c1a60d7",
+    "date": "2026-12-13T11:18:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d3bda1eff515d3f151cf341112e4d9a630a83752345e2997632a34da90992a6a",
+    "comparison": "reviews/Mollifier-Regularization.antigravity.comparison.md",
+    "comparison_sha256": "791625831544f69048d9d33daf7de38a04d4c4bc5fbd60e358097a448a11df5d",
+    "reviewed_commit": "1e07841ae505b2316878c76aa2be859438b116e6",
+    "date": "2026-12-13T12:33:05+00:00"
+  }
+]

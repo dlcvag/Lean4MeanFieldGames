@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CauchyExistence",
+  "solution_module": "PDEBase.HamiltonJacobi.PerronCauchyExistence",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.exists_bounded_uc_viscositySolution_cauchy"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

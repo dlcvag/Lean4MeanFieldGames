@@ -1,0 +1,37 @@
+id = "EG-EASY-2-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["EG-EASY-2-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Lipschitz-Derivative-Zero-Set-Unrestricted.md",
+  "vault/AnalysisBase/Lp/Measure-Theoretic-Interior.md",
+  "vault/AnalysisBase/Sobolev/Measure-Theoretic-Interior.md",
+  "vault/AnalysisBase/BoundedVariation/Measure-Theoretic-Interior.md",
+  "vault/AnalysisBase/Lp/Measure-Theoretic-Exterior.md",
+  "vault/AnalysisBase/Sobolev/Measure-Theoretic-Exterior.md",
+  "vault/AnalysisBase/BoundedVariation/Measure-Theoretic-Exterior.md",
+  "vault/AnalysisBase/Lp/Measure-Theoretic-Boundary.md",
+  "vault/AnalysisBase/Sobolev/Measure-Theoretic-Boundary.md",
+  "vault/AnalysisBase/BoundedVariation/Measure-Theoretic-Boundary.md",
+  "vault/AnalysisBase/Lp/Measurable-Measure-Theoretic-Exterior.md",
+  "vault/AnalysisBase/Sobolev/Measurable-Measure-Theoretic-Exterior.md",
+  "vault/AnalysisBase/BoundedVariation/Measurable-Measure-Theoretic-Exterior.md",
+  "vault/AnalysisBase/Lp/Lipschitz-Derivative-Zero-Set.md",
+  "vault/AnalysisBase/Sobolev/Lipschitz-Derivative-Zero-Set.md",
+  "vault/AnalysisBase/BoundedVariation/Lipschitz-Derivative-Zero-Set.md",
+  "vault/AnalysisBase/Lp/Approx-Continuous-At.md",
+  "vault/AnalysisBase/Sobolev/Approx-Continuous-At.md",
+  "vault/AnalysisBase/BoundedVariation/Approx-Continuous-At.md",
+  "vault/AnalysisBase/Lp/Ball-Potential-Estimate-C1.md",
+  "vault/AnalysisBase/Sobolev/Ball-Potential-Estimate-C1.md",
+  "vault/AnalysisBase/BoundedVariation/Ball-Potential-Estimate-C1.md",
+  "Challenges/AnalysisBase/Lp/ApproximateContinuity.lean",
+  "Challenges/AnalysisBase/Lp/ApproximateContinuity.json",
+  "Challenges/AnalysisBase/Lp/LipschitzLevelSets.lean",
+  "Challenges/AnalysisBase/Lp/LipschitzLevelSets.json",
+  "Challenges/AnalysisBase/Sobolev/BallPotentialEstimate.lean",
+  "Challenges/AnalysisBase/Sobolev/BallPotentialEstimate.json",
+  "Challenges/AnalysisBase/BoundedVariation/MeasureTheoreticBoundary.lean",
+  "Challenges/AnalysisBase/BoundedVariation/MeasureTheoreticBoundary.json",
+  "delegated/EG-EASY-2-CONTRACT/REPORT.md",
+]

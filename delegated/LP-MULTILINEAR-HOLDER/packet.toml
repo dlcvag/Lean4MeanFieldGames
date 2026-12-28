@@ -1,0 +1,11 @@
+id = "LP-MULTILINEAR-HOLDER"
+assigned_to = "antigravity"
+priority = 112
+tasks = ["LP-MULTILINEAR-HOLDER"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/MultilinearHolder.lean",
+  "lean/AnalysisBase/Lp/DilationScaling.lean",
+  "lean/AnalysisBase/Lp/PowerMean.lean",
+  "docs/proposals/LP-MULTILINEAR-HOLDER.md",
+  "delegated/LP-MULTILINEAR-HOLDER/REPORT.md"
+]

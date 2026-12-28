@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ead6675174b1b98af0f6ccc7daf17c3f58da0a607e3712b1522fd0712b1401a7",
+    "comparison": "reviews/Cube-Torus-Quotient-Round-Trip.comparison.md",
+    "comparison_sha256": "47f735ac521e3d7f9c391d92bb97ebcdff72636fa275cfc4344501890ef1a017",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ead6675174b1b98af0f6ccc7daf17c3f58da0a607e3712b1522fd0712b1401a7",
+    "comparison": "reviews/Cube-Torus-Quotient-Round-Trip.codex.comparison.md",
+    "comparison_sha256": "bb0abe5533d2a21728215fa98f54dfddc3e068d3cbfd734e20eb8e621a3dd576",
+    "reviewed_commit": "89b12f2730f4135cd990193851ba49a096015e8d",
+    "date": "2026-12-05T09:43:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ead6675174b1b98af0f6ccc7daf17c3f58da0a607e3712b1522fd0712b1401a7",
+    "comparison": "reviews/Cube-Torus-Quotient-Round-Trip.claude.comparison.md",
+    "comparison_sha256": "ba5ace7221eabbcf2d174adc2e5f62ef87497cb73832b85784a6fe49cd9765f4",
+    "reviewed_commit": "e084cdbbe6841b1dbadaa06566c94756eaf9f80a",
+    "date": "2026-12-13T02:44:55+00:00"
+  }
+]

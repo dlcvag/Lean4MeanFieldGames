@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fc12602fad70a3c8b204e4ecc6730715bd0a8a0a16071e44ce8fea4ce0f755d9",
+    "comparison": "reviews/Truncation-Gradient-Norm.codex.comparison.md",
+    "comparison_sha256": "7bc1593b66818ee65ab364984fd7d09295fc0453c2d7a5d67b2d776a68649fda",
+    "reviewed_commit": "3ca005815b59ba58f0b2a5d386a9ab20aeeb7352",
+    "date": "2026-12-12T02:45:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ea9d97b868dcac8806b20635ec9877583b3be83de31c4d55c31fa8dd64f94c0d",
+    "comparison": "reviews/Truncation-Gradient-Norm.codex.comparison.md",
+    "comparison_sha256": "74ca457fbafb200a5927f8e0e463f95d54d181f0fb30cdb7885a9b0b6ca72e71",
+    "reviewed_commit": "da0cfdf5076ac57e15a80c25557354526588f7fa",
+    "date": "2026-12-12T08:31:44+00:00"
+  }
+]

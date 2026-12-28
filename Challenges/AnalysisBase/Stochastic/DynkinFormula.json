@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.DynkinFormula",
+  "solution_module": "AnalysisBase.Stochastic.DynkinFormula",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.integral_comp_stoppedValue_eq_of_isItoDiffusion",
+    "AnalysisBase.Stochastic.integral_comp_firstExitTime_eq_of_isBounded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

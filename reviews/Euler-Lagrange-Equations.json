@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "da16b5d157beab4f7fb4d15df313aec680450825dada8b2c1b18ebec0465f422",
+    "comparison": "reviews/Euler-Lagrange-Equations.comparison.md",
+    "comparison_sha256": "b3b74974693b8c610957f4adf4abad5fbaa9be19edc1f737b30fb54f2929d825",
+    "reviewed_commit": "2d6d051935e4efd83565e373d9d5e72c85d9860f",
+    "date": "2026-11-24T12:52:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "da16b5d157beab4f7fb4d15df313aec680450825dada8b2c1b18ebec0465f422",
+    "comparison": "reviews/Euler-Lagrange-Equations.claude.comparison.md",
+    "comparison_sha256": "68e243cdf4f4de628f08f76c219b94c8bc26d1c75dc69cc532aed20a9269a2ac",
+    "reviewed_commit": "ca66156cad4433a26fdb9aa28a137ef93334f89c",
+    "date": "2026-11-27T07:52:03+00:00"
+  }
+]

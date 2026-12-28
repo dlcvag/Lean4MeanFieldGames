@@ -1,0 +1,596 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,enumitem,booktabs}
+\usepackage[colorlinks,linkcolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% the Lean declaration a statement or step comes from
+\newcommand{\lean}[1]{\nolinkurl{#1}}
+\newcommand{\Lean}[1]{\hfill{\small[\,\lean{#1}\,]}}
+\newcommand{\up}{\upsilon}
+\newcommand{\al}{\alpha}
+\newcommand{\ga}{\gamma}
+\newcommand{\si}{\sigma}
+\newcommand{\rb}{\rho_b}
+
+\title[Deformalization: the parameter lemma of the subquadratic paper]{Deformalization of the parameter lemma\\ of the subquadratic time-dependent mean-field game paper}
+\date{19 November 2026. Written by an agent (Claude) from the Lean proof; not reviewed.}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{What this is.} A \emph{deformalization}: a proof for a human reader that follows a
+checked Lean proof step by step. The source is the module
+\lean{Papers.GomesPimentelSanchezMorgado2015.ParameterLemma}, in
+\lean{examples/GomesPimentelSanchezMorgado2015/}, at commit \lean{4100bb73} of Lean4MFG. Every
+statement below carries the name of the Lean declaration it restates, and the proofs use the
+same intermediate facts in the same order. Where the Lean proof closes a goal with an arithmetic
+tactic, the computation behind it is written out. Nothing here is checked by machine: the Lean
+file is the proof, and this document is a reading of it.
+
+The result is Lemma~2.1 of Gomes, Pimentel and S\'anchez-Morgado, \emph{Time-dependent mean-field
+games in the subquadratic case} (2015), in the range that its printed bound describes, and the
+remark that follows it. The paper proves the lemma with Mathematica.
+
+\tableofcontents
+
+\section{Statements}
+
+Throughout, $d$, $\ga$, $\al$ and all parameters are real numbers.
+
+\begin{definition}[\lean{threshold}]
+\[
+T(\ga,d)=\frac{N}{D},\qquad
+\begin{aligned}
+N&=-4(-4+\ga)^2(-1+\ga)\ga^2\\&\qquad+2d\,(-4+(-2+\ga)\ga)\,(-4+(-4+\ga)(-2+\ga)\ga),\\
+D&=(-2+d)(-4+\ga)(-1+\ga)\ga\,\bigl(-2(-4+\ga)\ga+d\,(-4+(-2+\ga)\ga)\bigr).
+\end{aligned}
+\]
+\end{definition}
+
+\begin{definition}[\lean{Admissible}]\label{def:adm}
+The exponent $\al$ is \emph{admissible} for $(d,\ga)$ if there are
+$\beta_0$, $\lambda$, $\zeta$, $\up$, $\theta$, $a$, $b$, $r$, $\tilde r$, $p$, $\tilde p$, $F$, $G$ with
+$1\le\beta_0<\frac{d}{d-2}$ and
+\begin{align*}
+&(35)\quad 0\le\up<1<\theta,\\
+&(36)\quad b=\frac{d(\al+1)\beta_0\theta}{(\al+1)d\up+\theta\beta_0(d-2)(1-\up)},\qquad
+            a=\frac{\al+1}{1-\up},\\
+&(37)\quad p>\frac d2,\qquad r=\frac{p\,(d(\theta-1)+2)}{2p-d},\\
+&(38)\quad \frac ba\cdot\frac{a-\al}{\al}>\frac d2,\\
+&(39)\quad 0\le\zeta\le1,\qquad \tilde p\,\frac{\tilde r-1}{\tilde r}>\frac d2,\\
+&(40)\quad \frac1{\tilde p}=\frac{1-\zeta}{\bigl(1+\frac1\al\bigr)\frac{d}{d-2}}+\frac{\zeta}{b/\al},\qquad
+ (41)\quad \frac1{\tilde r}=\frac{1-\zeta}{1+\frac1\al}+\frac{\zeta}{a/\al},\\
+&(42)\quad 0\le\lambda\le1,\qquad \frac{1}{2(\ga-1)r}=\frac\lambda\ga+\frac{1-\lambda}{F},\qquad
+ (43)\quad \frac{1}{2(\ga-1)p}=\frac\lambda\ga+\frac{1-\lambda}{G},\\
+&(45)\quad \frac F\ga=\frac a\al,\qquad (46)\quad \frac G\ga=\frac b\al,\\
+&(49)\quad \frac{(1-\lambda)(\ga-1)(4\zeta-\ga\zeta)}{2-\ga}\cdot
+            \frac{r\up\al\bigl(1-\frac1\theta\bigr)}{\beta_0(\theta-1)}<1,\\
+&(50)\quad \frac{(1-\lambda)(\ga-1)(2+\ga\zeta)}{\ga}\cdot
+            \frac{r\up\al\bigl(1-\frac1\theta\bigr)}{\beta_0(\theta-1)}<1 .
+\end{align*}
+The numbers are those of the paper. In Lean, $\tilde r$ and $\tilde p$ are \lean{r'} and \lean{p'}.
+\end{definition}
+
+\begin{theorem}[\lean{Theorems.admissible_of_lt_threshold}]\label{thm:A}
+Let $d>2$, $1<\ga<2$ and $0<\al<T(\ga,d)$. Then $\al$ is admissible for $(d,\ga)$.
+\end{theorem}
+
+\begin{theorem}[\lean{Theorems.two_div_lt_threshold}]\label{thm:B}
+Let $d>2$ and $1<\ga<2$. Then $\dfrac{2}{d-2}<T(\ga,d)$.
+\end{theorem}
+
+\noindent\textbf{Plan.} Section~\ref{sec:thr} proves Theorem~\ref{thm:B}. Section~\ref{sec:red}
+reduces admissibility to five inequalities in three numbers $\zeta,\rho,\si$
+(Proposition~\ref{prop:R}). Sections~\ref{sec:c0} to~\ref{sec:c1b} treat three cases, and
+Section~\ref{sec:A} assembles Theorem~\ref{thm:A}. Two constants are used throughout:
+\[
+c=\frac{2(\ga-1)}{\ga},\qquad \rb=\frac{2(2-\ga)}{\ga(4-\ga)} .
+\]
+For $1<\ga<2$ we have $0<c<1$: indeed $c\ga=2(\ga-1)>0$ and $c\ga=2\ga-2<\ga$.
+
+\section{The threshold}\label{sec:thr}
+
+Put $s=4+2\ga-\ga^2$. \Lean{s}
+
+\begin{lemma}[\lean{four_lt_s}]\label{lem:s}
+If $1<\ga<2$ then $s>4$.
+\end{lemma}
+\begin{proof}
+$s-4=\ga(2-\ga)>0$.
+\end{proof}
+
+\begin{lemma}[\lean{den_pos}]\label{lem:den}
+If $d>2$ and $1<\ga<2$ then $d\,s-2\ga(4-\ga)>0$.
+\end{lemma}
+\begin{proof}
+$8-2\ga(4-\ga)=2(\ga-2)^2\ge0$, so $2\ga(4-\ga)\le8$. By Lemma~\ref{lem:s},
+$(d-2)(s-4)>0$, that is, $d\,s>4d+2s-8>4d$. Hence $d\,s-2\ga(4-\ga)>4d-8>0$.
+\end{proof}
+
+\begin{lemma}[\lean{threshold_den_ne}]\label{lem:dne}
+If $d>2$ and $1<\ga<2$, the denominator of $T(\ga,d)$ is not zero.
+\end{lemma}
+\begin{proof}
+Its last factor is $-2(-4+\ga)\ga+d(-4+(-2+\ga)\ga)=-\bigl(d\,s-2\ga(4-\ga)\bigr)$, which is not
+zero by Lemma~\ref{lem:den}. The other factors $-2+d$, $-4+\ga$, $-1+\ga$, $\ga$ are not zero.
+\end{proof}
+
+\begin{lemma}[\lean{gap_den_pos}]\label{lem:gap}
+If $d>2$ and $1<\ga<2$ then $\ga\,(d-2)\,(4-\ga)\,(\ga-1)\,\bigl(d\,s-2\ga(4-\ga)\bigr)>0$.
+\end{lemma}
+\begin{proof}
+Each of the five factors is positive, the last by Lemma~\ref{lem:den}.
+\end{proof}
+
+\begin{lemma}[\lean{threshold_sub}]\label{lem:tsub}
+If $d>2$ and $1<\ga<2$ then
+\[
+T(\ga,d)-\frac{2}{d-2}=\frac{2d\,(2-\ga)^2\,s}{\ga\,(d-2)\,(4-\ga)\,(\ga-1)\,\bigl(d\,s-2\ga(4-\ga)\bigr)} .
+\]
+\end{lemma}
+\begin{proof}
+Write $T=N/D$. By Lemmas~\ref{lem:dne} and~\ref{lem:gap} all denominators are nonzero, so the
+left side is $\dfrac{N(d-2)-2D}{D(d-2)}$, and the claim is the polynomial identity
+\[
+\bigl(N(d-2)-2D\bigr)\cdot\ga(d-2)(4-\ga)(\ga-1)\bigl(d\,s-2\ga(4-\ga)\bigr)
+=2d(2-\ga)^2s\cdot D(d-2),
+\]
+obtained by cross-multiplying. It holds by expanding both sides in $d$ and $\ga$; Lean checks it
+with \lean{ring}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:B}]
+By Lemma~\ref{lem:tsub} the difference $T-\frac{2}{d-2}$ is a quotient. Its numerator
+$2d(2-\ga)^2s$ is positive, since $d>0$, $2-\ga>0$ and $s>0$ (Lemma~\ref{lem:s}). Its denominator
+is positive by Lemma~\ref{lem:gap}.
+\end{proof}
+
+\section{The reduction to three numbers}\label{sec:red}
+
+The family used throughout has $\lambda=0$. Given $\zeta$, $\rho$ and $\si$, put
+\begin{equation}\label{eq:param}
+W=d-2+d\rho,\qquad \up=1-(\al+1)\si,\qquad
+\theta=\frac{2-c\al d\rho\si}{c\al d\si},\qquad \beta_0=\frac{\up}{\theta\rho\si}.
+\end{equation}
+The three lemmas that follow verify the conditions of Definition~\ref{def:adm} for these numbers.
+They are stated for arbitrary $\up,\theta,\beta_0,W$ related by a few identities, which is how the
+Lean proof avoids unfolding~\eqref{eq:param}.
+
+\begin{lemma}[\lean{reduced_first}: conditions (36), (37), (38)]\label{lem:r1}
+Let $d>2$, and let $\al,c,\si,W,\up,\theta,\beta_0$ be positive with $\up<1$. Suppose
+\begin{gather*}
+W=d-2+d\rho,\qquad 1-\up=(\al+1)\si,\qquad \theta\,(c\al d\si)=2-c\al d\rho\si,\qquad
+\up=\beta_0\theta\rho\si,\\
+c\al\si W<2,\qquad \al\si\,d(1+\rho)<2 .
+\end{gather*}
+Then, with
+\[
+a=\frac1\si,\qquad b=\frac{d}{\si W},\qquad r=\frac{1}{c\al\si},\qquad p=\frac{d}{c\al\si W},
+\]
+conditions \textup{(36)}, \textup{(37)} and \textup{(38)} hold.
+\end{lemma}
+\begin{proof}
+\emph{(36), $b$.} The denominator $(\al+1)d\up+\theta\beta_0(d-2)(1-\up)$ is positive, as a sum of
+two positive products. So the claim is the cross-multiplied identity
+$d\bigl((\al+1)d\up+\theta\beta_0(d-2)(1-\up)\bigr)=d(\al+1)\beta_0\theta\cdot\si W$.
+Substituting $\up=\beta_0\theta\rho\si$ and $1-\up=(\al+1)\si$, the left side is
+$d(\al+1)\beta_0\theta\si\,(d\rho+d-2)$, which is the right side. (In Lean: a linear combination of
+the two hypotheses with coefficients $d^2(\al+1)$ and $d\theta\beta_0(d-2)$.)
+
+\emph{(36), $a$.} $\dfrac{\al+1}{1-\up}=\dfrac{\al+1}{(\al+1)\si}=\dfrac1\si$.
+
+\emph{(37), $p>\frac d2$.} Cross-multiplying, this is $d\cdot c\al\si W<2d$, which is
+$c\al\si W<2$ times $d>0$.
+
+\emph{(37), the formula for $r$.} From $\theta\,(c\al d\si)=2-c\al d\rho\si$ and
+$W=d-2+d\rho$,
+\[
+d(\theta-1)+2=\frac{2-c\al\si W}{c\al\si},\qquad
+2p-d=\frac{d\,(2-c\al\si W)}{c\al\si W},
+\]
+and $2-c\al\si W\neq0$. Hence
+$\dfrac{p\,(d(\theta-1)+2)}{2p-d}=\dfrac{d}{c\al\si W}\cdot\dfrac{2-c\al\si W}{c\al\si}\cdot
+\dfrac{c\al\si W}{d\,(2-c\al\si W)}=\dfrac1{c\al\si}=r$.
+
+\emph{(38).} $\dfrac ba\cdot\dfrac{a-\al}{\al}=\dfrac{d\,(1-\al\si)}{W\al\si}$. Cross-multiplying,
+(38) is $d\,W\al\si<2d(1-\al\si)$, that is, $\al\si(W+2)<2$. Since $W+2=d(1+\rho)$, this is the
+last hypothesis.
+\end{proof}
+
+\begin{lemma}[\lean{reduced_second}: conditions (39), (40), (41)]\label{lem:r2}
+Let $d>2$, $\al>0$, $0<\zeta\le1$, $\si>0$, $W=d-2+d\rho>0$, and suppose
+\[
+(1-\zeta)\,\al d+\zeta\,\al\si\,d(1+\rho)\,(\al+1)<2(\al+1).
+\]
+Then, with $a=\frac1\si$ and $b=\frac{d}{\si W}$, there are $\tilde p,\tilde r$ satisfying
+\textup{(39)} (the inequality), \textup{(40)} and \textup{(41)}.
+\end{lemma}
+\begin{proof}
+Put
+\[
+X=\frac{(1-\zeta)\al(d-2)}{(\al+1)d}+\frac{\zeta\al\si W}{d},\qquad
+Y=\frac{(1-\zeta)\al}{\al+1}+\zeta\al\si .
+\]
+Both are positive: the first term of each is nonnegative and the second is positive. Take
+$\tilde p=1/X$ and $\tilde r=1/Y$. Then $1/\tilde p=X$ and $1/\tilde r=Y$, and simplifying the
+right sides of (40) and (41) with $b/\al=\frac{d}{\al\si W}$ and $a/\al=\frac{1}{\al\si}$ gives
+exactly $X$ and $Y$.
+
+For (39): $\tilde p\,\dfrac{\tilde r-1}{\tilde r}=\dfrac{1-Y}{X}$, so the inequality is
+$dX+2Y<2$. Now
+\[
+(dX+2Y)(\al+1)=(1-\zeta)\al(d-2)+2(1-\zeta)\al+\zeta\al\si(W+2)(\al+1)
+=(1-\zeta)\al d+\zeta\al\si\,d(1+\rho)(\al+1),
+\]
+which is less than $2(\al+1)$ by hypothesis. Divide by $\al+1>0$.
+\end{proof}
+
+\begin{lemma}[\lean{reduced_third}: conditions (42)--(50)]\label{lem:r3}
+Let $1<\ga<2$, $c=\frac{2(\ga-1)}{\ga}$, and let $d,\al,\rho,\si,W,\beta_0$ be positive, $\theta>1$,
+and $\up=\beta_0\theta\rho\si$. Suppose
+\[
+(2+\ga\zeta)\rho<2,\qquad \ga(4-\ga)\zeta\rho<2(2-\ga).
+\]
+Then, with $\lambda=0$, $r=\frac1{c\al\si}$, $p=\frac{d}{c\al\si W}$, $a=\frac1\si$,
+$b=\frac{d}{\si W}$, $F=\frac{\ga}{\al\si}$ and $G=\frac{\ga d}{\al\si W}$, conditions
+\textup{(42)}, \textup{(43)}, \textup{(45)}, \textup{(46)}, \textup{(49)} and \textup{(50)} hold.
+\end{lemma}
+\begin{proof}
+\emph{(42), (43).} With $\lambda=0$ they read $\frac{1}{2(\ga-1)r}=\frac1F$ and
+$\frac{1}{2(\ga-1)p}=\frac1G$. Since $2(\ga-1)=c\ga$, we get $2(\ga-1)r=\frac{\ga}{\al\si}=F$ and
+$2(\ga-1)p=\frac{\ga d}{\al\si W}=G$.
+
+\emph{(45), (46).} $\frac F\ga=\frac1{\al\si}=\frac a\al$ and $\frac G\ga=\frac{d}{\al\si W}=\frac b\al$.
+
+\emph{The common factor.} Since $\bigl(1-\frac1\theta\bigr)/(\theta-1)=\frac1\theta$ and
+$\up=\beta_0\theta\rho\si$,
+\[
+\frac{r\up\al\bigl(1-\frac1\theta\bigr)}{\beta_0(\theta-1)}=\frac{r\up\al}{\beta_0\theta}
+=r\al\rho\si=\frac{\rho}{c}=\frac{\rho\ga}{2(\ga-1)} .
+\]
+
+\emph{(49).} Its left side is
+$\dfrac{(\ga-1)(4-\ga)\zeta}{2-\ga}\cdot\dfrac{\rho\ga}{2(\ga-1)}=\dfrac{\ga(4-\ga)\zeta\rho}{2(2-\ga)}$,
+which is less than $1$ by the second hypothesis.
+
+\emph{(50).} Its left side is
+$\dfrac{(\ga-1)(2+\ga\zeta)}{\ga}\cdot\dfrac{\rho\ga}{2(\ga-1)}=\dfrac{(2+\ga\zeta)\rho}{2}$,
+which is less than $1$ by the first hypothesis.
+\end{proof}
+
+\begin{proposition}[\lean{admissible_of_reduced}]\label{prop:R}
+Let $d>2$, $1<\ga<2$, $\al>0$ and $c\ga=2(\ga-1)$. Let $0<\zeta\le1$, $\rho>0$ and $\si>0$
+satisfy
+\begin{align*}
+&\textup{(R1)}\quad (2+\ga\zeta)\rho<2,\qquad \ga(4-\ga)\zeta\rho<2(2-\ga),\\
+&\textup{(R2)}\quad \al\si\,d(1+\rho)<2,\qquad (\al+1)\si<1,\\
+&\textup{(R3)}\quad (d-2)\bigl(1-(\al+1)\si\bigr)\,c\al<\rho\,(2-c\al d\rho\si),\\
+&\textup{(R4)}\quad \rho\,(2-c\al d\rho\si)\le d\bigl(1-(\al+1)\si\bigr)\,c\al,\\
+&\textup{(R5)}\quad (1-\zeta)\,\al d+\zeta\,\al\si\,d(1+\rho)\,(\al+1)<2(\al+1).
+\end{align*}
+Then $\al$ is admissible for $(d,\ga)$.
+\end{proposition}
+\begin{proof}
+First, $0<c<1$ and $c=\frac{2(\ga-1)}{\ga}$, as noted in the plan. Define $W,\up,\theta,\beta_0$
+by~\eqref{eq:param}. We collect the facts the three lemmas need.
+
+\emph{$W>0$,} since $d>2$ and $\rho>0$.
+
+\emph{$c\al\si\,d(1+\rho)<2$:} multiply the first part of (R2) by $c<1$.
+
+\emph{$c\al\si W<2$:} because $c\al\si W=c\al\si\,d(1+\rho)-2c\al\si$.
+
+\emph{$2-c\al d\rho\si>0$:} because
+$c\al\si\,d(1+\rho)-c\al d\rho\si=c\al\si d>0$, so $c\al d\rho\si<c\al\si\,d(1+\rho)<2$.
+
+\emph{$0<\up<1$:} by the second part of (R2), and $(\al+1)\si>0$. Also $1-\up=(\al+1)\si$.
+
+\emph{$\theta>0$ and $\theta\,(c\al d\si)=2-c\al d\rho\si$:} by the definition of $\theta$, a
+quotient of positive numbers.
+
+\emph{$\theta>1$:} this is $c\al d\si<2-c\al d\rho\si$, that is, $c\al\si\,d(1+\rho)<2$.
+
+\emph{$\beta_0>0$ and $\beta_0\,\theta\rho\si=\up$:} by the definition of $\beta_0$.
+
+\emph{The key identity:} $\theta\rho\si\cdot c\al d=\rho\cdot\theta\,(c\al d\si)=\rho\,(2-c\al d\rho\si)$.
+
+\emph{$\beta_0\ge1$.} This is $\theta\rho\si\le\up$. Multiplying by $c\al d>0$ and using the key
+identity, it is $\rho\,(2-c\al d\rho\si)\le\bigl(1-(\al+1)\si\bigr)c\al d$, which is (R4).
+
+\emph{$\beta_0<\frac{d}{d-2}$.} Cross-multiplying, this is $\up(d-2)<d\,\theta\rho\si$. Multiplying
+by $c\al d>0$ and using the key identity, it is
+$\bigl(1-(\al+1)\si\bigr)(d-2)\,c\al d<d\,\rho\,(2-c\al d\rho\si)$, which is (R3) times $d$.
+
+Now Lemma~\ref{lem:r1} gives (36), (37), (38) with $a=\frac1\si$, $b=\frac{d}{\si W}$,
+$r=\frac1{c\al\si}$, $p=\frac{d}{c\al\si W}$. Lemma~\ref{lem:r2}, whose hypothesis is (R5), gives
+$\tilde p,\tilde r$ with (39), (40), (41). Lemma~\ref{lem:r3}, whose hypotheses are (R1), gives
+(42)--(50) with $\lambda=0$, $F=\frac{\ga}{\al\si}$, $G=\frac{\ga d}{\al\si W}$. Together with
+$0\le\up<1<\theta$, $0\le\zeta\le1$, $0\le\lambda\le1$ and the bounds on $\beta_0$, these are all the
+conditions of Definition~\ref{def:adm}.
+\end{proof}
+
+\section{Case 0: \texorpdfstring{$\al(d-2)<2$}{alpha (d-2) < 2}}\label{sec:c0}
+
+\begin{proposition}[\lean{admissible_case0}]\label{prop:c0}
+Let $d>2$, $1<\ga<2$, $\al>0$ and $\al(d-2)<2$. Then $\al$ is admissible.
+\end{proposition}
+\begin{proof}
+This case does not use Proposition~\ref{prop:R}. Take
+\[
+\beta_0=1,\quad \lambda=0,\quad \zeta=0,\quad \up=0,\quad \theta=\frac{2(\al+1)}{c\al d},
+\]
+\[
+a=\al+1,\quad b=\frac{d(\al+1)}{d-2},\quad r=\frac{\al+1}{c\al},\quad \tilde r=\frac{\al+1}{\al},
+\quad p=\frac{d(\al+1)}{c\al(d-2)},\quad \tilde p=\frac{(\al+1)d}{\al(d-2)},
+\]
+\[
+F=\frac{\ga(\al+1)}{\al},\qquad G=\frac{\ga d(\al+1)}{\al(d-2)} .
+\]
+Three inequalities are used. Since $c<1$ and $\al(d-2)<2$,
+\[
+\textup{(i)}\ \ c\al(d-2)<2(\al+1),\qquad
+\textup{(ii)}\ \ c\al d<2(\al+1),\qquad
+\textup{(iii)}\ \ \al d<2(\al+1).
+\]
+Indeed (iii) is $\al(d-2)<2$; (i) follows from $c\al(d-2)<\al(d-2)<2$; and (ii) from
+$c\al d<\al d<2\al+2$.
+
+\emph{Range of $\beta_0$:} $1<\frac{d}{d-2}$. \emph{(35):} $\theta>1$ is (ii).
+\emph{(36):} with $\up=0$, $b=\frac{d(\al+1)\theta}{\theta(d-2)}$ and $a=\al+1$.
+\emph{(37):} $p>\frac d2$ is $d\,c\al(d-2)<2d(\al+1)$, which is (i) times $d$. For $r$:
+\[
+2p-d=\frac{d\,\bigl(2(\al+1)-c\al(d-2)\bigr)}{c\al(d-2)},\qquad
+d(\theta-1)+2=\frac{2(\al+1)-c\al(d-2)}{c\al},
+\]
+with $2(\al+1)-c\al(d-2)\neq0$ by (i), so
+$\frac{p\,(d(\theta-1)+2)}{2p-d}=\frac{\al+1}{c\al}=r$.
+\emph{(38):} $\frac ba\cdot\frac{a-\al}{\al}=\frac{d}{(d-2)\al}>\frac d2$ is $\al(d-2)<2$.
+\emph{(39):} $\tilde p\,\frac{\tilde r-1}{\tilde r}=\frac{d}{\al(d-2)}>\frac d2$, again
+$\al(d-2)<2$. \emph{(40), (41)} with $\zeta=0$: $\frac1{\tilde p}=\frac{\al(d-2)}{(\al+1)d}$ and
+$\frac1{\tilde r}=\frac{\al}{\al+1}$. \emph{(42), (43)} with $\lambda=0$: $2(\ga-1)r=c\ga r=F$ and
+$2(\ga-1)p=G$. \emph{(45), (46):} $\frac F\ga=\frac{\al+1}{\al}=\frac a\al$ and
+$\frac G\ga=\frac b\al$. \emph{(49), (50):} the factor $\up$ is $0$, so both read $0<1$.
+\end{proof}
+
+\section{Case 1a: \texorpdfstring{$\al(d-2)\ge2$ and $c\al(d-2)/2<\rb$}{alpha (d-2) >= 2, small alpha}}\label{sec:c1a}
+
+\begin{lemma}[\lean{rhoB_pos}, \lean{rhoB_lt}]\label{lem:rb}
+If $1<\ga<2$ then $0<\rb<\frac23$.
+\end{lemma}
+\begin{proof}
+Numerator and denominator of $\rb$ are positive. Cross-multiplying, $\rb<\frac23$ is
+$6(2-\ga)<2\ga(4-\ga)$, that is, $0<-2(\ga-1)(\ga-6)$.
+\end{proof}
+
+\begin{lemma}[\lean{r1_of_lt_rhoB}]\label{lem:r1rb}
+If $1<\ga<2$ and $\rho<\rb$ then \textup{(R1)} holds with $\zeta=1$:
+$(2+\ga)\rho<2$ and $\ga(4-\ga)\rho<2(2-\ga)$.
+\end{lemma}
+\begin{proof}
+$\rho<\rb$ is $\rho\,\ga(4-\ga)<2(2-\ga)$, the second claim. Multiplying it by $2+\ga>0$,
+\[
+(2+\ga)\rho\cdot\ga(4-\ga)<2(2-\ga)(2+\ga)=2(4-\ga^2)<2\ga(4-\ga),
+\]
+the last step because $\ga(4-\ga)-(4-\ga^2)=4(\ga-1)>0$. Dividing by $\ga(4-\ga)>0$ gives the first
+claim.
+\end{proof}
+
+\begin{proposition}[\lean{admissible_case1a}]\label{prop:c1a}
+Let $d>2$, $1<\ga<2$, $\al>0$, $\al(d-2)\ge2$ and $\frac{c\al(d-2)}{2}<\rb$. Then $\al$ is
+admissible.
+\end{proposition}
+\begin{proof}
+Apply Proposition~\ref{prop:R} with
+\[
+\zeta=1,\qquad \rho=\frac{c\al(d-2)}{2},\qquad \si=\frac{1}{d(\al+1)} .
+\]
+Then $\rho>0$, $\rho<\rb<1$ (Lemma~\ref{lem:rb}), so $\rho^2<1$, and
+\[
+c\al(d-2)=2\rho,\qquad \si\,d(\al+1)=1 .
+\]
+\emph{(R1)} is Lemma~\ref{lem:r1rb}.
+
+\emph{(R2).} $\al\si\,d(1+\rho)\cdot(\al+1)=\al(1+\rho)<2(\al+1)$ because $\rho<1$; divide by
+$\al+1$. And $(\al+1)\si\cdot d=1<d$, so $(\al+1)\si<1$.
+
+\emph{(R3).} Using $c\al(d-2)=2\rho$,
+\begin{multline*}
+\Bigl(\rho\,(2-c\al d\rho\si)-(d-2)\bigl(1-(\al+1)\si\bigr)c\al\Bigr)(d-2)\\
+=2\rho\si\,\bigl((d-2)(\al+1)-d\rho^2\bigr).
+\end{multline*}
+The right side is positive: $(d-2)(\al+1)\ge d$ because $\al(d-2)\ge2$, and $d\rho^2<d$. Since
+$d-2>0$, (R3) follows.
+
+\emph{(R4).} Similarly,
+\begin{multline*}
+\Bigl(d\bigl(1-(\al+1)\si\bigr)c\al-\rho\,(2-c\al d\rho\si)\Bigr)(d-2)\\
+=2\rho\,\Bigl(d\bigl(1-(\al+1)\si\bigr)-(d-2)+d\rho^2\si\Bigr)=2\rho\,(1+d\rho^2\si)\ge0,
+\end{multline*}
+where $d\bigl(1-(\al+1)\si\bigr)=d-1$ was used.
+
+\emph{(R5)} with $\zeta=1$ is the first part of (R2) multiplied by $\al+1$.
+\end{proof}
+
+\begin{remark}
+This case does not use $\al<T$. It covers $\al<\frac{2\rb}{c(d-2)}$, which may or may not be below
+$T$.
+\end{remark}
+
+\section{Case 1b: \texorpdfstring{$\al(d-2)\ge2$ and $\rb\le c\al(d-2)/2$}{alpha (d-2) >= 2, large alpha}}\label{sec:c1b}
+
+Put \Lean{qc}
+\[
+q(\rho)=2d(1-c)\rho^2+d\bigl(2-c\al(d-2)\bigr)\rho-c(d-2)\bigl(\al(d-2)-2\bigr).
+\]
+This is the quantity whose sign decides whether Proposition~\ref{prop:R} can be applied with
+$\zeta=1$ and ratio $\rho$ (see the proof of Lemma~\ref{lem:win}).
+
+\begin{lemma}[\lean{qc_rhoB_pos}]\label{lem:qrb}
+Let $d>2$, $1<\ga<2$ and $\al<T(\ga,d)$. Then $q(\rb)>0$.
+\end{lemma}
+\begin{proof}
+Put $B=d\,s-2\ga(4-\ga)>0$ (Lemma~\ref{lem:den}). By Lemma~\ref{lem:tsub},
+$T=\frac{2}{d-2}+\frac{2d(2-\ga)^2s}{\ga(d-2)(4-\ga)(\ga-1)B}$. Substituting this, the value of
+$\rb$ and $c=\frac{2(\ga-1)}{\ga}$, one finds
+\[
+q(\rb)=\frac{c\,(d-2)\,B}{\ga(4-\ga)}\,\bigl(T-\al\bigr).
+\]
+This is an identity of rational functions once $B$ is replaced by its definition: clear the
+denominators $\ga$, $4-\ga$, $\ga-1$, $d-2$, $B$ and expand. The first factor is positive and
+$T-\al>0$.
+\end{proof}
+
+\begin{lemma}[\lean{fact_three}]\label{lem:f3}
+Let $d>2$, $\al>0$, $0<c<1$, $0<\rho<1$ and $q(\rho)>0$. Then $c\al d\rho<2(\al+1)$.
+\end{lemma}
+\begin{proof}
+If $cd\rho\le2$ then $c\al d\rho\le2\al<2(\al+1)$. Suppose $cd\rho>2$. Put
+\[
+M=(d-2)\bigl(d(1+\rho)-2\bigr)>0,\qquad N=2c(d-2)-2cd\rho^2+2d\rho(1+\rho).
+\]
+Expanding, $q(\rho)=N-\al\,cM$, so $q(\rho)>0$ says $\al\,cM<N$. There is the identity
+\[
+2cM-(cd\rho-2)N=2d\Bigl[c(d-2)(1-\rho^2)\bigl(1+\rho(1-c)\bigr)
++2\rho\Bigl(c(1-\rho)+(1-c)\bigl(1+\rho-c\rho^2\bigr)\Bigr)\Bigr],
+\]
+and the bracket is positive: $1-\rho^2>0$, $1+\rho(1-c)>0$, $1-\rho>0$, $1-c>0$, and
+$1+\rho-c\rho^2>0$ because $c\rho^2<\rho$. Hence $(cd\rho-2)N<2cM$, and
+\[
+\al\,(cd\rho-2)\cdot cM<(cd\rho-2)N<2\,cM .
+\]
+Dividing by $cM>0$ gives $\al(cd\rho-2)<2$, which is the claim.
+\end{proof}
+
+\begin{lemma}[\lean{exists_rho}: one Newton step]\label{lem:rho}
+Let $d>2$, $1<\ga<2$, $\al(d-2)\ge2$, $0<c<1$ and $q(\rb)>0$. Then there is $\rho$ with
+$0<\rho<\rb$ and $q(\rho)>0$.
+\end{lemma}
+\begin{proof}
+Let $m=4d(1-c)\rb+d\bigl(2-c\al(d-2)\bigr)$, the derivative of $q$ at $\rb$. Then
+\[
+m\rb-q(\rb)=2d(1-c)\rb^2+c(d-2)\bigl(\al(d-2)-2\bigr)\ge0,
+\]
+since both terms are nonnegative (here $\al(d-2)\ge2$ is used). So $q(\rb)\le m\rb$, and as
+$q(\rb)>0$ and $\rb>0$ this forces $m>0$. Put
+\[
+\delta=\frac{q(\rb)}{2m},\qquad \rho=\rb-\delta .
+\]
+Then $\delta>0$, and $\delta\le\frac{\rb}{2}$ because $2m\delta=q(\rb)\le m\rb$. Hence
+$0<\frac{\rb}{2}\le\rho<\rb$. Finally, expanding the quadratic,
+\[
+q(\rb-\delta)=q(\rb)-m\delta+2d(1-c)\delta^2\ge q(\rb)-\frac{q(\rb)}{2}=\frac{q(\rb)}{2}>0 .
+\]
+\end{proof}
+
+\begin{lemma}[\lean{admissible_of_window}]\label{lem:win}
+Let $d>2$, $1<\ga<2$, $\al>0$, $\al(d-2)\ge2$, $c\ga=2(\ga-1)$, so that $0<c<1$. Let
+$0<\rho<\rb$ with $2\rho<c\al(d-2)$ and $q(\rho)>0$. Then $\al$ is admissible.
+\end{lemma}
+\begin{proof}
+We apply Proposition~\ref{prop:R} with $\zeta=1$ and this $\rho$, and choose $\si$. By
+Lemma~\ref{lem:rb}, $\rho<1$; by Lemma~\ref{lem:r1rb}, (R1) holds; and by Lemma~\ref{lem:f3},
+\begin{equation}\label{eq:f3}
+c\al d\rho<2(\al+1).
+\end{equation}
+Put
+\[
+D_3=(d-2)(\al+1)-d\rho^2,\qquad D_4=d(\al+1)-d\rho^2 .
+\]
+Both are positive: $(d-2)(\al+1)\ge d>d\rho^2$. Also $(d-2)c\al-2\rho>0$ by hypothesis. Define
+\[
+\si_{lo}=\frac{(d-2)c\al-2\rho}{c\al\,D_3}>0 ,
+\]
+so that $\si_{lo}\cdot c\al D_3=(d-2)c\al-2\rho$. Three upper bounds are compared with it.
+
+\emph{$\si_{lo}<\dfrac{2}{\al d(1+\rho)}$.} Cross-multiplying, this is
+$\bigl((d-2)c\al-2\rho\bigr)\al d(1+\rho)<2c\al D_3$, and
+\[
+2c\al D_3-\bigl((d-2)c\al-2\rho\bigr)\al d(1+\rho)=\al\,q(\rho)>0 .
+\]
+
+\emph{$\si_{lo}<\dfrac1{\al+1}$.} Cross-multiplying, this is
+$\bigl((d-2)c\al-2\rho\bigr)(\al+1)<c\al D_3$, and
+\[
+c\al D_3-\bigl((d-2)c\al-2\rho\bigr)(\al+1)=\rho\,\bigl(2(\al+1)-c\al d\rho\bigr)>0
+\]
+by~\eqref{eq:f3}.
+
+\emph{$\si_{lo}<\dfrac{dc\al-2\rho}{c\al D_4}$.} Cross-multiplying,
+\[
+(dc\al-2\rho)\,c\al D_3-\bigl((d-2)c\al-2\rho\bigr)\,c\al D_4
+=c\al\cdot2\rho\,\bigl(2(\al+1)-c\al d\rho\bigr)>0
+\]
+by~\eqref{eq:f3}.
+
+So $\si_{lo}$ is less than the minimum of the three bounds, and there is $\si$ strictly between.
+For this $\si$: $\si>\si_{lo}>0$, and
+\begin{align*}
+&\si\cdot\al d(1+\rho)<2, &&\text{the first part of (R2), and with it (R5) for $\zeta=1$;}\\
+&\si\,(\al+1)<1, &&\text{the second part of (R2);}\\
+&\si\cdot c\al D_4<dc\al-2\rho, &&\text{which rearranges to (R4), with strict inequality;}\\
+&(d-2)c\al-2\rho<\si\cdot c\al D_3, &&\text{which rearranges to (R3).}
+\end{align*}
+For the last two, expand: (R3) is
+$(d-2)c\al-(d-2)(\al+1)\si\,c\al<2\rho-c\al d\rho^2\si$, that is,
+$(d-2)c\al-2\rho<\si\,c\al\bigl((d-2)(\al+1)-d\rho^2\bigr)$, and (R4) is the same computation with
+$d$ in place of $d-2$.
+\end{proof}
+
+\begin{proposition}[\lean{admissible_case1b}]\label{prop:c1b}
+Let $d>2$, $1<\ga<2$, $\al>0$, $\al(d-2)\ge2$, $\rb\le\frac{c\al(d-2)}{2}$ and $\al<T(\ga,d)$. Then
+$\al$ is admissible.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:qrb}, $q(\rb)>0$. By Lemma~\ref{lem:rho} there is $\rho$ with $0<\rho<\rb$ and
+$q(\rho)>0$. Then $2\rho<2\rb\le c\al(d-2)$, and Lemma~\ref{lem:win} applies.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:A}}\label{sec:A}
+
+\Lean{admissible_of_lt_threshold}
+
+Let $d>2$, $1<\ga<2$ and $0<\al<T(\ga,d)$. If $\al(d-2)<2$, Proposition~\ref{prop:c0} applies.
+Otherwise $\al(d-2)\ge2$. If $\frac{c\al(d-2)}{2}<\rb$, Proposition~\ref{prop:c1a} applies. If
+not, $\rb\le\frac{c\al(d-2)}{2}$, and Proposition~\ref{prop:c1b} applies; this is the only place
+where $\al<T$ is used. \qed
+
+\section*{Correspondence with the Lean file}
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.2\textwidth}p{0.42\textwidth}p{0.3\textwidth}@{}}
+\toprule
+Here & Lean declaration & Role\\
+\midrule
+Lemmas \ref{lem:s}--\ref{lem:gap} & \lean{four_lt_s}, \lean{den_pos}, \lean{threshold_den_ne}, \lean{gap_den_pos} & signs\\
+Lemma \ref{lem:tsub} & \lean{threshold_sub} & the identity for $T-\frac{2}{d-2}$\\
+Theorem \ref{thm:B} & \lean{two_div_lt_threshold} & the remark\\
+Lemmas \ref{lem:r1}--\ref{lem:r3} & \lean{reduced_first}, \lean{reduced_second}, \lean{reduced_third} & conditions (36)--(50)\\
+Proposition \ref{prop:R} & \lean{admissible_of_reduced} & the reduction\\
+Proposition \ref{prop:c0} & \lean{admissible_case0} & $\up=0$\\
+Lemmas \ref{lem:rb}, \ref{lem:r1rb} & \lean{rhoB_pos}, \lean{rhoB_lt}, \lean{r1_of_lt_rhoB} & facts about $\rb$\\
+Proposition \ref{prop:c1a} & \lean{admissible_case1a} & explicit $\rho$, $\si$\\
+Lemma \ref{lem:qrb} & \lean{qc_rhoB_pos} & where $\al<T$ enters\\
+Lemma \ref{lem:f3} & \lean{fact_three} & a bound from $q(\rho)>0$\\
+Lemma \ref{lem:rho} & \lean{exists_rho} & the Newton step\\
+Lemma \ref{lem:win} & \lean{admissible_of_window} & the choice of $\si$\\
+Proposition \ref{prop:c1b} & \lean{admissible_case1b} & \\
+Theorem \ref{thm:A} & \lean{admissible_of_lt_threshold} & the three cases\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent The private declarations live in the namespace
+\lean{Papers.GomesPimentelSanchezMorgado2015.ParameterLemma}; the two theorems are restated under
+\lean{SubquadraticMFGParameters.Theorems}, the names of the challenge.
+
+\end{document}

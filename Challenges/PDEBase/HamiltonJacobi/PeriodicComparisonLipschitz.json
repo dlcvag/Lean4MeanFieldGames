@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.PeriodicComparisonLipschitz",
+  "solution_module": "PDEBase.HamiltonJacobi.PeriodicComparisonLipschitz",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.periodic_viscosity_le_of_lip_left",
+    "PDEBase.HamiltonJacobi.periodic_viscosity_le_of_lip_right",
+    "PDEBase.HamiltonJacobi.periodic_viscosity_unique_of_lip_left"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

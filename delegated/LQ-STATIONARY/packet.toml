@@ -1,0 +1,10 @@
+id = "LQ-STATIONARY"
+assigned_to = "antigravity"
+priority = 44
+tasks = ["LQ-STATIONARY"]
+allowed_paths = [
+  "lean/MFG/LinearQuadratic/StationaryIsotropic.lean",
+  "lean/MFG/LinearQuadratic/TorusQuadratic.lean",
+  "docs/proposals/LQ-STATIONARY.md",
+  "delegated/LQ-STATIONARY/REPORT.md"
+]

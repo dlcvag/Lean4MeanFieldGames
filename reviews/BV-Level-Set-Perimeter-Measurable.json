@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "fd9ba649c77ae0062b05c1d7f7d4091a1de8a90800583f49c7a7f641ee604b2e",
+    "comparison": "reviews/BV-Level-Set-Perimeter-Measurable.comparison.md",
+    "comparison_sha256": "58ea4410368e76bde43aaeb84609dbf7284fd8172e70824026eb0de6b7367c1b",
+    "reviewed_commit": "d4a01583e56eb8cfff0c3038f2fe35439c96ddcc",
+    "date": "2026-11-22T09:43:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fd9ba649c77ae0062b05c1d7f7d4091a1de8a90800583f49c7a7f641ee604b2e",
+    "comparison": "reviews/BV-Level-Set-Perimeter-Measurable.antigravity.comparison.md",
+    "comparison_sha256": "545c4bbc36ef004b9e071690550fb138302f065196eefbbb31ae79abfb20a36a",
+    "reviewed_commit": "8ee165b7721830476727f99ca0f0c99b0dacdbaa",
+    "date": "2026-11-24T21:45:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fd9ba649c77ae0062b05c1d7f7d4091a1de8a90800583f49c7a7f641ee604b2e",
+    "comparison": "reviews/BV-Level-Set-Perimeter-Measurable.antigravity.comparison.md",
+    "comparison_sha256": "c56833fa6c48e01efdd4215d8c9da45e547a7e61eec4db822a92a59870f3d310",
+    "reviewed_commit": "3edca8f3b70e3fd9b07edd605c1da48723a966e4",
+    "date": "2026-12-09T17:28:47+00:00"
+  }
+]

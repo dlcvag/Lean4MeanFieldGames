@@ -1,0 +1,4 @@
+id = "CONVEX-SUBGRADIENT"
+assigned_to = "antigravity"
+tasks = ["SUBGRADIENT-GRADIENT", "SUBGRADIENT-C1"]
+allowed_paths = ["lean/AnalysisBase/Convex/Subgradient.lean", "delegated/CONVEX-SUBGRADIENT/REPORT.md"]

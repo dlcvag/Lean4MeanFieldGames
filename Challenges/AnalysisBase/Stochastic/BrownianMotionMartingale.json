@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianMotionMartingale",
+  "solution_module": "AnalysisBase.Stochastic.BrownianMotionMartingale",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.indep_sub_natural",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.martingale_natural",
+    "AnalysisBase.Stochastic.IsPreBrownianMotion.martingale_norm_sq_sub_natural"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

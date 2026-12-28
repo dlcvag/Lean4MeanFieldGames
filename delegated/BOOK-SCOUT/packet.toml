@@ -1,0 +1,4 @@
+id = "BOOK-SCOUT"
+assigned_to = "codex"
+tasks = ["BOOK-SCOUT"]
+allowed_paths = ["paper_registry/inventory/Brezis2011-classified.csv", "paper_registry/inventory/EvansGariepy1992-classified.csv", "docs/BOOK_COVERAGE.md", "delegated/BOOK-SCOUT/REPORT.md"]

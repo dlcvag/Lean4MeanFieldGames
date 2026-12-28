@@ -1,0 +1,14 @@
+id = "PARABOLIC-SCHAUDER-VARIABLE-COEFFICIENTS"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["PARABOLIC-SCHAUDER-VARIABLE-COEFFICIENTS"]
+allowed_paths = [
+  "lean/AnalysisBase/Holder/ParabolicInterpolation.lean",
+  "lean/AnalysisBase/Holder/ParabolicSmoothMul.lean",
+  "lean/PDEBase/Parabolic/ParabolicC2HolderMaximum.lean",
+  "lean/PDEBase/Parabolic/SchauderVariableCoefficients.lean",
+  "lean/PDEBase/Parabolic/SchauderLocalization.lean",
+  "docs/proposals/PARABOLIC-SCHAUDER-VARIABLE-COEFFICIENTS.md",
+  "bibliography/proposed.bib",
+  "delegated/PARABOLIC-SCHAUDER-VARIABLE-COEFFICIENTS/REPORT.md",
+]

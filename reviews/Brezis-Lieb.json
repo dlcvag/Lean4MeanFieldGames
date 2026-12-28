@@ -1,0 +1,55 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "08570fc650c141b950b11ad2b5ec980a10dca43281297a587a05a07e30cad9bd",
+    "comparison": "reviews/Brezis-Lieb.comparison.md",
+    "reviewed_commit": "5d3bd7af0d3994491efac814bd3b23f334dff843",
+    "date": "2026-11-04T03:51:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "08570fc650c141b950b11ad2b5ec980a10dca43281297a587a05a07e30cad9bd",
+    "comparison": "reviews/Brezis-Lieb.comparison.md",
+    "reviewed_commit": "d52439cd10ac9c31baeb1a34396410ea90eac489",
+    "date": "2026-11-04T04:59:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f200aa1e637e404a53515848fa6c8bde404e155400deccb42a2fb3e046680ffa",
+    "comparison": "reviews/Brezis-Lieb.comparison.md",
+    "comparison_sha256": "212c04abcf25468b72958a6a607af68954e34fd48765f5d640acaccf8cfe0d34",
+    "reviewed_commit": "3ec5e74a4ce36c6c31d53be6d2092f56dfd1f77e",
+    "date": "2026-11-10T17:41:17+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f200aa1e637e404a53515848fa6c8bde404e155400deccb42a2fb3e046680ffa",
+    "comparison": "reviews/Brezis-Lieb.codex.comparison.md",
+    "comparison_sha256": "2ca8fd15fb239d12503a887ce5f220d356e6b4af684576a8cefc0a8a6c9a224f",
+    "reviewed_commit": "4c52a5b07dfe0659a2019fc117c41df1072fce6e",
+    "date": "2026-11-27T11:22:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f200aa1e637e404a53515848fa6c8bde404e155400deccb42a2fb3e046680ffa",
+    "comparison": "reviews/Brezis-Lieb.codex.comparison.md",
+    "comparison_sha256": "09ae10010dc333ea67d38f9836e8fa200feda62a11b1cebd5c618712c7ae577a",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  }
+]

@@ -1,0 +1,15 @@
+id = "INTERVAL-STURM-LIOUVILLE-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["INTERVAL-STURM-LIOUVILLE-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/Interval-Sturm-Liouville-Dirichlet-Weak-Solution.md",
+  "vault/PDEBase/Elliptic/Interval-Sturm-Liouville-Dirichlet-H2-Regularity.md",
+  "vault/PDEBase/Elliptic/Interval-Sturm-Liouville-Dirichlet-Classical-Regularity.md",
+  "vault/PDEBase/Elliptic/Interval-Neumann-Homogeneous-Solution.md",
+  "vault/PDEBase/Elliptic/Interval-Neumann-Inhomogeneous-Solution.md",
+  "vault/PDEBase/Elliptic/Interval-Neumann-Classical-Regularity.md",
+  "Challenges/PDEBase/Elliptic/IntervalSturmLiouville.lean",
+  "Challenges/PDEBase/Elliptic/IntervalSturmLiouville.json",
+  "delegated/INTERVAL-STURM-LIOUVILLE-CONTRACT/REPORT.md",
+]

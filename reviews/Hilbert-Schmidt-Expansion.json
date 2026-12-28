@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c77e8490850b015b9118ca0077d22f327a1450dae2a71c3e973de9061062953b",
+    "comparison": "reviews/Hilbert-Schmidt-Expansion.comparison.md",
+    "comparison_sha256": "15d39f828ed312cb5230f7e53a488ee742c73060182592192f01c886a679f063",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c77e8490850b015b9118ca0077d22f327a1450dae2a71c3e973de9061062953b",
+    "comparison": "reviews/Hilbert-Schmidt-Expansion.comparison.md",
+    "comparison_sha256": "b8565a71a63bafb5b8e3562d74181e1501dabaeed69023c5b6195b0ce421627d",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c77e8490850b015b9118ca0077d22f327a1450dae2a71c3e973de9061062953b",
+    "comparison": "reviews/Hilbert-Schmidt-Expansion.claude.comparison.md",
+    "comparison_sha256": "86c722f58c1f14a51d2aecd62605b0f08e6cceb30866845e113711aef6792275",
+    "reviewed_commit": "b2cc78e18c2358931eb70121d1a1be134db8f6a4",
+    "date": "2026-12-04T15:59:05+00:00"
+  }
+]

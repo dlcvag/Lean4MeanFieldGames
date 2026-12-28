@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "52ac4d25e0a61c8b817e6a7cefe90efd039fb9222c91f80a4b377f1eb0b401d2",
+    "comparison": "reviews/Torus-Sobolev-Translation-Estimate-Top.comparison.md",
+    "comparison_sha256": "06ba841def035de630bc087bde1a6867ac5d6fc6b416f87be0cc8378c17cc8de",
+    "reviewed_commit": "c785ee0617890e08339acabba8b730f7540cb1d7",
+    "date": "2026-11-28T07:13:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "52ac4d25e0a61c8b817e6a7cefe90efd039fb9222c91f80a4b377f1eb0b401d2",
+    "comparison": "reviews/Torus-Sobolev-Translation-Estimate-Top.claude.comparison.md",
+    "comparison_sha256": "47df11cdccc2660be0b0554ee414e16eafa51a8c7a2a04f1419c32487040872c",
+    "reviewed_commit": "776179135d0cf331e0527fd737d5764602982248",
+    "date": "2026-11-29T01:43:07+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoStepEstimate",
+  "solution_module": "AnalysisBase.Stochastic.ItoStepEstimate",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.measure_abs_sum_mul_inc_ge_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

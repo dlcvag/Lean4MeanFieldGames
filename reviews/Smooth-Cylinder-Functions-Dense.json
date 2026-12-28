@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "80bb74533c19c5cc3586a69c46f9d3279c31bb81b52b37f10699053ddcf31d8a",
+    "comparison": "reviews/Smooth-Cylinder-Functions-Dense.codex.comparison.md",
+    "comparison_sha256": "2ec9f89253b14504c84cb5917aa5eb4a69f8991e2e9a830dbfd86f63dad69f07",
+    "reviewed_commit": "ce0c5e60ad49b05510921faa7adb6f3371343452",
+    "date": "2026-12-19T07:32:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "80bb74533c19c5cc3586a69c46f9d3279c31bb81b52b37f10699053ddcf31d8a",
+    "comparison": "reviews/Smooth-Cylinder-Functions-Dense.antigravity.comparison.md",
+    "comparison_sha256": "9d788aec4ff088c99afddabb0b51838f827cce1b7435ad5d65889d7320f214b6",
+    "reviewed_commit": "9b79bfd859a2a459f48b6f693c60f423e506dc59",
+    "date": "2026-12-19T09:21:07+00:00"
+  }
+]

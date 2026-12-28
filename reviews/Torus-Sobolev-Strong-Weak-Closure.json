@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2da005735d659fb7fb6256698c0c6c0e1862169ac42b823c37911b99c8d6ec3d",
+    "comparison": "reviews/Torus-Sobolev-Strong-Weak-Closure.comparison.md",
+    "reviewed_commit": "a918c0c0a3857d0a302624ec1e1b02d8a8a129df",
+    "date": "2026-11-04T15:55:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "691d1a31aaee3831e757431f9f56355aea806cc2780c6cb0b203ed30c1357b45",
+    "comparison": "reviews/Torus-Sobolev-Strong-Weak-Closure.comparison.md",
+    "comparison_sha256": "224da74de426c1e58071025139fb5a534d1d2c1d908ba77cf2671f733db259fa",
+    "reviewed_commit": "ed55766b7bf86f1c5d4d7ea31938c0b07bbdc8b2",
+    "date": "2026-11-10T21:29:21+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "691d1a31aaee3831e757431f9f56355aea806cc2780c6cb0b203ed30c1357b45",
+    "date": "2026-11-19T18:14:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "691d1a31aaee3831e757431f9f56355aea806cc2780c6cb0b203ed30c1357b45",
+    "comparison": "reviews/Torus-Sobolev-Strong-Weak-Closure.comparison.md",
+    "comparison_sha256": "6125d9d535b6625c353df4b06c8d53a767465a77ba218133dcbf354150f17bac",
+    "reviewed_commit": "2f11c1fc59a44951923cbbdbd7efc6541ad57428",
+    "date": "2026-12-08T13:54:44+00:00"
+  }
+]

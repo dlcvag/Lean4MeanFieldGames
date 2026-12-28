@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bb1d6fd969d32cc01144ce3017f9a7624b6ee23507daea344d921cb5c63bdf81",
+    "comparison": "reviews/Lax-Oleinik-Semigroup-Properties.codex.comparison.md",
+    "comparison_sha256": "0e514fc94fa5ae3fd1d4946151e82b5f3e878ea1edafab060529314dc9075f9b",
+    "reviewed_commit": "e05186202d26cd08bd4dcf6fd89af92db150c87f",
+    "date": "2026-12-13T02:28:34+00:00"
+  }
+]

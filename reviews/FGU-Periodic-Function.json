@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5b31a33532daa5d9b0721d52175df6b65874fcf2ea5e15fe6c782125a60c0c1e",
+    "comparison": "reviews/FGU-Periodic-Function.comparison.md",
+    "reviewed_commit": "dac24888e869067eece91d2a3a5b52aca02ae76e",
+    "date": "2026-11-04T03:51:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9206f8f4251991db1afef3c40ff61b4c96026c46c676dee26668e443b0ad0246",
+    "comparison": "reviews/FGU-Periodic-Function.comparison.md",
+    "comparison_sha256": "f1f7d8768732a96f1e331903372299cb142a852c5b3e2591c219d3a1539ef9f4",
+    "reviewed_commit": "ce1ca7d380b482c004828f714d7ea96c58d8cbde",
+    "date": "2026-11-10T22:14:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "adc1be27c5604d415cff80395fa1110cd4bbfa3ce85e8a66a325dd0c43c888a7",
+    "comparison": "reviews/FGU-Periodic-Function.antigravity.comparison.md",
+    "comparison_sha256": "e84781aa4314f8af5e599ad95020f097cfc2ec63711ae9fd8c577bcebe8ae323",
+    "reviewed_commit": "9d13e4e59010d9139f03b18ef41e62ccfa9f14b7",
+    "date": "2026-11-28T11:14:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "adc1be27c5604d415cff80395fa1110cd4bbfa3ce85e8a66a325dd0c43c888a7",
+    "comparison": "reviews/FGU-Periodic-Function.codex.comparison.md",
+    "comparison_sha256": "27d0c2fecbd1b5707b3b59730b0d537f584be952eaa54d1c4cbe0fb4649532f9",
+    "reviewed_commit": "87c6dd052a630254591c7a921c14904cc5e58120",
+    "date": "2026-11-28T15:38:44+00:00"
+  }
+]

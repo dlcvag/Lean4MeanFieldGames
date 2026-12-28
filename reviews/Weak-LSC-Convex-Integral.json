@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c3c09c2a40ee9e692f9a6a4f8aef90127d9f0e0593a183aae3e3bea4d749d5e2",
+    "comparison": "reviews/Weak-LSC-Convex-Integral.comparison.md",
+    "reviewed_commit": "68cf8c8fd4bcfb180956848577732d273f0c4b4a",
+    "date": "2026-11-03T08:08:16+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "c3c09c2a40ee9e692f9a6a4f8aef90127d9f0e0593a183aae3e3bea4d749d5e2",
+    "date": "2026-11-03T17:56:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c3c09c2a40ee9e692f9a6a4f8aef90127d9f0e0593a183aae3e3bea4d749d5e2",
+    "comparison": "reviews/Weak-LSC-Convex-Integral.comparison.md",
+    "reviewed_commit": "4ca5cc748c087082c3332deb8a173b6b298d8d77",
+    "date": "2026-11-03T18:07:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "45badbe4062e0ef59e8ee975e776063f25d08fa3007952156977dd62a745067b",
+    "comparison": "reviews/Weak-LSC-Convex-Integral.comparison.md",
+    "reviewed_commit": "73191c9de0ad1dec4289a402440d05506edc29fb",
+    "date": "2026-11-10T15:42:34+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "45badbe4062e0ef59e8ee975e776063f25d08fa3007952156977dd62a745067b",
+    "date": "2026-11-20T11:25:57+00:00"
+  }
+]

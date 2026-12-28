@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.VectorPairing",
+  "solution_module": "AnalysisBase.Lp.VectorPairing",
+  "theorem_names": [
+    "AnalysisBase.Lp.norm_inner_lpPairing_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.StaticComparison",
+  "solution_module": "PDEBase.HamiltonJacobi.StaticComparison",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.staticViscosity_comparison",
+    "PDEBase.HamiltonJacobi.staticViscosity_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

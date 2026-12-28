@@ -1,0 +1,15 @@
+id = "FRIEDMAN-RIEMANN-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-RIEMANN-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Box-Lebesgue-Criterion-Riemann-Integrability.md",
+  "vault/AnalysisBase/Lp/Box-Riemann-Integrable-Bounded-And-Continuous-AE.md",
+  "vault/AnalysisBase/Lp/Box-Riemann-Integral-Eq-Lebesgue-Integral.md",
+  "vault/AnalysisBase/Lp/Riemann-Interval-Iff-Bounded-And-Continuous-AE.md",
+  "vault/AnalysisBase/Lp/Riemann-Integral-Eq-Lebesgue-Integral.md",
+  "vault/AnalysisBase/Lp/Lebesgue-Criterion-Riemann-Integrability.md",
+  "Challenges/AnalysisBase/Lp/RiemannLebesgue.lean",
+  "Challenges/AnalysisBase/Lp/RiemannLebesgue.json",
+  "delegated/FRIEDMAN-RIEMANN-CONTRACT/REPORT.md",
+]

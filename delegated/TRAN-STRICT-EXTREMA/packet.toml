@@ -1,0 +1,9 @@
+id = "TRAN-STRICT-EXTREMA"
+assigned_to = "antigravity"
+priority = 81
+tasks = ["TRAN-STRICT-EXTREMA"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/StrictExtremaStability.lean",
+  "docs/proposals/TRAN-STRICT-EXTREMA.md",
+  "delegated/TRAN-STRICT-EXTREMA/REPORT.md"
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-cylinder",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ed7b7e2dbda89d0fd63bed95e0e8a3e121acaf974033e8784eec3ac4ac3206a0",
+    "comparison": "reviews/Cylinder-Weak-Space-Derivative-Unique.comparison.md",
+    "reviewed_commit": "0e01d49ab4f463743256c79c410e04f504e9de5e",
+    "date": "2026-11-04T15:01:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "57fd68e5a858167c70d8f9704ce80da95f7240c5aa530d3a2655d5d8b8508c81",
+    "comparison": "reviews/Cylinder-Weak-Space-Derivative-Unique.comparison.md",
+    "comparison_sha256": "5c1818a78f25e99e201ef6129c7bbaaecfc068e26234961cb40f7598a8b7c04a",
+    "reviewed_commit": "94a7f28161b52a99245724b6a66eb7d3e23495e3",
+    "date": "2026-11-10T20:35:06+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "57fd68e5a858167c70d8f9704ce80da95f7240c5aa530d3a2655d5d8b8508c81",
+    "date": "2026-11-19T10:32:38+00:00"
+  }
+]

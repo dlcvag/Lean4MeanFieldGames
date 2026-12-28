@@ -1,0 +1,42 @@
+# The texts of the bibliography held in `literature/`, which isn't in Git, for checking the anchors
+# of notes' references (`tools/references.py`, `mfg.py references`). For each key: `file`, the
+# text's path under `literature/`; `page_offset`, its PDF page minus its printed page; and, for a
+# scan with no text layer, `text`, a text file with `=== PDF page N ===` markers. Only what's
+# listed is checked, and only on a machine that holds the file. A text in several volumes has
+# `volumes`, a table of these for each volume, and its loci begin with the volume, as "Vol. I,".
+
+[brezisFunctionalAnalysisSobolev2010]
+file = "books/foundations/Brezis2011.pdf"
+page_offset = 15
+
+[evansgariepy2015]
+file = "books/foundations/EvansGariepy2015.pdf"
+page_offset = 16
+
+[FollandRealAnalysis]
+file = "books/foundations/Folland1999.pdf"
+text = "books/foundations/Folland1999.txt"
+page_offset = 13
+
+[Bog07.volumes.I]
+file = "books/foundations/Bog07-Vol1.pdf"
+page_offset = 15
+
+[Bog07.volumes.II]
+file = "books/foundations/Bog07-Vol2.pdf"
+page_offset = 11
+
+[GPV]
+file = "books/GomesPimentelVoskanyan2016.pdf"
+page_offset = 0
+
+# The arXiv version, 2606.28378, built with pdflatex from its source (`src/`), whose pages are
+# numbered from 1. The `main.pdf` beside that folder is an earlier draft.
+[gomesExistenceStructureFirstOrder2026]
+file = "papers/GomesUcer2026/arxiv-2606.28378/main.pdf"
+page_offset = 0
+
+[Ekeland]
+file = "books/foundations/EkelandTemam1999.pdf"
+text = "books/foundations/EkelandTemam1999.txt"
+page_offset = 15

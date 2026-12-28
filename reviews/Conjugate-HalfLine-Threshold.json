@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-affine-power",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1f46beab1cc47ab11d8ead62b4c9e04c957a033c7974be7aca27194d0285bf9f",
+    "comparison": "reviews/Conjugate-HalfLine-Threshold.comparison.md",
+    "reviewed_commit": "70a32a944c31e1e1b4552b54842ce479bfd6902a",
+    "date": "2026-11-04T05:35:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c4966d06c4ec866a2a1998e4bae7a59d49caf89fc5d3d06af4e8637e6121d825",
+    "comparison": "reviews/Conjugate-HalfLine-Threshold.comparison.md",
+    "reviewed_commit": "37c5e4333d061acf18df914059006414c7a0f977",
+    "date": "2026-11-10T12:47:37+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "c4966d06c4ec866a2a1998e4bae7a59d49caf89fc5d3d06af4e8637e6121d825",
+    "date": "2026-11-20T03:43:33+00:00"
+  }
+]

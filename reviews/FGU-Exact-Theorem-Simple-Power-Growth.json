@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9014d9df07a857b07806b5ff2138171051b29c3610c9bf0ff9093dd84d418a95",
+    "comparison": "reviews/FGU-Exact-Theorem-Simple-Power-Growth.codex.comparison.md",
+    "comparison_sha256": "fb6f8adac0c3135a8e8b225abf7b2c42e7cd82b06864ed8da49dc6c2c602ddd4",
+    "reviewed_commit": "427de72ae5ec894a080cdcd708eef7edb32ab29e",
+    "date": "2026-12-26T19:01:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0e255e3d6885ffd37dc1356ec10c8f87e3ab31008868b185bcdb64018ba55630",
+    "comparison": "reviews/FGU-Exact-Theorem-Simple-Power-Growth.codex.comparison.md",
+    "comparison_sha256": "001cca95589cbb656a603985136d07788b300fd4fcf34e3971445104548e1941",
+    "reviewed_commit": "8659b4c4a282d6d7c723a9242c98c88174900dca",
+    "date": "2026-12-26T20:09:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0e255e3d6885ffd37dc1356ec10c8f87e3ab31008868b185bcdb64018ba55630",
+    "comparison": "reviews/FGU-Exact-Theorem-Simple-Power-Growth.antigravity.comparison.md",
+    "comparison_sha256": "8682c77f41eb088ef6e018bb939b8bc2cdb0fec8f675e20eb9fdb13227594ccd",
+    "reviewed_commit": "3b6c695f1d955b6fa8c8226d81c4837dae4a6310",
+    "date": "2026-12-26T21:48:44+00:00"
+  }
+]

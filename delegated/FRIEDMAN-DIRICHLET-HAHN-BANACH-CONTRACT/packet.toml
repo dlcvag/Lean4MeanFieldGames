@@ -1,0 +1,12 @@
+id = "FRIEDMAN-DIRICHLET-HAHN-BANACH-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-DIRICHLET-HAHN-BANACH-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/Laplace-Green-Function.md",
+  "vault/PDEBase/Elliptic/Exterior-Reflection-Condition.md",
+  "vault/PDEBase/Elliptic/Planar-Green-Function-Existence.md",
+  "Challenges/PDEBase/Elliptic/GreenFunction.lean",
+  "Challenges/PDEBase/Elliptic/GreenFunction.json",
+  "delegated/FRIEDMAN-DIRICHLET-HAHN-BANACH-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,10 @@
+id = "EG-CAPACITY-BASICS"
+assigned_to = "antigravity"
+priority = 55
+tasks = ["EG-CAPACITY-BASICS"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/Capacity.lean",
+  "lean/AnalysisBase/Sobolev/CapacitySpace.lean",
+  "docs/proposals/EG-CAPACITY-BASICS.md",
+  "delegated/EG-CAPACITY-BASICS/REPORT.md"
+]

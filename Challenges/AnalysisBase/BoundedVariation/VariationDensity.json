@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.VariationDensity",
+  "solution_module": "AnalysisBase.BoundedVariation.VariationDensity",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.variation_lowerSemicontinuous",
+    "AnalysisBase.BoundedVariation.variation_le_lintegral_fderiv_norm",
+    "AnalysisBase.BoundedVariation.smooth_l1_approximation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

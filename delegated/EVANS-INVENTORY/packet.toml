@@ -1,0 +1,8 @@
+id = "EVANS-INVENTORY"
+assigned_to = "antigravity"
+tasks = ["EVANS-INVENTORY"]
+allowed_paths = [
+  "paper_registry/inventory/Evans2010.csv",
+  "paper_registry/inventory/Evans2010-classified.csv",
+  "delegated/EVANS-INVENTORY/REPORT.md",
+]

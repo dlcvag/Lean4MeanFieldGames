@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "91d2f25820f4b9ed6ed8b43134c11be72fc746ce94cbdeacd2c375a2aa02764d",
+    "comparison": "reviews/Lagrangian-Perturbation-Duality-Equivalence.comparison.md",
+    "comparison_sha256": "028165ee69c435175baae445f3930c8daf03ac200ef4d165f99b494db3235492",
+    "reviewed_commit": "0facf40fd5ffdd49557f957042c3875260713108",
+    "date": "2026-11-24T14:50:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "91d2f25820f4b9ed6ed8b43134c11be72fc746ce94cbdeacd2c375a2aa02764d",
+    "comparison": "reviews/Lagrangian-Perturbation-Duality-Equivalence.comparison.md",
+    "comparison_sha256": "5c9284820e95db0cf251fe54d9cfdc514500e23499c8ca41861d28f782375524",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "91d2f25820f4b9ed6ed8b43134c11be72fc746ce94cbdeacd2c375a2aa02764d",
+    "comparison": "reviews/Lagrangian-Perturbation-Duality-Equivalence.claude.comparison.md",
+    "comparison_sha256": "773f90ce9109c947e3c4a7a0384f95b1f3cfe056becae42ecdbf4c3fa011ae5d",
+    "reviewed_commit": "ab54feabb8451ce443d7cee7c6ab48b04232fc84",
+    "date": "2026-12-04T13:12:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-3",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "91d2f25820f4b9ed6ed8b43134c11be72fc746ce94cbdeacd2c375a2aa02764d",
+    "comparison": "reviews/Lagrangian-Perturbation-Duality-Equivalence.claude.comparison.md",
+    "comparison_sha256": "7bf531e36bc1d3a2123d486395e727dbb0f0435af70f008dad0a6824cbd30841",
+    "reviewed_commit": "b2cc78e18c2358931eb70121d1a1be134db8f6a4",
+    "date": "2026-12-04T15:59:05+00:00"
+  }
+]

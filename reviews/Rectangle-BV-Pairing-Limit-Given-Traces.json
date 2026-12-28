@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "71a44d6634e2aae4817e0a57d66a74eb8320830747fd08b3d6c62f018ee0fbe4",
+    "comparison": "reviews/Rectangle-BV-Pairing-Limit-Given-Traces.codex.comparison.md",
+    "comparison_sha256": "a3af3f12bc9196997cac8b4bcbb23552e95897640fb86efddcb00c65381addfe",
+    "reviewed_commit": "195cf9bb28286575830769cf992ad0b92840e775",
+    "date": "2026-12-11T19:43:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "961556b10cdb646b19d746a0523d6dfdddba183eab6592e6bf55901262c51dfc",
+    "comparison": "reviews/Rectangle-BV-Pairing-Limit-Given-Traces.codex.comparison.md",
+    "comparison_sha256": "254211dab6d3504ffe7122d8003ca188b46493a47c23fbd39d70427a4da3b859",
+    "reviewed_commit": "5ec689f8f3a6a26167f799a57508ef7c64c1e9f7",
+    "date": "2026-12-14T07:28:11+00:00"
+  }
+]

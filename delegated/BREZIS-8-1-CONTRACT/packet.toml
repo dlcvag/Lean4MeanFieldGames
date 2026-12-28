@@ -1,0 +1,14 @@
+id = "BREZIS-8-1-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["BREZIS-8-1-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Space.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Completeness.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Reflexivity.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Separability.md",
+  "vault/AnalysisBase/Sobolev/Interval-H1-Hilbert-Space.md",
+  "Challenges/AnalysisBase/Sobolev/IntervalBanach.lean",
+  "Challenges/AnalysisBase/Sobolev/IntervalBanach.json",
+  "delegated/BREZIS-8-1-CONTRACT/REPORT.md",
+]

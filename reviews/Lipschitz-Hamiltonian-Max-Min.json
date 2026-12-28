@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2d31d7cbf90be648de0c2339eb2e8a1d799921a731fecf9834f53695cf7e4817",
+    "comparison": "reviews/Lipschitz-Hamiltonian-Max-Min.codex.comparison.md",
+    "comparison_sha256": "a6900775d52f77520841ceb63c8f94319442d3e7f99cac1f44b152fdc0b06a33",
+    "reviewed_commit": "d6a9928cd2b3e0d9fa8ac017804dec23da1a3b7d",
+    "date": "2026-12-11T04:14:16+00:00"
+  }
+]

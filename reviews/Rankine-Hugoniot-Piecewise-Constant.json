@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8d4f0426f6628b3531424cbc602b557efefc2a8529c4335544af20bc8027e576",
+    "comparison": "reviews/Rankine-Hugoniot-Piecewise-Constant.comparison.md",
+    "comparison_sha256": "ecc6bfdba2c745a5133b10eb12f3dc67bcbf8c7fa54c5ef2f62139fa0524e60a",
+    "reviewed_commit": "03b0fac43542d7e1d685e4290d4dab38b04a9973",
+    "date": "2026-11-29T01:10:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8d4f0426f6628b3531424cbc602b557efefc2a8529c4335544af20bc8027e576",
+    "comparison": "reviews/Rankine-Hugoniot-Piecewise-Constant.claude.comparison.md",
+    "comparison_sha256": "154b0a6de279e3139b839f5d9436e6a4a0855346fa7f8c803bcb0a90242d9a62",
+    "reviewed_commit": "0030c65cec0c3b192f100650650cba7ec6ce69ce",
+    "date": "2026-11-29T17:32:58+00:00"
+  }
+]

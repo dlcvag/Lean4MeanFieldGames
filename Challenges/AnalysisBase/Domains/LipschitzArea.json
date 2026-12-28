@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.LipschitzArea",
+  "solution_module": "AnalysisBase.Domains.LipschitzArea",
+  "theorem_names": [
+    "AnalysisBase.Domains.surfaceHausdorff_eq_euclideanHausdorffMeasure",
+    "AnalysisBase.Domains.lintegral_surfaceHausdorff_range_graph",
+    "AnalysisBase.Domains.lintegral_boundaryMeasure_ball_of_fits"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

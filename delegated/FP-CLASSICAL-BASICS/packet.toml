@@ -1,0 +1,9 @@
+id = "FP-CLASSICAL-BASICS"
+assigned_to = "antigravity"
+priority = 33
+tasks = ["FP-CLASSICAL-BASICS"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/ClassicalBasics.lean",
+  "docs/proposals/FP-CLASSICAL-BASICS.md",
+  "delegated/FP-CLASSICAL-BASICS/REPORT.md"
+]

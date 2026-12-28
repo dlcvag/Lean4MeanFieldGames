@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2f3fac4a74345c6f0ec8c8dbd9b5bfdce41637e8a22e534f16f93bf1882ad044",
+    "comparison": "reviews/Conjugate-Never-Minus-Infinity.comparison.md",
+    "reviewed_commit": "a802174c74b9ab7061c11b269f24e62f61a620c5",
+    "date": "2026-11-03T11:02:18+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "2f3fac4a74345c6f0ec8c8dbd9b5bfdce41637e8a22e534f16f93bf1882ad044",
+    "date": "2026-11-03T12:39:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2f3fac4a74345c6f0ec8c8dbd9b5bfdce41637e8a22e534f16f93bf1882ad044",
+    "comparison": "reviews/Conjugate-Never-Minus-Infinity.comparison.md",
+    "reviewed_commit": "2728956dc7d787ea43ea4e1e84b67c33ade79f83",
+    "date": "2026-11-03T18:07:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5d8f32f45e9ba60966e2686d89eb2d3370511e8eccb05d700e57ab3047a9a9b8",
+    "comparison": "reviews/Conjugate-Never-Minus-Infinity.comparison.md",
+    "reviewed_commit": "898cfa6060a9e91622795834f291c8748cf3fef1",
+    "date": "2026-11-10T12:57:29+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "5d8f32f45e9ba60966e2686d89eb2d3370511e8eccb05d700e57ab3047a9a9b8",
+    "date": "2026-11-20T03:44:40+00:00"
+  }
+]

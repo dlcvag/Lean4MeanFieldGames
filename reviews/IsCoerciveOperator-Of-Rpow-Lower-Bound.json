@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-vi-dual",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "01536b81c2cc6aa89f0d4ab66cde886ab3630e98331db4b12234f644d6383606",
+    "comparison": "reviews/IsCoerciveOperator-Of-Rpow-Lower-Bound.comparison.md",
+    "reviewed_commit": "349fde3f1d156cfa4a3b8a932de6a9315aeaa57a",
+    "date": "2026-11-04T05:33:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3c57b94ec046c2fa81d4cb0583bc55155ce4370b9ec91cb4679a16ace8934dc2",
+    "comparison": "reviews/IsCoerciveOperator-Of-Rpow-Lower-Bound.comparison.md",
+    "comparison_sha256": "fe04c1973eb44fd4e8e2b822c9c071fd5ed81eceae61bd84868473791b65f9bb",
+    "reviewed_commit": "83acd9f2c49d45086680e6a8446df1b7c1a4776c",
+    "date": "2026-11-10T19:27:06+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "3c57b94ec046c2fa81d4cb0583bc55155ce4370b9ec91cb4679a16ace8934dc2",
+    "date": "2026-11-19T18:13:35+00:00"
+  }
+]

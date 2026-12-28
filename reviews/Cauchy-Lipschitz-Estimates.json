@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "49abb330f2f9f8034efd7e6ad46f29189898f3cebf577a76fbd698be58e12bc7",
+    "comparison": "reviews/Cauchy-Lipschitz-Estimates.comparison.md",
+    "comparison_sha256": "f0d5917ef9972de2663e32b4ada09069278ce348b0e2210c93073c403aa62b43",
+    "reviewed_commit": "91b00c1aed6a62385acb237e1d78bad856de3c13",
+    "date": "2026-11-30T13:19:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a4713e3b1ff1e412436498bc7cc0a8b79fba9380489a4db408a3188c48343738",
+    "comparison": "reviews/Cauchy-Lipschitz-Estimates.comparison.md",
+    "comparison_sha256": "73cbc9ce1546fda43998587def0d92ebdd0e04711efee7dd165ef2d1445d19a6",
+    "reviewed_commit": "dd38c4fa6a73c27c5c3e48fde74f1c6aaccf3131",
+    "date": "2026-12-03T22:34:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a4713e3b1ff1e412436498bc7cc0a8b79fba9380489a4db408a3188c48343738",
+    "comparison": "reviews/Cauchy-Lipschitz-Estimates.codex.comparison.md",
+    "comparison_sha256": "896858d2e49ce22fb5ba8321d42cc9235fe9c1779156dff14a28807571040994",
+    "reviewed_commit": "f3e3666170c610d0ce6ef48797f7f6b9aa1b66d2",
+    "date": "2026-12-03T22:38:44+00:00"
+  }
+]

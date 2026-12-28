@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.EssentialSupSequence",
+  "solution_module": "AnalysisBase.Lp.EssentialSupSequence",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_seq_runningMax_tendsto_ae_upper",
+    "AnalysisBase.Lp.exists_mem_ae_dominating"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

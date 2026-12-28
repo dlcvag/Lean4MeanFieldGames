@@ -1,0 +1,18 @@
+id = "P-ENDPOINT-KOLMOGOROV-RIESZ-TIGHT"
+assigned_to = "codex"
+priority = 30
+model = "gpt-6-astra"
+effort = "ultra"
+tasks = ["P-ENDPOINT-KOLMOGOROV-RIESZ-TIGHT"]
+allowed_paths = [
+  "Challenges/AnalysisBase/Lp/KolmogorovRieszCorollaries.lean",
+  "lean/AnalysisBase/Lp/KolmogorovRiesz.lean",
+  "lean/AnalysisBase/Lp/KolmogorovRieszTop.lean",
+  "lean/AnalysisBase/Lp/KolmogorovRieszCorollaries.lean",
+  "lean/AnalysisBase/Lp/KolmogorovRieszInnerProduct.lean",
+  "vault/AnalysisBase/Lp/Kolmogorov-Riesz-Tight.md",
+  "docs/SPEC_CHANGES.md",
+  "delegated/P-ENDPOINT-KOLMOGOROV-RIESZ-TIGHT/REPORT.md",
+]
+writes_statements = true
+writes_statements_reason = "Owner rulings R12 and R15 (pending_decisions.md): drop the p ≠ ∞ exclusion from the existing statement, with the change logged in docs/SPEC_CHANGES.md."

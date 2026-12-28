@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "efdeb2ae559397b9e0ee8c856b581ebf3c8b3f73f629d52c92767b1629171dc1",
+    "comparison": "reviews/WeakStar-Ball-Metrizable-Iff-Separable.comparison.md",
+    "comparison_sha256": "5d36be4db7924937417101fe872477f9bd039b444c5f2cfe5ece068bb1d538fc",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "efdeb2ae559397b9e0ee8c856b581ebf3c8b3f73f629d52c92767b1629171dc1",
+    "comparison": "reviews/WeakStar-Ball-Metrizable-Iff-Separable.codex.comparison.md",
+    "comparison_sha256": "99d6ca844a297d16ad3044bbcc20cc9d021d434aa9f0d92f3bfd35565e4ab03d",
+    "reviewed_commit": "7fe753d4192d872bc985b8900213dc5234a1ae97",
+    "date": "2026-11-23T07:25:17+00:00"
+  }
+]

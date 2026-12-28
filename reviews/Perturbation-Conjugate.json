@@ -1,0 +1,60 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bbfe363123897ea184d1197da30573adee1b41d89292d5e5cdb555aaaa5b842f",
+    "comparison": "reviews/Perturbation-Conjugate.comparison.md",
+    "reviewed_commit": "4e28330b82c1a0f877c43f7189cbbf0ac7164e51",
+    "date": "2026-11-03T11:21:32+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "bbfe363123897ea184d1197da30573adee1b41d89292d5e5cdb555aaaa5b842f",
+    "date": "2026-11-03T17:56:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bbfe363123897ea184d1197da30573adee1b41d89292d5e5cdb555aaaa5b842f",
+    "comparison": "reviews/Perturbation-Conjugate.comparison.md",
+    "reviewed_commit": "e5518a7cd3dac0627064abf439db0fd8862c4912",
+    "date": "2026-11-03T18:07:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a8aace9c2096a5c3f0b89c9f7697161ebeee2ff1f1e96c5465be129aa0611837",
+    "comparison": "reviews/Perturbation-Conjugate.comparison.md",
+    "reviewed_commit": "0d917b6195140c4f13085368d8b347268815b7fa",
+    "date": "2026-11-10T14:53:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a8aace9c2096a5c3f0b89c9f7697161ebeee2ff1f1e96c5465be129aa0611837",
+    "comparison": "reviews/Perturbation-Conjugate.codex.comparison.md",
+    "comparison_sha256": "d890e69dc23572a10df356ee732d55f372dc14743b116627076920536845212b",
+    "reviewed_commit": "754ca74f5174ef13140874cc7e2a40eb22fc60c9",
+    "date": "2026-11-27T07:44:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a8aace9c2096a5c3f0b89c9f7697161ebeee2ff1f1e96c5465be129aa0611837",
+    "comparison": "reviews/Perturbation-Conjugate.codex.comparison.md",
+    "comparison_sha256": "e7ed5471b9941743d2f2848ed425b535acad93952ca9e177d16ac22ef0892945",
+    "reviewed_commit": "ce05c18e6f87b5a1a1093efe47f500049d8916dc",
+    "date": "2026-12-08T19:36:21+00:00"
+  }
+]

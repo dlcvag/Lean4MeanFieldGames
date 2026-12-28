@@ -1,0 +1,10 @@
+id = "ET-AREA-CONJUGATE"
+assigned_to = "antigravity"
+priority = 75
+tasks = ["ET-AREA-CONJUGATE"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/AreaConjugate.lean",
+  "lean/AnalysisBase/Convex/ApproximateExtremality.lean",
+  "docs/proposals/ET-AREA-CONJUGATE.md",
+  "delegated/ET-AREA-CONJUGATE/REPORT.md"
+]

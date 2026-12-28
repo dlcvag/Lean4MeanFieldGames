@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.ConjugateOptimizer",
+  "solution_module": "AnalysisBase.Convex.ConjugateOptimizer",
+  "theorem_names": [
+    "AnalysisBase.Convex.continuous_conjugate",
+    "AnalysisBase.Convex.conjugate_optimizer",
+    "AnalysisBase.Convex.halfLine_conjugate_optimizer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

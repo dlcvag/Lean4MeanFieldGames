@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.LaxOleinikSemigroup",
+  "solution_module": "PDEBase.Control.LaxOleinikSemigroup",
+  "theorem_names": [
+    "PDEBase.Control.laxOleinikSemigroup_zero",
+    "PDEBase.Control.laxOleinikSemigroup_isPeriodic",
+    "PDEBase.Control.laxOleinikSemigroup_continuous",
+    "PDEBase.Control.laxOleinikSemigroup_add",
+    "PDEBase.Control.laxOleinikSemigroup_mono",
+    "PDEBase.Control.laxOleinikSemigroup_add_const",
+    "PDEBase.Control.laxOleinikSemigroup_iSup_abs_sub_le",
+    "PDEBase.Control.laxOleinikSemigroup_tendstoUniformly_zero",
+    "PDEBase.Control.laxOleinikSemigroup_uniformContinuous_time"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

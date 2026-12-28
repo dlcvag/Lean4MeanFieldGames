@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6876103033679e87786c60a6ffb34dafa8ff7dddac5e8d38921d8f05d4c3abf2",
+    "comparison": "reviews/Euclidean-Legendre-Transform.codex.comparison.md",
+    "comparison_sha256": "c38cc5515c501c2ab961e796e4d4cd60f1470547341d07655fabfca603872a31",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6876103033679e87786c60a6ffb34dafa8ff7dddac5e8d38921d8f05d4c3abf2",
+    "comparison": "reviews/Euclidean-Legendre-Transform.antigravity.comparison.md",
+    "comparison_sha256": "f3e78e9ccdfbef9f8643c604bad9b41bf0516354892740fc849ceda2805b533e",
+    "reviewed_commit": "99c3a942bb88c0c7ccaf919550984f3867d192b8",
+    "date": "2026-12-11T14:05:59+00:00"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1a7d8786986e915ed9870ceac00cd45712ea0f700f6c889a3c7524ed53649c94",
+    "comparison": "reviews/Weak-VI-Polytope.comparison.md",
+    "reviewed_commit": "f62f44bc9fc6071c2190a869047686626c983ff8",
+    "date": "2026-11-02T11:06:56+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "1a7d8786986e915ed9870ceac00cd45712ea0f700f6c889a3c7524ed53649c94",
+    "date": "2026-11-02T15:48:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "15a3979773625aae4a78e9b2f604739425d9371df5fae4ac2dd06bce8c956c2d",
+    "comparison": "reviews/Weak-VI-Polytope.comparison.md",
+    "comparison_sha256": "c42482ab17ffe1304704e64f086c14b6263b2e435f6dc67fb8507d32131aa1aa",
+    "reviewed_commit": "e3bc381b3cf92cc425d32e4f73bc5c7f641411c3",
+    "date": "2026-11-10T19:37:50+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "15a3979773625aae4a78e9b2f604739425d9371df5fae4ac2dd06bce8c956c2d",
+    "date": "2026-11-19T18:14:18+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "872e737da3ce99cb2975fb172694059b3bec8331e2e9e814a0e6ab8e04404eeb",
+    "comparison": "reviews/Mechanical-Hamiltonian-Legendre.codex.comparison.md",
+    "comparison_sha256": "59f3956b4e507720fdc3bab52b9644982e2a1472c642f081495ec608d274a938",
+    "reviewed_commit": "522c01579ee2a18f0ae9e2e5bddb3a8e139dab3e",
+    "date": "2026-12-10T16:22:32+00:00"
+  }
+]

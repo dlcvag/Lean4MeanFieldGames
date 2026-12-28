@@ -1,0 +1,9 @@
+id = "TRAN-MECHANICAL-LEGENDRE"
+assigned_to = "antigravity"
+priority = 115
+tasks = ["TRAN-MECHANICAL-LEGENDRE"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/MechanicalHamiltonian.lean",
+  "docs/proposals/TRAN-MECHANICAL-LEGENDRE.md",
+  "delegated/TRAN-MECHANICAL-LEGENDRE/REPORT.md"
+]

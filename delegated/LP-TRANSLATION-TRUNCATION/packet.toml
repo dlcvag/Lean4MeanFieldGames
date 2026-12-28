@@ -1,0 +1,11 @@
+id = "LP-TRANSLATION-TRUNCATION"
+assigned_to = "antigravity"
+priority = 115
+tasks = ["LP-TRANSLATION-TRUNCATION"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/TranslationContinuity.lean",
+  "lean/AnalysisBase/Lp/Truncation.lean",
+  "lean/AnalysisBase/Lp/CompactSupportNotDense.lean",
+  "docs/proposals/LP-TRANSLATION-TRUNCATION.md",
+  "delegated/LP-TRANSLATION-TRUNCATION/REPORT.md"
+]

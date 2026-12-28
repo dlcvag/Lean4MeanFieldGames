@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a6c8343d395e515105f99e3d290e63b373134be57e4e1b52979eeebd8210c0c9",
+    "comparison": "reviews/Brownian-Motion-Circle-Characteristic-Operator.codex.comparison.md",
+    "comparison_sha256": "96dae7ef52d2f2543f90f47670f4f7b296621ddd4a31aa1269ea58acd0cb2a9a",
+    "reviewed_commit": "450e89ef02a2211bb20f39f4582584ec74dadf19",
+    "date": "2026-12-19T06:43:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a6c8343d395e515105f99e3d290e63b373134be57e4e1b52979eeebd8210c0c9",
+    "comparison": "reviews/Brownian-Motion-Circle-Characteristic-Operator.antigravity.comparison.md",
+    "comparison_sha256": "92d89269e52d9deee5b322d8cae712df3f30070b85663193eaa5e09f3a3f7e57",
+    "reviewed_commit": "6c1e27871e10cbd9538aa79c3131b2b61975a29d",
+    "date": "2026-12-19T08:43:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "65d872319a75b0dd3be021d7ae99dd2459719f7d9253c9045d68d785d7138727",
+    "comparison": "reviews/Brownian-Motion-Circle-Characteristic-Operator.codex.comparison.md",
+    "comparison_sha256": "7134ba7c5ed469934727e2d4f078fd4333c9ee5dd66d73e8b4b581460e05d7af",
+    "reviewed_commit": "b1fefec218fb3cb5a048adf247d25a69cdef5b9a",
+    "date": "2026-12-20T07:21:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c6d42e07027586c2444adbd5203c991912c54e2994b5ceebaa993cbc39ed76c1",
+    "comparison": "reviews/Brownian-Motion-Circle-Characteristic-Operator.codex.comparison.md",
+    "comparison_sha256": "251c5fd44e6bad3d0c19e2ecf0ec23c80679d8d8ee5cae4a52ae5f9bd7e91f32",
+    "reviewed_commit": "b28d7554a716e7ec1d971444f11dfc54701d0bb2",
+    "date": "2026-12-20T09:10:52+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c6d42e07027586c2444adbd5203c991912c54e2994b5ceebaa993cbc39ed76c1",
+    "comparison": "reviews/Brownian-Motion-Circle-Characteristic-Operator.antigravity.comparison.md",
+    "comparison_sha256": "39095238218000138931c2500b479ec7a8fc9b3c015648a758c9209fcafe6ca7",
+    "reviewed_commit": "d25acf7333677b1f71d259302a961d6714e9f37d",
+    "date": "2026-12-20T11:14:55+00:00"
+  }
+]

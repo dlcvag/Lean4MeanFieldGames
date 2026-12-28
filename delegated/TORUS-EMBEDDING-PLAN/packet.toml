@@ -1,0 +1,7 @@
+id = "TORUS-EMBEDDING-PLAN"
+assigned_to = "antigravity"
+tasks = ["TORUS-EMBEDDING-PLAN"]
+allowed_paths = [
+  "docs/TORUS_EMBEDDING_PLAN.md",
+  "delegated/TORUS-EMBEDDING-PLAN/REPORT.md",
+]

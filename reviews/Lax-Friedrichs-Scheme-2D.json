@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a44f94eab5ebce785a1f3f8c4a4bc7a49eee13f751fe22f55433001ca6684999",
+    "comparison": "reviews/Lax-Friedrichs-Scheme-2D.codex.comparison.md",
+    "comparison_sha256": "a0735d8084cb0756453c5921e1c4f7211ded1c52d660676ac57afdf4f2148f89",
+    "reviewed_commit": "3d2495942771236cb0d21bdcda31e73fdd933a68",
+    "date": "2026-12-11T04:20:08+00:00"
+  }
+]

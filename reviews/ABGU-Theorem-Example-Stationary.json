@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7adf7df8d9a911ab3a1e80fb4df1866b5142112093ed642a5b5736c8d82b18d2",
+    "comparison": "reviews/ABGU-Theorem-Example-Stationary.comparison.md",
+    "comparison_sha256": "1b5576ce4c9837de0c5ffbb4e16946b09ccfa253baa3de63cab9287e12ac94da",
+    "reviewed_commit": "73601160f21624e077aca1626946f0db05b34edb",
+    "date": "2026-11-23T09:18:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7adf7df8d9a911ab3a1e80fb4df1866b5142112093ed642a5b5736c8d82b18d2",
+    "comparison": "reviews/ABGU-Theorem-Example-Stationary.antigravity.comparison.md",
+    "comparison_sha256": "80ea99c81f8cc4410cb8cd013cc95c3ec53823aed5cbe9566a2393ce7f3df0cc",
+    "reviewed_commit": "d4a890195b281389d2857ef02976f57bffdfca72",
+    "date": "2026-11-27T21:35:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b340814031ba86bb87457cb73625ae9d9b65c74a20a4a618fcc2730e88007e12",
+    "comparison": "reviews/ABGU-Theorem-Example-Stationary.codex.comparison.md",
+    "comparison_sha256": "54cb60dea4ac78fe6269b0eb249e56072ea1b60706ca4286988fe251542a165d",
+    "reviewed_commit": "cdad3a7c2468cbb0ae39f588fb8930db4f430468",
+    "date": "2026-12-15T10:48:47+00:00"
+  }
+]

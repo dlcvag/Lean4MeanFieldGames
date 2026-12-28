@@ -1,0 +1,39 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9af9731cb0bea4cc13e8300db647f338d94f8ef72f19e472c69b9f5b80f0e43e",
+    "comparison": "reviews/BV-Coordinate-Derivative-Lebesgue-Decomposition.comparison.md",
+    "reviewed_commit": "89c4cc6c4ce4d934f74c244ec72416cd566e843e",
+    "date": "2026-11-04T17:14:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cafda9c237ff2ddea022f98fd52200237bd67efe94a13e5d3b7d3c5a83894bc5",
+    "comparison": "reviews/BV-Coordinate-Derivative-Lebesgue-Decomposition.comparison.md",
+    "reviewed_commit": "f9b6e95685f14e9fbe40e7734d88a8712baee5e7",
+    "date": "2026-11-10T10:37:11+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "cafda9c237ff2ddea022f98fd52200237bd67efe94a13e5d3b7d3c5a83894bc5",
+    "date": "2026-11-11T04:46:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "cafda9c237ff2ddea022f98fd52200237bd67efe94a13e5d3b7d3c5a83894bc5",
+    "comparison": "reviews/BV-Coordinate-Derivative-Lebesgue-Decomposition.claude.comparison.md",
+    "comparison_sha256": "43a376900370610cd4b2ff30f4466d1a13a7a1e99dc9b6715a81a8b77cd5b39e",
+    "reviewed_commit": "45b1762f44166f1a2644148b2996756bf765dbc5",
+    "date": "2026-11-22T09:37:49+00:00"
+  }
+]

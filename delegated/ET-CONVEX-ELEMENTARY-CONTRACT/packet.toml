@@ -1,0 +1,20 @@
+id = "ET-CONVEX-ELEMENTARY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["ET-CONVEX-ELEMENTARY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/EReal-Add-Upper.md",
+  "vault/AnalysisBase/Convex/EReal-Convex.md",
+  "vault/AnalysisBase/Convex/Lsc-Regularization.md",
+  "vault/AnalysisBase/Convex/EReal-Convex-Iff-Convex-Epigraph.md",
+  "vault/AnalysisBase/Convex/EReal-Convex-Operations.md",
+  "vault/AnalysisBase/Convex/EReal-Lsc-Iff-Closed-Epigraph.md",
+  "vault/AnalysisBase/Convex/Lsc-Regularization-Epigraph-Liminf.md",
+  "vault/AnalysisBase/Convex/Minimax-Inequality.md",
+  "vault/AnalysisBase/Convex/Saddle-Point-Sufficient-Criterion.md",
+  "Challenges/AnalysisBase/Convex/ExtendedRealConvexity.lean",
+  "Challenges/AnalysisBase/Convex/ExtendedRealConvexity.json",
+  "Challenges/AnalysisBase/Convex/MinimaxCriteria.lean",
+  "Challenges/AnalysisBase/Convex/MinimaxCriteria.json",
+  "delegated/ET-CONVEX-ELEMENTARY-CONTRACT/REPORT.md",
+]

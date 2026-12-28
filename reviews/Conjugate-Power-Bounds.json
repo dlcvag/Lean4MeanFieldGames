@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-affine-power",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d72fa679a54b9793ffc6d3a9c73e3876a09a49e375277ac954413679d2f696f2",
+    "comparison": "reviews/Conjugate-Power-Bounds.comparison.md",
+    "reviewed_commit": "a3480ee504fe70e909c37d0bf52454382dba4d38",
+    "date": "2026-11-04T05:34:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ee6d1b5c7d0cf72aaf42cfd296a83b7d39974ee71f9972f1e70b4f1cf326ae8d",
+    "comparison": "reviews/Conjugate-Power-Bounds.comparison.md",
+    "reviewed_commit": "ac5229967f74da79990cc90e8b4facbc0f8e6f62",
+    "date": "2026-11-10T13:11:44+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "ee6d1b5c7d0cf72aaf42cfd296a83b7d39974ee71f9972f1e70b4f1cf326ae8d",
+    "date": "2026-11-20T03:45:32+00:00"
+  }
+]

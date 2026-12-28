@@ -1,0 +1,16 @@
+id = "POWER-MAP-MONOTONE-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["POWER-MAP-MONOTONE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Monotone/Power-Map.md",
+  "vault/AnalysisBase/Monotone/Power-Map-Norm-And-Self-Pairing.md",
+  "vault/AnalysisBase/Monotone/Power-Map-Monotone-Lower-Bound.md",
+  "vault/AnalysisBase/Monotone/Power-Map-Strict-Monotonicity.md",
+  "vault/AnalysisBase/Monotone/Power-Map-Continuity.md",
+  "vault/AnalysisBase/Monotone/Power-Map-Real-Case.md",
+  "vault/AnalysisBase/Monotone/Power-Map-Young-Bound.md",
+  "Challenges/AnalysisBase/Monotone/PowerMap.lean",
+  "Challenges/AnalysisBase/Monotone/PowerMap.json",
+  "delegated/POWER-MAP-MONOTONE-CONTRACT/REPORT.md",
+]

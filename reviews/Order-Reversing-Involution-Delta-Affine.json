@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5909dc78895e75c427787406e91eb07e699c4cd877489356ff2c4c6a13b5f682",
+    "comparison": "reviews/Order-Reversing-Involution-Delta-Affine.codex.comparison.md",
+    "comparison_sha256": "004ecaad38f12ee03f656ab4deb0c041d8b7863536ae81775850e73ea1f78792",
+    "reviewed_commit": "4f13021ecb6dfaa10f19af269c549410f1093425",
+    "date": "2026-12-11T09:55:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5909dc78895e75c427787406e91eb07e699c4cd877489356ff2c4c6a13b5f682",
+    "comparison": "reviews/Order-Reversing-Involution-Delta-Affine.antigravity.comparison.md",
+    "comparison_sha256": "bb3fa6919b4534b31663f6174f63e08ad48c0094c7d65e21deab749e94764593",
+    "reviewed_commit": "306ecd7b7b0e6e6b7a52be29cce941a136e020f5",
+    "date": "2026-12-11T13:22:48+00:00"
+  }
+]

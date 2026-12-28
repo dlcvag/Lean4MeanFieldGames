@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.GeometricBrownianMotionAsymptotics",
+  "solution_module": "AnalysisBase.Stochastic.GeometricBrownianMotionAsymptotics",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.tendsto_geometricBrownian_atTop",
+    "AnalysisBase.Stochastic.tendsto_geometricBrownian_zero",
+    "AnalysisBase.Stochastic.frequently_geometricBrownian_ge_and_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

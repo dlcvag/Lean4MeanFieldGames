@@ -1,0 +1,8 @@
+id = "HILBERT-PROJECTION"
+assigned_to = "antigravity"
+tasks = ["HILBERT-PROJECTION"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/HilbertProjection.lean",
+  "docs/proposals/HILBERT-PROJECTION.md",
+  "delegated/HILBERT-PROJECTION/REPORT.md",
+]

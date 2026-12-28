@@ -1,0 +1,14 @@
+id = "FINITE-STATE-MFG"
+assigned_to = "antigravity"
+priority = 43
+tasks = ["FINITE-STATE-MFG"]
+allowed_paths = [
+  "lean/MFG/FiniteState/Basic.lean",
+  "lean/MFG/FiniteState/Kolmogorov.lean",
+  "lean/MFG/FiniteState/Verification.lean",
+  "lean/MFG/Uniqueness/FiniteState.lean",
+  "lean/MFG/FiniteState/Existence.lean",
+  "lean/MFG/Potential/FiniteState.lean",
+  "docs/proposals/FINITE-STATE-MFG.md",
+  "delegated/FINITE-STATE-MFG/REPORT.md"
+]

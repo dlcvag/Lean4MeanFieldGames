@@ -1,0 +1,13 @@
+id = "TRANSPORT-EQUATION-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["TRANSPORT-EQUATION-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/FokkerPlanck/Transport-Constant-Homogeneous-Solution.md",
+  "vault/PDEBase/FokkerPlanck/Transport-Constant-Homogeneous-Uniqueness.md",
+  "vault/PDEBase/FokkerPlanck/Transport-Constant-Nonhomogeneous-Solution.md",
+  "vault/PDEBase/FokkerPlanck/Transport-Constant-Nonhomogeneous-Uniqueness.md",
+  "Challenges/PDEBase/FokkerPlanck/TransportConstant.lean",
+  "Challenges/PDEBase/FokkerPlanck/TransportConstant.json",
+  "delegated/TRANSPORT-EQUATION-CONTRACT/REPORT.md",
+]

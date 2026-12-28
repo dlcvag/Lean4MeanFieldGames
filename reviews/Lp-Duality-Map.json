@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "205432a129f23084f6b71a305468339987dff66aa43a531f10cc6ab8b5b4ae22",
+    "comparison": "reviews/Lp-Duality-Map.antigravity.comparison.md",
+    "comparison_sha256": "cde7f5456feddea68f7f601545c439356d54fb694a5cdbf6c6be44525bc0904b",
+    "reviewed_commit": "339ed631c590255dfdd6be913576ebeb8bb86649",
+    "date": "2026-12-13T02:28:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "205432a129f23084f6b71a305468339987dff66aa43a531f10cc6ab8b5b4ae22",
+    "comparison": "reviews/Lp-Duality-Map.codex.comparison.md",
+    "comparison_sha256": "442a047c02bd0dac57b23bb7e4191262dfeddf5a8ac4469ba3df2b5d56806826",
+    "reviewed_commit": "f230528c030dbf446c9544fc9e2f4bacd8be9c89",
+    "date": "2026-12-13T02:31:18+00:00"
+  }
+]

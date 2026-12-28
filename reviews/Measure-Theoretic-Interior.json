@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9a6b0c1805397ad056194758fca7562c0832cdba8d5016243462283477d821a6",
+    "comparison": "reviews/Measure-Theoretic-Interior.comparison.md",
+    "comparison_sha256": "a11444a677853bc7b805acfeb689ea1c033880a4eab49b41faa4d72465e8d478",
+    "reviewed_commit": "ca183f58c546c9a952ba25e3f07eed9468d4db6c",
+    "date": "2026-11-28T21:52:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9a6b0c1805397ad056194758fca7562c0832cdba8d5016243462283477d821a6",
+    "comparison": "reviews/Measure-Theoretic-Interior.claude.comparison.md",
+    "comparison_sha256": "b0edd154488a1bc768d634f5cd6f1343d880a24597b4b433835712bb5e337cbe",
+    "reviewed_commit": "7885b239d969fe914646aa2215b27903920c2589",
+    "date": "2026-11-29T13:47:59+00:00"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "daf7da4d6ad8b34eead502b3264da8e89801925125c27d3f54f2b0863e116dbd",
+    "comparison": "reviews/Torus-Positive-Part.comparison.md",
+    "reviewed_commit": "92b27270c1e16b9e6cc35b8d31a508f16cffe391",
+    "date": "2026-11-04T15:50:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "405c171d515e206b6ba3666f10461d36045185afb761db85ab6901f9bf2cb1ed",
+    "comparison": "reviews/Torus-Positive-Part.comparison.md",
+    "comparison_sha256": "fe374f2fdb305868b0b2562a45b0eccc294d56eadb810502d06819b5376e19f9",
+    "reviewed_commit": "f486453dbf9e34490e6f11c62eb0d738dc259037",
+    "date": "2026-11-10T20:57:38+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "405c171d515e206b6ba3666f10461d36045185afb761db85ab6901f9bf2cb1ed",
+    "date": "2026-11-19T15:55:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2ababf822b728d8f33fb8044612d8ebbe4e0df4bc549b85fdbf889fe1252d6ac",
+    "comparison": "reviews/Torus-Positive-Part.antigravity.comparison.md",
+    "comparison_sha256": "cd985dabf01520edb5172de6f4661a9e40eae018a86b9a0e734fcaab9e21774a",
+    "reviewed_commit": "42c5e8aba70a4c13d6ec04813fcc2ed422d55810",
+    "date": "2026-12-02T20:33:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ca8177800847e248dd95fb7a22af5b5a11b14dde561a1c1ffa9e9139b531bf4a",
+    "comparison": "reviews/Torus-Positive-Part.antigravity.comparison.md",
+    "comparison_sha256": "e1a3befc2be73ad816b59bf5f861b17a9514045fb47d02d58a4a629bd652f7b7",
+    "reviewed_commit": "5f77d52c2a7dd2d2498b8aeffaae2ef013d24db0",
+    "date": "2026-12-03T09:54:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ca8177800847e248dd95fb7a22af5b5a11b14dde561a1c1ffa9e9139b531bf4a",
+    "comparison": "reviews/Torus-Positive-Part.antigravity.comparison.md",
+    "comparison_sha256": "a56338da7042c70613f0759ef6014f0a7e1230b25aea27605ecf840c8578665f",
+    "reviewed_commit": "4ff12f1257ec900930a3e9f4ad9ff4c64ede092e",
+    "date": "2026-12-08T14:36:10+00:00"
+  }
+]

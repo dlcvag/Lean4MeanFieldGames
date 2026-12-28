@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c827a0de6d4b31179164b393d566f88aad36dd4ff5664c79c914c3f9e5b72f1b",
+    "comparison": "reviews/Radon-Riesz-Lp.comparison.md",
+    "reviewed_commit": "f08b2ecd4b3686d12d5c360bb11af3b40cfacf5c",
+    "date": "2026-11-04T03:51:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c827a0de6d4b31179164b393d566f88aad36dd4ff5664c79c914c3f9e5b72f1b",
+    "comparison": "reviews/Radon-Riesz-Lp.comparison.md",
+    "reviewed_commit": "e2e892e57527e8dbf5804dd9585735d94d5b8437",
+    "date": "2026-11-04T04:59:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2c72313dc96a11da224f334a9c69a65893f615f35a21bbc932bb6baf284825fd",
+    "comparison": "reviews/Radon-Riesz-Lp.comparison.md",
+    "comparison_sha256": "8261c18f0f7d237764f139b87405ab8934b053bb50ea14b94beb104cd81ff735",
+    "reviewed_commit": "86324566092f3709d16bfdc4d798166289c88247",
+    "date": "2026-11-10T16:39:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2c72313dc96a11da224f334a9c69a65893f615f35a21bbc932bb6baf284825fd",
+    "comparison": "reviews/Radon-Riesz-Lp.codex.comparison.md",
+    "comparison_sha256": "6251e6fb966a229120553e779a6684edc2f2ba2b52c683528a493339bcc55a9a",
+    "reviewed_commit": "62690a79078cadf2eaa3db57ff9d48b0162b263d",
+    "date": "2026-11-27T10:51:30+00:00"
+  }
+]

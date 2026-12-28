@@ -1,0 +1,10 @@
+id = "POTENTIAL-MFG-P1"
+assigned_to = "antigravity"
+priority = 45
+tasks = ["POTENTIAL-MFG-P1"]
+allowed_paths = [
+  "lean/MFG/Potential/Defect.lean",
+  "lean/MFG/Potential/ClassicalOptimality.lean",
+  "docs/proposals/POTENTIAL-MFG-P1.md",
+  "delegated/POTENTIAL-MFG-P1/REPORT.md"
+]

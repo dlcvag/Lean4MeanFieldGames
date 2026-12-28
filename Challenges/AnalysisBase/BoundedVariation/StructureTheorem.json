@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.StructureTheorem",
+  "solution_module": "AnalysisBase.BoundedVariation.StructureTheorem",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.bvLoc_iff_memBV",
+    "AnalysisBase.BoundedVariation.bvLoc_structure",
+    "AnalysisBase.BoundedVariation.bvLoc_structure_unique",
+    "AnalysisBase.BoundedVariation.bvLoc_lebesgue_decomposition",
+    "AnalysisBase.BoundedVariation.bvLoc_hasBVGradient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

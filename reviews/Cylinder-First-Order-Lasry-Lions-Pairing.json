@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "20b1783fb0794b9c38b32cedf356bd88bd210b38b3b7a9d987ed9f1c85d4782a",
+    "comparison": "reviews/Cylinder-First-Order-Lasry-Lions-Pairing.comparison.md",
+    "comparison_sha256": "83398ceae2db92428230dae963131c70d2eb47954956f45b8fb477e5bce91161",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "20b1783fb0794b9c38b32cedf356bd88bd210b38b3b7a9d987ed9f1c85d4782a",
+    "comparison": "reviews/Cylinder-First-Order-Lasry-Lions-Pairing.codex.comparison.md",
+    "comparison_sha256": "8c6f0ec984aa75c6f4da607adf42244ebb670852825c11877f8a84d80f3a80a8",
+    "reviewed_commit": "b38cc4beffd2e7934571bffea1016c53204a2b3e",
+    "date": "2026-12-04T13:40:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-d",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "20b1783fb0794b9c38b32cedf356bd88bd210b38b3b7a9d987ed9f1c85d4782a",
+    "comparison": "reviews/Cylinder-First-Order-Lasry-Lions-Pairing.claude.comparison.md",
+    "comparison_sha256": "d37ac3fc16c06dd69f9e78f6019349a12dfef62f0c960ebce70617a63170dc74",
+    "reviewed_commit": "f9aa1f62c710edd6395d3de3c537a1b1cd1c09f7",
+    "date": "2026-12-05T14:22:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "20b1783fb0794b9c38b32cedf356bd88bd210b38b3b7a9d987ed9f1c85d4782a",
+    "comparison": "reviews/Cylinder-First-Order-Lasry-Lions-Pairing.codex.comparison.md",
+    "comparison_sha256": "ac3ccefd0e67ac8a9fe3a00a86ee76ca5e868404b23833cab9a8b6de12cda918",
+    "reviewed_commit": "6107274b009f0263442b8a92137980a20059f51b",
+    "date": "2026-12-10T05:02:05+00:00"
+  }
+]

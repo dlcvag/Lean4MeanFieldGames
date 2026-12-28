@@ -1,0 +1,15 @@
+id = "GPV-FIRST-ORDER-COMPLEMENTS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GPV-FIRST-ORDER-COMPLEMENTS-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/TimeDependentExistence/TimeDependent-MFG-Grad-Log-Sqrt-Bound.md",
+  "vault/MFG/TimeDependentExistence/TimeDependent-MFG-Grad-M-Lq-Bound.md",
+  "vault/MFG/TimeDependentExistence/TimeDependent-MFG-Div-Flux-L1-Bound.md",
+  "vault/MFG/TimeDependentExistence/Stationary-Evans-Aronsson-Grad-U-Linfty-Bound.md",
+  "Challenges/MFG/TimeDependentExistence/FirstOrderComplements.lean",
+  "Challenges/MFG/TimeDependentExistence/FirstOrderComplements.json",
+  "Challenges/MFG/TimeDependentExistence/SecondOrderComplements.lean",
+  "Challenges/MFG/TimeDependentExistence/SecondOrderComplements.json",
+  "delegated/GPV-FIRST-ORDER-COMPLEMENTS-CONTRACT/REPORT.md",
+]

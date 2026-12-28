@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "762cc4a9c78584def1078329f67fe9a0b73a192890af8fa8d91aea2a177b0f5d",
+    "comparison": "reviews/BD-Sobolev-Symmetric-Bound.codex.comparison.md",
+    "comparison_sha256": "ec1fd536a2a41c11a4b579b1d368152fe022f5e7c5adcd9a8f548d1ba085e996",
+    "reviewed_commit": "5e3419fdaa9001f29054e3261466b738470f3952",
+    "date": "2026-12-06T15:38:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "762cc4a9c78584def1078329f67fe9a0b73a192890af8fa8d91aea2a177b0f5d",
+    "comparison": "reviews/BD-Sobolev-Symmetric-Bound.codex.comparison.md",
+    "comparison_sha256": "10e150ad43f96fe0fe04d9a2a68b1030a4946f7f113539bbaa59df782a5e90cb",
+    "reviewed_commit": "8fda72f5b11c43dfea039064b0ca33b7543776f0",
+    "date": "2026-12-07T04:54:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d5ad6242468c61786ca1814b24fccd90c6b3cc0e5ca62dcae5011d16f3b87000",
+    "comparison": "reviews/BD-Sobolev-Symmetric-Bound.antigravity.comparison.md",
+    "comparison_sha256": "c2d96a9eb2842c2917574696893f52deca02c4b9aa94efc245419e7b611c26eb",
+    "reviewed_commit": "35854759158a9e7da83e7af0d08b88e912ba48cf",
+    "date": "2026-12-09T17:46:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d5ad6242468c61786ca1814b24fccd90c6b3cc0e5ca62dcae5011d16f3b87000",
+    "comparison": "reviews/BD-Sobolev-Symmetric-Bound.codex.comparison.md",
+    "comparison_sha256": "a48143639bed0a8a894c81b9ef22497e812f857d9fb06a8228571872ad57fd84",
+    "reviewed_commit": "3a1441c7508ffef551e1fb5234287031cf4b20a5",
+    "date": "2026-12-09T20:23:08+00:00"
+  }
+]

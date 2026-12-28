@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ef7e02d960a362a60828a2a9addb43cac864a2a0d3ebe01d500bf963bdf1de3f",
+    "comparison": "reviews/Box-Green-Second-Identity.comparison.md",
+    "comparison_sha256": "06642c8eb2d6681792faa8ec1d9d1626dd44ed2f71483851eaa7370877327f09",
+    "reviewed_commit": "08a163ef29f7abb15c047d731197b8f41c6a22a8",
+    "date": "2026-11-28T01:12:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ef7e02d960a362a60828a2a9addb43cac864a2a0d3ebe01d500bf963bdf1de3f",
+    "comparison": "reviews/Box-Green-Second-Identity.claude.comparison.md",
+    "comparison_sha256": "785a12209432bffd28e638fe69e4db831118312e53da7823f57606510fbd8e46",
+    "reviewed_commit": "d3eff2cf0b1fdecea8363b0cfd58f7933595d5fb",
+    "date": "2026-11-28T22:47:48+00:00"
+  }
+]

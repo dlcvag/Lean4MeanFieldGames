@@ -1,0 +1,10 @@
+id = "HOLDER-INTERPOLATION-HIGHER-ORDER"
+assigned_to = "antigravity"
+priority = 25
+tasks = ["HOLDER-INTERPOLATION-HIGHER-ORDER"]
+allowed_paths = [
+  "lean/AnalysisBase/Holder/HolderInterpolation.lean",
+  "docs/proposals/HOLDER-INTERPOLATION-HIGHER-ORDER.md",
+  "bibliography/proposed.bib",
+  "delegated/HOLDER-INTERPOLATION-HIGHER-ORDER/REPORT.md",
+]

@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.ExponentTop",
+  "solution_module": "AnalysisBase.Lp.ExponentTop",
+  "theorem_names": ["AnalysisBase.Lp.tendsto_eLpNorm_atTop"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

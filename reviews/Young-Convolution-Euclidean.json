@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e13c7c3ceb43977e675cf9e78da692267a979b3b356beb8e99e1df74b581fbe8",
+    "comparison": "reviews/Young-Convolution-Euclidean.comparison.md",
+    "reviewed_commit": "74ddf2ac9a76b7dfa3024cfd0fa89b42f4f188ea",
+    "date": "2026-11-01T18:53:36+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "e13c7c3ceb43977e675cf9e78da692267a979b3b356beb8e99e1df74b581fbe8",
+    "date": "2026-11-02T06:19:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b5eb8d438e73fb09b51b848d32c3e64338903977bc5aab7f5a9e5f160894e06c",
+    "comparison": "reviews/Young-Convolution-Euclidean.comparison.md",
+    "comparison_sha256": "f22dc3329c119ed79bf77f02a2053738d318d3bd6ca652b76ab847da3825a90d",
+    "reviewed_commit": "2eb409f3e99a0b1512579ad4ddc62a7224cb0e5c",
+    "date": "2026-11-10T19:10:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b5eb8d438e73fb09b51b848d32c3e64338903977bc5aab7f5a9e5f160894e06c",
+    "comparison": "reviews/Young-Convolution-Euclidean.codex.comparison.md",
+    "comparison_sha256": "0107b0ab03af569c36060a235ec88dba0bf07dd5ab0f32f7a795a4f50d8399e1",
+    "reviewed_commit": "9282af691b9311e6062e3cc070cbc09c52afd59b",
+    "date": "2026-11-27T13:03:35+00:00"
+  }
+]

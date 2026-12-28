@@ -1,0 +1,9 @@
+id = "ABGU-PERSPECTIVE-FUNCTION"
+assigned_to = "antigravity"
+priority = 1
+tasks = ["ABGU-PERSPECTIVE-FUNCTION"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/Perspective.lean",
+  "docs/proposals/ABGU-PERSPECTIVE-FUNCTION.md",
+  "delegated/ABGU-PERSPECTIVE-FUNCTION/REPORT.md",
+]

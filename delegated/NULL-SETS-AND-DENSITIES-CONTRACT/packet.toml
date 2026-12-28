@@ -1,0 +1,13 @@
+id = "NULL-SETS-AND-DENSITIES-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["NULL-SETS-AND-DENSITIES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Transport/Lipschitz-Inverse-Map-Absolutely-Continuous.md",
+  "vault/AnalysisBase/Transport/Markov-Kernel-Joint-Density.md",
+  "vault/AnalysisBase/Transport/Ae-Ae-Not-Mem-Of-Null.md",
+  "vault/AnalysisBase/Transport/Marginal-Null-Ae-Not-Mem.md",
+  "Challenges/AnalysisBase/Transport/NullSetsAndDensities.lean",
+  "Challenges/AnalysisBase/Transport/NullSetsAndDensities.json",
+  "delegated/NULL-SETS-AND-DENSITIES-CONTRACT/REPORT.md",
+]

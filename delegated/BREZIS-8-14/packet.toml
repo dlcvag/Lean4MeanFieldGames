@@ -1,0 +1,9 @@
+id = "BREZIS-8-14"
+assigned_to = "antigravity"
+priority = 57
+tasks = ["BREZIS-8-14"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/IntervalDual.lean",
+  "docs/proposals/BREZIS-8-14.md",
+  "delegated/BREZIS-8-14/REPORT.md"
+]

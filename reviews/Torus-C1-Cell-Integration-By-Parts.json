@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-cylinder",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a34ac00108c848808eb562892c1faf0000afd2a7754b5e5bc617c82828da67cf",
+    "comparison": "reviews/Torus-C1-Cell-Integration-By-Parts.comparison.md",
+    "reviewed_commit": "d64fe1e843663ccd95230326d4e7f5cbf80ab2d9",
+    "date": "2026-11-04T15:03:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "4c7a46405c684c8262bc1a85f795f531231a2832f007b246f32f6629fbb8c8c9",
+    "comparison": "reviews/Torus-C1-Cell-Integration-By-Parts.comparison.md",
+    "comparison_sha256": "767635516328aec95c58f5242e7b6071b7d5056e13107b5936b73baf920824da",
+    "reviewed_commit": "463a3c67afdb013999647c1b067f53b0afb216d0",
+    "date": "2026-11-10T20:41:27+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "4c7a46405c684c8262bc1a85f795f531231a2832f007b246f32f6629fbb8c8c9",
+    "date": "2026-11-19T10:40:01+00:00"
+  }
+]

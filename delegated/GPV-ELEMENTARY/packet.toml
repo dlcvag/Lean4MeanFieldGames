@@ -1,0 +1,9 @@
+id = "GPV-ELEMENTARY"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["GPV-ELEMENTARY"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/RegularityInequalities.lean",
+  "docs/proposals/GPV-ELEMENTARY.md",
+  "delegated/GPV-ELEMENTARY/REPORT.md"
+]

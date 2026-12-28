@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a626ace6ca42e844234e57fdbc5732972e2b05cc61a9b9ce93cd6e6c467f5eba",
+    "comparison": "reviews/Lasry-Lions-Pairing-Iff-Matrix.codex.comparison.md",
+    "comparison_sha256": "c0ce2d2c350b24136132b3e701465f7ca572e02396b388b1e608e32ff7f3de92",
+    "reviewed_commit": "d36b18c5af5d563646390113c7b25059212172e8",
+    "date": "2026-12-15T04:03:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a626ace6ca42e844234e57fdbc5732972e2b05cc61a9b9ce93cd6e6c467f5eba",
+    "comparison": "reviews/Lasry-Lions-Pairing-Iff-Matrix.antigravity.comparison.md",
+    "comparison_sha256": "52b0cb6c48f0473f4967cd7f40d7a676ea3993ef457b4fd3bcb1278088c3c1fe",
+    "reviewed_commit": "0501a1c6726241afcac1453eaa5bd725ff0c2dd3",
+    "date": "2026-12-15T04:09:32+00:00"
+  }
+]

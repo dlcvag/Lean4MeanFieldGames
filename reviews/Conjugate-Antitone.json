@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "86f9d4f91b586710463bb88df34c5e71dd90179b02ce8631b097a5ec2c361e8c",
+    "comparison": "reviews/Conjugate-Antitone.comparison.md",
+    "reviewed_commit": "abef4e56ca3dad4929d4de22bfd1540efd86787d",
+    "date": "2026-11-03T11:02:14+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "86f9d4f91b586710463bb88df34c5e71dd90179b02ce8631b097a5ec2c361e8c",
+    "date": "2026-11-03T12:38:28+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "86f9d4f91b586710463bb88df34c5e71dd90179b02ce8631b097a5ec2c361e8c",
+    "comparison": "reviews/Conjugate-Antitone.comparison.md",
+    "reviewed_commit": "3870a581c550005052ff8e6fbc9476a0380927fd",
+    "date": "2026-11-03T18:07:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "db49cd255b35544cb40bf48aa0db4d15ed5937cff9769b8b7a6eed1d2a7755cc",
+    "comparison": "reviews/Conjugate-Antitone.comparison.md",
+    "reviewed_commit": "cb5751980eec843ef60877259a3b759470545f8d",
+    "date": "2026-11-10T12:38:07+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "db49cd255b35544cb40bf48aa0db4d15ed5937cff9769b8b7a6eed1d2a7755cc",
+    "date": "2026-11-20T03:42:56+00:00"
+  }
+]

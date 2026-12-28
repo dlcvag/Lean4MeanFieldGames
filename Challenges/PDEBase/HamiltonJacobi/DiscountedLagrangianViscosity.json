@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.DiscountedLagrangianViscosity",
+  "solution_module": "PDEBase.HamiltonJacobi.DiscountedLagrangianViscosity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.discountedLagrangianValue_isStaticViscositySubsolution",
+    "PDEBase.HamiltonJacobi.discountedLagrangianValue_isStaticViscositySupersolution",
+    "PDEBase.HamiltonJacobi.discountedLagrangianValue_isStaticViscositySolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

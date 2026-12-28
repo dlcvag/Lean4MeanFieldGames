@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.MFG.LinearQuadratic.StationaryIsotropic",
+  "solution_module": "MFG.LinearQuadratic.StationaryIsotropic",
+  "theorem_names": [
+    "MFG.LinearQuadratic.gaussian_boltzmann_stationary_fp",
+    "MFG.LinearQuadratic.stationary_gaussian_quadratic_mfg_exists",
+    "MFG.LinearQuadratic.stationary_gaussian_quadratic_mfg_iff",
+    "MFG.LinearQuadratic.ergodic_lqg_mfg_isotropic_exists",
+    "MFG.LinearQuadratic.mean_quadratic_coupling_lasry_lions_identity",
+    "MFG.LinearQuadratic.ergodic_lqg_mfg_equilibrium_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

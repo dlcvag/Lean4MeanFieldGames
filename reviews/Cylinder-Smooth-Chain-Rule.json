@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6aec7ffc626c50540282c85176da65cb329c71c59574d7b8d00118e725b321cc",
+    "comparison": "reviews/Cylinder-Smooth-Chain-Rule.comparison.md",
+    "comparison_sha256": "4440cff34e8460448608c4c61dac6255d3b80398da031591acf113295b3812dc",
+    "reviewed_commit": "bacf87f9c2bb0410d7e8e2b72bdbc0f38d1f8ca5",
+    "date": "2026-11-28T04:01:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6aec7ffc626c50540282c85176da65cb329c71c59574d7b8d00118e725b321cc",
+    "comparison": "reviews/Cylinder-Smooth-Chain-Rule.claude.comparison.md",
+    "comparison_sha256": "cfd331737bf12c6ed7e85462abcfffd1b9fe00a586b9a0093d2402a307c886aa",
+    "reviewed_commit": "d5b87f58793ffd0d9fb92d322bc904b9fc0e333f",
+    "date": "2026-11-29T01:21:44+00:00"
+  }
+]

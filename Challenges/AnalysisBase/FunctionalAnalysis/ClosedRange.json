@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.ClosedRange",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.ClosedRange",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.closed_sum_distance_estimate",
+    "AnalysisBase.FunctionalAnalysis.closed_range_theorem",
+    "AnalysisBase.FunctionalAnalysis.surjective_iff_adjoint_bounded_below",
+    "AnalysisBase.FunctionalAnalysis.adjoint_surjective_iff_bounded_below"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

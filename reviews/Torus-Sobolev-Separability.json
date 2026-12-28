@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c3abc574f6cc8cf5b346842be3621e3d2adc3810acd3b0465eebc92c6df642e8",
+    "comparison": "reviews/Torus-Sobolev-Separability.comparison.md",
+    "reviewed_commit": "44fd309fa5baf5ec06e7616e1ea809b539a54d85",
+    "date": "2026-11-04T16:00:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6a531a19990a1b7c969cc6e98a082ca1df49766daff6f4c0ce6098a9d024918b",
+    "comparison": "reviews/Torus-Sobolev-Separability.comparison.md",
+    "comparison_sha256": "c29514eb6f3f622d627278ce586a34fcf0d05d9570eb59834d249ae669c9a25e",
+    "reviewed_commit": "29c77760998d28f9b732b7eabf0c242e7287d522",
+    "date": "2026-11-10T21:26:15+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "6a531a19990a1b7c969cc6e98a082ca1df49766daff6f4c0ce6098a9d024918b",
+    "date": "2026-11-19T18:14:42+00:00"
+  }
+]

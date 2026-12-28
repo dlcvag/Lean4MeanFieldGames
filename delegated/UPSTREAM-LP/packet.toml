@@ -1,0 +1,29 @@
+id = "UPSTREAM-LP"
+assigned_to = "antigravity"
+priority = 21
+tasks = ["UPSTREAM-LP"]
+allowed_paths = [
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Continuous-Linear-Map-Lp-Pairing.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Convex-On.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Has-Gradient-At.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-AE-Eq-Fun.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-AE-Eq-Fun-Cast.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-AE-Strongly-Measurable.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Convolution-Exists-At.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Integrable.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Lp.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Measure-Comap.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Measure-Prod.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Mem-Lp.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Mem-Lp-To-Lp.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Unif-Integrable.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Uniform-Integrable.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Convolution.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-E-Lp-Norm.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Integral.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Lintegral.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Normed-Space-Inclusion-In-Double-Dual.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Strong-Dual.md",
+  "docs/proposals/upstream/AnalysisBase/Lp/Mathlib-Uniform-Convex-Space.md",
+  "delegated/UPSTREAM-LP/REPORT.md",
+]

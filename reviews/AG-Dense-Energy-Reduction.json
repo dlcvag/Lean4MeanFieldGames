@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "91ea426bb4a8fdcb338367b667d4899653a03bc5acf7db3215a70313635d9ae4",
+    "comparison": "reviews/AG-Dense-Energy-Reduction.codex.comparison.md",
+    "comparison_sha256": "de82ca32e405f7cbecee3e536fae6bfa5768b26baaa6623636ceef184f4dcbc3",
+    "reviewed_commit": "b2b3ce795b4754c66a253cddf9e7dcc872da04bf",
+    "date": "2026-12-21T07:09:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "472d7d7b92e5e119d34addc51f7fb4214b5d8c6c51cf0c4fbd00fa5c47700c8e",
+    "comparison": "reviews/AG-Dense-Energy-Reduction.codex.comparison.md",
+    "comparison_sha256": "b8ab7d89c6a7b6fac6bc802f5f5526e497c6009d9ba620db3448a2a80958e381",
+    "reviewed_commit": "b1fb3a96ff56b4ef35dd92bf295fb89546d6f9c1",
+    "date": "2026-12-21T12:41:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "472d7d7b92e5e119d34addc51f7fb4214b5d8c6c51cf0c4fbd00fa5c47700c8e",
+    "comparison": "reviews/AG-Dense-Energy-Reduction.antigravity.comparison.md",
+    "comparison_sha256": "9aea89feadbd3cae4827d40248928108f46e589d4921ed922488b34f9c8f0f4f",
+    "reviewed_commit": "7b7e57514e5f4cdb3497a74c3c838cbce7eb7e47",
+    "date": "2026-12-21T20:31:16+00:00"
+  }
+]

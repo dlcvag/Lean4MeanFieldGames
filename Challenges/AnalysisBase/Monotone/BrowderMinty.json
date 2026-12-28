@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.BrowderMinty",
+  "solution_module": "AnalysisBase.Monotone.BrowderMinty",
+  "theorem_names": [
+    "AnalysisBase.Monotone.browder_minty_surjective",
+    "AnalysisBase.Monotone.strictly_monotone_injective",
+    "AnalysisBase.Monotone.strongly_monotone_inverse_lipschitz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

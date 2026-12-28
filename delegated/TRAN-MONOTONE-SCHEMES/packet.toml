@@ -1,0 +1,9 @@
+id = "TRAN-MONOTONE-SCHEMES"
+assigned_to = "antigravity"
+priority = 113
+tasks = ["TRAN-MONOTONE-SCHEMES"]
+allowed_paths = [
+  "lean/NumericsBase/Schemes/MonotoneSchemes.lean",
+  "docs/proposals/TRAN-MONOTONE-SCHEMES.md",
+  "delegated/TRAN-MONOTONE-SCHEMES/REPORT.md"
+]

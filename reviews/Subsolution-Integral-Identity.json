@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "81efd6e08561c88dabe04e4964b72ce8735922745fa77ead15f5cd1ac3ea39d1",
+    "comparison": "reviews/Subsolution-Integral-Identity.codex.comparison.md",
+    "comparison_sha256": "c5d01effb1239390bd93640a56546a5b2b0410832a06ad853d381517c7f1ed2a",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9558ae92af619ef06001e2bb6eb9f93dc80456067fe27b9e4088837b27f8460a",
+    "comparison": "reviews/Subsolution-Integral-Identity.codex.comparison.md",
+    "comparison_sha256": "a8644e89bd2fc3c8632a141bb5d5a2052b90279e781fb601f06dd99b15660d17",
+    "reviewed_commit": "86b5f9f4bc7cd41b91748de4e6a6c403bf719901",
+    "date": "2026-12-12T05:35:33+00:00"
+  }
+]

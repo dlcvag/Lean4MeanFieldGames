@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.BrunnMinkowski",
+  "solution_module": "AnalysisBase.GeometricMeasure.BrunnMinkowski",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.brunn_minkowski_boxUnion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bdc04ae5baec54dae9143cdb7c84bcc4fa4f41401ea4718f887671d2cb974f21",
+    "comparison": "reviews/Vigier-Monotone-Self-Adjoint-Convergence.comparison.md",
+    "comparison_sha256": "2b2ba09f6f933b7ffc74ac293248c285364a8ab8f1f81aabd3824503e45877c9",
+    "reviewed_commit": "4eb7b3749afb0dc91b0b78eb27ba21ea71fbae74",
+    "date": "2026-11-29T03:32:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "bdc04ae5baec54dae9143cdb7c84bcc4fa4f41401ea4718f887671d2cb974f21",
+    "comparison": "reviews/Vigier-Monotone-Self-Adjoint-Convergence.claude.comparison.md",
+    "comparison_sha256": "c15e7e77f788aa0eab19c475027a4db5ed5ec08f9fabc6a02803e677b7df7edc",
+    "reviewed_commit": "68f878401163975badca720651041ce01c9f59cd",
+    "date": "2026-11-29T15:56:41+00:00"
+  }
+]

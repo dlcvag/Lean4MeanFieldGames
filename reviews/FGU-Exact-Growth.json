@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3e003911ba56ccae63755e6ebc4fd93b10007536de4e10a070661e35b7c19323",
+    "comparison": "reviews/FGU-Exact-Growth.codex.comparison.md",
+    "comparison_sha256": "8884d3c0ec0068614704333c922a9b984389b90b0dde372953090e1324315d0c",
+    "reviewed_commit": "427de72ae5ec894a080cdcd708eef7edb32ab29e",
+    "date": "2026-12-26T19:01:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3e003911ba56ccae63755e6ebc4fd93b10007536de4e10a070661e35b7c19323",
+    "comparison": "reviews/FGU-Exact-Growth.antigravity.comparison.md",
+    "comparison_sha256": "90ea9f1254de5949a05c41c658151c4fbca3eb2efaf66e53d0fd43e865b3d78e",
+    "reviewed_commit": "91fd2106e4c73bbc01a6ff6563677223ce76cd5d",
+    "date": "2026-12-26T21:44:07+00:00"
+  }
+]

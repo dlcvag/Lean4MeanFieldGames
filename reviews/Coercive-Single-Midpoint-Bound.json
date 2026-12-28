@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ecbe066cb21502b037f7bdaa4e3dc4292f40e2cd9ec7b449b1007e10312d7c66",
+    "comparison": "reviews/Coercive-Single-Midpoint-Bound.codex.comparison.md",
+    "comparison_sha256": "13a0cecde36b8305f271c6d3b5ed67feafe3ac2aa185a407e888bf61c2659f93",
+    "reviewed_commit": "0e75fe7a406e4803e7330f5a2d7761261bcbefc0",
+    "date": "2026-12-13T15:30:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b2cba6d61ba2d8db9b341fb4f4ba13c3b91c0e405281656a4d6e9765c29e4df2",
+    "comparison": "reviews/Coercive-Single-Midpoint-Bound.codex.comparison.md",
+    "comparison_sha256": "038977000b81d27b4cb1c18b2792b49aad61e0556a956322abeffe8c714dc235",
+    "reviewed_commit": "ab0d7034e5fe7da474c24a02d506cc6956ab62b7",
+    "date": "2026-12-15T14:35:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b2cba6d61ba2d8db9b341fb4f4ba13c3b91c0e405281656a4d6e9765c29e4df2",
+    "comparison": "reviews/Coercive-Single-Midpoint-Bound.antigravity.comparison.md",
+    "comparison_sha256": "8cf38e014efc99754171cf9d34f23955d2cb867f005d6829eb1bc02cb158ff50",
+    "reviewed_commit": "2636227b5176a9c625901b0b5b1344979cda301f",
+    "date": "2026-12-15T17:32:41+00:00"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.Vitali",
+  "solution_module": "AnalysisBase.Lp.Vitali",
+  "theorem_names": [
+    "AnalysisBase.Lp.egorov_theorem",
+    "AnalysisBase.Lp.tendstoInMeasure_subsequence_ae",
+    "AnalysisBase.Lp.vitali_convergence_theorem"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

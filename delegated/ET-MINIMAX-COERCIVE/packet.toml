@@ -1,0 +1,9 @@
+id = "ET-MINIMAX-COERCIVE"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["ET-MINIMAX-COERCIVE"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/MinimaxCoercive.lean",
+  "docs/proposals/ET-MINIMAX-COERCIVE.md",
+  "delegated/ET-MINIMAX-COERCIVE/REPORT.md",
+]

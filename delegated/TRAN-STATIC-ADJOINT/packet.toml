@@ -1,0 +1,14 @@
+id = "TRAN-STATIC-ADJOINT"
+assigned_to = "codex"
+priority = 146
+tasks = ["TRAN-STATIC-ADJOINT", "TRAN-LEM-1-48-ADJOINT-HESSIAN", "TRAN-THM-1-47-CONVEX-RATE"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/StaticViscousAdjoint.lean",
+  "lean/PDEBase/HamiltonJacobi/StaticViscousSmooth.lean",
+  "lean/PDEBase/HamiltonJacobi/StaticViscousAdjointDecay.lean",
+  "lean/PDEBase/HamiltonJacobi/StaticViscousAdjointExistence.lean",
+  "lean/PDEBase/HamiltonJacobi/StaticViscousAdjointHessian.lean",
+  "lean/PDEBase/HamiltonJacobi/StaticViscousParameter.lean",
+  "lean/PDEBase/HamiltonJacobi/StaticViscousAdjointRate.lean",
+  "delegated/TRAN-STATIC-ADJOINT/REPORT.md"
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b22e4da4587add38de18ae1a06094747d4ebc0415409e534e6fcca92a8177a36",
+    "comparison": "reviews/FGU-Simple-Flux.comparison.md",
+    "reviewed_commit": "c0400d01ad64e48e486a7385756c0abcc8c9fa3c",
+    "date": "2026-11-04T03:51:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "43cf7b79a476d45f30a78222242618f2f03ff1cfba80868174b06fff75500639",
+    "comparison": "reviews/FGU-Simple-Flux.comparison.md",
+    "comparison_sha256": "e220d4bd32f18d99be49763ed7eb8cf48f6e706911405e9c0276959ba53bcf72",
+    "reviewed_commit": "8bc730a423cd64d3af35c9426f9fbafdbcf6e246",
+    "date": "2026-11-10T22:21:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "146d1d4d5ca2b9e6be582aea23623ed51180cd08047c7adcb67d992c428343e3",
+    "comparison": "reviews/FGU-Simple-Flux.antigravity.comparison.md",
+    "comparison_sha256": "87de4ce03cbd6b618521301293c1c3f31619fc825443528e106884e67d53890a",
+    "reviewed_commit": "0b901eb453ce41dec8b1d487c9bb914342eabd58",
+    "date": "2026-11-28T13:43:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "146d1d4d5ca2b9e6be582aea23623ed51180cd08047c7adcb67d992c428343e3",
+    "comparison": "reviews/FGU-Simple-Flux.codex.comparison.md",
+    "comparison_sha256": "c57c3399ed87a92529822d66c06a9056c54a4ba1f3a37f1d737e9d5caa202a75",
+    "reviewed_commit": "cbb51a237d3b6ecfe267a7e79278195107575ff3",
+    "date": "2026-11-28T16:05:30+00:00"
+  }
+]

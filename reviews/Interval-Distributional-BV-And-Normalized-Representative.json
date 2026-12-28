@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d0e27250aa49c459f64d49bcf90e6add70cda5db43ea2ea5593fbd97bdeae965",
+    "comparison": "reviews/Interval-Distributional-BV-And-Normalized-Representative.comparison.md",
+    "reviewed_commit": "16ad359ffaa66fbfdeb64e67a6afa98038680865",
+    "date": "2026-11-04T15:27:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fe46083ecce5dd61f86bf90894ce3d2841667aae2def92390b50c8a7f7157c8f",
+    "comparison": "reviews/Interval-Distributional-BV-And-Normalized-Representative.comparison.md",
+    "reviewed_commit": "3a68044f1d150f2683e1562d70143ae5b237f5ab",
+    "date": "2026-11-10T11:37:49+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "fe46083ecce5dd61f86bf90894ce3d2841667aae2def92390b50c8a7f7157c8f",
+    "date": "2026-11-11T05:52:58+00:00"
+  }
+]

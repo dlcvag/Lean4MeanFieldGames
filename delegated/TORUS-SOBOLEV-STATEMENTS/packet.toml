@@ -1,0 +1,7 @@
+id = "TORUS-SOBOLEV-STATEMENTS"
+assigned_to = "codex"
+tasks = ["TORUS-SOBOLEV-STATEMENTS"]
+allowed_paths = [
+  "docs/proposals/TORUS-SOBOLEV-STATEMENTS.md",
+  "delegated/TORUS-SOBOLEV-STATEMENTS/REPORT.md",
+]

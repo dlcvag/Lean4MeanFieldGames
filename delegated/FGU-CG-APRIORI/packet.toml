@@ -1,0 +1,10 @@
+id = "FGU-CG-APRIORI"
+assigned_to = "codex"
+tasks = ["FGU-CG-APRIORI"]
+public_contract = "exempt"
+public_contract_reason = "Part of the proof of the note FGU-Theorem-Congestion-Growth in the paper package; the challenge comparison is wired in a later step."
+allowed_paths = [
+  "examples/FerreiraGomesUcer2025/lean/Papers/FerreiraGomesUcer2025/Congestion/Apriori.lean",
+  "delegated/FGU-CG-APRIORI/PROPOSAL.md",
+  "delegated/FGU-CG-APRIORI/REPORT.md",
+]

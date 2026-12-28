@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.LaxOleinikViscosity",
+  "solution_module": "PDEBase.Control.LaxOleinikViscosity",
+  "theorem_names": [
+    "PDEBase.Control.laxOleinikSemigroup_isViscositySolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

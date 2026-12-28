@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.HopfFormula",
+  "solution_module": "PDEBase.HamiltonJacobi.HopfFormula",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.hopf_formula"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

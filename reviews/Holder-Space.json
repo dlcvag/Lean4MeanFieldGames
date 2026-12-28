@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e23c111c44e823195f6bef5398bdcea3d864f46faa94de3dcacaf3b9194dabd1",
+    "comparison": "reviews/Holder-Space.codex.comparison.md",
+    "comparison_sha256": "aade8803b12656aabffb15e9b720692c64f0ddca057f14c1cf73887409b9167a",
+    "reviewed_commit": "7c96528f57120dfb236d8d5cae6685dfa8ad0009",
+    "date": "2026-12-11T19:58:33+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "12873d46e66ac763f770b99152eb3c4a70b1188c8296974918ebcf546ebd7358",
+    "comparison": "reviews/Polar-Coordinates-Hausdorff-Measure.codex.comparison.md",
+    "comparison_sha256": "de41f0d14ed1ce8c9deb7bc30db0742771edd7d1705d6ad1c17703f5c1072e09",
+    "reviewed_commit": "ed3927e81734c5d21820ec5310c64a73e07715ae",
+    "date": "2026-12-17T02:59:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "12873d46e66ac763f770b99152eb3c4a70b1188c8296974918ebcf546ebd7358",
+    "comparison": "reviews/Polar-Coordinates-Hausdorff-Measure.antigravity.comparison.md",
+    "comparison_sha256": "70c1a4a38bedb6fbf21d9e116e8f6aceafb543300cd3912000ef9eea06e72eda",
+    "reviewed_commit": "366ee4711d19e8978618cb7511cd1b0f6017bc6b",
+    "date": "2026-12-17T03:43:52+00:00"
+  }
+]

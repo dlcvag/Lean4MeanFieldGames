@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.MatherMeasures",
+  "solution_module": "PDEBase.Control.MatherMeasures",
+  "theorem_names": [
+    "PDEBase.Control.isFlowInvariant_iff_integral",
+    "PDEBase.Control.isClosedMeasure_of_isFlowInvariant",
+    "PDEBase.Control.isLeast_integral_flowInvariant",
+    "PDEBase.Control.isCalibrated_matherSet",
+    "PDEBase.Control.matherSet_subset_energyLevel",
+    "PDEBase.Control.eq_of_eqOn_projectedMatherSet",
+    "PDEBase.Control.secondDifference_le_projectedMatherSet",
+    "PDEBase.Control.lipschitzGraph_projectedMatherSet",
+    "PDEBase.Control.isLeast_integral_closedMeasure",
+    "PDEBase.Control.hasDerivAt_integral_flow_closedMeasure",
+    "PDEBase.Control.closed_minimizing_lipschitzGraph",
+    "PDEBase.Control.isMatherMeasure_of_closed_minimizing",
+    "PDEBase.Control.projectedMatherSet_subset_projectedAubrySet"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

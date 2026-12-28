@@ -1,0 +1,13 @@
+id = "FA-QUOTIENTS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-QUOTIENTS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Quotient-Dual-Annihilator-Isometry.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Subspace-Dual-Quotient-Isometry.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Reflexive-Quotient.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Uniformly-Convex-Quotient.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Quotients.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Quotients.json",
+  "delegated/FA-QUOTIENTS-CONTRACT/REPORT.md",
+]

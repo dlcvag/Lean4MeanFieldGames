@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "290c1f35a79a05fe6253d800373f40a53f604c2409ae5cb73faa8119c2585fd7",
+    "comparison": "reviews/Interval-Neumann-Maximum-Principle.comparison.md",
+    "comparison_sha256": "79d08745a8355ec4cdbc1c3731c606f8542df1402dd0c1b7ef4d00c30fdaecff",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "290c1f35a79a05fe6253d800373f40a53f604c2409ae5cb73faa8119c2585fd7",
+    "comparison": "reviews/Interval-Neumann-Maximum-Principle.claude.comparison.md",
+    "comparison_sha256": "de134bcca2ecfdc6172c0f9d055e2f0d5867a03bd1162a954e8b9da799e9ee09",
+    "reviewed_commit": "594e83e253ee4d142f11d3c91e159def9b054b77",
+    "date": "2026-11-27T07:47:50+00:00"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1fc4a33e348476268e55a8c9d0ffa949e0c5c254f0f043cb3e48e4524e5df602",
+    "comparison": "reviews/Torus-Smooth-Chain-Rule.comparison.md",
+    "reviewed_commit": "b719f163d55803a06123d496012fe7ef1641aecf",
+    "date": "2026-11-04T15:52:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6a2d92720d9e15161035d360d2fc9e4d82b4fc750a42aa3a46f203fc457691d2",
+    "comparison": "reviews/Torus-Smooth-Chain-Rule.comparison.md",
+    "comparison_sha256": "cc38cfccbf7838f6751cbcacab8b9962ae3cae55491fb7381d02a52533f3e303",
+    "reviewed_commit": "2baaf679f864237f9fb6502897d402a0c0f6fe7e",
+    "date": "2026-11-10T21:06:04+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "6a2d92720d9e15161035d360d2fc9e4d82b4fc750a42aa3a46f203fc457691d2",
+    "date": "2026-11-19T16:03:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1759b1c5179ee724ff79152b48bc99689167cf53bdcd88d606b14d86752fc528",
+    "comparison": "reviews/Torus-Smooth-Chain-Rule.antigravity.comparison.md",
+    "comparison_sha256": "927655b577fc88563a5ec66ea5b1ee26257ff95a8cbb5cf4acde7d74fe31d002",
+    "reviewed_commit": "8198e51484591a54a2f5ba6ea05d80bdd38c979e",
+    "date": "2026-12-02T20:36:12+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f223e07b506516555588dd5f37a610241f64fb7f4101ad474da1a598a553a8ea",
+    "comparison": "reviews/Torus-Smooth-Chain-Rule.antigravity.comparison.md",
+    "comparison_sha256": "4f699a351b4ae1358bb9f7780ddbd99901673b5143052213faebe8a7618d3365",
+    "reviewed_commit": "b33452396e885fd8386b6d3d499d69979849aafe",
+    "date": "2026-12-03T09:55:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f223e07b506516555588dd5f37a610241f64fb7f4101ad474da1a598a553a8ea",
+    "comparison": "reviews/Torus-Smooth-Chain-Rule.antigravity.comparison.md",
+    "comparison_sha256": "4591b9b408d1a8b02d582bdc7d7aabc8ce4715bd2677490795fcdda68080e5e8",
+    "reviewed_commit": "d04404da1b8153d1595bfe454b92f8fe0790f664",
+    "date": "2026-12-08T14:37:06+00:00"
+  }
+]

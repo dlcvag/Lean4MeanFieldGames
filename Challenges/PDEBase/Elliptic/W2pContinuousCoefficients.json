@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Elliptic.W2pContinuousCoefficients",
+  "solution_module": "PDEBase.Elliptic.W2pContinuousCoefficients",
+  "theorem_names": [
+    "PDEBase.Elliptic.interior_w2p_estimate_of_modulus",
+    "PDEBase.Elliptic.interior_w2p_estimate_of_continuousOn"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

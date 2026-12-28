@@ -1,0 +1,9 @@
+id = "TRAN-HBAR-INF-SUP"
+assigned_to = "claude"
+priority = 147
+tasks = ["TRAN-HBAR-INF-SUP"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianFormulas.lean",
+  "docs/proposals/TRAN-HBAR-INF-SUP.md",
+  "delegated/TRAN-HBAR-INF-SUP/REPORT.md"
+]

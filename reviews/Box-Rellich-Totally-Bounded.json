@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c002b952cf6cd3cb6aca4c4dbff7a09a8804849ae38475046f21dec33aeb7746",
+    "comparison": "reviews/Box-Rellich-Totally-Bounded.comparison.md",
+    "comparison_sha256": "4b7008b468fce7539a29950d6df8b45363040470e25d9497d8d4b24500b83b69",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c002b952cf6cd3cb6aca4c4dbff7a09a8804849ae38475046f21dec33aeb7746",
+    "comparison": "reviews/Box-Rellich-Totally-Bounded.antigravity.comparison.md",
+    "comparison_sha256": "cb810e4a3134b7f827a78e05a2e7bfdce1562e4a937667f5c6e7ace820004756",
+    "reviewed_commit": "63af965909671f186b2ad55feff43f439affb4ed",
+    "date": "2026-11-28T03:43:02+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c002b952cf6cd3cb6aca4c4dbff7a09a8804849ae38475046f21dec33aeb7746",
+    "comparison": "reviews/Box-Rellich-Totally-Bounded.claude.comparison.md",
+    "comparison_sha256": "e70defbae94874a271702dca1377dc202d41248d55bb27059828b2c3bb113965",
+    "reviewed_commit": "005ec744ae00c7257d79b340112055f364412839",
+    "date": "2026-12-06T07:26:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "21e19eb4e0dc35a163949d0609c068d82339b8b0bb45e1ceee251d027b2131d9",
+    "comparison": "reviews/Box-Rellich-Totally-Bounded.claude.comparison.md",
+    "comparison_sha256": "d30120ff1a67a13737117f5170b620d958210dc416c1f7ff9d3bfe45a19933e0",
+    "reviewed_commit": "e705a555e440920408eead20990357a1cd07950d",
+    "date": "2026-12-06T20:49:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "21e19eb4e0dc35a163949d0609c068d82339b8b0bb45e1ceee251d027b2131d9",
+    "comparison": "reviews/Box-Rellich-Totally-Bounded.antigravity.comparison.md",
+    "comparison_sha256": "a20b2022cc76c25063f6905f0a809017fb95bc002172b2e084675543f057ed1d",
+    "reviewed_commit": "83fcaf20900be34714cf5995ec477f161f393f70",
+    "date": "2026-12-07T03:33:18+00:00"
+  }
+]

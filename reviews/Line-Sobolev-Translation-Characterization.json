@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6f5e972787152cf9e6d0d96fa07f7387d67596311bb5571a3da60d9cca76c086",
+    "comparison": "reviews/Line-Sobolev-Translation-Characterization.comparison.md",
+    "comparison_sha256": "3e616e3015a75ca2e4aff21f2ce7af74fb7a26fc777349f9d6733d803c5fc11a",
+    "reviewed_commit": "420fbdbffb0f1eba95cd68368a060fc153a25508",
+    "date": "2026-11-28T19:17:02+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6f5e972787152cf9e6d0d96fa07f7387d67596311bb5571a3da60d9cca76c086",
+    "comparison": "reviews/Line-Sobolev-Translation-Characterization.claude.comparison.md",
+    "comparison_sha256": "cb3e9b8973ab8df88eeb8dae40eb9f7a4e87382099b83324af4d85c06e4a90d1",
+    "reviewed_commit": "1a448e6242c341f0d2a502fbf8298f9292b96e27",
+    "date": "2026-12-06T07:27:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-auditor-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3a65f474024cd72564bb3e68daeee727ee36ce7502e694a883309c65c555b2ac",
+    "comparison": "reviews/Line-Sobolev-Translation-Characterization.claude.comparison.md",
+    "comparison_sha256": "25266a83db75ba19e0afcf6845efb3b83e9e786166cef151170786eac4178593",
+    "reviewed_commit": "3866bd87dc7ec2ed425751efd2318ef4650bac4b",
+    "date": "2026-12-07T10:02:15+00:00"
+  }
+]

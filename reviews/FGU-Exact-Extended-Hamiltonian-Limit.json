@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "67195c7b298d19ebe766a0cb5638d799be70ba1ea8ec8c7a5c5647aae80831fa",
+    "comparison": "reviews/FGU-Exact-Extended-Hamiltonian-Limit.codex.comparison.md",
+    "comparison_sha256": "8b3883b543aee354f49a438488b166cc695d5031479ad1b38ba2b5e9f8e25d6e",
+    "reviewed_commit": "427de72ae5ec894a080cdcd708eef7edb32ab29e",
+    "date": "2026-12-26T19:01:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "67195c7b298d19ebe766a0cb5638d799be70ba1ea8ec8c7a5c5647aae80831fa",
+    "comparison": "reviews/FGU-Exact-Extended-Hamiltonian-Limit.antigravity.comparison.md",
+    "comparison_sha256": "80da6ef32fc96b9413b9d43280d4a1207dc26268a66f780a6ea9728d5ac233b4",
+    "reviewed_commit": "8759794cf8a84e96be2856665ff3aef75ec3eaa8",
+    "date": "2026-12-26T21:43:12+00:00"
+  }
+]

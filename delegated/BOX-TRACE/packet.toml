@@ -1,0 +1,8 @@
+id = "BOX-TRACE"
+assigned_to = "antigravity"
+tasks = ["BOX-TRACE"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/BoxTrace.lean",
+  "docs/proposals/BOX-TRACE.md",
+  "delegated/BOX-TRACE/REPORT.md",
+]

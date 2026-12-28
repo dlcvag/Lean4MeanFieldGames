@@ -1,0 +1,12 @@
+id = "LP-MAXIMAL-FUNCTION-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-MAXIMAL-FUNCTION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Hardy-Littlewood-Weak-Type.md",
+  "vault/AnalysisBase/Lp/Hardy-Littlewood-Strong-Type.md",
+  "vault/AnalysisBase/Lp/Lebesgue-Differentiation-Theorem.md",
+  "Challenges/AnalysisBase/Lp/MaximalFunction.lean",
+  "Challenges/AnalysisBase/Lp/MaximalFunction.json",
+  "delegated/LP-MAXIMAL-FUNCTION-CONTRACT/REPORT.md",
+]

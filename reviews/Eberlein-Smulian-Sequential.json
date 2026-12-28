@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5fc7f0000071804f07cdd698819e1ae6061487740186944c6de64953bb95ca80",
+    "comparison": "reviews/Eberlein-Smulian-Sequential.comparison.md",
+    "reviewed_commit": "d3bf443a2dd3e434eb70a0d9ae91ff870dfa8811",
+    "date": "2026-11-03T04:51:57+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "5fc7f0000071804f07cdd698819e1ae6061487740186944c6de64953bb95ca80",
+    "date": "2026-11-03T17:56:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ee1e04e6a06c4404ca28ea2a2126ba3ee638438a1aaa7c2ce0f4840a3986ded1",
+    "comparison": "reviews/Eberlein-Smulian-Sequential.comparison.md",
+    "comparison_sha256": "f52c4e47448f0a6c3ac584de608892a52b81b48e2d4303fab389825fbaf2923b",
+    "reviewed_commit": "5281eca84f834d857cd37e54cc0732c55eb29854",
+    "date": "2026-11-10T16:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ee1e04e6a06c4404ca28ea2a2126ba3ee638438a1aaa7c2ce0f4840a3986ded1",
+    "comparison": "reviews/Eberlein-Smulian-Sequential.codex.comparison.md",
+    "comparison_sha256": "8cf046c4d7463baf52392b99d13d787e791e893d67f80d1efc0b48012b4eac90",
+    "reviewed_commit": "62690a79078cadf2eaa3db57ff9d48b0162b263d",
+    "date": "2026-11-27T10:51:30+00:00"
+  }
+]

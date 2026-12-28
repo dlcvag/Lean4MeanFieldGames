@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "845da78d4021c0e98863be0037a66b61eaf8b771abe6f4a5c455b348ccd1416d",
+    "comparison": "reviews/W1p-Truncation-Above.codex.comparison.md",
+    "comparison_sha256": "eb18e5e96ed722dff7343c2fc70af6098ac0b5fe5f9b81bb78e213e0ec610bb9",
+    "reviewed_commit": "da0cfdf5076ac57e15a80c25557354526588f7fa",
+    "date": "2026-12-12T08:31:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "845da78d4021c0e98863be0037a66b61eaf8b771abe6f4a5c455b348ccd1416d",
+    "comparison": "reviews/W1p-Truncation-Above.antigravity.comparison.md",
+    "comparison_sha256": "d92498001e2d78abd0ddb05a4f8c4f5439b5f80e44b16784ec80ea50b69e05bd",
+    "reviewed_commit": "21e788990d82892f18b4445115be6c2ad3ae8114",
+    "date": "2026-12-12T12:47:41+00:00"
+  }
+]

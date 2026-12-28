@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoIntegralWLocalMartingale",
+  "solution_module": "AnalysisBase.Stochastic.ItoIntegralWLocalMartingale",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_continuous_itoIntegralW",
+    "AnalysisBase.Stochastic.localMartingale_itoIntegralW",
+    "AnalysisBase.Stochastic.locally_martingale_itoIntegralW"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

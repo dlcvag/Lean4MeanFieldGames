@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.KreinSmulian",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.KreinSmulian",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.weak_strong_continuity_linear",
+    "AnalysisBase.FunctionalAnalysis.banach_dieudonne_krein_smulian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

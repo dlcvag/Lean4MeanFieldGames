@@ -1,0 +1,10 @@
+id = "METHOD-OF-CONTINUITY"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["METHOD-OF-CONTINUITY"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/MethodOfContinuity.lean",
+  "docs/proposals/METHOD-OF-CONTINUITY.md",
+  "bibliography/proposed.bib",
+  "delegated/METHOD-OF-CONTINUITY/REPORT.md",
+]

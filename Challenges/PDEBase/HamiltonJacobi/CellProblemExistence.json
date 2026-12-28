@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CellProblemExistence",
+  "solution_module": "PDEBase.HamiltonJacobi.CellProblemExistence",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isStaticViscositySupersolution_of_tendstoLocallyUniformly",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.exists_discounted_solution",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.exists_lipschitz_cell_solution",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.existsUnique_isCellConstant",
+    "PDEBase.HamiltonJacobi.isCellConstant_effectiveHamiltonian",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_eq_of_isCellConstant"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

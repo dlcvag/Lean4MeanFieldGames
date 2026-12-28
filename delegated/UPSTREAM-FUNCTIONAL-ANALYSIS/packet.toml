@@ -1,0 +1,13 @@
+id = "UPSTREAM-FUNCTIONAL-ANALYSIS"
+assigned_to = "antigravity"
+priority = 22
+tasks = ["UPSTREAM-FUNCTIONAL-ANALYSIS"]
+allowed_paths = [
+  "docs/proposals/upstream/AnalysisBase/FunctionalAnalysis/Mathlib-Closure-Operator.md",
+  "docs/proposals/upstream/AnalysisBase/FunctionalAnalysis/Mathlib-Lower-Semicontinuous.md",
+  "docs/proposals/upstream/AnalysisBase/FunctionalAnalysis/Mathlib-Signed-Measure.md",
+  "docs/proposals/upstream/AnalysisBase/FunctionalAnalysis/Mathlib-Signed-Measure-Total-Variation.md",
+  "docs/proposals/upstream/AnalysisBase/FunctionalAnalysis/Mathlib-Vector-Measure-Integral.md",
+  "docs/proposals/upstream/AnalysisBase/FunctionalAnalysis/Mathlib-Convex-Hull.md",
+  "delegated/UPSTREAM-FUNCTIONAL-ANALYSIS/REPORT.md",
+]

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Transport.RichSpace",
+  "solution_module": "AnalysisBase.Transport.RichSpace",
+  "theorem_names": [
+    "AnalysisBase.Transport.IsRichSpace.exists_measurable_map_eq",
+    "AnalysisBase.Transport.exists_memLp_lawOfFun_eq",
+    "AnalysisBase.Transport.exists_memLp_lawOfFun_eq_dist"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

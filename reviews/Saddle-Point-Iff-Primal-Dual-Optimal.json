@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2458fe438e9805ae41b2f7e276caaef838f85839cc9f4541f9a6d95312459272",
+    "comparison": "reviews/Saddle-Point-Iff-Primal-Dual-Optimal.comparison.md",
+    "comparison_sha256": "9e775497bad0be11ce3810d335c3263d7471f4b85698dc2cc9770eb2ea64bb86",
+    "reviewed_commit": "1f7787842ad839b69e265b6bc487c90485b49a82",
+    "date": "2026-11-28T00:36:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "2458fe438e9805ae41b2f7e276caaef838f85839cc9f4541f9a6d95312459272",
+    "comparison": "reviews/Saddle-Point-Iff-Primal-Dual-Optimal.claude.comparison.md",
+    "comparison_sha256": "a81da6cc0e3edc8c4351033d39d5ec8398c5f805d1ac23f3da5f5583e4a7a643",
+    "reviewed_commit": "6a384e556ba47fdcb65535fa13ab24710eaa32bd",
+    "date": "2026-11-28T19:35:30+00:00"
+  }
+]

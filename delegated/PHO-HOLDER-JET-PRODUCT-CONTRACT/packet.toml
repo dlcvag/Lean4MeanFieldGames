@@ -1,0 +1,15 @@
+id = "PHO-HOLDER-JET-PRODUCT-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["PHO-HOLDER-JET-PRODUCT-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Holder/Holder-Jet-Bound.md",
+  "vault/AnalysisBase/Holder/Holder-Jet-Bound-Algebra.md",
+  "vault/AnalysisBase/Holder/Holder-Jet-Bound-Descent.md",
+  "vault/AnalysisBase/Holder/Holder-Jet-Bound-Derivative.md",
+  "vault/AnalysisBase/Holder/Holder-Jet-Bound-Gradient.md",
+  "vault/AnalysisBase/Holder/Holder-Jet-Bound-Bilinear.md",
+  "Challenges/AnalysisBase/Holder/JetBounds.lean",
+  "Challenges/AnalysisBase/Holder/JetBounds.json",
+  "delegated/PHO-HOLDER-JET-PRODUCT-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.StaticSupremum",
+  "solution_module": "PDEBase.HamiltonJacobi.StaticSupremum",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_max",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_iSup",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_sSup",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_add_max",
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_add_iSup"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

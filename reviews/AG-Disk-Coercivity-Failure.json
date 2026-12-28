@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0bdc219651bc9f5d77a43479aa0f2270d6c0408690c85b24b62c026d48d524b4",
+    "comparison": "reviews/AG-Disk-Coercivity-Failure.antigravity.comparison.md",
+    "comparison_sha256": "2aeb18ac341d55970ffd6306d32665ae1372559639dff21b47d960d11903607c",
+    "reviewed_commit": "6a415e1a2d38fd5d223bfdd08e3bb130bb51257c",
+    "date": "2026-12-08T12:38:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0bdc219651bc9f5d77a43479aa0f2270d6c0408690c85b24b62c026d48d524b4",
+    "comparison": "reviews/AG-Disk-Coercivity-Failure.codex.comparison.md",
+    "comparison_sha256": "5509194272a786bd2e5c4df40608887db525c643c3b78a0e815a938e8cb6d77d",
+    "reviewed_commit": "417807524f5615190e7b8c52119d5535adac3ea2",
+    "date": "2026-12-08T12:40:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c396a2935e44fb76b375ddcedfb865562c46b3b487b6b8b78f41616f7737b658",
+    "comparison": "reviews/AG-Disk-Coercivity-Failure.antigravity.comparison.md",
+    "comparison_sha256": "6d2705ccc0e85d25e6782844a3d98e7832ef588c6f38f68eabd45cbfafb425b9",
+    "reviewed_commit": "e506bbcd58557c5485fa0ccf8056820b08be5fad",
+    "date": "2026-12-15T10:50:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c396a2935e44fb76b375ddcedfb865562c46b3b487b6b8b78f41616f7737b658",
+    "comparison": "reviews/AG-Disk-Coercivity-Failure.codex.comparison.md",
+    "comparison_sha256": "be5a78956068ec6dfe8292c646dd389ee3ace43f524386a80195b97950c9f137",
+    "reviewed_commit": "bceaa00c4477df576b0792d047ae367ba4e4720e",
+    "date": "2026-12-15T10:51:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0e7730e360b65ac29df7b6670fcb04244968166f400eac7c94e6918e8bac73c4",
+    "comparison": "reviews/AG-Disk-Coercivity-Failure.codex.comparison.md",
+    "comparison_sha256": "99e6b0f0cc89958d53be92f8e2d8960d93efb3b05051e3adf466901a1b12fa8f",
+    "reviewed_commit": "05e547828b81fb56fd5178b8361a63bde9a80b49",
+    "date": "2026-12-21T20:33:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0e7730e360b65ac29df7b6670fcb04244968166f400eac7c94e6918e8bac73c4",
+    "comparison": "reviews/AG-Disk-Coercivity-Failure.antigravity.comparison.md",
+    "comparison_sha256": "a8c3d4b9d868ef2ae547fa0b6b3283b26ddacb9b0c90a143b76fe2fda0ea4dda",
+    "reviewed_commit": "9d274f54e8558918c24da57dd3f07761a52e008e",
+    "date": "2026-12-21T20:37:42+00:00"
+  }
+]

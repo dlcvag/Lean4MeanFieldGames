@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.AubryLagrangian",
+  "solution_module": "PDEBase.Control.AubryLagrangian",
+  "theorem_names": [
+    "PDEBase.Control.differentiableAt_of_isCalibratedOn",
+    "PDEBase.Control.differentiableAt_backwardCharacteristic",
+    "PDEBase.Control.isGLB_freeTimeAction",
+    "PDEBase.Control.mem_projectedAubrySet_iff_loops",
+    "PDEBase.Control.differentiableAt_periodicMetricSubsolution",
+    "PDEBase.Control.exists_calibrated_line_aubry"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1f6a28f1222b65e8f1dc86369b47ae110dead933c4dfc5b3bd56d0e02f222668",
+    "comparison": "reviews/Interval-Sobolev-Extension.comparison.md",
+    "comparison_sha256": "3ba6a6f02edf1e8c00bbbdeafa6beef0598882da72da51528d1d6fd0a10d7c45",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1f6a28f1222b65e8f1dc86369b47ae110dead933c4dfc5b3bd56d0e02f222668",
+    "comparison": "reviews/Interval-Sobolev-Extension.codex.comparison.md",
+    "comparison_sha256": "863ea760a743f4242fb1c01297ed9fd48410ca26043233a4c82155939ab44973",
+    "reviewed_commit": "1dcd1df4b168c32c2120165a56c9fbf31d68138c",
+    "date": "2026-11-23T04:30:15+00:00"
+  }
+]

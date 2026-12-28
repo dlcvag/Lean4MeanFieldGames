@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "260b7e5163a26e8f48ec68f2efdcb6fa1cf72fe271b9b02c37ce3581485d3bb6",
+    "comparison": "reviews/Lipschitz-Weak-Gradient.comparison.md",
+    "comparison_sha256": "7fecf97185f6e24b92c53e3c893d92ef15eb74fd3b0b13e265cdd95e2fe22768",
+    "reviewed_commit": "ca183f58c546c9a952ba25e3f07eed9468d4db6c",
+    "date": "2026-11-28T21:52:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "260b7e5163a26e8f48ec68f2efdcb6fa1cf72fe271b9b02c37ce3581485d3bb6",
+    "comparison": "reviews/Lipschitz-Weak-Gradient.claude.comparison.md",
+    "comparison_sha256": "b70b2d5b2e2a5a038654cfc2824eefe555dbce7c7dbf71c5a85c0da335bdcbb8",
+    "reviewed_commit": "5699dececadc4a0937b9eb2f711d45daf49f55d9",
+    "date": "2026-11-29T12:36:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "260b7e5163a26e8f48ec68f2efdcb6fa1cf72fe271b9b02c37ce3581485d3bb6",
+    "comparison": "reviews/Lipschitz-Weak-Gradient.codex.comparison.md",
+    "comparison_sha256": "70d7cf1c26a69931a66d39fc00409ac386425094881fd1caf9f6a9f735f37b3f",
+    "reviewed_commit": "994a7bedfb53c43d0f1117e0c701d47d75afa2fe",
+    "date": "2026-12-09T19:30:42+00:00"
+  }
+]

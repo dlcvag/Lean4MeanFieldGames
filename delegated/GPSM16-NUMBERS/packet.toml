@@ -1,0 +1,11 @@
+id = "GPSM16-NUMBERS"
+assigned_to = "antigravity"
+priority = 50
+tasks = ["GPSM16-EXPONENT-IDENTITIES", "GPSM16-DIVERGENCE-ESTIMATE", "GPSM16-LIPSCHITZ-CLOSING"]
+allowed_paths = [
+  "examples/GomesPimentelSanchezMorgado2016/lean/Papers/GomesPimentelSanchezMorgado2016/ExponentIdentities.lean",
+  "examples/GomesPimentelSanchezMorgado2016/lean/Papers/GomesPimentelSanchezMorgado2016/DivergenceEstimate.lean",
+  "examples/GomesPimentelSanchezMorgado2016/lean/Papers/GomesPimentelSanchezMorgado2016/LipschitzClosing.lean",
+  "docs/proposals/GPSM16-NUMBERS.md",
+  "delegated/GPSM16-NUMBERS/REPORT.md",
+]

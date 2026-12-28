@@ -1,0 +1,16 @@
+id = "EG-APPROX-DIFFERENTIABILITY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["EG-APPROX-DIFFERENTIABILITY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Has-Approx-FDeriv-At.md",
+  "vault/AnalysisBase/Lp/Approx-Differentiable-At.md",
+  "vault/AnalysisBase/Lp/Approx-FDeriv-Unique.md",
+  "vault/AnalysisBase/Lp/Approx-FDeriv-Zero-Set-NullMeasurable.md",
+  "vault/AnalysisBase/Lp/Approx-FDeriv-Zero-Set.md",
+  "vault/AnalysisBase/Lp/Approx-FDeriv-Zero-Of-Eq-Zero-AE.md",
+  "vault/AnalysisBase/Lp/Has-Approx-FDeriv-At-Iff-Has-Approx-Limit.md",
+  "Challenges/AnalysisBase/Lp/ApproximateDifferentiability.lean",
+  "Challenges/AnalysisBase/Lp/ApproximateDifferentiability.json",
+  "delegated/EG-APPROX-DIFFERENTIABILITY-CONTRACT/REPORT.md",
+]

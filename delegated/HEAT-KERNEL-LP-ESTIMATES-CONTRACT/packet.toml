@@ -1,0 +1,16 @@
+id = "HEAT-KERNEL-LP-ESTIMATES-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["HEAT-KERNEL-LP-ESTIMATES-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Parabolic/Heat-Kernel-Lq-Norm.md",
+  "vault/PDEBase/Parabolic/Heat-Kernel-Gradient-L1-Bound.md",
+  "vault/PDEBase/Parabolic/Heat-Cauchy-Lp-Contraction.md",
+  "vault/PDEBase/Parabolic/Heat-Cauchy-Lp-Lr-Smoothing.md",
+  "vault/PDEBase/Parabolic/Heat-Cauchy-Gradient-Lp-Bound.md",
+  "Challenges/PDEBase/Parabolic/HeatKernelIntegrals.lean",
+  "Challenges/PDEBase/Parabolic/HeatKernelIntegrals.json",
+  "Challenges/PDEBase/Parabolic/HeatSmoothing.lean",
+  "Challenges/PDEBase/Parabolic/HeatSmoothing.json",
+  "delegated/HEAT-KERNEL-LP-ESTIMATES-CONTRACT/REPORT.md",
+]

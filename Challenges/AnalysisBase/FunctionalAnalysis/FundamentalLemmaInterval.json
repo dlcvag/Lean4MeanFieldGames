@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.FundamentalLemmaInterval",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.FundamentalLemmaInterval",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.eqOn_zero_of_ae_eq_zero_Ioo",
+    "AnalysisBase.FunctionalAnalysis.eqOn_zero_of_integral_smul_eq_zero",
+    "AnalysisBase.FunctionalAnalysis.eqOn_zero_of_integral_mul_eq_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9095981045c23e23d74eaf0afede9334770799f1dd5a42b1f85d86f52d4ea792",
+    "comparison": "reviews/Classical-Potential-MFG-Solution-Minimizes-Primal-and-Dual-Functionals.comparison.md",
+    "comparison_sha256": "67531ee3aa095b6d90c3eb57b4b38e8609fa1972bdab4cc56b24e0933631cc57",
+    "reviewed_commit": "b9c301e6dfe2d84a772e1e883f6b58a98c08ea1b",
+    "date": "2026-11-24T10:04:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9095981045c23e23d74eaf0afede9334770799f1dd5a42b1f85d86f52d4ea792",
+    "comparison": "reviews/Classical-Potential-MFG-Solution-Minimizes-Primal-and-Dual-Functionals.claude.comparison.md",
+    "comparison_sha256": "bd295a8db28e41f3589590aee6dbb6f52cb8888585915d03c25428e2008c9be4",
+    "reviewed_commit": "03879c71bdf428a93c3322ecae5cd2f46fc671f0",
+    "date": "2026-11-27T08:31:48+00:00"
+  }
+]

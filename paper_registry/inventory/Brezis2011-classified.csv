@@ -1,0 +1,252 @@
+label,book_chapter,book_page,marked_key,name,status,where,chapter,used_by,confidence
+Theorem 1.1,1,1,,"Helly, Hahn–Banach analytic form",mathlib,exists_extension_of_le_sublinear,FunctionalAnalysis,,checked
+Theorem 1.2,1,2,,,mathlib,exists_extension_norm_eq; inventory correction: source Corollary 1.2 p3 (p2 is external Theorem 1.2.7),FunctionalAnalysis,,checked
+Corollary 1.3,1,3,yes,,mathlib,exists_dual_vector''; scaling to norm x,FunctionalAnalysis,,name-only
+Corollary 1.4,1,4,yes,,mathlib,exists_dual_vector''; NormedSpace.norm_le_dual_bound,FunctionalAnalysis,,name-only
+Proposition 1.5,1,5,,,mathlib,LinearMap.continuous_iff_isClosed_ker; affine level-set translation,FunctionalAnalysis,,name-only
+Theorem 1.6,1,5,yes,"Hahn–Banach, ﬁrst geometric form",mathlib,geometric_hahn_banach_open,FunctionalAnalysis,,checked
+Theorem 1.7,1,7,yes,"Hahn–Banach, second geometric form",mathlib,geometric_hahn_banach_closed_compact,FunctionalAnalysis,,checked
+Corollary 1.8,1,8,yes,,partly-mathlib,geometric_hahn_banach_closed_point; annihilating-functional corollary unassembled,FunctionalAnalysis,,name-only
+Proposition 1.9,1,9,,,partly-mathlib,Mathlib/LinearAlgebra/Dual/Defs.lean; geometric_hahn_banach_closed_point; continuous annihilator closure bridge missing,FunctionalAnalysis,,name-only
+Proposition 1.10,1,12,,,partly-mathlib,geometric_hahn_banach_closed_point; extended-real epigraph minorant unassembled,Convex,,name-only
+Theorem 1.11,1,13,yes,Fenchel–Moreau,missing,searched: Fenchel; biconjugate; convex conjugate (sibling smooth finite-dimensional inversion is narrower),Convex,,name-only
+Theorem 1.12,1,15,,Fenchel–Rockafellar,missing,searched: Rockafellar; Fenchel; conjugate duality,Convex,,name-only
+Theorem 1.13,1,18,yes,Krein–Milman,mathlib,closure_convexHull_extremePoints,Convex,,checked
+Theorem 2.1,2,31,yes,Baire,mathlib,interior_iUnion_eq_empty_of_isClosed_nat,FunctionalAnalysis,,checked
+Theorem 2.2,2,32,yes,"Banach–Steinhaus, uniform boundedness principle",mathlib,banach_steinhaus,FunctionalAnalysis,,checked
+Corollary 2.3,2,33,,,partly-mathlib,banach_steinhaus; pointwise-limit CLM and liminf norm assembly not checked,FunctionalAnalysis,,name-only
+Corollary 2.4,2,33,yes,,partly-mathlib,banach_steinhaus; NormedSpace.inclusionInDoubleDualLi; boundedness equivalence unassembled,FunctionalAnalysis,,name-only
+Corollary 2.5,2,34,,,mathlib,banach_steinhaus; family of scalar-valued functionals,FunctionalAnalysis,,name-only
+Theorem 2.6,2,35,yes,open mapping theorem,mathlib,ContinuousLinearMap.exists_preimage_norm_le,FunctionalAnalysis,,checked
+Corollary 2.7,2,35,yes,,mathlib,LinearEquiv.continuous_symm,FunctionalAnalysis,,checked
+Corollary 2.8,2,35,,,partly-mathlib,LinearEquiv.continuous_symm; two-norm type transport unassembled,FunctionalAnalysis,,name-only
+Theorem 2.9,2,37,yes,closed graph theorem,mathlib,ContinuousLinearMap.ofIsClosedGraph,FunctionalAnalysis,,checked
+Theorem 2.10,2,37,,,partly-mathlib,ContinuousLinearMap.exists_preimage_norm_le; closed-sum map construction unassembled,FunctionalAnalysis,,name-only
+Corollary 2.11,2,38,,,missing,searched: distance intersection; infDist inf; closed sum (no quantified two-subspace estimate located),FunctionalAnalysis,,name-only
+Theorem 2.12,2,39,,,partly-mathlib,Mathlib/Analysis/Normed/Module/ContinuousInverse.lean; kernel-complement converse not located,FunctionalAnalysis,,name-only
+Theorem 2.13,2,40,,,mathlib,ContinuousLinearMap.HasLeftInverse.closedComplemented_range; ContinuousLinearMap.HasLeftInverse.of_injective_of_isClosed_range_of_closedComplement_range,FunctionalAnalysis,,name-only
+Proposition 2.14,2,40,,,partly-mathlib,Submodule.dualAnnihilator_sup_eq; continuous-dual closure identities unassembled,FunctionalAnalysis,,name-only
+Corollary 2.15,2,40,,,partly-mathlib,Submodule.sup_dualAnnihilator_le_inf; continuous-dual closure identities unassembled,FunctionalAnalysis,,name-only
+Theorem 2.16,2,41,,,missing,searched: annihilator closed; closed annihilator; closed range (topological sum equivalence not located),FunctionalAnalysis,,name-only
+Proposition 2.17,2,45,,,missing,searched: unbounded adjoint; adjoint unbounded; LinearPMap adjoint,FunctionalAnalysis,,name-only
+Corollary 2.18,2,45,,,missing,searched: unbounded adjoint; closed_range; annihilator range (unbounded Banach adjoint missing),FunctionalAnalysis,,name-only
+Theorem 2.19,2,46,,,missing,searched: unbounded adjoint; closedRange; closed_range,FunctionalAnalysis,,name-only
+Theorem 2.20,2,47,,,missing,searched: unbounded adjoint; closed_range; adjoint surjective (unbounded Banach version missing),FunctionalAnalysis,,name-only
+Theorem 2.21,2,47,,,missing,searched: unbounded adjoint; closed_range; adjoint coercive (unbounded Banach version missing),FunctionalAnalysis,,name-only
+Lemma 3.1,3,56,,,partly-mathlib,TopologicalSpace.isTopologicalBasis_of_subbasis; finite-intersection construction,FunctionalAnalysis,,name-only
+Proposition 3.2,3,56,yes,,mathlib,continuous_iInf_rng; continuous_induced_rng,FunctionalAnalysis,,name-only
+Proposition 3.3,3,57,,,mathlib,WeakBilin.isEmbedding; SeparatingDual.exists_separating_of_ne,FunctionalAnalysis,,name-only
+Proposition 3.4,3,57,yes,,mathlib,LinearMap.hasBasis_weakBilin,FunctionalAnalysis,,name-only
+Proposition 3.5,3,58,yes,,partly-mathlib,WeakBilin.tendsto_iff_forall_eval_tendsto; banach_steinhaus; liminf and mixed pairing unassembled,FunctionalAnalysis,,name-only
+Proposition 3.6,3,58,yes,,partly-mathlib,Mathlib/Topology/Algebra/Module/FiniteDimension.lean; weak-topology equivalence unassembled,FunctionalAnalysis,,name-only
+Theorem 3.7,3,60,yes,,mathlib,Convex.toWeakSpace_closure,FunctionalAnalysis,,checked
+Corollary 3.8,3,61,,Mazur,partly-mathlib,toWeakSpace_closedConvexHull_eq; sequence of convex combinations unassembled,FunctionalAnalysis,,name-only
+Corollary 3.9,3,61,yes,,partly-mathlib,Convex.toWeakSpace_closure; extended-real sublevel formulation unassembled,Convex,,name-only
+Theorem 3.10,3,61,,,partly-mathlib,WeakSpace.map; boundedness converse unassembled,FunctionalAnalysis,,name-only
+Proposition 3.11,3,63,,,mathlib,WeakDual.instT2Space,FunctionalAnalysis,,checked
+Proposition 3.12,3,63,,,mathlib,LinearMap.hasBasis_weakBilin; evaluation pairing specialization,FunctionalAnalysis,,name-only
+Proposition 3.13,3,63,yes,,partly-mathlib,tendsto_iff_forall_eval_tendsto_topDualPairing; WeakDual.isBounded_iff_isVonNBounded; mixed pairing unassembled,FunctionalAnalysis,,name-only
+Proposition 3.14,3,64,,,mathlib,LinearMap.dualEmbedding_surjective,FunctionalAnalysis,,checked
+Corollary 3.15,3,65,,,partly-mathlib,LinearMap.dualEmbedding_surjective; LinearMap.continuous_iff_isClosed_ker; affine hyperplane bridge unassembled,FunctionalAnalysis,,name-only
+Theorem 3.16,3,66,yes,Banach–Alaoglu–Bourbaki,mathlib,WeakDual.isCompact_closedBall,FunctionalAnalysis,,checked
+Theorem 3.17,3,67,yes,Kakutani,partly-mathlib,NormedSpace.isCompact_closure_of_isBounded; compact-ball converse needs Goldstine,FunctionalAnalysis,,name-only
+Theorem 3.18,3,69,yes,,partly-mathlib,WeakDual.isSeqCompact_closedBall; lean/AnalysisBase/FunctionalAnalysis/Reflexive.lean exists_subseq_weakly_tendsto requires separable dual,FunctionalAnalysis,FerreiraGomesUcer2025; GomesUcer2026,checked
+Theorem 3.19,3,70,,Eberlein–Šmulian,missing,searched: Eberlein; Smulian; weak sequential reflexivity (only separable-dual extraction found),FunctionalAnalysis,,name-only
+Proposition 3.20,3,70,yes,,project,AnalysisBase.FunctionalAnalysis.reflexive_of_isClosed,FunctionalAnalysis,FerreiraGomesUcer2025; GomesUcer2026,checked
+Corollary 3.21,3,70,,,missing,searched: reflexive dual; dual reflexive (no normed-space equivalence located),FunctionalAnalysis,,name-only
+Corollary 3.22,3,71,yes,,sibling,stationary MFG/StationaryMFG/Monotone/WeakTopology.lean: isCompact_weak_of_closed_convex_bounded_reflexive,FunctionalAnalysis,FerreiraGomesUcer2025; GomesUcer2026,checked
+Corollary 3.23,3,71,yes,,partly-mathlib,NormedSpace.isCompact_closure_of_isBounded; compact lower-semicontinuous minimum API; coercive extended-real assembly missing,Convex,,name-only
+Theorem 3.24,3,72,,,missing,searched: unbounded adjoint; LinearPMap adjoint; closed_range (double adjoint not located),FunctionalAnalysis,,name-only
+Proposition 3.25,3,73,,,mathlib,TopologicalSpace.SecondCountableTopology.to_separableSpace; subspace second-countability,FunctionalAnalysis,,name-only
+Theorem 3.26,3,73,,,missing,searched: separable dual; dual separable (Lp-specific results do not prove the general converse),FunctionalAnalysis,,name-only
+Corollary 3.27,3,73,,,missing,searched: separable dual; dual reflexive; reflexive separable equivalence,FunctionalAnalysis,,name-only
+Theorem 3.28,3,74,,,partly-mathlib,WeakDual.metrizable_of_isCompact; WeakDual.isCompact_closedBall; converse not located,FunctionalAnalysis,,checked
+Theorem 3.29,3,74,,,partly-mathlib,NormedSpace.isEmbedding_inclusionInDoubleDualWeak; WeakDual.metrizable_of_isCompact; full equivalence unassembled,FunctionalAnalysis,,name-only
+Corollary 3.30,3,76,,,mathlib,WeakDual.isSeqCompact_closedBall,FunctionalAnalysis,,checked
+Theorem 3.31,3,77,yes,Milman–Pettis,missing,searched: Milman; Pettis; uniformConvex reflexive (Mathlib Uniform.lean lists TODO),FunctionalAnalysis,,name-only
+Proposition 3.32,3,78,,,missing,searched: Kadec; Radon-Riesz; weak norm strong,FunctionalAnalysis,,name-only
+Theorem 3.33,3,79,,Banach–Dieudonné–Krein–Šmulian,missing,searched: Krein-Smulian; Dieudonne; weak closed ball (bounded-slice criterion not located),FunctionalAnalysis,,name-only
+Theorem 4.1,4,90,yes,"monotone convergence theorem, Beppo Levi",partly-mathlib,MeasureTheory.integral_tendsto_of_tendsto_of_monotone; MeasureTheory.tendsto_of_lintegral_tendsto_of_monotone; L1 formulation unassembled,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Theorem 4.2,4,90,yes,"dominated convergence theorem, Lebesgue",partly-mathlib,MeasureTheory.tendsto_integral_of_dominated_convergence; apply to absolute differences and prove integrability,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Theorem 4.3,4,90,,density,mathlib,MeasureTheory.Lp.dense_hasCompactSupport_contDiff; continuous compact-support corollary,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.4,4,91,,Tonelli,mathlib,MeasureTheory.integrable_prod_iff,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.5,4,91,,Fubini,mathlib,MeasureTheory.integral_prod; MeasureTheory.integral_prod_symm; MeasureTheory.Integrable.integral_prod_right,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.6,4,92,yes,Hölder’s inequality,mathlib,MeasureTheory.MemLp.mul; MeasureTheory.integral_mul_norm_le_Lp_mul_Lq; endpoint assembly via eLpNorm,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Theorem 4.7,4,93,,,mathlib,MeasureTheory.Lp.instNormedAddCommGroup; MeasureTheory.Lp.instNormedSpace,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.8,4,93,yes,Fischer–Riesz,mathlib,MeasureTheory.Lp.instCompleteSpace,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.9,4,94,,,partly-mathlib,MeasureTheory.TendstoInMeasure.exists_seq_tendsto_ae; Mathlib/MeasureTheory/Function/LpSpace/InfiniteSum.lean; dominating Lp function unassembled,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Theorem 4.10,4,95,yes,,project,AnalysisBase.Lp.reflexive_lp_of_sigmaFinite,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.11,4,97,yes,Riesz representation theorem,project,AnalysisBase.Lp.exists_representer_of_sigmaFinite; p>1 specialization,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.12,4,97,,,mathlib,MeasureTheory.Lp.dense_hasCompactSupport_contDiff; continuous compact-support corollary,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.13,4,98,,,mathlib,MeasureTheory.Lp.SecondCountableTopology; separable measure convention,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.14,4,99,yes,Riesz representation theorem,project,AnalysisBase.Lp.exists_representer_of_sigmaFinite; p=1 specialization,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.15,4,104,yes,Young,project,AnalysisBase.Lp.young_convolution_euclidean; p=1 in first factor,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Proposition 4.16,4,105,,,partly-mathlib,MeasureTheory.integral_convolution; MeasureTheory.integral_integral; L1-Lp-Lq pairing identity unassembled,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Proposition 4.17,4,105,,and deﬁnition of the support,partly-mathlib,Mathlib/MeasureTheory/Measure/Support.lean; function essential-support construction unassembled,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Proposition 4.18,4,106,yes,,partly-mathlib,MeasureTheory.support_convolution_subset; pointwise support versus essential support,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Proposition 4.19,4,106,,,mathlib,HasCompactSupport.continuous_convolution_left,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Proposition 4.20,4,107,yes,,mathlib,HasCompactSupport.contDiff_convolution_left; HasCompactSupport.hasFDerivAt_convolution_left,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Proposition 4.21,4,108,,,partly-mathlib,MeasureTheory.dist_convolution_le; uniform-on-compact specialization unassembled,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Theorem 4.22,4,109,yes,,sibling,LpSpaces/LpSpaces/Mollification.lean: tendsto_eLpNorm_normedConvolution_sub; bump-kernel formulation,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Corollary 4.23,4,109,yes,,partly-mathlib,MeasureTheory.Lp.dense_hasCompactSupport_contDiff; tsupport inside arbitrary open Omega not in cited theorem,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Corollary 4.24,4,110,,,mathlib,IsOpen.ae_eq_zero_of_integral_contDiff_smul_eq_zero,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.25,4,111,yes,Ascoli–Arzelà,mathlib,ArzelaAscoli.isCompact_closure_of_isClosedEmbedding,FunctionalAnalysis,,name-only
+Theorem 4.26,4,111,yes,Kolmogorov–M. Riesz–Fréchet,sibling,LpSpaces/LpSpaces/KolmogorovRiesz.lean; global p>1 theorem; local restriction and p=1 still needed,Lp,GomesUcer2026,name-only
+Corollary 4.27,4,113,,,sibling,LpSpaces/LpSpaces/KolmogorovRiesz.lean: totallyBounded_of_unifTight_of_uniformTranslationEquicontinuous; p>1 and stronger tail hypothesis,Lp,GomesUcer2026,name-only
+Corollary 4.28,4,114,,,sibling,LpSpaces/LpSpaces/KolmogorovRiesz.lean; convolution compactness corollary unassembled; p=1 gap,Lp,GomesUcer2026,name-only
+Theorem 4.29,4,115,,Egorov,mathlib,MeasureTheory.tendstoUniformlyOn_of_ae_tendsto',Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Theorem 4.30,4,115,,Dunford–Pettis,missing,searched: Dunford-Pettis; weak compact integrable; integrable weak compact,Lp,,name-only
+Theorem 4.31,4,116,,Riesz representation theorem,partly-mathlib,RealRMK.integral_rieszMeasure; positive functionals only; signed-functional representation unassembled,Lp,,checked
+Theorem 4.32,4,117,,"Schur, M. Riesz, Thorin",missing,searched: Riesz-Thorin; operator interpolation; interpolation operator (sibling LpInterpolation is only norm log-convexity),Lp,,name-only
+Theorem 4.33,4,117,,Young,project,AnalysisBase.Lp.young_convolution_euclidean,Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Proposition 5.1,5,132,yes,,partly-mathlib,InnerProductSpaceable.to_uniformConvexSpace; InnerProductSpace.toDual; normed reflexivity assembly unverified,FunctionalAnalysis,,name-only
+Theorem 5.2,5,132,yes,projection onto a closed convex set,mathlib,exists_norm_eq_iInf_of_complete_convex; norm_eq_iInf_iff_real_inner_le_zero,FunctionalAnalysis,,checked
+Proposition 5.3,5,134,,,partly-mathlib,norm_eq_iInf_iff_real_inner_le_zero; nonexpansive convex projection corollary unassembled,FunctionalAnalysis,,name-only
+Corollary 5.4,5,134,,,mathlib,Submodule.norm_eq_iInf_iff_inner_eq_zero; Submodule.starProjection,FunctionalAnalysis,,name-only
+Theorem 5.5,5,135,yes,Riesz–Fréchet representation theorem,mathlib,InnerProductSpace.toDual,FunctionalAnalysis,,checked
+Theorem 5.6,5,138,,Stampacchia,project,AnalysisBase.Monotone.exists_strong_vi; coercive-bilinear specialization; uniqueness and energy characterization unassembled,Monotone,FerreiraGomesUcer2025; GomesUcer2026,name-only
+Theorem 5.7,5,138,yes,"Banach ﬁxed-point theorem—the contraction mapping princi-
+ple",mathlib,ContractingWith.exists_fixedPoint; ContractingWith.eq_or_edist_eq_top_of_fixedPoints,FixedPoints,,checked
+Corollary 5.8,5,140,yes,Lax–Milgram,partly-mathlib,IsCoercive.continuousLinearEquivOfBilin; symmetric energy characterization unassembled,Monotone,,checked
+Theorem 5.9,5,141,yes,,mathlib,IsHilbertSum.hasSum_linearIsometryEquiv_symm; Hilbert-sum isometry,FunctionalAnalysis,,name-only
+Corollary 5.10,5,143,yes,,mathlib,HilbertBasis.hasSum_repr; HilbertBasis.hasSum_repr_symm; HilbertBasis.hasSum_inner_mul_inner,FunctionalAnalysis,,name-only
+Theorem 5.11,5,143,yes,,mathlib,exists_hilbertBasis; separable countable-index specialization,FunctionalAnalysis,,name-only
+Theorem 5.12,5,144,,Fréchet–von Neumann–Jordan,mathlib,InnerProductSpace.ofNorm,FunctionalAnalysis,,checked
+Theorem 5.13,5,144,,Kakutani [1],missing,searched: Kakutani; projection Hilbert; Hilbert projection (norm characterization not located),FunctionalAnalysis,,name-only
+Theorem 5.14,5,144,,de Figueiredo–Karlovitz [1],missing,searched: Karlovitz; radial projection; projection radial,FunctionalAnalysis,,name-only
+Theorem 5.15,5,145,,Lindenstrauss–Tzafriri [1],missing,searched: Lindenstrauss; Tzafriri; complement Hilbert,FunctionalAnalysis,,name-only
+Theorem 5.16,5,145,,Minty–Browder,project,AnalysisBase.Monotone.exists_strong_vi; whole-space surjectivity and strict-monotonicity uniqueness are unassembled corollaries,Monotone,FerreiraGomesUcer2025; GomesUcer2026,name-only
+Theorem 5.17,5,146,,Carleson [1],missing,searched: Carleson; Fourier ae convergence; Fourier convergence ae,FunctionalAnalysis,,name-only
+Theorem 6.1,6,157,,,mathlib,compactOperator; isClosed_setOfPred_isCompactOperator,FunctionalAnalysis,,checked
+Corollary 6.2,6,157,,,mathlib,isCompactOperator_of_tendsto; isCompactOperator_of_locallyCompactSpace_rng,FunctionalAnalysis,,name-only
+Proposition 6.3,6,159,,,mathlib,IsCompactOperator.comp_clm; IsCompactOperator.clm_comp,FunctionalAnalysis,,checked
+Theorem 6.4,6,159,,Schauder,missing,searched: Schauder; compact adjoint; adjoint compact; compact dualMap,FunctionalAnalysis,,name-only
+Theorem 6.5,6,160,yes,Riesz,mathlib,FiniteDimensional.of_isCompactOperator_id; isCompactOperator_id_iff_finiteDimensional,FunctionalAnalysis,,name-only
+Theorem 6.6,6,160,yes,Fredholm alternative,partly-mathlib,IsCompactOperator.hasEigenvalue_or_mem_resolventSet; full kernel/range/dimension package not located,FunctionalAnalysis,,checked
+Proposition 6.7,6,163,,,mathlib,spectrum.isCompact; spectrum.norm_le_norm_of_mem,FunctionalAnalysis,,name-only
+Theorem 6.8,6,164,yes,,partly-mathlib,IsCompactOperator.hasEigenvalue_iff_mem_spectrum; zero and spectral-accumulation clauses unassembled,FunctionalAnalysis,,checked
+Proposition 6.9,6,165,,,partly-mathlib,ContinuousLinearMap.norm_eq_iSup_rayleighQuotient; ContinuousLinearMap.spectralRadius_eq_nnnorm; individual Rayleigh endpoints unassembled,FunctionalAnalysis,,name-only
+Corollary 6.10,6,167,,,mathlib,ContinuousLinearMap.spectralRadius_eq_nnnorm; zero-spectrum corollary,FunctionalAnalysis,,checked
+Theorem 6.11,6,167,yes,,partly-mathlib,ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot; Hilbert-basis assembly unverified,FunctionalAnalysis,,checked
+Theorem 6.12,6,169,,,missing,searched: Hilbert-Schmidt; HilbertSchmidt; integral kernel compact,FunctionalAnalysis,,name-only
+Theorem 6.13,6,170,,Krein–Rutman,missing,searched: Krein-Rutman; positive eigenvector; cone eigenvalue,FunctionalAnalysis,,name-only
+Proposition 7.1,7,181,,,missing,searched: maximal monotone; Yosida; resolvent monotone; accretive,Monotone,,name-only
+Proposition 7.2,7,182,,,missing,searched: Yosida; resolvent monotone; accretive,Monotone,,name-only
+Theorem 7.3,7,184,yes,"Cauchy, Lipschitz, Picard",partly-mathlib,Mathlib/Analysis/ODE/PicardLindelof.lean; global half-line Lipschitz solution assembly unverified,TimeSpaces,,name-only
+Theorem 7.4,7,185,yes,Hille–Yosida,missing,searched: Hille; Yosida; contraction semigroup; semigroup generator,Monotone,,name-only
+Theorem 7.5,7,191,,,missing,searched: Hille; Yosida; semigroup generator; operator power regularity,Monotone,,name-only
+Proposition 7.6,7,193,,,missing,searched: maximal monotone; accretive; unbounded adjoint,Monotone,,name-only
+Theorem 7.7,7,194,yes,,missing,searched: Hille; Yosida; contraction semigroup; semigroup generator,Monotone,,name-only
+Theorem 7.8,7,197,,Hille–Yosida,missing,searched: Hille; Yosida; accretive; semigroup generator,Monotone,,name-only
+Theorem 7.9,7,197,,,missing,searched: Hille; Yosida; accretive; contraction semigroup,Monotone,,name-only
+Theorem 7.10,7,198,,,missing,searched: Hille; Yosida; semigroup generator; variation of constants,Monotone,,name-only
+Proposition 8.1,8,203,,,missing,No full match; searched Sobolev completeness/separability/reflexivity; stationary MFG/StationaryMFG/Periodic/Reflexive.lean: sobolevPer_isReflexive_two and Periodic/Separability.lean concern only ambient Lp/gradient products; weak-derivative graph unresolved,Sobolev,,name-only
+Theorem 8.2,8,204,,,partly-mathlib,intervalIntegral.integral_eq_sub_of_hasDerivAt (classical FTC only; weak-derivative continuous representative missing),Sobolev,,checked
+Proposition 8.3,8,206,,,missing,No full match; searched weak derivative/test bounds and difference quotient/Sobolev duality,Sobolev,,name-only
+Proposition 8.4,8,207,,,partly-mathlib,LipschitzWith.memLp_lineDeriv; LipschitzWith.integral_lineDeriv_mul_eq (global Lipschitz direction components; interval localization and W1infty representative converse unresolved),Sobolev,,checked
+Proposition 8.5,8,208,,,missing,No full match; searched Sobolev/translation and difference quotient,Sobolev,,name-only
+Theorem 8.6,8,209,,extension operator,sibling,DeGiorgi/DeGiorgi/BallExtensionEstimates.lean: exists_unitBall_W1p_extension (unit ball; finite p>1; general intervals and endpoints unresolved),Sobolev,,checked
+Theorem 8.7,8,211,yes,density,sibling,DeGiorgi/DeGiorgi/SobolevSpace/Approximation.lean: exists_smooth_compactSupport_W1p_approx_univ (compactly supported input; p>1; interval extension still needed),Sobolev,,checked
+Theorem 8.8,8,212,yes,,missing,No full interval embedding/compactness package; searched Sobolev embedding/Rellich and compact Sobolev/Morrey,Sobolev,,name-only
+Corollary 8.9,8,214,,,missing,No match; searched Sobolev/vanish and W1p/zero at infinity,Sobolev,,name-only
+Corollary 8.10,8,215,,differentiation of a product,sibling,DeGiorgi/DeGiorgi/SobolevSpace/WeakDerivatives.lean: HasWeakPartialDeriv.mul_smooth (smooth factor only; full product and boundary integration by parts unresolved),Sobolev,,name-only
+Corollary 8.11,8,215,,differentiation of a composition,sibling,DeGiorgi/DeGiorgi/SobolevChainRule.lean: sobolev_chain_rule (p=2; smooth outer function with bounded derivative; book C1 and all p unresolved),Sobolev,,checked
+Theorem 8.12,8,217,yes,,missing,No match; searched Sobolev trace/zero boundary and W1p/zero extension,Sobolev,,name-only
+Proposition 8.13,8,218,yes,Poincaré’s inequality,missing,No full interval zero-trace result; searched Poincare/zero boundary and Sobolev norm/gradient bound,Sobolev,,name-only
+Proposition 8.14,8,219,,,missing,No match; searched negative Sobolev/Sobolev dual and W1p/dual,Sobolev,,name-only
+Proposition 8.15,8,221,yes,,partly-mathlib,IsCoercive.continuousLinearEquivOfBilin (abstract real Lax-Milgram; interval H01 and energy minimization assembly absent),Elliptic,,checked
+Proposition 8.16,8,222,yes,,missing,No match; searched Dirichlet/Neumann and second derivative/elliptic regularity,Elliptic,,name-only
+Proposition 8.17,8,225,yes,,missing,No match; searched Neumann/Dirichlet and elliptic regularity/weak solution,Elliptic,,name-only
+Proposition 8.18,8,226,,,missing,No match; searched Neumann/Dirichlet and elliptic regularity/boundary data,Elliptic,,name-only
+Theorem 8.19,8,229,yes,,missing,No match; searched maximum principle/Dirichlet and weak maximum/elliptic comparison,Elliptic,,name-only
+Corollary 8.20,8,230,yes,,missing,No match; searched maximum principle/Dirichlet and positivity/elliptic comparison,Elliptic,,name-only
+Proposition 8.21,8,230,,,missing,No match; searched maximum principle/Neumann and elliptic comparison,Elliptic,,name-only
+Theorem 8.22,8,231,yes,,partly-mathlib,ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot (compact symmetric operator core; Sturm-Liouville operator and spectral assembly missing),Elliptic,,name-only
+Proposition 9.1,9,264,yes,,missing,No full match; searched Sobolev completeness/separability/reflexivity; stationary MFG/StationaryMFG/Periodic/Reflexive.lean: sobolevPer_isReflexive_two and Periodic/Separability.lean concern only ambient Lp/gradient products; weak-derivative graph unresolved,Sobolev,FerreiraGomesUcer2025; GomesUcer2026,name-only
+Theorem 9.2,9,265,yes,Friedrichs,sibling,DeGiorgi/DeGiorgi/SobolevSpace/Approximation.lean: exists_smooth_compactSupport_W1p_approx_univ (compactly supported whole-space input; p>1; full Friedrichs statement unresolved),Sobolev,FerreiraGomesUcer2025; GomesUcer2026,checked
+Proposition 9.3,9,267,,,missing,No full equivalence; searched weak derivative/test bounds and Sobolev/translation/difference quotient,Sobolev,FerreiraGomesUcer2025; GomesUcer2026,name-only
+Proposition 9.4,9,269,,differentiation of a product,sibling,DeGiorgi/DeGiorgi/SobolevSpace/WeakDerivatives.lean: HasWeakPartialDeriv.mul_smooth (smooth factor only; two bounded Sobolev factors unresolved),Sobolev,FerreiraGomesUcer2025; GomesUcer2026,name-only
+Proposition 9.5,9,270,,differentiation of a composition,sibling,DeGiorgi/DeGiorgi/SobolevChainRule.lean: sobolev_chain_rule (p=2 and smooth outer function; C1/all-p extension unresolved),Sobolev,FerreiraGomesUcer2025; GomesUcer2026,checked
+Proposition 9.6,9,270,,change of variables formula,missing,No Sobolev diffeomorphism rule; searched Sobolev/change variables and weak derivative/composition,Sobolev,FerreiraGomesUcer2025; GomesUcer2026,name-only
+Theorem 9.7,9,272,,,sibling,DeGiorgi/DeGiorgi/BallExtensionEstimates.lean: exists_unitBall_W1p_extension (unit ball; finite p>1; general C1 domains and endpoints unresolved),Sobolev,FerreiraGomesUcer2025; GomesUcer2026,checked
+Corollary 9.8,9,277,yes,density,sibling,DeGiorgi/DeGiorgi/BallExtensionEstimates.lean: exists_smooth_global_approx_of_unitBallExtension (unit ball; p>1; general C1-domain density unresolved),Sobolev,FerreiraGomesUcer2025; GomesUcer2026,name-only
+Theorem 9.9,9,278,yes,"Sobolev, Gagliardo, Nirenberg",partly-mathlib,MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq (C1 compact support); DeGiorgi/DeGiorgi/WholeSpaceSobolev.lean: sobolev_of_approx (assumes approximation; full W1p bridge unresolved),Sobolev,GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,checked
+Corollary 9.10,9,281,yes,,partly-mathlib,MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_le (smooth compact-support estimate; full Sobolev interpolation unresolved),Sobolev,GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Corollary 9.11,9,281,yes,the limiting case p = N ,missing,No endpoint embedding package; searched Sobolev/critical exponent and Gagliardo-Nirenberg/limiting case,Sobolev,,name-only
+Theorem 9.12,9,282,yes,Morrey,missing,No Morrey embedding; searched Morrey and Sobolev/Holder/Lipschitz,Sobolev,FerreiraGomesTada2021,name-only
+Corollary 9.13,9,283,yes,,partly-mathlib,TemperedDistribution.MemSobolev.fourier_memL1 (Fourier Hs with p=2 only; full higher-order embeddings and Holder bounds unresolved),Sobolev,FerreiraGomesTada2021,name-only
+Corollary 9.14,9,284,yes,,sibling,DeGiorgi/DeGiorgi/BallExtensionEstimates.lean; DeGiorgi/DeGiorgi/WholeSpaceSobolev.lean (ball extension and subcritical core; general domains and critical/supercritical cases unresolved),Sobolev,FerreiraGomesTada2021,name-only
+Corollary 9.15,9,285,yes,,missing,No higher-order domain embedding package; searched Sobolev/Morrey and higher order/extension,Sobolev,FerreiraGomesTada2021,name-only
+Theorem 9.16,9,285,yes,Rellich–Kondrachov,missing,No Rellich-Kondrachov theorem; searched Rellich/Kondrachov and compact/Sobolev,Sobolev,FerreiraGomesTada2021,name-only
+Theorem 9.17,9,288,,,missing,No zero-trace characterization; searched Sobolev trace/zero boundary and W1p/zero extension,Sobolev,GomesUcer2026,name-only
+Proposition 9.18,9,289,,,sibling,DeGiorgi/DeGiorgi/BallExtension/RoughInput.lean: zeroExtend_memW01p_p (forward zero-extension implication for finite p>1; converse and test-bound equivalence unresolved),Sobolev,GomesUcer2026,checked
+Corollary 9.19,9,290,yes,Poincaré’s inequality,sibling,DeGiorgi/DeGiorgi/Poincare.lean: smoothCompactSupport_L2_bound_on_bounded_ge_two (smooth p=2 and dimension>=2; all-p W01p norm equivalence unresolved),Sobolev,FerreiraGomesUcer2025; GomesUcer2026,name-only
+Proposition 9.20,9,291,,,missing,No negative Sobolev representation; searched negative Sobolev/Sobolev dual and W1p/dual,Sobolev,,name-only
+Theorem 9.21,9,292,yes,"Dirichlet, Riemann, Poincaré, Hilbert",partly-mathlib,IsCoercive.continuousLinearEquivOfBilin (abstract real Lax-Milgram); DeGiorgi/DeGiorgi/WeakFormulation/ExistenceTheory.lean (bounded-domain divergence form core; book -Laplacian+1 and minimization unresolved),Elliptic,,checked
+Proposition 9.22,9,293,yes,,missing,No domain obstacle problem; searched Stampacchia/variational inequality and Dirichlet/obstacle (abstract project VI does not supply Sobolev realization),Elliptic,,name-only
+Theorem 9.23,9,295,,,partly-mathlib,Mathlib/Analysis/Normed/Operator/Compact/FredholmAlternative.lean (abstract compact-operator alternative; elliptic realization and adjoint solvability assembly unresolved),Elliptic,,name-only
+Proposition 9.24,9,297,,,partly-mathlib,IsCoercive.continuousLinearEquivOfBilin (abstract real Lax-Milgram; Neumann Sobolev realization and energy minimization unresolved),Elliptic,,checked
+Theorem 9.25,9,298,yes,regularity for the Dirichlet problem,missing,No boundary regularity theorem; searched Dirichlet/elliptic regularity and second derivative/Agmon,Elliptic,,name-only
+Theorem 9.26,9,299,,regularity for the Neumann problem,missing,No boundary regularity theorem; searched Neumann/elliptic regularity and second derivative/Agmon,Elliptic,,name-only
+Theorem 9.27,9,307,yes,maximum principle for the Dirichlet problem,missing,No weak Dirichlet maximum principle; searched maximum principle/Dirichlet and elliptic comparison,Elliptic,,name-only
+Corollary 9.28,9,308,yes,,missing,No weak elliptic comparison package; searched maximum principle/positivity and Dirichlet/Linfty,Elliptic,,name-only
+Proposition 9.29,9,309,,,missing,No variable-coefficient weak maximum principle; searched maximum principle/elliptic and comparison/coefficient,Elliptic,,name-only
+Proposition 9.30,9,310,,maximum principle for the Neumann problem,missing,No weak Neumann maximum principle; searched maximum principle/Neumann and elliptic comparison,Elliptic,,name-only
+Theorem 9.31,9,311,yes,,partly-mathlib,ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot (abstract compact symmetric operator core; Dirichlet Laplacian and smooth eigenbasis unresolved),Elliptic,,name-only
+Theorem 9.32,9,316,yes,Agmon–Douglis–Nirenberg,missing,No elliptic W2p regularity; searched Agmon/Nirenberg and elliptic regularity/Calderon,Elliptic,,name-only
+Theorem 9.33,9,317,yes,Schauder,missing,No Schauder elliptic regularity; searched Schauder and elliptic regularity/Holder,Elliptic,,name-only
+Theorem 9.34,9,318,yes,"De Giorgi, Nash, Stampacchia",sibling,DeGiorgi/DeGiorgi/Holder/PublicEstimate.lean: holder_Moser_of_homogeneousWeakSolution (interior ball; homogeneous equation; d>2; boundary and inhomogeneous data unresolved),Elliptic,,checked
+Theorem 9.35,9,319,yes,,missing,No continuous-boundary Dirichlet solver; searched Perron/Dirichlet and harmonic/boundary existence,Elliptic,,name-only
+Theorem 9.36,9,320,,Hopf,missing,No Hopf strong maximum theorem; searched Hopf/strong maximum and elliptic comparison,Elliptic,,name-only
+Corollary 9.37,9,320,,,missing,No strong-maximum dichotomy; searched strong maximum/positivity and Hopf/elliptic comparison,Elliptic,,name-only
+Theorem 10.1,10,326,yes,,missing,No heat-equation existence/energy package; searched heat equation/parabolic and evolution/semigroup,Parabolic,GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Theorem 10.2,10,328,,,missing,No heat-equation regularity package; searched heat/parabolic and evolution/regularity,Parabolic,GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Theorem 10.3,10,333,yes,,missing,No heat maximum principle; searched heat/parabolic and maximum principle,Parabolic,GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Corollary 10.4,10,333,,,missing,No heat positivity/Linfty contraction; searched heat/parabolic and maximum principle,Parabolic,GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Corollary 10.5,10,334,,,missing,No heat initial-boundary continuity; searched heat/parabolic and boundary regularity,Parabolic,GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Theorem 10.6,10,334,,,missing,No parabolic boundary maximum principle; searched parabolic/heat and maximum principle,Parabolic,GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Theorem 10.7,10,336,yes,existence and uniqueness,missing,No wave existence/energy theorem; searched wave equation/evolution and hyperbolic,Parabolic,,name-only
+Theorem 10.8,10,336,,regularity,missing,No wave regularity theorem; searched wave equation/evolution and hyperbolic regularity,Parabolic,,name-only
+Theorem 10.9,10,341,,J.-L. Lions,missing,No Lions variational evolution theorem; searched evolution/parabolic and Lions/Gelfand triple,TimeSpaces,,name-only
+Theorem 10.10,10,342,,,missing,No variable-coefficient parabolic regularity; searched parabolic/heat and evolution regularity,Parabolic,,name-only
+Theorem 10.11,10,342,,L2 -regularity,missing,No parabolic L2 maximal regularity; searched heat/parabolic and maximal regularity,Parabolic,GomesPimentelSanchezMorgado2015,name-only
+Theorem 10.12,10,342,,Lp -regularity,missing,No parabolic Lp maximal regularity; searched heat/parabolic and maximal regularity,Parabolic,GomesPimentelSanchezMorgado2015,name-only
+Theorem 10.13,10,343,,Hölder regularity,missing,No parabolic Schauder estimate; searched Schauder/parabolic and heat/Holder,Parabolic,GomesPimentelSanchezMorgado2015,name-only
+Theorem 10.14,10,345,,J.-L. Lions,missing,No Lions second-order evolution theorem; searched wave/evolution and Lions/Gelfand triple,TimeSpaces,,name-only
+Proposition 11.1,11,349,,,mathlib,Submodule.closed_of_finiteDimensional,FunctionalAnalysis,,checked
+Proposition 11.2,11,349,,,mathlib,LinearMap.continuous_of_finiteDimensional,FunctionalAnalysis,,checked
+Proposition 11.3,11,349,,,partly-mathlib,NormedSpace.inclusionInDoubleDualLi; FiniteDimensional.of_injective (finite-dual argument ingredients; dimension equality assembly unverified),FunctionalAnalysis,,name-only
+Proposition 11.4,11,350,,,partly-mathlib,Submodule.isClosed_sup_finiteDimensional (closedness clause; complementedness equivalence unresolved),FunctionalAnalysis,,checked
+Proposition 11.5,11,351,,,mathlib,Submodule.isClosed_mono_of_finiteDimensional_quotient,FunctionalAnalysis,,checked
+Proposition 11.6,11,351,,,partly-mathlib,Submodule.ClosedComplemented.of_finiteDimensional_quotient (complement exists; containment in prescribed dense subspace unresolved),FunctionalAnalysis,,name-only
+Proposition 11.7,11,352,,,missing,No full finite-defect complement criterion; searched complement/dense and finite codimension/complement,FunctionalAnalysis,,name-only
+Proposition 11.8,11,353,,,mathlib,Submodule.Quotient.completeSpace; Submodule.Quotient.normedAddCommGroup,FunctionalAnalysis,,checked
+Proposition 11.9,11,353,,,partly-mathlib,Submodule.dualQuotEquivDualAnnihilator (algebraic dual only; continuous-dual isometry unresolved),FunctionalAnalysis,,name-only
+Proposition 11.10,11,354,,,partly-mathlib,exists_extension_norm_eq; Submodule.dualPairing (extension/algebraic pairing only; quotient continuous-dual isometry unresolved),FunctionalAnalysis,,name-only
+Proposition 11.11,11,355,,,missing,No reflexive quotient theorem; searched reflexive/quotient and quotient/bidual,FunctionalAnalysis,,name-only
+Proposition 11.12,11,355,,,missing,No uniformly convex quotient theorem; searched uniform convex/quotient and quotient/convexity,FunctionalAnalysis,,name-only
+Proposition 11.13,11,355,,,partly-mathlib,Subspace.finrank_add_finrank_dualAnnihilator_eq (finite ambient algebraic case; Banach continuous-annihilator equivalences unresolved),FunctionalAnalysis,,name-only
+Proposition 11.14,11,356,,,partly-mathlib,Subspace.finrank_add_finrank_dualCoannihilator_eq (finite ambient algebraic case; general Banach dual subspace and codimension unresolved),FunctionalAnalysis,,name-only
+Proposition 11.15,11,358,,,project,lean/AnalysisBase/Lp/DualitySigmaFinite.lean: AnalysisBase.Lp.reflexive_lp_of_sigmaFinite (counting-measure Lp reflexivity; lp identification and all-p uniform convexity unresolved),Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Proposition 11.16,11,358,,,partly-mathlib,MeasureTheory.Lp.SecondCountableTopology (counting-measure Lp component; c and c0 models and native lp transfer unresolved),Lp,,name-only
+Proposition 11.17,11,358,,,missing,No l-infinity nonseparability theorem found; searched nonseparable/not_separable and lp/SecondCountable,Lp,,name-only
+Proposition 11.18,11,358,,,project,lean/AnalysisBase/Lp/DualitySigmaFinite.lean: AnalysisBase.Lp.exists_representer_of_sigmaFinite (counting-measure Lp representation; native sequence-space identification unresolved),Lp,FerreiraGomesUcer2025; GomesUcer2026; FerreiraGomesTada2021; GomesPimentelSanchezMorgado2015; GomesPimentelSanchezMorgado2016,name-only
+Proposition 11.19,11,359,,,missing,No c0 dual representation; searched zero-at-infinity/dual and c0/l1 duality,Lp,,name-only
+Proposition 11.20,11,359,,,missing,No convergent-sequence dual representation; searched dual/convergent and sequence/limit functional,Lp,,name-only
+Proposition 11.21,11,360,,,missing,No endpoint sequence nonreflexivity package; searched not reflexive/nonreflexive and lp/c0/bidual,Lp,,name-only
+Proposition 11.22,11,361,,,mathlib,StrongDual.extendRCLikeₗᵢ (inverse is real-part restriction),FunctionalAnalysis,,checked
+Proposition 11.23,11,362,,,mathlib,exists_extension_norm_eq,FunctionalAnalysis,,checked
+Proposition 11.24,11,363,,,mathlib,RCLike.geometric_hahn_banach_open,Convex,,checked
+Proposition 11.25,11,363,,,missing,No extended-real complex Fenchel-Moreau theorem; searched Fenchel/biconjugate and Legendre transform/biconjugation,Convex,,name-only
+Proposition 11.26,11,364,,,partly-mathlib,exists_norm_eq_iInf_of_complete_convex; norm_eq_iInf_iff_real_inner_le_zero (real Hilbert projection core; complex formulation and uniqueness assembly unverified),FunctionalAnalysis,,checked
+Proposition 11.27,11,365,,,mathlib,InnerProductSpace.toDual (inner-product convention translated),FunctionalAnalysis,,checked
+Proposition 11.28,11,365,,,missing,No full complex Stampacchia/minimization theorem; searched Stampacchia/complex coercive and variational inequality/complex,Monotone,,name-only
+Proposition 11.29,11,365,,Lax–Milgram,partly-mathlib,IsCoercive.continuousLinearEquivOfBilin (real coercive case only; complex modulus-coercivity version unresolved),FunctionalAnalysis,,checked
+Proposition 11.30,11,366,,,mathlib,spectrum.nonempty; spectrum.isCompact; spectrum.subset_closedBall_norm (nontrivial Banach space convention),FunctionalAnalysis,,checked
+Proposition 11.31,11,366,,,mathlib,spectrum.pow_nnnorm_pow_one_div_tendsto_nhds_spectralRadius; spectrum.exists_nnnorm_eq_spectralRadius_of_nonempty; spectrum.nonempty (nontrivial Banach space convention),FunctionalAnalysis,,checked
+Proposition 11.32,11,367,,,partly-mathlib,spectrum.map_polynomial_aeval_of_nonempty (spectrum clause; separate point-spectrum equality unverified),FunctionalAnalysis,,checked
+Proposition 11.33,11,367,,,missing,No numerical-range inclusion/convexity/resolvent bound package; searched numerical range and Toeplitz-Hausdorff,FunctionalAnalysis,,name-only
+Proposition 11.34,11,369,,,partly-mathlib,ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot; ContinuousLinearMap.finite_dimensional_eigenspace (compact self-adjoint core; Hilbert eigenbasis assembly unverified),FunctionalAnalysis,,name-only
+Proposition 11.35,11,369,,,mathlib,IsStarNormal.spectralRadius_eq_nnnorm; spectrum.exists_nnnorm_eq_spectralRadius_of_nonempty; spectrum.nonempty (nontrivial Hilbert space convention),FunctionalAnalysis,,checked
+Proposition 11.36,11,369,,,missing,No compact normal Hilbert eigenbasis theorem found; searched compact normal and normal/spectral decomposition,FunctionalAnalysis,,name-only
+Proposition 11.37,11,370,,,partly-mathlib,spectrum.subset_circle_of_unitary (unitary clause only; proper isometry full disk and point-spectrum clauses unresolved),FunctionalAnalysis,,checked

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.ComplexConvexDuality",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.ComplexConvexDuality",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.complex_fenchel_moreau"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

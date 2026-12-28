@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "34a17b9744fd671acbaa2165b14e11b05e07c79217d640e5bf9526240cfaf5a8",
+    "comparison": "reviews/AG-Relaxed-Compactness.codex.comparison.md",
+    "comparison_sha256": "1721f2d25370b45ee8cc531e7ddaa83e6c522b7b41154f5484517576a0c8e547",
+    "reviewed_commit": "d738e54c32030ac2bdc42692eaba3f8c9fea7fad",
+    "date": "2026-12-10T18:26:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "34a17b9744fd671acbaa2165b14e11b05e07c79217d640e5bf9526240cfaf5a8",
+    "comparison": "reviews/AG-Relaxed-Compactness.antigravity.comparison.md",
+    "comparison_sha256": "4475e310a0669145882223215e933c15aa0c3a5f8d4a62de9c6da665626db1b3",
+    "reviewed_commit": "e4c46bf0256da8251542ce12e9d3d271be3f29e1",
+    "date": "2026-12-11T04:09:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "aef00bfab3ffa3026f74f91ae54ce942d9a395a12ca86fdc02e8402ed5fc6421",
+    "comparison": "reviews/AG-Relaxed-Compactness.codex.comparison.md",
+    "comparison_sha256": "3d2158e0a8a3c7b3aaefc8cb6355afb6abab70e361ab37a32e31c807f9a99cad",
+    "reviewed_commit": "4e90aedcfd419b5857e3dba4da24decdd5d9668e",
+    "date": "2026-12-12T08:39:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "aef00bfab3ffa3026f74f91ae54ce942d9a395a12ca86fdc02e8402ed5fc6421",
+    "comparison": "reviews/AG-Relaxed-Compactness.antigravity.comparison.md",
+    "comparison_sha256": "a1f610c52c0c881af1cda16da9fa17675e20f5601c01c6d4162d6e0ec0d12eeb",
+    "reviewed_commit": "cd2d32da05d5ed025ca32e92d479e15449ed0630",
+    "date": "2026-12-12T12:57:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cf741e8dfcf229273fc57547d5514634d4393a21cb624e769cbdf1fdc40b51bb",
+    "comparison": "reviews/AG-Relaxed-Compactness.codex.comparison.md",
+    "comparison_sha256": "4bf26f900e7fc81582113ece1066e3b3262da2f8b6d9ac4d7238744f9ebb8b6b",
+    "reviewed_commit": "5faca3e50eb3c0e85d5f5a2d6720739bf8b5c4bf",
+    "date": "2026-12-13T09:03:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cf741e8dfcf229273fc57547d5514634d4393a21cb624e769cbdf1fdc40b51bb",
+    "comparison": "reviews/AG-Relaxed-Compactness.antigravity.comparison.md",
+    "comparison_sha256": "73c6c1724d97355832591e6e921858af2ce91c02d04f2744c1f61013bed447b3",
+    "reviewed_commit": "7c55e6737ffdec9a3e6666332a003c21f13b59e9",
+    "date": "2026-12-13T12:15:19+00:00"
+  }
+]

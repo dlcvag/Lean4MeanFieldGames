@@ -1,0 +1,12 @@
+id = "DIVERGENCE-FORM-MOSER-STEP"
+assigned_to = "antigravity"
+priority = 25
+tasks = ["DIVERGENCE-FORM-MOSER-STEP"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/OpenWeakTruncatedPower.lean",
+  "lean/PDEBase/Elliptic/DivergenceFormWeak.lean",
+  "lean/PDEBase/Elliptic/DivergenceFormMoser.lean",
+  "lean/PDEBase/Elliptic/DivergenceFormMoserAux.lean",
+  "docs/proposals/DIVERGENCE-FORM-MOSER-STEP.md",
+  "delegated/DIVERGENCE-FORM-MOSER-STEP/REPORT.md",
+]

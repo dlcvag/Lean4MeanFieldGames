@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.Separability",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.Separability",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.separableSpace_of_strongDual_separableSpace",
+    "AnalysisBase.FunctionalAnalysis.reflexive_and_separableSpace_iff_strongDual",
+    "AnalysisBase.FunctionalAnalysis.metrizableSpace_weakDual_closedBall_iff_separableSpace",
+    "AnalysisBase.FunctionalAnalysis.metrizableSpace_weakSpace_closedBall_iff_separableSpace_strongDual"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,360 @@
+slug = "GomesPimentelSanchezMorgado2016"
+kind = "paper"
+citekey = "gomesTimedependentMeanfieldGames2016a"
+title = "Time-dependent mean-field games in the superquadratic case"
+arxiv = "1311.6684"
+publication_journal = "ESAIM: Control, Optimisation and Calculus of Variations"
+publication_year = "2016"
+publication_volume = "22"
+publication_number = "2"
+publication_pages = "562-580"
+publication_doi = "10.1051/cocv/2015029"
+publication_status = "published"
+publication_note = "Crossref confirmed"
+source_file = "literature/papers/GomesPimentelSanchezMorgado2016/super-April2015.tex"
+source_sha256 = "0e38ea1a400aede6b5f95868b1a29fb696491c1d9c001abb29c596dc58b345fa"
+reading_note = ""
+inventory_reviewed_at_sha = ""
+status = "candidate"
+notes = "Superquadratic. Tex after the referee's reply of April 2015, not compared with the published version. The inventory below was written on 11 November 2026 from this version by an agent and is not reviewed. Items marked required are the theorems announced in the introduction (Theorems 1.1, 2.2 and 2.3) and the regularized system and assumptions A1 to A10 needed to state them; the rest are steps of proofs. Assumptions are numbered A1 to A10 in order of appearance (the label ah is A1, superq is A7); theorems, lemmas, propositions and corollaries are numbered by section with separate counters for each kind. Propositions 3.1 to 3.3 and Corollary 3.1 are quoted from the earlier subquadratic paper without proof, and the passage from the Lipschitz bound to smooth solutions in the proof of Theorem 1.1 is likewise cited. The unnumbered display (2.6) after A9 is listed as the label magic."
+
+[[theorem]]
+label = "teo:intro2"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 1.1, the main result: under assumptions A1 to A10 the system with initial-terminal data has a C-infinity solution (u,m) with m positive. The proof (lines 505 to 524) uses the uniform Lipschitz bound of Theorem 2.3 and then cites the earlier subquadratic paper for Hoelder, Sobolev and compactness steps, so those steps are not proved here."
+
+[[theorem]]
+label = "ah"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A1 (the first assumption, numbered A1 to A10 in order of appearance): H is C-infinity on the torus times R^d, strictly convex in p, superlinear in p, and at least 1."
+
+[[theorem]]
+label = "ag"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A2: g is nonnegative and increasing on the nonnegative reals; also the data u_0 and m_0 are smooth with m_0 nonnegative of integral one. The text says u_0 where the terminal datum u_T is meant."
+
+[[theorem]]
+label = "lines 310 to 311"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered: since g is nonnegative and increasing, g is the derivative of a convex increasing function G. G appears in the first-order estimate of Proposition 3.2."
+
+[[theorem]]
+label = "lines 313 to 323"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered definitions: the Legendre transform L(x,v) = sup_p of (-p.v - H(x,p)), and the quantity hat L(x,p) = D_pH p - H, with hat L(x,p) = L(x,-D_pH(x,p)) by standard Legendre duality. Needed to state A3."
+
+[[theorem]]
+label = "aele"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A3: hat L is bounded below by c H - C for some positive constants c and C."
+
+[[theorem]]
+label = "ag2"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A4: g(m) = m^alpha for some alpha > 0."
+
+[[theorem]]
+label = "strong"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A5: |D_xH| and |D_xx H| are at most C H + C, and for every symmetric matrix M and delta > 0, tr(D_px H M) is at most delta tr(D_pp H M^2) + C_delta H. These are conditions from the earlier subquadratic paper."
+
+[[theorem]]
+label = "bcc"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A6: the initial density m_0 is bounded below by a positive constant kappa_0."
+
+[[theorem]]
+label = "superq"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A7: for some mu in (0,1), c_1|p|^{2+mu} + C_1 <= H <= c_2|p|^{2+mu} + C_2. The upper bound is used through A8 in Theorem 2.1; see the open finding on the lower bound."
+
+[[theorem]]
+label = "adph"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A8: |D_pH|^2 <= C|p|^mu H + C. Used to turn L^infinity bounds on |D_pH|^2 into bounds on Du (Theorem 2.1) and in the adjoint estimate of Proposition 6.1."
+
+[[theorem]]
+label = "aspdpph"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A9: |D_xp H|^2 <= C H^{(2+2mu)/(2+mu)} and, for symmetric M, |D_pp H M|^2 <= C H^{mu/(2+mu)} tr(D_pp H M M)."
+
+[[theorem]]
+label = "magic"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Estimate (2.6) after A9, a consequence of A9: |div D_pH(x,Du)|^2 <= C H^{mu/(2+mu)} tr(D_pp H D2u D2u) + C H^{(2+2mu)/(2+mu)}. Used in the proof of Theorem 4.1; no derivation is written out."
+
+[[theorem]]
+label = "alpha3"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption A10: alpha < 2/(d(1+mu)-2). It is the condition that makes the parameter choices of Lemma 7.2 possible."
+
+[[theorem]]
+label = "lines 418 to 431"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered: the regularized system, with g replaced by g_eps(m) = eta_eps * g(eta_eps * m) for a symmetric mollifier, together with the claim that it has C-infinity solutions for each eps by standard arguments, cited to Cardaliaguet and a thesis rather than proved. All of Theorems 2.1 to 2.3 are about this system."
+
+[[theorem]]
+label = "cor:cor2sec84"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 2.1: for parameters theta > 1, upsilon in [0,1], beta_0 in [1, d(1+mu)/(d(1+mu)-2)), r_theta = (d(theta-1)+2)/2 and p = beta_{upsilon,theta}/alpha > 1, the L^infinity in time, L^p in space norm of g_eps(m_eps) is bounded by C plus C times a power of the sup norm of Du_eps, uniformly in eps. Proved from Lemma 4.4 and A8. It uses A1 to A9."
+
+[[theorem]]
+label = "imphc0"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 2.1: if p > d/2 then the sup norm of u_eps is bounded by C plus C times the L^infinity(0,T;L^p) norm of g_eps(m_eps), uniformly in eps. Proved in Section 5 from the stochastic Lax-Hopf estimate with the heat kernel and zero drift."
+
+[[theorem]]
+label = "uReg1c"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 2.2: for p > d, the sup norm of Du_eps is bounded by C plus C times the (1/(1-mu))-th power of the L^infinity(0,T;L^p) norm of g_eps(m_eps), plus the same times the (1/(1-mu))-th power of the sup norm of u. Uniform in eps; under A1 to A10. Obtained from Theorem 6.1 by Young inequalities. The paper highlights it as its new Lipschitz estimate."
+
+[[theorem]]
+label = "teo:sec12"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 2.3: under A1 to A10 the gradient Du_eps is bounded in L^infinity of space-time, uniformly in eps. Proved by combining Theorems 2.1 and 2.2, Lemma 2.1 and the parameter choice of Lemma 7.2."
+
+[[theorem]]
+label = "plb"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.1 (stochastic Lax-Hopf estimate): for any smooth drift b and solution zeta of the forward Fokker-Planck equation with drift b, the integral of u against the initial datum is at most the integral of (L(y,b)+g_eps(m)) zeta plus a terminal term, with equality for b = -D_pH(x,Du). Quoted from the earlier subquadratic paper without proof."
+
+[[theorem]]
+label = "pehm"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.2 (first-order estimate): the space-time integral of c H(x,Du) m + G(eta_eps * m) is at most C T + C times the sup norm of u at time T. Uses A1 to A3. Quoted from the earlier subquadratic paper without proof."
+
+[[theorem]]
+label = "elsoe1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.3 (second-order estimate): the space-time integral of g'(eta*m)|D(eta*m)|^2 + tr(D_pp H (D2u)^2) m is at most C. Uses A1 to A6. Quoted from the earlier subquadratic paper without proof."
+
+[[theorem]]
+label = "mhjr"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 3.1: the time integral of the (alpha+1)-th power of the L^{(2^*/2)(alpha+1)} norm of eta*m is bounded. Quoted without proof; the text never cites it again."
+
+[[theorem]]
+label = "emsupere"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 4.1: for d >= 2 the L^infinity(0,T;L^r) norm of m_eps is bounded uniformly in eps for every 1 <= r < d(1+mu)/(d(1+mu)-2). Proved by an iteration on exponents with separate cases d > 2 and d = 2; uses A1 to A6 and A9. Used by Lemma 4.4 and Corollary 4.1."
+
+[[theorem]]
+label = "lpi1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 4.1: the time derivative of the integral of m^beta is at most C times the sup norm of |D_pH|^2 times that integral, minus c times the integral of |D(m^{beta/2})|^2, for beta at least beta_0. Stated with no proof."
+
+[[theorem]]
+label = "lpi2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 4.2: Hoelder interpolation of the L^{beta_1} norm of m, beta_1 = theta beta_0, between L^{beta_0} and L^{2^* beta_1/2}, with the exponent kappa = 2/(d(theta-1)+2). Proved by Hoelder."
+
+[[theorem]]
+label = "lpi3"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 4.3: a bound of the form C plus delta times the L^{2^*} norm of m^{beta_1/2} to the power 2(1-kappa) for the (1-kappa)-th power of the integral of m^{beta_1}. Used for Proposition 4.1."
+
+[[theorem]]
+label = "ppi1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 4.1: the integral of m^{beta_1} is bounded by the theta*kappa power of the integral of m^{beta_0} times C plus C times a power of the Dirichlet integral of m^{beta_1/2}. Proved by Sobolev, Lemma 4.2 and Lemma 4.3."
+
+[[theorem]]
+label = "ppi2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 4.2: the time derivative of the integral of m^{beta_1} is at most C + C times the r-th power of the sup norm of |D_pH|^2 times the theta-th power of the integral of m^{beta_0}, with r = 1/kappa. Proved from Lemma 4.1, Proposition 4.1 and Young."
+
+[[theorem]]
+label = "cpi1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 4.1: the integral of m^{beta_1} is at most C + C times the r-th power of the sup norm of |D_pH|^2. Integrates Proposition 4.2 and uses Theorem 4.1; the text calls the latter a Proposition."
+
+[[theorem]]
+label = "lem:lem1sec84"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 4.4: interpolating between beta_0 and theta beta_0, the L^infinity(0,T;L^p) norm of g(m) is at most C + C times a power of the sup norm of |D_pH|^2, with exponent r upsilon alpha/(theta beta_0). Uses Theorem 4.1 and Corollary 4.1; gives Theorem 2.1 together with A8."
+
+[[theorem]]
+label = "lines 1042 to 1057"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Unnumbered, used as a result: the adjoint equation rho_t - Laplace rho - div(D_pH rho) = 0 with Dirac initial datum, and the resulting representation formula (7A2) for u(x_0,tau). Used by Corollaries 6.1 and 6.2 and Proposition 6.1."
+
+[[theorem]]
+label = "uReg1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 6.1, the main a priori estimate: for p > d the sup norm of Du_eps is at most C + C times the sup norm of u + C times the L^infinity(0,T;L^p) norm of g_eps(m_eps) times the mu-th power of the sup norm of Du times one plus the sup norm of u. Proof in four steps by the nonlinear adjoint method (lines 1042 to 1223). Uses A1 to A9."
+
+[[theorem]]
+label = "cram11"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 6.1: along the adjoint solution rho, the integral of H rho + g_eps(m) rho is at most C + C times (u(x_0,tau) minus the terminal term). From the representation formula and A3."
+
+[[theorem]]
+label = "cram12"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 6.2: along the adjoint solution rho, the integral of H rho is at most C + C times the sup norm of u. From Corollary 6.1 and positivity of g."
+
+[[theorem]]
+label = "pram1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 6.1: for 0 < nu < 1 the space-time integral of |D rho^{nu/2}|^2 is at most C + C times the mu-th power of the sup norm of Du times one plus the sup norm of u. The proof's citation of the bound on the unweighted term is flagged in a finding."
+
+[[theorem]]
+label = "lem:lem1sec12"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 7.1: under A1 to A10 and with p_{upsilon,theta} > d and p-tilde > d/2, the sup norm of Du_eps is at most C plus C times a power of itself, with the exponent in the statement. Combines Theorem 2.2, Lemma 2.1 and Theorem 2.1. The statement has a stray comma in the parameter list."
+
+[[theorem]]
+label = "teo:teo1sec12"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 7.1: under A1 to A10 and the parameter conditions p > d, p-tilde > d/2 and condition eq:eq1sec12 (the exponent in Lemma 7.1 is less than one), Du_eps is bounded in L^infinity. From Lemma 7.1 and Young."
+
+[[theorem]]
+label = "techlemma"
+required = false
+note = "GPSM16-Lemma-Parameters"
+correspondence = "restricted"
+derivation = "The formal statement adds the hypothesis that alpha is positive, which the paper leaves to its assumption on the coupling and without which the lemma is false. The dimension is real."
+informal_note = "Lemma 7.2: if d > 2 and alpha < 2/(d(1+mu)-2), there exist beta_0, theta, theta-tilde, upsilon, upsilon-tilde making p > d, p-tilde > d/2 and the exponent condition of Lemma 7.1 hold. Proved by a three-case algebraic check; it uses d > 2, see the finding on the dimension."
+
+# Errata and deviations (section 10 of plan.md). Each is open until the author judges it.
+
+[[finding]]
+id = "SUPER-DIMENSION"
+kind = "source-error"
+status = "open"
+where = "Lemma techlemma, lines 1306 and 1340; the proof of uReg1, step 4, lines 1193 to 1207"
+summary = "These use $d > 2$, through $2^* = 2d/(d-2)$, while assumptions A1 to A10 don't restrict $d$, and Theorem emsupere allows $d \\ge 2$."
+evidence = "Lines 1193 to 1207 and 1303 to 1387 of super-April2015.tex, read against the assumptions at lines 278 to 415."
+convention_check = "Searched for d>2, d geq 3, d=2, Throughout, we assume, dimension and Assumption, and read lines 190 to 237, 278 to 415, 591 to 705, 1019 to 1223 and 1303 to 1387. The only setting of the dimension is the torus of dimension $d$ at line 232, and Theorem emsupere says $d \\ge 2$ at line 615, treating $d = 2$ separately from line 702. No convention gives $d > 2$. Checked on 3 November 2026 by reading the tex, as recorded here, not by the author."
+
+[[finding]]
+id = "SUPER-PRAM1-CITATION"
+kind = "source-error"
+status = "open"
+where = "Proposition pram1, proof, line 1121"
+summary = "The proof cites Proposition pehm and Corollary cram12 to bound the terms at lines 1123 and 1124. Corollary cram12 bounds the term weighted by $\\rho$, but Proposition pehm bounds an integral weighted by $m$, and the term $C_\\delta \\iint |Du|^\\mu H$ carries neither weight. Which estimate is meant isn't clear."
+evidence = "Lines 557 to 568, 1073 to 1085 and 1090 to 1141 of super-April2015.tex."
+convention_check = "Looked for an estimate of the unweighted integral of $H$ anywhere in the paper, and found none, so this couldn't be resolved by reading. Checked on 3 November 2026 by reading the tex, as recorded here, not by the author."
+
+[[finding]]
+id = "SUPER-A7-LOWER-BOUND"
+kind = "source-error"
+status = "open"
+where = "Assumption A7, label superq, lines 376 to 382"
+summary = "The lower bound in A7 may be unused. It is never cited by its label, and enters only through ranges of assumptions, as at lines 268, 1028, 1060, 1075, 1092 and 1246. This would be a redundancy, not an error."
+evidence = "A search for the label superq, which finds only its own line, and a reading of the cited ranges."
+convention_check = "No explicit use of the lower bound was found in the proofs that cite ranges including A7. Checked on 3 November 2026 by reading the tex, as recorded here, not by the author. Whether a proof uses it implicitly needs the author."

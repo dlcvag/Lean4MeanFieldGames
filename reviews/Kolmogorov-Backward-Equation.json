@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9bead533e9a2be9d49b50bbf53dc723b4e4c2697ee9002ebfa72d5ea73c83c47",
+    "comparison": "reviews/Kolmogorov-Backward-Equation.codex.comparison.md",
+    "comparison_sha256": "5128efa7f46d873a48f1ae73ff5177575188dc8d12a5ea5981db2c11c479652d",
+    "reviewed_commit": "1f19c5870f92c74ffb85a859374aeb6963a164ff",
+    "date": "2026-12-19T07:11:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9bead533e9a2be9d49b50bbf53dc723b4e4c2697ee9002ebfa72d5ea73c83c47",
+    "comparison": "reviews/Kolmogorov-Backward-Equation.antigravity.comparison.md",
+    "comparison_sha256": "12442dc4682353b80c0409e0dfecee0d212452a9873e3dc0acdc59ab27d4c71c",
+    "reviewed_commit": "2795d1bdc44c4b2f318eced496027799d31b0be4",
+    "date": "2026-12-19T09:10:26+00:00"
+  }
+]

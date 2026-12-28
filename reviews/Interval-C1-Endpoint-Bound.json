@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f04a1469f01947042a6a0b32d3fd2fb965cf968e405ab39af17463557c355a2d",
+    "comparison": "reviews/Interval-C1-Endpoint-Bound.comparison.md",
+    "comparison_sha256": "cc50fc82aec4086744266bd6c00f0d4f938a3856cdc3d4eeb25a8a2480da3372",
+    "reviewed_commit": "b8d74a5d26382c0cbd4e90bcf8c25343f0136b86",
+    "date": "2026-11-28T04:33:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f04a1469f01947042a6a0b32d3fd2fb965cf968e405ab39af17463557c355a2d",
+    "comparison": "reviews/Interval-C1-Endpoint-Bound.claude.comparison.md",
+    "comparison_sha256": "7ef7ea987d3b8def4cc65ba3bbb7d1b8f27dc7878e211af2c3a99d1372992057",
+    "reviewed_commit": "aa72fb6b56484fbad95ae98754f7b411ac328352",
+    "date": "2026-11-29T01:39:19+00:00"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5a64cbc35a9be3df364abc027602498bbc386f456f0c3ee56a0985457be3b1ea",
+    "comparison": "reviews/Simplex-Extreme-Points.comparison.md",
+    "comparison_sha256": "153708290cfa8fec2b41e7a241ee61c8d14ff1eed0a511ebd9ecd72fc06f99d7",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5a64cbc35a9be3df364abc027602498bbc386f456f0c3ee56a0985457be3b1ea",
+    "comparison": "reviews/Simplex-Extreme-Points.codex.comparison.md",
+    "comparison_sha256": "dbb52622f111f933b7a2c02bf76319ab330919ec3e417b8f5d76627cf05c5f02",
+    "reviewed_commit": "5a16634d4221351228732e226a549f5e1eed7963",
+    "date": "2026-12-05T09:49:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5a64cbc35a9be3df364abc027602498bbc386f456f0c3ee56a0985457be3b1ea",
+    "comparison": "reviews/Simplex-Extreme-Points.claude.comparison.md",
+    "comparison_sha256": "02240d27f2c2dba844ae1e80cc2d344e9bdbcc5882d672107b817660787647f8",
+    "reviewed_commit": "b769e959ebd46a141cc9d4ff8866fb6b384d34f0",
+    "date": "2026-12-20T08:46:20+00:00"
+  }
+]

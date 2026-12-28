@@ -1,0 +1,9 @@
+id = "TRAN-HEAT-DUHAMEL-FORCING"
+assigned_to = "claude"
+priority = 152
+tasks = ["TRAN-HEAT-DUHAMEL-FORCING"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/HeatDuhamelForcing.lean",
+  "docs/proposals/TRAN-HEAT-DUHAMEL-FORCING.md",
+  "delegated/TRAN-HEAT-DUHAMEL-FORCING/REPORT.md"
+]

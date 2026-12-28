@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6e6cec785d31f9195583bf863ce8cf4a0ba1a29334e67f265cf0fcc7ff9b7d79",
+    "comparison": "reviews/Von-Neumann-Minimax.comparison.md",
+    "comparison_sha256": "37603503b0d3903b5fe42841506c1a80b60bbc131a77c6fc0e756e43fc50644f",
+    "reviewed_commit": "9e64cf772dfe5cd6eae459486aec1b84ea9689d7",
+    "date": "2026-11-28T00:48:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6e6cec785d31f9195583bf863ce8cf4a0ba1a29334e67f265cf0fcc7ff9b7d79",
+    "comparison": "reviews/Von-Neumann-Minimax.claude.comparison.md",
+    "comparison_sha256": "4510f04d67837cd93007665132013b34a6694086b5e61ec5e2312e9b2e303fb6",
+    "reviewed_commit": "0360d2b848e308b1d39edc66031d5864b1a602c4",
+    "date": "2026-11-28T19:48:42+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6e6cec785d31f9195583bf863ce8cf4a0ba1a29334e67f265cf0fcc7ff9b7d79",
+    "comparison": "reviews/Von-Neumann-Minimax.claude.comparison.md",
+    "comparison_sha256": "4510f04d67837cd93007665132013b34a6694086b5e61ec5e2312e9b2e303fb6",
+    "reviewed_commit": "3cbe7035f4e9403ef7665c9d71f92bd0f8931310",
+    "date": "2026-11-28T23:12:50+00:00"
+  }
+]

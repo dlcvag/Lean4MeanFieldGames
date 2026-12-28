@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ConvexSubsolutions",
+  "solution_module": "PDEBase.HamiltonJacobi.ConvexSubsolutions",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_iff_ae_of_convex"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

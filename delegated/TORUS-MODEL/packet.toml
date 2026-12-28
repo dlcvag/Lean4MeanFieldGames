@@ -1,0 +1,4 @@
+id = "TORUS-MODEL"
+assigned_to = "codex"
+tasks = ["TORUS-MODEL"]
+allowed_paths = ["lean/AnalysisBase/Domains/TorusModel.lean", "lean/AnalysisBase/Domains/TorusWeakDerivative.lean", "lean/AnalysisBase/Domains/TorusSmoothing.lean", "docs/TORUS_MODEL.md", "delegated/TORUS-MODEL/REPORT.md"]

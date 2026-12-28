@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ad3910ec0c5fe53ad78da02d22f8ec7a88f1f018ea9fd84bd261915b29a1210f",
+    "comparison": "reviews/Effective-Hamiltonian-Lagrangian-Average.codex.comparison.md",
+    "comparison_sha256": "888b8f06ae082690eb7d9c1d6b83a47843a5f191d19c147a96f89ce1a6422f55",
+    "reviewed_commit": "b1ebb33b173ad71fc0a8171e9f07fd71c8111b24",
+    "date": "2026-12-15T11:02:36+00:00"
+  }
+]

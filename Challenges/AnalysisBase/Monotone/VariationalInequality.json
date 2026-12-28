@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.VariationalInequality",
+  "solution_module": "AnalysisBase.Monotone.VariationalInequality",
+  "theorem_names": ["AnalysisBase.Monotone.exists_weak_vi_convexHull", "AnalysisBase.Monotone.exists_weak_vi", "AnalysisBase.Monotone.strong_vi_of_weak_vi", "AnalysisBase.Monotone.exists_strong_vi"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

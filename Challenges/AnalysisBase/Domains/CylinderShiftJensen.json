@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.CylinderShiftJensen",
+  "solution_module": "AnalysisBase.Domains.CylinderShiftJensen",
+  "theorem_names": [
+    "AnalysisBase.Domains.measurePreserving_cylinderShift",
+    "AnalysisBase.Domains.memLp_cylinderShift",
+    "AnalysisBase.Domains.integrable_cylinderShift",
+    "AnalysisBase.Domains.aestronglyMeasurable_cylinderShift",
+    "AnalysisBase.Domains.integral_cylinderShift_le",
+    "AnalysisBase.Domains.integral_cylinderMeasure_sub_le",
+    "AnalysisBase.Domains.integral_cylinderMeasure_eq_sub_of_ae_zero",
+    "AnalysisBase.Domains.ae_ae_time_of_ae_cylinder",
+    "AnalysisBase.Domains.rpow_setIntegral_Ioo_le",
+    "AnalysisBase.Domains.rnDeriv_map_spaceShift",
+    "AnalysisBase.Domains.singularPart_map_spaceShift_nonneg"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

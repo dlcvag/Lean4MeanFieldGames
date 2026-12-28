@@ -1,0 +1,4 @@
+id = "BV-PLAN"
+assigned_to = "codex"
+tasks = ["BV-PLAN"]
+allowed_paths = ["docs/BV_PLAN.md", "delegated/BV-PLAN/REPORT.md"]

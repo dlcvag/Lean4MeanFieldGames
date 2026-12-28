@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.VanishingViscosity",
+  "solution_module": "PDEBase.HamiltonJacobi.VanishingViscosity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.viscositySolution_of_vanishing_viscosity",
+    "PDEBase.HamiltonJacobi.exists_vanishing_viscosity_limit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

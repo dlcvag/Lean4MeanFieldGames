@@ -1,0 +1,8 @@
+id = "GU-VI-DUAL"
+assigned_to = "codex"
+tasks = ["EXISTS-STRONG-VI-AFFINE", "ISCOERCIVEOPERATOR-OF-RPOW-LOWER-BOUND", "NORM-INNER-LPPAIRING-LE"]
+allowed_paths = [
+  "lean/AnalysisBase/Monotone/AffineVariationalInequality.lean",
+  "lean/AnalysisBase/Lp/VectorPairing.lean",
+  "delegated/GU-VI-DUAL/REPORT.md",
+]

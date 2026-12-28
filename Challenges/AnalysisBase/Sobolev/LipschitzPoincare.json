@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.LipschitzPoincare",
+  "solution_module": "AnalysisBase.Sobolev.LipschitzPoincare",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.exists_eLpNorm_sub_setAverage_le_of_hasLipschitzBoundary",
+    "AnalysisBase.Sobolev.exists_eLpNorm_le_of_measure_zero_set_of_hasLipschitzBoundary",
+    "AnalysisBase.Sobolev.exists_eLpNorm_le_eps_mul_add_of_hasLipschitzBoundary",
+    "AnalysisBase.Sobolev.exists_enorm_le_of_hasLipschitzBoundary",
+    "AnalysisBase.Sobolev.exists_eLpNorm_top_sub_setAverage_le_of_hasLipschitzBoundary",
+    "AnalysisBase.Sobolev.exists_eLpNorm_top_le_of_measure_zero_set_of_hasLipschitzBoundary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.CylinderDual",
+  "solution_module": "AnalysisBase.Sobolev.CylinderDual",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.existsUnique_cylinder_coefficient_functional",
+    "AnalysisBase.Sobolev.norm_cylinder_coefficient_functional_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

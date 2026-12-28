@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.Annihilators",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.Annihilators",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.dense_subspace_iff_annihilator_eq_bot",
+    "AnalysisBase.FunctionalAnalysis.annihilator_biorthogonal_closure",
+    "AnalysisBase.FunctionalAnalysis.annihilator_sum_intersection",
+    "AnalysisBase.FunctionalAnalysis.closed_sum_iff_annihilator_sum_closed"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

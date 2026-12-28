@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ea7b6c95bfd92024304893569c3838b470c4bb73bf341c36c73f032ec4d19c59",
+    "comparison": "reviews/Viscosity-Terminal-Time-Extrema.codex.comparison.md",
+    "comparison_sha256": "eaa6982dd6c4dcc9efcc06d29e706b36054693faa0a7690255c94afd7e1050b8",
+    "reviewed_commit": "e37749d3cd6532c4180f339445f93c372467a58a",
+    "date": "2026-12-07T08:30:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ea7b6c95bfd92024304893569c3838b470c4bb73bf341c36c73f032ec4d19c59",
+    "comparison": "reviews/Viscosity-Terminal-Time-Extrema.antigravity.comparison.md",
+    "comparison_sha256": "4d20d6fa74292201b8a63c0d9c0e4a396f762d3ce81f4fc4f195d8e493109ecc",
+    "reviewed_commit": "52a7c52d3f7cf70cbc8de6afb58fbb0e847a8445",
+    "date": "2026-12-07T10:26:21+00:00"
+  }
+]

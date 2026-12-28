@@ -1,0 +1,10 @@
+id = "ABGU-LEGENDRE-PARAMETER"
+assigned_to = "antigravity"
+priority = 1
+tasks = ["ABGU-LEGENDRE-PARAMETER"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/LegendreParameter.lean",
+  "lean/AnalysisBase/Convex/LegendreParameterRegularity.lean",
+  "docs/proposals/ABGU-LEGENDRE-PARAMETER.md",
+  "delegated/ABGU-LEGENDRE-PARAMETER/REPORT.md",
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f575f8ddceab7532bd2f7d25e198ae821f86861ba20871744b0114485645b700",
+    "comparison": "reviews/Box-C1-Poincare-Face-Top.comparison.md",
+    "comparison_sha256": "ea67cf2759b2887553b1c40564650abe450401d992b31662f2191a7d4a10d303",
+    "reviewed_commit": "044b318825efd8b7a53ec097115da909b9d39206",
+    "date": "2026-11-28T15:07:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f575f8ddceab7532bd2f7d25e198ae821f86861ba20871744b0114485645b700",
+    "comparison": "reviews/Box-C1-Poincare-Face-Top.comparison.md",
+    "comparison_sha256": "145b724842a3f14006d53af7134f0f03c4315af8843465deeaa691e2b938fe55",
+    "reviewed_commit": "87c6dd052a630254591c7a921c14904cc5e58120",
+    "date": "2026-11-28T15:38:44+00:00"
+  }
+]

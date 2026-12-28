@@ -1,0 +1,12 @@
+id = "PHO-SCALE-ITERATION-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["PHO-SCALE-ITERATION-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Holder/Scale-Iteration-Good-Radii.md",
+  "vault/AnalysisBase/Holder/Scale-Iteration-Power-Decay.md",
+  "vault/AnalysisBase/Holder/Scale-Iteration-Single-Scale-Decay.md",
+  "Challenges/AnalysisBase/Holder/ScaleIteration.lean",
+  "Challenges/AnalysisBase/Holder/ScaleIteration.json",
+  "delegated/PHO-SCALE-ITERATION-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.VanishingViscosityCauchy",
+  "solution_module": "PDEBase.HamiltonJacobi.VanishingViscosityCauchy",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.vanishing_viscosity_cauchy",
+    "PDEBase.HamiltonJacobi.tran_theorem_1_13_unconditional"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

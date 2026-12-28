@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "95ed2635ff576f2868c924a4be4bb1202c8b27b6d7a4358716d03d1194cce2bb",
+    "comparison": "reviews/AG-Symmetric-Velocity-Gradient.codex.comparison.md",
+    "comparison_sha256": "95d3d68c60390402468d8a5889870317794a2639d72188cd64ea80b174276afa",
+    "reviewed_commit": "df251973ad463a2fea0b0ce2be8b1f2665954e6a",
+    "date": "2026-12-08T12:42:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "95ed2635ff576f2868c924a4be4bb1202c8b27b6d7a4358716d03d1194cce2bb",
+    "comparison": "reviews/AG-Symmetric-Velocity-Gradient.antigravity.comparison.md",
+    "comparison_sha256": "ec2d056d96685598883fbccc2b2ff5ba402fa8e3b66317ee242e2fdc0be668d0",
+    "reviewed_commit": "1ac5e44f911adeb3376abc6e1867c54819fa6432",
+    "date": "2026-12-08T13:18:57+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.SubsolutionIntegralIdentity",
+  "solution_module": "PDEBase.HamiltonJacobi.SubsolutionIntegralIdentity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.subsolution_integral_identity",
+    "PDEBase.HamiltonJacobi.gpv_lemma_3_17_printed_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

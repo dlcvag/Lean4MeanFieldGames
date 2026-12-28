@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "dc5bf51fcd4da75ef812b178b41abe29680ed445df01616e72eabdc49be128ad",
+    "comparison": "reviews/GU-Problem-Setting.comparison.md",
+    "comparison_sha256": "147ab85d54a424eb4570290fcf60a05cbf34b1f78007379386b42ad5fd394d2d",
+    "reviewed_commit": "d943d8af83bd898eb459d5a2cebd46ff65a1f0ad",
+    "date": "2026-11-28T18:32:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "dc5bf51fcd4da75ef812b178b41abe29680ed445df01616e72eabdc49be128ad",
+    "comparison": "reviews/GU-Problem-Setting.antigravity.comparison.md",
+    "comparison_sha256": "5cdb672215398adff11247eb709e4c6e8ebfdb38c5b8abd3a013019271f857c5",
+    "reviewed_commit": "8408d9f939f30223149ba448a06c5386d43e015b",
+    "date": "2026-11-29T02:16:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2b94cb4eacefda0f7e49782ea3ff6dbc04cc541a1e7384b7f24cfd03fc45dc64",
+    "comparison": "reviews/GU-Problem-Setting.comparison.md",
+    "comparison_sha256": "62ac31a5fbab73cc6a8726ddead3a3fc0e89d2035558af1fde17b933cd55b157",
+    "reviewed_commit": "c34792965c5f714db02c51726e28f7fb7e31b7dd",
+    "date": "2026-11-30T19:00:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2b94cb4eacefda0f7e49782ea3ff6dbc04cc541a1e7384b7f24cfd03fc45dc64",
+    "comparison": "reviews/GU-Problem-Setting.antigravity.comparison.md",
+    "comparison_sha256": "3a4c6a9ece8875b5f8a0134dff6cc97deead625bd000c7c5aa67047c7e9f84c1",
+    "reviewed_commit": "cdcf97c2278311ed599b1a51cf6aeb5866df2d33",
+    "date": "2026-12-03T05:07:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "10190970b8384f43304caaddd84791b407c3aa697dbb7eb4511d90bd69103847",
+    "comparison": "reviews/GU-Problem-Setting.antigravity.comparison.md",
+    "comparison_sha256": "e3b71b521f1e228698597809d59a5e43dbb251f19b2e96d60f991885f9e6e30f",
+    "reviewed_commit": "a7882a630faa1f6dd4e040b5b70da786723d6484",
+    "date": "2026-12-03T22:37:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "10190970b8384f43304caaddd84791b407c3aa697dbb7eb4511d90bd69103847",
+    "comparison": "reviews/GU-Problem-Setting.comparison.md",
+    "comparison_sha256": "4f33daea608de47b1a580f87e106a769d74c3b76217fdefb24e7751b8b51e9c9",
+    "reviewed_commit": "6e02dcc8e739e2ca00e8aabe5d1cf9c25deb907b",
+    "date": "2026-12-03T22:48:15+00:00"
+  }
+]

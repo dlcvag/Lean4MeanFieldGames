@@ -1,0 +1,16 @@
+id = "VISCOSITY-CONSISTENCY-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["VISCOSITY-CONSISTENCY-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/HamiltonJacobi/Viscosity-Subsolution.md",
+  "vault/PDEBase/HamiltonJacobi/Viscosity-Supersolution.md",
+  "vault/PDEBase/HamiltonJacobi/Viscosity-Solution.md",
+  "vault/PDEBase/HamiltonJacobi/Classical-Solution-Is-Viscosity-Solution.md",
+  "vault/PDEBase/HamiltonJacobi/Viscosity-Smooth-Test-Equivalence.md",
+  "vault/PDEBase/HamiltonJacobi/Touching-By-C1-Function.md",
+  "vault/PDEBase/HamiltonJacobi/Viscosity-Solution-Consistency.md",
+  "Challenges/PDEBase/HamiltonJacobi/ViscosityBasics.lean",
+  "Challenges/PDEBase/HamiltonJacobi/ViscosityBasics.json",
+  "delegated/VISCOSITY-CONSISTENCY-CONTRACT/REPORT.md",
+]

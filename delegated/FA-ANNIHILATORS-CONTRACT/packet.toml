@@ -1,0 +1,13 @@
+id = "FA-ANNIHILATORS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FA-ANNIHILATORS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Dense-Subspace-Iff-Annihilator-Trivial.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Annihilator-Biorthogonal-Closure.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Annihilator-Sum-Intersection.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Closed-Sum-Iff-Annihilator-Sum-Closed.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Annihilators.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Annihilators.json",
+  "delegated/FA-ANNIHILATORS-CONTRACT/REPORT.md",
+]

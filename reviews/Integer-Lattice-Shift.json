@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "58a422b46fcbae06d18833727a2176bc15ba513a01421598c0b17f37f9e4fa18",
+    "comparison": "reviews/Integer-Lattice-Shift.comparison.md",
+    "comparison_sha256": "768c2c1247f745871bd80cd01440d26e7a835cedcfdfaff783ff025ab472f5c2",
+    "reviewed_commit": "420fbdbffb0f1eba95cd68368a060fc153a25508",
+    "date": "2026-11-28T19:17:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "58a422b46fcbae06d18833727a2176bc15ba513a01421598c0b17f37f9e4fa18",
+    "comparison": "reviews/Integer-Lattice-Shift.claude.comparison.md",
+    "comparison_sha256": "9dc000e6bd769f6222bdff7005e25699e2e0d08626bf4dbfa7666cfe5247bc59",
+    "reviewed_commit": "57dfdb6ddb95211640effdb7035ae38a7e707e63",
+    "date": "2026-11-29T12:13:40+00:00"
+  }
+]

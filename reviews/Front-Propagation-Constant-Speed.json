@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9cb6a730b81242a1ad65439f617593bfb72ff15760b192c2eebf9e29bb27f2eb",
+    "comparison": "reviews/Front-Propagation-Constant-Speed.codex.comparison.md",
+    "comparison_sha256": "adb044053c23dded514ee3c2adbd8510f5106075799aa54f6765aca5c3c539ca",
+    "reviewed_commit": "9d8c06f0fd9e0ff7934a9bb9b9ee709830c67078",
+    "date": "2026-12-10T16:33:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d3a46c9e6b73329b99ff7b2c6fe88144b935c11c45a96e3ef9a8870c7eca3b48",
+    "comparison": "reviews/Front-Propagation-Constant-Speed.codex.comparison.md",
+    "comparison_sha256": "7c3910c8f6118a4455116fcd3556b0d37cb278e5c3d2556597ac197cc1689ed0",
+    "reviewed_commit": "caafd5fd987a856b1334cb37e6401398438f9a41",
+    "date": "2026-12-10T17:36:09+00:00"
+  }
+]

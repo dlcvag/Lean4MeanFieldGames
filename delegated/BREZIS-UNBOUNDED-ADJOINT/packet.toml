@@ -1,0 +1,10 @@
+id = "BREZIS-UNBOUNDED-ADJOINT"
+assigned_to = "antigravity"
+priority = 60
+tasks = ["BREZIS-UNBOUNDED-ADJOINT"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/UnboundedAdjoint.lean",
+  "lean/AnalysisBase/FunctionalAnalysis/UnboundedAdjointReflexive.lean",
+  "docs/proposals/BREZIS-UNBOUNDED-ADJOINT.md",
+  "delegated/BREZIS-UNBOUNDED-ADJOINT/REPORT.md"
+]

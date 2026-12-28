@@ -1,0 +1,12 @@
+id = "BOX-GREEN-FORMULAS-CONTRACT"
+assigned_to = "codex"
+tasks = ["BOX-GREEN-FORMULAS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Domains/Box-Green-Laplacian-Flux.md",
+  "vault/AnalysisBase/Domains/Box-Green-First-Identity.md",
+  "vault/AnalysisBase/Domains/Box-Green-Second-Identity.md",
+  "vault/AnalysisBase/Domains/Box-Poisson-Weak-Formulation.md",
+  "Challenges/AnalysisBase/Domains/BoxGreen.lean",
+  "Challenges/AnalysisBase/Domains/BoxGreen.json",
+  "delegated/BOX-GREEN-FORMULAS-CONTRACT/REPORT.md",
+]

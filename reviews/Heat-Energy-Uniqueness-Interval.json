@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9bd9be065fc26edd783f7e3a50d1c2143fc5813ee46b8dc9316a63f59bafcdfe",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Interval.comparison.md",
+    "comparison_sha256": "d792a753f88316073dd91552320f7c43814f479f1320dfaa081365f9f5b771bb",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "9bd9be065fc26edd783f7e3a50d1c2143fc5813ee46b8dc9316a63f59bafcdfe",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Interval.claude.comparison.md",
+    "comparison_sha256": "91840b9b1281b1fb9060af0317f2e208570e5be753d3278feb7306dd4ab95f26",
+    "reviewed_commit": "03879c71bdf428a93c3322ecae5cd2f46fc671f0",
+    "date": "2026-11-27T08:31:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1992f5218751da03a063e004b4aebe4bd3e300d48e78829bcca4bf57dae2c0b6",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Interval.comparison.md",
+    "comparison_sha256": "25e202f331662f5a293b08995fb6d3b68366f2d7bea8f385bab81845a25d1376",
+    "reviewed_commit": "727ba0772defdd2f581bcdf4c549a5d4942245fd",
+    "date": "2026-12-01T08:22:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1dce7cf244ad8b8e8073781a83d20f4a0decd0a702438f0cd84f996561d4a7fc",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Interval.comparison.md",
+    "comparison_sha256": "b0036fd81f80dc4d9ba1381dce2bf97ba8533823eeebc3172943df52d29a6c3e",
+    "reviewed_commit": "b7cf2a17d22d3962f9d7310f0ef768dd5835e9d4",
+    "date": "2026-12-03T22:04:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1dce7cf244ad8b8e8073781a83d20f4a0decd0a702438f0cd84f996561d4a7fc",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Interval.claude.comparison.md",
+    "comparison_sha256": "c1eaddf9eab98937bd3131457d17200dad72c1c80affbb80f211730f6266954d",
+    "reviewed_commit": "025560bb32bc802bb346845bb97da32b316e9e43",
+    "date": "2026-12-15T04:19:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1dce7cf244ad8b8e8073781a83d20f4a0decd0a702438f0cd84f996561d4a7fc",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Interval.codex.comparison.md",
+    "comparison_sha256": "df34a86f1b1f0b343abe184e2d8720bb3a26976174113e6d7e1e68f78063c915",
+    "reviewed_commit": "b25f05c8f5245987db6f7c2d139cdde30e588546",
+    "date": "2026-12-15T04:25:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1dce7cf244ad8b8e8073781a83d20f4a0decd0a702438f0cd84f996561d4a7fc",
+    "comparison": "reviews/Heat-Energy-Uniqueness-Interval.antigravity.comparison.md",
+    "comparison_sha256": "44ee137cff479a0fe21aaa8bb612b4e32107438d3169c04cc2b2e9d952e7827e",
+    "reviewed_commit": "25c7b3afd6f4851497627ca49361d6b4ba9d7040",
+    "date": "2026-12-15T06:54:34+00:00"
+  }
+]

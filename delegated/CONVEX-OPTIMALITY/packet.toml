@@ -1,0 +1,4 @@
+id = "CONVEX-OPTIMALITY"
+assigned_to = "codex"
+tasks = ["CONVEX-ZERO-GAP-SUBGRADIENTS", "CONVEX-SUBGRADIENTS-CERTIFY-OPTIMA", "CONVEX-PRIMAL-DUAL-PARTNER", "CONVEX-OPTIMA-SUBGRADIENTS", "CONVEX-SUM-RULE"]
+allowed_paths = ["lean/AnalysisBase/Convex/Optimality.lean", "delegated/CONVEX-OPTIMALITY/REPORT.md"]

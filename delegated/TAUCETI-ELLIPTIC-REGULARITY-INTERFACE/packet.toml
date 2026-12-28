@@ -1,0 +1,12 @@
+id = "TAUCETI-ELLIPTIC-REGULARITY-INTERFACE"
+assigned_to = "antigravity"
+priority = 32
+tasks = ["TAUCETI-ELLIPTIC-REGULARITY-INTERFACE"]
+writes_interface = true
+writes_interface_reason = "Restates TauCeti's interior regularity theory for elliptic equations (Evans, Section 6.3.1) in the new interface module `Interface/EllipticRegularity.lean`."
+allowed_paths = [
+  "lean/PDEBase/Interface/EllipticRegularity.lean",
+  "docs/SPEC_CHANGES.md",
+  "docs/proposals/TAUCETI-ELLIPTIC-REGULARITY-INTERFACE.md",
+  "delegated/TAUCETI-ELLIPTIC-REGULARITY-INTERFACE/REPORT.md"
+]

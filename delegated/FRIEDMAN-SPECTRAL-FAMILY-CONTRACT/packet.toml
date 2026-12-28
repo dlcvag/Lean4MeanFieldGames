@@ -1,0 +1,18 @@
+id = "FRIEDMAN-SPECTRAL-FAMILY-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-SPECTRAL-FAMILY-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Family.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Integral.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Orthogonal-Projection-Ker-Sub-Self-Adjoint-Sq-Eq.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Integral-Convergence.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Theorem-Self-Adjoint-Existence.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Spectral-Integral-Polynomial.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Scalar-Spectral-Integral-Polynomial.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SpectralFamily.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SpectralFamily.json",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SpectralIntegral.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/SpectralIntegral.json",
+  "delegated/FRIEDMAN-SPECTRAL-FAMILY-CONTRACT/REPORT.md",
+]

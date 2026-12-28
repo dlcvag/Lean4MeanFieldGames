@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoRepresentationDensity",
+  "solution_module": "AnalysisBase.Stochastic.ItoRepresentationDensity",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_smooth_cylinder_eLpNorm_sub_lt",
+    "AnalysisBase.Stochastic.memLp_exp_itoIntegral",
+    "AnalysisBase.Stochastic.exists_sum_exp_itoIntegral_eLpNorm_sub_lt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

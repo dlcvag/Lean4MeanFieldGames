@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b0f70b6f7194445c723a2b07919a2d78e85df175852a52597e63025acc1895ec",
+    "comparison": "reviews/Power-Growth-Monotone-Hypothesis.codex.comparison.md",
+    "comparison_sha256": "8f2f5236bbbc77c5e2ba0e8487fc0299586e10f9da80fc7d0270b6831e062071",
+    "reviewed_commit": "f230528c030dbf446c9544fc9e2f4bacd8be9c89",
+    "date": "2026-12-13T02:31:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b0f70b6f7194445c723a2b07919a2d78e85df175852a52597e63025acc1895ec",
+    "comparison": "reviews/Power-Growth-Monotone-Hypothesis.antigravity.comparison.md",
+    "comparison_sha256": "197c2a97d90ce0438c5ccc2b84dd01ba150bd834e6b84a7160e5ba94b3515661",
+    "reviewed_commit": "5498032dc5f87a3ad1b501766eac61fa6023e543",
+    "date": "2026-12-13T02:46:52+00:00"
+  }
+]

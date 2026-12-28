@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cbd57207290acc246644674bf2794722e11cf02426631d8044a013b858b5017d",
+    "comparison": "reviews/Torus-Sobolev-Smooth-Multiplier.comparison.md",
+    "comparison_sha256": "a9b38e24f17135448f8e20f76281ac60f3bdc928f0afab167a79b06a3147a17c",
+    "reviewed_commit": "8a9686a9ba2d52eaacf148552ac73924d336af2b",
+    "date": "2026-11-28T07:07:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "018c8f671283f2138f6f63933bc1e69a0fad7b72cf202716627b25eac5320eaf",
+    "comparison": "reviews/Torus-Sobolev-Smooth-Multiplier.comparison.md",
+    "comparison_sha256": "30f2c0fc3d9b4f2493dbce2949014b269f2fe0de885af3516e1dcecbfe23e54c",
+    "reviewed_commit": "39bf9f51d974603ca1027d0e141edbc07fb97297",
+    "date": "2026-12-03T16:53:19+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "018c8f671283f2138f6f63933bc1e69a0fad7b72cf202716627b25eac5320eaf",
+    "comparison": "reviews/Torus-Sobolev-Smooth-Multiplier.claude.comparison.md",
+    "comparison_sha256": "65b2c14dcaa8e7458b5e8ee9adcc0f91076dccbd5ebbc4ca455ec78bf6255a47",
+    "reviewed_commit": "025560bb32bc802bb346845bb97da32b316e9e43",
+    "date": "2026-12-15T04:19:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "018c8f671283f2138f6f63933bc1e69a0fad7b72cf202716627b25eac5320eaf",
+    "comparison": "reviews/Torus-Sobolev-Smooth-Multiplier.codex.comparison.md",
+    "comparison_sha256": "c8e9c2ac7155cfd20f77b18897009687176f4d1c44600a9e1ba589e5b55ec1a9",
+    "reviewed_commit": "b25f05c8f5245987db6f7c2d139cdde30e588546",
+    "date": "2026-12-15T04:25:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "018c8f671283f2138f6f63933bc1e69a0fad7b72cf202716627b25eac5320eaf",
+    "comparison": "reviews/Torus-Sobolev-Smooth-Multiplier.comparison.md",
+    "comparison_sha256": "3279ef9937abe0a69cfcd7282e087d5938fffb2bfec943a05bc576b4e156b4a0",
+    "reviewed_commit": "2c7346008d97b871971dfbb421880081c7da43ce",
+    "date": "2026-12-15T06:51:54+00:00"
+  }
+]

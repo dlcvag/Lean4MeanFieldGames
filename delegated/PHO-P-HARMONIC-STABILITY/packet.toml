@@ -1,0 +1,10 @@
+id = "PHO-P-HARMONIC-STABILITY"
+assigned_to = "claude"
+priority = 159
+tasks = ["PHO-P-HARMONIC-STABILITY"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/PHarmonicStability.lean",
+  "docs/proposals/PHO-P-HARMONIC-STABILITY.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-P-HARMONIC-STABILITY/REPORT.md"
+]

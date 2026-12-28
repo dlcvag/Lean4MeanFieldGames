@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.AeLimits",
+  "solution_module": "AnalysisBase.Lp.AeLimits",
+  "theorem_names": [
+    "AnalysisBase.Lp.memLp_and_weakly_tendsto_of_ae_tendsto",
+    "AnalysisBase.Lp.memLp_and_weakly_tendsto_of_tendsto_L1",
+    "AnalysisBase.Lp.brezisLieb",
+    "AnalysisBase.Lp.tendsto_eLpNorm_sub_of_ae_tendsto_of_eLpNorm_tendsto"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

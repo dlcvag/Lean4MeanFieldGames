@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b59981507d383472af1928239f3fef2b9c317bb65cfec7e8564987df822f4195",
+    "comparison": "reviews/Sobolev-One-Variable-Absolutely-Continuous.comparison.md",
+    "comparison_sha256": "99dc4b2078483e177500c14826db643fe5929f5414f205fd8fdd8192a43783bd",
+    "reviewed_commit": "82997c088ad5e71b18c8dc52c0756cb51f57dc05",
+    "date": "2026-11-28T05:08:23+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b59981507d383472af1928239f3fef2b9c317bb65cfec7e8564987df822f4195",
+    "comparison": "reviews/Sobolev-One-Variable-Absolutely-Continuous.claude.comparison.md",
+    "comparison_sha256": "97ee7d089871492b17b16668fd5bc05b7b13f2a2e1502bbb087b6798c133edbe",
+    "reviewed_commit": "2a41660de436f25e37930bd730c2d84075e0803a",
+    "date": "2026-12-06T07:28:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a316fe64ffd417e05fe7c55f382d616471872804ded427aab3e65abe066c2788",
+    "comparison": "reviews/Sobolev-One-Variable-Absolutely-Continuous.comparison.md",
+    "comparison_sha256": "7efb6f5da45628612d276e0f8027cc25871899ba7774922eac3db9764904033b",
+    "reviewed_commit": "d630031f7dd6a5734b0c90a495d216d7cd68fcd0",
+    "date": "2026-12-06T18:35:23+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "104ee0b53d37a6b5a6cae202fa3c06fc623bb559209626db31dfc428782e3d0e",
+    "comparison": "reviews/Sobolev-One-Variable-Absolutely-Continuous.comparison.md",
+    "comparison_sha256": "e4d53102336f9d8f6ebdecfcd65a3db042a74df3c37b6dabc300c596d311e621",
+    "reviewed_commit": "767ed963ac84610be647627611bded71fd164453",
+    "date": "2026-12-11T05:18:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "104ee0b53d37a6b5a6cae202fa3c06fc623bb559209626db31dfc428782e3d0e",
+    "comparison": "reviews/Sobolev-One-Variable-Absolutely-Continuous.claude.comparison.md",
+    "comparison_sha256": "e903a2675cd65454093a05f41bd4be6994b944ad44585f409bfbb24418396d5b",
+    "reviewed_commit": "81d303a3f79ac5154ff9a13b7638fde4857aed28",
+    "date": "2026-12-15T04:18:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "104ee0b53d37a6b5a6cae202fa3c06fc623bb559209626db31dfc428782e3d0e",
+    "comparison": "reviews/Sobolev-One-Variable-Absolutely-Continuous.codex.comparison.md",
+    "comparison_sha256": "6b5e57d6471b9039c1a046008361b8365788b5c5ba053c0528a0b5e731a64604",
+    "reviewed_commit": "2f07165420450659465a71296cf5493423b955fe",
+    "date": "2026-12-15T04:25:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "104ee0b53d37a6b5a6cae202fa3c06fc623bb559209626db31dfc428782e3d0e",
+    "comparison": "reviews/Sobolev-One-Variable-Absolutely-Continuous.comparison.md",
+    "comparison_sha256": "b62adeef41f7148a182c773a564dd6f71549978fab15c54509ca1fa85ee9c7c8",
+    "reviewed_commit": "4e3be374a30ebbc27231ce756952fc901f6b0894",
+    "date": "2026-12-15T06:40:34+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "77ccf9ab46aee5680d4dc22425544f04046f55c14c4691af0968e6cfabf8e035",
+    "comparison": "reviews/Lp-Differentiability-Sobolev.codex.comparison.md",
+    "comparison_sha256": "dc3999d32e209f1920d04067977edb98c862f9df9f5c4864bbcec48e1a64df71",
+    "reviewed_commit": "f3873bce2525c5eeea24f6b7b9352e1897754cb9",
+    "date": "2026-12-19T12:04:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "77ccf9ab46aee5680d4dc22425544f04046f55c14c4691af0968e6cfabf8e035",
+    "comparison": "reviews/Lp-Differentiability-Sobolev.antigravity.comparison.md",
+    "comparison_sha256": "ff4b0a5eb36177ee584383a06e32f2ce917a8e5cba0875aea8dc07092a6ee645",
+    "reviewed_commit": "c913c8f59bb559545560abd76e01e53738ded6d3",
+    "date": "2026-12-19T14:18:30+00:00"
+  }
+]

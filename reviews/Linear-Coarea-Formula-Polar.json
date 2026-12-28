@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4cb2fa726a23c1c537ccdee3ae2dcf3a307271d8054d64153e7b6e3eb661aeae",
+    "comparison": "reviews/Linear-Coarea-Formula-Polar.comparison.md",
+    "comparison_sha256": "5a73c55b9b60ee9eefc4f69e29755af83a3c0ee88ba5be0ac167ac21485c5f37",
+    "reviewed_commit": "420fbdbffb0f1eba95cd68368a060fc153a25508",
+    "date": "2026-11-28T19:17:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "4cb2fa726a23c1c537ccdee3ae2dcf3a307271d8054d64153e7b6e3eb661aeae",
+    "comparison": "reviews/Linear-Coarea-Formula-Polar.claude.comparison.md",
+    "comparison_sha256": "7506a7e534f2b0c5f0cf2b15e8d96b8a44d06ecd540e11717e85b2f1efedb067",
+    "reviewed_commit": "094fd746cbf0afcd08d2e6e87c88ac8a86f3d479",
+    "date": "2026-11-29T13:18:31+00:00"
+  }
+]

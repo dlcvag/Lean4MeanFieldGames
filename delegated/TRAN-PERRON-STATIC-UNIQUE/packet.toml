@@ -1,0 +1,9 @@
+id = "TRAN-PERRON-STATIC-UNIQUE"
+assigned_to = "claude"
+priority = 128
+tasks = ["TRAN-PERRON-STATIC-UNIQUE"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/PerronStaticUnique.lean",
+  "docs/proposals/TRAN-PERRON-STATIC-UNIQUE.md",
+  "delegated/TRAN-PERRON-STATIC-UNIQUE/REPORT.md"
+]

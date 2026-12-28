@@ -1,0 +1,39 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "a028709bedcf5b86164bd951aaeaeb83957288f2c3a41b3ae2189078e1b24359",
+    "comparison": "reviews/BV-Smooth-Variation-Upper-Bound.comparison.md",
+    "reviewed_commit": "7aad3a1360dda57ccfc27e1a82ea96a380c9a899",
+    "date": "2026-11-04T15:24:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3bc2a99e63a28cf4331366675ba794e191b1decf11a04497ad7439980d004847",
+    "comparison": "reviews/BV-Smooth-Variation-Upper-Bound.comparison.md",
+    "reviewed_commit": "a74a027ffd3b78e383425a789790a8ab58802fa5",
+    "date": "2026-11-10T11:19:35+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "3bc2a99e63a28cf4331366675ba794e191b1decf11a04497ad7439980d004847",
+    "date": "2026-11-11T05:51:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3bc2a99e63a28cf4331366675ba794e191b1decf11a04497ad7439980d004847",
+    "comparison": "reviews/BV-Smooth-Variation-Upper-Bound.comparison.md",
+    "comparison_sha256": "e5fca77a8219c95bff658edd5f73935ee44101b4fe3bc4d28be5e27e5ae042fd",
+    "reviewed_commit": "7b7419353bae605ce238fdb0ae806621c36d0e60",
+    "date": "2026-12-09T17:23:52+00:00"
+  }
+]

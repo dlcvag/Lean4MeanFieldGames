@@ -1,0 +1,7 @@
+id = "FIXED-POINTS-PLAN"
+assigned_to = "antigravity"
+tasks = ["FIXED-POINTS-PLAN"]
+allowed_paths = [
+  "docs/FIXED_POINTS_PLAN.md",
+  "delegated/FIXED-POINTS-PLAN/REPORT.md",
+]

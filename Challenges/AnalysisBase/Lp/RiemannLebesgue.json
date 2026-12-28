@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.RiemannLebesgue",
+  "solution_module": "AnalysisBase.Lp.RiemannLebesgue",
+  "theorem_names": [
+    "AnalysisBase.Lp.isBounded_image_Icc_of_boxIntegrable_riemann",
+    "AnalysisBase.Lp.continuousWithinAt_ae_of_boxIntegrable_riemann",
+    "AnalysisBase.Lp.boxIntegrable_riemann_iff_isBounded_and_continuousWithinAt_ae",
+    "AnalysisBase.Lp.integrableOn_and_boxIntegral_eq_of_riemannIntegrable",
+    "AnalysisBase.Lp.integrableOn_and_integral_eq_of_riemannIntegrable",
+    "AnalysisBase.Lp.riemannIntegrable_iff_isBounded_and_continuousWithinAt_ae",
+    "AnalysisBase.Lp.riemannIntegrable_iff_continuousWithinAt_ae"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

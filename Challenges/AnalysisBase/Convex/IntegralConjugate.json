@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.IntegralConjugate",
+  "solution_module": "AnalysisBase.Convex.IntegralConjugate",
+  "theorem_names": [
+    "AnalysisBase.Convex.conjugate_extended_integral",
+    "AnalysisBase.Convex.conjugate_integral"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

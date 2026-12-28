@@ -1,0 +1,10 @@
+id = "SOBOLEV-LINES-CONTRACT"
+assigned_to = "codex"
+tasks = ["SOBOLEV-LINES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Sobolev-One-Variable-Absolutely-Continuous.md",
+  "vault/AnalysisBase/Sobolev/Sobolev-Restricted-To-Lines.md",
+  "Challenges/AnalysisBase/Sobolev/SobolevLines.lean",
+  "Challenges/AnalysisBase/Sobolev/SobolevLines.json",
+  "delegated/SOBOLEV-LINES-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.MaximalMonotoneLinear",
+  "solution_module": "AnalysisBase.Monotone.MaximalMonotoneLinear",
+  "theorem_names": [
+    "AnalysisBase.Monotone.IsMaximalMonotoneLinear.dense_isClosed_and_resolvent",
+    "AnalysisBase.Monotone.IsMaximalMonotoneLinear.yosidaApprox_properties"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

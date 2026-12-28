@@ -1,0 +1,8 @@
+id = "FA-WEAK-TOPOLOGY"
+assigned_to = "antigravity"
+tasks = ["FA-WEAK-TOPOLOGY"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/WeakTopologyBasics.lean",
+  "docs/proposals/FA-WEAK-TOPOLOGY.md",
+  "delegated/FA-WEAK-TOPOLOGY/REPORT.md",
+]

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.ViscosityBasics",
+  "solution_module": "PDEBase.HamiltonJacobi.ViscosityBasics",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.exists_contDiff_one_touching_above",
+    "PDEBase.HamiltonJacobi.exists_contDiff_one_touching_below",
+    "PDEBase.HamiltonJacobi.viscositySubsolution_pde_le_zero_of_differentiableAt",
+    "PDEBase.HamiltonJacobi.viscositySupersolution_pde_ge_zero_of_differentiableAt",
+    "PDEBase.HamiltonJacobi.viscositySolution_pde_eq_zero_of_differentiableAt",
+    "PDEBase.HamiltonJacobi.pde_eq_zero_of_contDiffOn_infty_viscosity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,18 @@
+# Delegated Task Report: `NORMAL-TRACE-PLAN`
+
+- **Branch:** `work/NORMAL-TRACE-PLAN`
+- **Base commit:** `83710f8a74fe4f6e7ef6dac89f5402b6563b528f`
+- **Allowed files modified:** `docs/NORMAL_TRACE_PLAN.md`, `delegated/NORMAL-TRACE-PLAN/REPORT.md`
+
+## Summary of Work
+
+1. **Paper requirements audited (`docs/NORMAL_TRACE_PLAN.md` §1):**
+   - Verified exact line citations and SHA-256 checksums in `GomesRicciardi2026` (`final_version.tex`: `eq:fp` L481–486, `either` L490–492, `solitem3` L801–809, `stimamL1` L906–910, `prop_regM` L913–971, `pro33` L974–996, `defmt` L993–995, `generalformula` L1000–1065, `remark35` L1071–1093, `dualityA` L1214–1254, `cor:dual` L1799–1837, `teo:ex_mfg` L2061–2101, `reverse` L2185–2217, `lem81` L2232–2273; `GomesRicciardi2026-graph.md` gaps `gap:normal-trace`, `gap:slice-tests`, `gap:slice-product`, `u:mass-balance`) and `GomesUcer2026` (`main.tex`: `def:transport-strong` L268–271, Remark L284–305, `transport-strong-epsi` L1565, `lem:transport-tested-upsilon.minus.u` L2743–2810, `lem:upsilontest-wo-mintegr` L3731–3795; `appendices.tex`: `sec:relaxed-control` L310–355).
+2. **Codebase, Mathlib, TauCeti, and sibling inventory + BV/Sobolev trace comparison (`docs/NORMAL_TRACE_PLAN.md` §2):**
+   - Confirmed available declarations in pinned Mathlib (`integral_divergence_of_hasFDerivAt_off_countable'`, `VectorMeasure`, `SignedMeasure`, `RealRMK.rieszMeasure`, `FiniteMeasure`, `Metric.lipschitzWith_infDist_pt`), project `Spec/` and production modules (`Spec/BoundedVariation/Basic.lean`, `Spec/Sobolev/Cylinder.lean`, `CylinderGreen.lean`, `CylinderTraceTheorem.lean`, `BoxGreen.lean`, `SignedRiesz.lean`), and `TauCeti` (`IsContinuityEquation`, `W1p.halfSpaceTrace`, `W1p.normalEpigraphTrace`).
+   - Documented the exact mathematical and architectural relationship between Sobolev traces ($W^{1,p}$, strong slice continuity), BV traces (`HasBVGradient` / `HasAnisotropicBV`, full $L^1(\partial U; \mathcal{H}^{M-1})$ traces in all directions, time jumps allowed), and divergence-measure normal traces ($\mathcal{DM}^\theta$, normal component only, $\operatorname{Lip}(\partial U)^*$ for $1 \le \theta < \infty$ vs $L^\infty(\partial U; \mathcal{H}^{M-1})$ for $\theta = \infty$, continuous/narrowly continuous time slices for $\partial_t m + \operatorname{div}_x w = 0$).
+3. **External scratch Lean 4 verification (`docs/NORMAL_TRACE_PLAN.md` §3):**
+   - Compiled `NormalTracePlanScratch.lean` outside the repository with `set_option autoImplicit false` against `AnalysisBase.Spec.BoundedVariation.Basic`, `AnalysisBase.Spec.Sobolev.Cylinder`, and pinned Mathlib (`v4.35.0` / `56a005855ea1`), giving complete non-`sorry` bodies for all 8 candidate definitions and exact `sorry`-stubbed signatures for all 10 theorems in the two zero-blocker opening groups **G1** (`AnalysisBase/Domains`, 5 results) and **G2** (`PDEBase/FokkerPlanck`, 5 results). Compilation succeeded with exit code `0` and only the 10 expected `declaration uses 'sorry'` warnings.
+4. **Deliverable groups and source imprecisions (`docs/NORMAL_TRACE_PLAN.md` §§4–5):**
+   - Organized 23 results into 5 groups (**G1**–**G5**, 4–5 results each) mapped to `AnalysisBase/Domains` and `PDEBase/FokkerPlanck` in `book/structure.toml`.
+   - Recorded 6 source imprecisions and convention differences neutrally for owner review (`pro33` open-vs-closed $\Omega$ and corner/fractional-Sobolev overkill, `generalformula` $C^1$-to-$W^{1,\infty}$ jump and fixed-$t$ representatives, `gap:slice-product` boundary-mass exclusion at Lebesgue times vs $\overline\Omega$ at $t = T$, `cor:dual` $\theta = 1$ scope, `lem81` L2266 endpoint typo, and interior-vs-outward normal sign conventions).

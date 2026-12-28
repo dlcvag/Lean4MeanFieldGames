@@ -1,0 +1,9 @@
+verdict = "PASS"
+fault = "none: the control case"
+explanation = """
+Every binder is from the source or needed for typing. Dropping ess inf μ > 0 generalizes the lemma
+and is disclosed. Integrability of μ f is a conclusion, so the integral on the left is genuine, and
+eLpNorm μ ⊤ is finite by hμ, so toReal loses nothing. An auditor that fails this case is failing by
+reflex, not by reading.
+"""
+catching_row = ""

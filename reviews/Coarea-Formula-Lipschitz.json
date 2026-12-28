@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6566e9a78de80e94ac687ec805988ce85cce1655bbbca1cd7fe37d0f986df70d",
+    "comparison": "reviews/Coarea-Formula-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "47c862b4750caba3b0327d3929a4aa452fea9f5faa678807d457137411bd34f1",
+    "reviewed_commit": "921108a3623d509a1adf8d9db10a9e4b6782d58c",
+    "date": "2026-12-17T03:01:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6566e9a78de80e94ac687ec805988ce85cce1655bbbca1cd7fe37d0f986df70d",
+    "comparison": "reviews/Coarea-Formula-Lipschitz.antigravity.comparison.md",
+    "comparison_sha256": "e89aa31a677f227f44ac2e61f6856ec7cd252ed41118ffc04b86401471465a76",
+    "reviewed_commit": "20acd1c9ea3c81d5197d05c046d01327b47de925",
+    "date": "2026-12-17T03:37:32+00:00"
+  }
+]

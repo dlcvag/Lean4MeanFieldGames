@@ -1,0 +1,15 @@
+# Sections of the chapter "Hyperbolic equations", in order. Each lists
+# the Lean files whose notes it holds, named from the chapter's folder;
+# `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Energy and uniqueness for the wave equation"
+files = ["Spec.Wave", "WaveEnergy"]
+
+[[section]]
+title = "Explicit formulas for the wave equation"
+files = ["WaveHalfLine", "WaveDuhamel"]
+
+[[section]]
+title = "Scalar conservation laws"
+files = ["Spec.ConservationLaw", "RankineHugoniot", "RiemannProblem"]

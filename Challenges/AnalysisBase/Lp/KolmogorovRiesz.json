@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.KolmogorovRiesz",
+  "solution_module": "AnalysisBase.Lp.KolmogorovRiesz",
+  "theorem_names": [
+    "AnalysisBase.Lp.totallyBounded_iff_kolmogorov_riesz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

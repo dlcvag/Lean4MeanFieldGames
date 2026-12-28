@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b059dd1c13fb925f93968bd4f1691e38da031f0ea7aff229998adc2d52940279",
+    "comparison": "reviews/Discounted-Cell-Rate-Uniform.codex.comparison.md",
+    "comparison_sha256": "f666b539103dc8d23476f2351584883526827a705277e8934741d7243c8a3212",
+    "reviewed_commit": "5af93c45dd7e34253cffb61aedef70ee5c1984c6",
+    "date": "2026-12-12T03:46:04+00:00"
+  }
+]

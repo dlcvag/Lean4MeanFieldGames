@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e5b17a265c7e2d65901b28f2eae45a9d4cbbc4eb2f8fd62cbab14b90fe0d161e",
+    "comparison": "reviews/Discounted-Lagrangian-Value-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "5de29794b0c6d9236e5ae00de9b57ffb1ee1511b15da7be7f506f65e4d8bb733",
+    "reviewed_commit": "14a111f31185246421a0cf7581a626a2002d1dd3",
+    "date": "2026-12-15T14:03:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e5b17a265c7e2d65901b28f2eae45a9d4cbbc4eb2f8fd62cbab14b90fe0d161e",
+    "comparison": "reviews/Discounted-Lagrangian-Value-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "14e4afdf33694a0c9481a7c6384e5e085a9779f7d2ed5e166a5f93b18f09702d",
+    "reviewed_commit": "00f7108e3064bab098154944d06e4f52e6fd6b4f",
+    "date": "2026-12-15T15:35:28+00:00"
+  }
+]

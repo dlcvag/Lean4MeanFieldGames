@@ -1,0 +1,13 @@
+id = "FRIEDMAN-COMPACT-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-COMPACT-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Compact-Operator-Weak-To-Norm.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Schauder-Compact-Adjoint-Normed.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Fredholm-Solvability-Annihilators.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Fredholm-Equal-Nullity.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/CompactComplements.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/CompactComplements.json",
+  "delegated/FRIEDMAN-COMPACT-CONTRACT/REPORT.md",
+]

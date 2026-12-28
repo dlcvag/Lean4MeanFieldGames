@@ -1,0 +1,10 @@
+id = "FRIEDMAN-STURM-LIOUVILLE-EXPANSION"
+assigned_to = "antigravity"
+priority = 64
+tasks = ["FRIEDMAN-STURM-LIOUVILLE-EXPANSION"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/IntervalGreenKernel.lean",
+  "lean/PDEBase/Elliptic/IntervalEigenfunctionExpansion.lean",
+  "docs/proposals/FRIEDMAN-STURM-LIOUVILLE-EXPANSION.md",
+  "delegated/FRIEDMAN-STURM-LIOUVILLE-EXPANSION/REPORT.md"
+]

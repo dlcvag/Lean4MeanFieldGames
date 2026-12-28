@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5b906466f2573fdcb61ea334349d28c469ec645ae1f975aae5e485594d8138a8",
+    "comparison": "reviews/Torus-Rellich-Compactness-Top.comparison.md",
+    "comparison_sha256": "73f7479d2bd9f3f3879477c7499a83a958d99ec37b3f9813b578bfc6cc72e5fb",
+    "reviewed_commit": "4de736ccfdd8ab1a1576a0ce7d1741a1d3954b8f",
+    "date": "2026-11-28T06:17:26+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5b906466f2573fdcb61ea334349d28c469ec645ae1f975aae5e485594d8138a8",
+    "comparison": "reviews/Torus-Rellich-Compactness-Top.claude.comparison.md",
+    "comparison_sha256": "a51b9b3bf610061aaa35765e7ca07b38f3d9abaada5c0fbae25bc1b09af7890c",
+    "reviewed_commit": "d17e75f6f68303600a9e6c437a922742440cd6a5",
+    "date": "2026-11-29T01:46:47+00:00"
+  }
+]

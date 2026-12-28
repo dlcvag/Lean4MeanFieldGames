@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.LipschitzGaussGreen",
+  "solution_module": "AnalysisBase.Domains.LipschitzGaussGreen",
+  "theorem_names": [
+    "AnalysisBase.Domains.exists_isOutwardNormal",
+    "AnalysisBase.Domains.IsOutwardNormal.ae_norm_eq_one",
+    "AnalysisBase.Domains.IsOutwardNormal.ae_eq",
+    "AnalysisBase.Domains.integral_fderiv_apply_eq_integral_boundaryMeasure",
+    "AnalysisBase.Domains.integral_fderiv_eq_integral_boundaryMeasure"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

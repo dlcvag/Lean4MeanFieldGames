@@ -1,0 +1,18 @@
+# Sections of the chapter "Parabolic equations", in order. Each lists the Lean files whose notes it holds,
+# named from the chapter's folder; `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Maximum principles"
+files = ["WeakMaximumPrinciple", "HeatUniqueness"]
+
+[[section]]
+title = "The heat kernel and the Cauchy problem"
+files = ["Spec.Heat", "HeatCauchy", "HeatCauchyMaximum", "HeatDuhamel"]
+
+[[section]]
+title = "Energy methods"
+files = ["Spec.EnergyUniqueness", "EnergyUniqueness", "EnergyUniquenessTorus"]
+
+[[section]]
+title = "Viscous Hamilton–Jacobi equations"
+files = ["Spec.ViscousHJ", "ViscousHJCauchyExistence"]

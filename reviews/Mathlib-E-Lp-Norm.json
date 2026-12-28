@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "73eb93ef7c08bcad6e2370f65fffe2e6f227a4ea45d913af3c85a2ce36a8c86d",
+    "comparison": "reviews/Mathlib-E-Lp-Norm.claude.comparison.md",
+    "comparison_sha256": "03f10f5a7dc77250c526f9a1e25c797fbbc45faf14fe569efafbbd3d94c56d4a",
+    "reviewed_commit": "1afb07404bdd4bc94824102f1a1e31d6d4ef0686",
+    "date": "2026-12-13T03:18:35+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "73eb93ef7c08bcad6e2370f65fffe2e6f227a4ea45d913af3c85a2ce36a8c86d",
+    "comparison": "reviews/Mathlib-E-Lp-Norm.codex.comparison.md",
+    "comparison_sha256": "887523a63aaf60acfb9383e7c7737abc2c993ddaf3729b596625451f6e662fbb",
+    "reviewed_commit": "c8dc11591eca8f8f444b75489749055e688381b9",
+    "date": "2026-12-13T04:21:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "73eb93ef7c08bcad6e2370f65fffe2e6f227a4ea45d913af3c85a2ce36a8c86d",
+    "comparison": "reviews/Mathlib-E-Lp-Norm.codex.comparison.md",
+    "comparison_sha256": "6dcb213e753937bc4c5073596f74a8ffb5708bc2870a6af74bb077cccf18a3e5",
+    "reviewed_commit": "41d71bc5ea35758a3bae8ae671c48ba54f1fd43c",
+    "date": "2026-12-17T03:26:46+00:00"
+  }
+]

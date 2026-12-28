@@ -1,0 +1,8 @@
+id = "SOBOLEV-PORT-PLAN"
+assigned_to = "antigravity"
+priority = 90
+tasks = ["SOBOLEV-PORT-PLAN"]
+allowed_paths = [
+  "docs/SOBOLEV_PORT_PLAN.md",
+  "delegated/SOBOLEV-PORT-PLAN/REPORT.md",
+]

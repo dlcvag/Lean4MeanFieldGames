@@ -1,0 +1,15 @@
+# Sections of the chapter "Potential games and variational structure", in order. Each lists the Lean
+# files whose notes it holds, named from the chapter's folder; `python3 tools/mfg.py graph --check`
+# checks the list.
+
+[[section]]
+title = "Potential functionals and Fenchel defects"
+files = ["Spec.Basic", "Defect"]
+
+[[section]]
+title = "Optimality and duality"
+files = ["ClassicalOptimality"]
+
+[[section]]
+title = "Conservation laws and finite-state potential games"
+files = ["EnergyConservation", "FiniteState"]

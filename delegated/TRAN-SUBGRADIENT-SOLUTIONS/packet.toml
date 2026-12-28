@@ -1,0 +1,9 @@
+id = "TRAN-SUBGRADIENT-SOLUTIONS"
+assigned_to = "antigravity"
+priority = 108
+tasks = ["TRAN-SUBGRADIENT-SOLUTIONS"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/ConvexSolutions.lean",
+  "docs/proposals/TRAN-SUBGRADIENT-SOLUTIONS.md",
+  "delegated/TRAN-SUBGRADIENT-SOLUTIONS/REPORT.md"
+]

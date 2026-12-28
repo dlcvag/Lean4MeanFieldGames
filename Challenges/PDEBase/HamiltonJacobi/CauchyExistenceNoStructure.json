@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CauchyExistenceNoStructure",
+  "solution_module": "PDEBase.HamiltonJacobi.CauchyExistenceNoStructure",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.cauchy_comparison_of_lipschitz_solutions",
+    "PDEBase.HamiltonJacobi.cauchy_unique_of_lipschitz",
+    "PDEBase.HamiltonJacobi.cauchy_existence_uniqueness_no_structure"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "65639700ed0b533225f65cb721feaa49e03ba112edcfaa75d6d67aac5bb3c01f",
+    "comparison": "reviews/FGU-Theorem-Simple-Power-Growth.comparison.md",
+    "comparison_sha256": "ec6b93b4326ed4012cb8dbbd1b7bfb970b6e178b2fe7f9f476d4cd8f85770c6b",
+    "reviewed_commit": "aed7ebc60300f34be049ea556643c2829bc84a7b",
+    "date": "2026-11-10T22:50:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e2c5be10e7a4b1f09efcb842788843fe3112ef4ee4f41fb516aa93e234f7e264",
+    "comparison": "reviews/FGU-Theorem-Simple-Power-Growth.comparison.md",
+    "comparison_sha256": "c122689455fe211f20ad4345d6998e606664eb1e6a0520b176a44bd95d7d6e17",
+    "reviewed_commit": "543802260c6597975b65f2df978c536336609db3",
+    "date": "2026-11-20T13:13:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6ee1c72c5e626f166e90f1e76e4b708dc0601b4149e3b3f999555d2499d2044b",
+    "comparison": "reviews/FGU-Theorem-Simple-Power-Growth.comparison.md",
+    "comparison_sha256": "1299b75789645fa178a1ae5a5008575a7136c62f5070852693f7488a67ba7a0d",
+    "reviewed_commit": "9c175d42e547234adbdfeb2d59bbbc7a7c752818",
+    "date": "2026-12-27T06:37:03+00:00"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.MFG.Potential.FiniteState",
+  "solution_module": "MFG.Potential.FiniteState",
+  "theorem_names": [
+    "MFG.Potential.exists_potential_minimizer_and_vi",
+    "MFG.Potential.potential_vi_iff_kkt_on_support",
+    "MFG.Potential.hasDerivWithinAt_totalHamiltonian_zero",
+    "MFG.Potential.totalHamiltonian_eq_initial"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

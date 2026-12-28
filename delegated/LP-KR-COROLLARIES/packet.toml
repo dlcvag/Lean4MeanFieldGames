@@ -1,0 +1,8 @@
+id = "LP-KR-COROLLARIES"
+assigned_to = "antigravity"
+tasks = ["LP-KR-COROLLARIES"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/KolmogorovRieszCorollaries.lean",
+  "docs/proposals/LP-KR-COROLLARIES.md",
+  "delegated/LP-KR-COROLLARIES/REPORT.md",
+]

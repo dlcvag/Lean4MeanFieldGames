@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6b6ab35032272419ced469169fb795961ce5c0f2dae891d1e153a022859e264a",
+    "comparison": "reviews/AG-Collision-Integral-Closed-Form.codex.comparison.md",
+    "comparison_sha256": "0105efd90434f50038f6992d51d7eff7ae52fe52a1743f36c9d9f32e95f2cbd2",
+    "reviewed_commit": "71f7f733f6e3afcdf29187620293c2529e436f95",
+    "date": "2026-12-08T12:34:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "6b6ab35032272419ced469169fb795961ce5c0f2dae891d1e153a022859e264a",
+    "comparison": "reviews/AG-Collision-Integral-Closed-Form.antigravity.comparison.md",
+    "comparison_sha256": "4b4d24db287dc714dae28a0ca98cd164b9356a04c33b74af2ac215962f8bd76b",
+    "reviewed_commit": "eccad3626880eedbc040f4533e60b790e1b4b01e",
+    "date": "2026-12-08T12:37:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b397ca5564d8f780a3a8ffd63a87b9933a9e1adbb26f32211195bdd14a5d51f6",
+    "comparison": "reviews/AG-Collision-Integral-Closed-Form.antigravity.comparison.md",
+    "comparison_sha256": "77255f26791fea5470ec3acfe3586a69eeaa27047856b5d75b398b1778b4ad1d",
+    "reviewed_commit": "74fb3e1d78417c919b56c11bc35f2026be845b40",
+    "date": "2026-12-15T10:47:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b397ca5564d8f780a3a8ffd63a87b9933a9e1adbb26f32211195bdd14a5d51f6",
+    "comparison": "reviews/AG-Collision-Integral-Closed-Form.codex.comparison.md",
+    "comparison_sha256": "cc0c5d426873c6e9f526eac34af916e127c136ed1529373705a57bb243f187fd",
+    "reviewed_commit": "bceaa00c4477df576b0792d047ae367ba4e4720e",
+    "date": "2026-12-15T10:51:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d7f0a854be1fe29c58fa79ad5c4bef62df593bc0492b46c7fcd05acb6484de10",
+    "comparison": "reviews/AG-Collision-Integral-Closed-Form.codex.comparison.md",
+    "comparison_sha256": "9103d2df92c11e0aa9ee032c6540de8fe0a0a549fed9643b0bdc36568d8c7f85",
+    "reviewed_commit": "32ea52a02595cfb0568d89f023da5905b4d0b37b",
+    "date": "2026-12-21T17:42:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d7f0a854be1fe29c58fa79ad5c4bef62df593bc0492b46c7fcd05acb6484de10",
+    "comparison": "reviews/AG-Collision-Integral-Closed-Form.antigravity.comparison.md",
+    "comparison_sha256": "b9666890f7cb3a69a71446c41f7cbd7c123d4f7b67d29483dcda2e8da4f92cfa",
+    "reviewed_commit": "78e7a14d1271fbc5542db032f0efe6fe19fa64ba",
+    "date": "2026-12-21T20:18:49+00:00"
+  }
+]

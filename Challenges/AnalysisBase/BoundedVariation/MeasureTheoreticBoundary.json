@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.MeasureTheoreticBoundary",
+  "solution_module": "AnalysisBase.BoundedVariation.MeasureTheoreticBoundary",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.measurableSet_measureTheoreticExterior"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6160e57763ebe08ab3f49acbc8d3dd60decc09e0f6c1d28d40a06e44ce39c5ef",
+    "comparison": "reviews/Hilbert-Uniformly-Convex-Reflexive.comparison.md",
+    "comparison_sha256": "d4d24b4c4b962e4a9b60ff242f47cad6ccba029a08ed05763d129d24600d20c7",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6160e57763ebe08ab3f49acbc8d3dd60decc09e0f6c1d28d40a06e44ce39c5ef",
+    "comparison": "reviews/Hilbert-Uniformly-Convex-Reflexive.codex.comparison.md",
+    "comparison_sha256": "b129dac9b6330511f5893047e62c805ca7c5ac694374993b7c6159949d9155af",
+    "reviewed_commit": "75e8a3284b87132dfcf3c7068c789c7bfa08fadd",
+    "date": "2026-11-23T03:48:39+00:00"
+  }
+]

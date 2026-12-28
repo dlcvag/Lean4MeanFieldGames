@@ -1,0 +1,8 @@
+id = "STATIONARY-EXISTENCE-PLAN"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["STATIONARY-EXISTENCE-PLAN"]
+allowed_paths = [
+  "docs/STATIONARY_EXISTENCE_PLAN.md",
+  "delegated/STATIONARY-EXISTENCE-PLAN/REPORT.md",
+]

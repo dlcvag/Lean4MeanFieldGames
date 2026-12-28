@@ -1,0 +1,8 @@
+id = "BV-SMOOTH-VARIATION"
+assigned_to = "codex"
+tasks = ["BV-SMOOTH-STRICT-APPROXIMATION", "BV-SMOOTH-VARIATION-IDENTITY"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/SmoothVariation.lean",
+  "lean/AnalysisBase/BoundedVariation/SmoothVariationLemmas.lean",
+  "delegated/BV-SMOOTH-VARIATION/REPORT.md",
+]

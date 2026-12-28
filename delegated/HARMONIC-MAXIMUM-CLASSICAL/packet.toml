@@ -1,0 +1,9 @@
+id = "HARMONIC-MAXIMUM-CLASSICAL"
+assigned_to = "antigravity"
+priority = 53
+tasks = ["HARMONIC-MAXIMUM-CLASSICAL"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/HarmonicMaximum.lean",
+  "docs/proposals/HARMONIC-MAXIMUM-CLASSICAL.md",
+  "delegated/HARMONIC-MAXIMUM-CLASSICAL/REPORT.md"
+]

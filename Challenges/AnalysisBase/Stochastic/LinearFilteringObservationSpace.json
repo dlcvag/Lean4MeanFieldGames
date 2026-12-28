@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.LinearFilteringObservationSpace",
+  "solution_module": "AnalysisBase.Stochastic.LinearFilteringObservationSpace",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.mem_closure_span_observations_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

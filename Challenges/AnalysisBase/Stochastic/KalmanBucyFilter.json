@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.KalmanBucyFilter",
+  "solution_module": "AnalysisBase.Stochastic.KalmanBucyFilter",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.exists_continuous_condExp_state",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.kalmanBucy_filter",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.riccati_integral",
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.hasDerivWithinAt_riccati"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

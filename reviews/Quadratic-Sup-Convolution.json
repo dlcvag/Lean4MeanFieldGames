@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f70f39ad7725b18e50d02d54ab6081effe6a81a264d08e3be0eb7cf0536e7938",
+    "comparison": "reviews/Quadratic-Sup-Convolution.codex.comparison.md",
+    "comparison_sha256": "de48a3cbe8885c176840a4736d34cbafb081052132f6962de58498909f1a9f73",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f70f39ad7725b18e50d02d54ab6081effe6a81a264d08e3be0eb7cf0536e7938",
+    "comparison": "reviews/Quadratic-Sup-Convolution.antigravity.comparison.md",
+    "comparison_sha256": "930869413d008f77bb3ec69af0e079507804a567d55ff590a6494568d42b9478",
+    "reviewed_commit": "02240a772112362dadac6b0b32198215b2f7d87b",
+    "date": "2026-12-11T14:20:58+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e558bc089b14d5d9222b1398dd29442a32ae7c8448d57fa78ce0b0eac8304b6e",
+    "comparison": "reviews/Quadratic-Sup-Convolution.codex.comparison.md",
+    "comparison_sha256": "1f2c93dd84ce42b9c115074f11fc6f781cf5c0c978786b935a49b515e197ddd3",
+    "reviewed_commit": "5ec689f8f3a6a26167f799a57508ef7c64c1e9f7",
+    "date": "2026-12-14T07:28:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e558bc089b14d5d9222b1398dd29442a32ae7c8448d57fa78ce0b0eac8304b6e",
+    "comparison": "reviews/Quadratic-Sup-Convolution.codex.comparison.md",
+    "comparison_sha256": "0de448232bc656c682e6df0022d47a85f0433ce8c7d6d0cade22808ac5ce8b79",
+    "reviewed_commit": "bb6f7495f20d7ba772de88713d3918f6276fbb3e",
+    "date": "2026-12-14T10:45:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e558bc089b14d5d9222b1398dd29442a32ae7c8448d57fa78ce0b0eac8304b6e",
+    "comparison": "reviews/Quadratic-Sup-Convolution.antigravity.comparison.md",
+    "comparison_sha256": "df3df6d9d1c326ec164de6e3f01552f3c7aeff672a7d30ac394ab7cf0fd90fc4",
+    "reviewed_commit": "fe3f3c7744c2a0cc43a49fd819658f4352dc5293",
+    "date": "2026-12-15T03:30:23+00:00"
+  }
+]

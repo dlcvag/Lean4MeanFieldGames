@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.LocalVectorRiesz",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.LocalVectorRiesz",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.riesz_representation_radon",
+    "AnalysisBase.FunctionalAnalysis.riesz_representation_unique",
+    "AnalysisBase.FunctionalAnalysis.riesz_representation_radon_locallyCompact"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

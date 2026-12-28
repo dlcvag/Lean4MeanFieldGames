@@ -1,0 +1,16 @@
+id = "GT-RIESZ-POTENTIAL-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GT-RIESZ-POTENTIAL-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/GT-Riesz-Potential-Lp-Lq.md",
+  "vault/AnalysisBase/Sobolev/GT-Riesz-Potential-Morrey-Bound.md",
+  "vault/AnalysisBase/Sobolev/GT-Potential-Representation-C1-CompactSupport.md",
+  "vault/AnalysisBase/Sobolev/GT-Convex-Potential-Estimate-C1.md",
+  "vault/AnalysisBase/Sobolev/GT-Morrey-Oscillation-C1.md",
+  "Challenges/AnalysisBase/Sobolev/RieszPotentialLp.lean",
+  "Challenges/AnalysisBase/Sobolev/RieszPotentialLp.json",
+  "Challenges/AnalysisBase/Sobolev/PotentialRepresentation.lean",
+  "Challenges/AnalysisBase/Sobolev/PotentialRepresentation.json",
+  "delegated/GT-RIESZ-POTENTIAL-CONTRACT/REPORT.md",
+]

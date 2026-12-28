@@ -1,0 +1,10 @@
+id = "LP-DUALITY-MAP"
+assigned_to = "codex"
+tasks = ["LP-DUALITY-MAP"]
+allowed_paths = [
+  "lean/AnalysisBase/Monotone/Pullback.lean",
+  "lean/AnalysisBase/Lp/DualityMap.lean",
+  "lean/AnalysisBase/Sobolev/TorusRegularizer.lean",
+  "docs/proposals/LP-DUALITY-MAP.md",
+  "delegated/LP-DUALITY-MAP/REPORT.md",
+]

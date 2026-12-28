@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-signed-riesz",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b10c86378968af6977a87006461e7fd6d91231af08f2e6910620531135dbf29b",
+    "comparison": "reviews/Coordinate-Signed-Integral-Exists.comparison.md",
+    "reviewed_commit": "ba4a23e11ce1555568ff7c8f68db1a9ad85a8c8d",
+    "date": "2026-11-04T05:27:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5e7d9aebd82fbd28c26ab570e628f5509cdf742fd70aa7a326c54a5f4bb29927",
+    "comparison": "reviews/Coordinate-Signed-Integral-Exists.comparison.md",
+    "comparison_sha256": "a80de897ad5a3a2a183916ee92af6514bc983640579417e9a0985f894029097a",
+    "reviewed_commit": "c6bf3432344a3974031ca16d00530e680214853e",
+    "date": "2026-11-10T16:21:28+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5e7d9aebd82fbd28c26ab570e628f5509cdf742fd70aa7a326c54a5f4bb29927",
+    "comparison": "reviews/Coordinate-Signed-Integral-Exists.claude.comparison.md",
+    "comparison_sha256": "12ba432ac98bbc28d9832a464079c7837f4e6e7e3dde67d30b11c23adcad6894",
+    "reviewed_commit": "2dfcff03de007f29994b8405b66bead4f133f734",
+    "date": "2026-11-27T07:33:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5e7d9aebd82fbd28c26ab570e628f5509cdf742fd70aa7a326c54a5f4bb29927",
+    "comparison": "reviews/Coordinate-Signed-Integral-Exists.claude.comparison.md",
+    "comparison_sha256": "327475828bea0e1c58e21dd7db5e2387adde21b444aad7e427f21ee9e0ae0638",
+    "reviewed_commit": "fe22f78e0edabfff4080df5b45d540b2b0ed23b9",
+    "date": "2026-11-27T18:29:26+00:00"
+  }
+]

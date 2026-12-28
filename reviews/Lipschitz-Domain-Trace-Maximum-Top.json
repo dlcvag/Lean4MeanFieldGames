@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c4c3c7c7eb6618f42ebbfa978ebd93c1fdea0ce6615b7149c4130e1edd8de309",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Maximum-Top.comparison.md",
+    "comparison_sha256": "67c169b85f3115b8818f5b02678d8a74ea2a8a76c547d9eea5779ff7e02e03f6",
+    "reviewed_commit": "cb99573a1d15615917e3fb339ac7bacb70043295",
+    "date": "2026-12-02T04:24:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "432f837dc500dddbb203cbdf2c29b01b638da6e34d818a5e362c4712a8ffaf00",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Maximum-Top.antigravity.comparison.md",
+    "comparison_sha256": "1a7dc26a65a56184796d5c6af3ec0ee7008a4047ffb4b9749897686722dcbabd",
+    "reviewed_commit": "cf24eb55d223a2d09c69a6575837210e9dddf9be",
+    "date": "2026-12-03T05:04:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "432f837dc500dddbb203cbdf2c29b01b638da6e34d818a5e362c4712a8ffaf00",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Maximum-Top.comparison.md",
+    "comparison_sha256": "b6f86e6d83c9e361337761b4ca48ccfd91b071dec08e0b427645623b4665df67",
+    "reviewed_commit": "6663dec6ff82790925d57e859ec9c3c5793f242d",
+    "date": "2026-12-03T12:48:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "94dcdfb81cbac5f726311ca5992e27f2b12a394314087114181e76c54b20b3a5",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Maximum-Top.antigravity.comparison.md",
+    "comparison_sha256": "6998a8988c4c9e301194bba402bcee7e728510e77788aa9789cdf317f8b840e8",
+    "reviewed_commit": "3424595231a34d57e9a06ef59fe432aed550b568",
+    "date": "2026-12-03T18:38:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "94dcdfb81cbac5f726311ca5992e27f2b12a394314087114181e76c54b20b3a5",
+    "comparison": "reviews/Lipschitz-Domain-Trace-Maximum-Top.comparison.md",
+    "comparison_sha256": "8a0e7a9d3d8c8fe4aed4586ba8e862ea9622e0800c5ababa231d2a7476855b66",
+    "reviewed_commit": "5a4065b7d4c8b3c78b8f8447e35869511a286d52",
+    "date": "2026-12-03T21:13:38+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+id = "CHARACTERISTICS-ODE-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["CHARACTERISTICS-ODE-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/HamiltonJacobi/Characteristic-ODE-Structure.md",
+  "vault/PDEBase/HamiltonJacobi/Envelope-Solves-PDE.md",
+  "Challenges/PDEBase/HamiltonJacobi/CharacteristicODE.lean",
+  "Challenges/PDEBase/HamiltonJacobi/CharacteristicODE.json",
+  "Challenges/PDEBase/HamiltonJacobi/Envelopes.lean",
+  "Challenges/PDEBase/HamiltonJacobi/Envelopes.json",
+  "delegated/CHARACTERISTICS-ODE-CONTRACT/REPORT.md",
+]

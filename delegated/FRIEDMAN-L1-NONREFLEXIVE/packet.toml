@@ -1,0 +1,9 @@
+id = "FRIEDMAN-L1-NONREFLEXIVE"
+assigned_to = "antigravity"
+priority = 65
+tasks = ["FRIEDMAN-L1-NONREFLEXIVE"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/L1NotReflexive.lean",
+  "docs/proposals/FRIEDMAN-L1-NONREFLEXIVE.md",
+  "delegated/FRIEDMAN-L1-NONREFLEXIVE/REPORT.md"
+]

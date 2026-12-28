@@ -1,0 +1,140 @@
+label,book_chapter,book_page,marked_key,name,status,where,chapter,used_by,confidence
+Theorem 1.1,1,11,yes,Verification Theorem,missing,searched: verification theorem; optimal control; HamiltonJacobi; Legendre Fenchel along trajectory,Control,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016;GomesUcer2026;FerreiraGomesTada2021,checked
+Proposition 1.2,1,11,,,missing,searched: continuity equation; pushforward flow; distributional transport equation,FokkerPlanck,GomesUcer2026;FerreiraGomesTada2021,checked
+Theorem 1.3,1,13,yes,Uniqueness of classical solutions,missing,searched: Lasry Lions uniqueness; classical MFG uniqueness; monotone coupling duality,Uniqueness,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016;GomesRicciardi2026,checked
+Proposition 3.1,3,19,yes,Comparison principle,missing,searched: parabolic comparison principle; viscosity subsolution; HamiltonJacobi comparison (project PDEBase/Elliptic/WeakMaxPrinciple.lean is elliptic linear),HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016;FerreiraGomesTada2021,checked
+Proposition 3.2,3,20,,,missing,"searched: Tonelli existence; calculus of variations minimizer; W1,2 coercive action",Control,GomesUcer2026;FerreiraGomesTada2021,checked
+Proposition 3.3,3,21,,,missing,searched: Euler Lagrange equation; optimal trajectory C2 regularity,Control,GomesUcer2026;FerreiraGomesTada2021,checked
+Proposition 3.4,3,22,,,missing,searched: dynamic programming principle; value function semigroup,Control,GomesUcer2026;FerreiraGomesTada2021,checked
+Proposition 3.5,3,22,,,partly-mathlib,Mathlib/Analysis/Calculus/FDeriv/Basic.lean; superdifferential and subdifferential coincidence implies differentiability unassembled,HamiltonJacobi,FerreiraGomesTada2021,checked
+Proposition 3.6,3,23,,,partly-mathlib,IsLocalMin.fderiv_eq_zero;IsLocalMax.fderiv_eq_zero; touching C1 test function characterization of sub/superdifferentials unassembled,HamiltonJacobi,FerreiraGomesTada2021,checked
+Proposition 3.7,3,23,,,missing,searched: superdifferential along optimal trajectory; semiconcavity value function,HamiltonJacobi,FerreiraGomesTada2021,checked
+Proposition 3.8,3,24,,,missing,searched: Lipschitz and semiconcavity bounds for deterministic value function,HamiltonJacobi,FerreiraGomesTada2021,checked
+Remark 3.9,3,25,,,missing,searched: uniform in time semiconcavity bound for C2 terminal cost u_T,HamiltonJacobi,FerreiraGomesTada2021,name-only
+Lemma 3.10,3,25,,,missing,searched: Bochner identity for |Du|^2; Bernstein identity on torus,HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Theorem 3.11,3,26,yes,,missing,searched: integral Bernstein estimate; Lp gradient bound for stationary HamiltonJacobi,HamiltonJacobi,,checked
+Proposition 3.12,3,27,,,missing,searched: stochastic control Lp potential bound; Girsanov / Legendre duality bound forHJ,HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Remark 3.13,3,29,,,missing,searched: heat kernel comparison refinement of Proposition 3.12,HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,name-only
+Remark 3.14,3,29,,,missing,searched: L_infty_t L_p_x potential bound for p > d,HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,name-only
+Proposition 3.15,3,29,,,missing,searched: De Giorgi / Stampacchia power test u^q for subquadratic HamiltonJacobi L_infty bound,HamiltonJacobi,GomesPimentelSanchezMorgado2015,checked
+Remark 3.16,3,29,,,missing,searched: L_infty_t L_p_x potential bound for p > d/2 in Proposition 3.15,HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,name-only
+Lemma 3.17,3,30,,,missing,searched: convex/increasing phi(u) dissipation identity for HamiltonJacobi equation,HamiltonJacobi,GomesPimentelSanchezMorgado2015,checked
+Proposition 3.18,3,30,,,missing,searched: L_r L_s integrability gain for HamiltonJacobi from V in L_p,HamiltonJacobi,GomesPimentelSanchezMorgado2015,checked
+Remark 3.19,3,31,,,missing,searched: mixed-norm V in L_r L_s generalization of Proposition 3.18,HamiltonJacobi,GomesPimentelSanchezMorgado2015,name-only
+Proposition 3.20,3,31,,,missing,searched: Gagliardo Nirenberg interpolation for Du in L^{gamma r}(L^{gamma p}) on torus,Sobolev,GomesPimentelSanchezMorgado2015,checked
+Lemma 3.21,3,32,,,missing,"searched: mixed-norm W^{2,1}_{p,r} maximal regularity plus Gagliardo Nirenberg for subquadratic HJ",HamiltonJacobi,GomesPimentelSanchezMorgado2015,checked
+Proposition 3.22,3,32,,,missing,"searched: subquadratic HamiltonJacobi W^{2,1}_{p,r} bound in terms of ||u||_{L_infty} and ||V||_{L_{r,p}}",HamiltonJacobi,GomesPimentelSanchezMorgado2015,checked
+Theorem 3.23,3,32,yes,,missing,"searched: Crandall Amann / Gagliardo Nirenberg a priori W^{2,1}_{p,r} estimate for subquadratic HamiltonJacobi",HamiltonJacobi,GomesPimentelSanchezMorgado2015,checked
+Corollary 3.24,3,32,,,missing,"searched: combined Proposition 3.15 + Theorem 3.23 W^{2,1}_p bound for subquadratic HamiltonJacobi",HamiltonJacobi,GomesPimentelSanchezMorgado2015,checked
+Proposition 4.1,4,35,,,partly-mathlib,lean/AnalysisBase/Domains/TorusWeakDerivative.lean; integral of divergence vanishes on torus; mass conservation for transport/FP unassembled,FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016;GomesUcer2026;FerreiraGomesTada2021;GomesRicciardi2026,checked
+Remark 4.2,4,35,,,missing,searched: Neumann boundary condition mass conservation on bounded domain,FokkerPlanck,,name-only
+Proposition 4.3,4,36,,,missing,searched: parabolic maximum principle positivity preservation for transport and FokkerPlanck,FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016;GomesRicciardi2026,checked
+Proposition 4.4,4,36,,,missing,searched: general phi(m) entropy dissipation identity for FokkerPlanck (GPM2 Prop. 6.1 ent-prod),FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 4.5,4,36,,,missing,searched: logarithmic entropy dissipation d/dt int m ln m + int |Dm|^2/m <= C int |b|^2 m,FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016;GomesRicciardi2026,checked
+Corollary 4.6,4,37,,,missing,searched: integrated logarithmic entropy bound for FokkerPlanck,FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Corollary 4.7,4,37,,,missing,searched: m ln m lower bound and L2(D sqrt(m)) bound for FokkerPlanck,FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 4.8,4,37,,,missing,searched: singular Dirac initial data L2(D rho^{alpha/2}) estimate (GPM2 Sec. 10 Step 1 / GPS2016 Prop. pram1),FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Remark 4.9,4,38,,,missing,searched: mollified Dirac initial data approximation for Proposition 4.8,FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,name-only
+Proposition 4.10,4,38,,,missing,searched: sub-quadratic power Sobolev inequality on torus for 0 < r < 2,Sobolev,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Theorem 4.11,4,39,yes,,missing,searched: iterative entropy integrability gain for FokkerPlanck from int |div b|^2 m (GPM2 Thm. cpp2 / GPS2016 Thm. emsupere),FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 4.12,4,41,,,missing,searched: L^beta ODE differential inequality for FokkerPlanck with bounded drift (GPM2 Lemma 6.5 lpp1 / GPS2016 Lemma lpi1),FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Remark 4.13,4,42,,,missing,searched: variant of Proposition 4.12 under int |div b|^2 m bound,FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,name-only
+Lemma 4.14,4,42,,,partly-mathlib,"lean/AnalysisBase/Lp/Holder.lean; Holder interpolation between L1 (mass 1), L^beta, and L^{2^* beta / 2} (GPM2 Lemma 6.6 lpp2)",FokkerPlanck,GomesPimentelSanchezMorgado2015,checked
+Proposition 4.15,4,42,,,missing,"searched: space-time L^r(0,T;L^p(T^d)) polynomial drift bound for FokkerPlanck (GPM2 Prop. 6.10 ppp2)",FokkerPlanck,GomesPimentelSanchezMorgado2015,checked
+Remark 4.16,4,43,,,missing,searched: exponent solvability for p > d/2 and r > 2p/(2p-d) in Proposition 4.15,FokkerPlanck,GomesPimentelSanchezMorgado2015,name-only
+Proposition 4.17,4,43,,,missing,"searched: polynomial bound on ||m||_{L^r(0,T;L^p(T^d))} in terms of ||b||_{L^infty}",FokkerPlanck,GomesPimentelSanchezMorgado2015,checked
+Lemma 4.18,4,44,,,partly-mathlib,lean/AnalysisBase/Lp/Holder.lean; Holder interpolation for beta_{n+1} = theta beta_n (GPM2 Lemma 6.7 lpp3 / GPS2016 Lemma lpi2),FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 4.19,4,44,,,missing,searched: Sobolev 2^* + Holder interpolation bound for m^{beta_{n+1}} (GPM2 Prop. 6.9 ppp1 / GPS2016 Prop. ppi1),FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 4.20,4,44,,,missing,searched: ODE inequality d/dt int m^{beta_{n+1}} <= C + C|||b|^2||_{L^infty}^r (int m^{beta_n})^theta (GPM2 Prop. 6.10 ppp2 / GPS2016 Prop. ppi2),FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Corollary 4.21,4,45,,,missing,"searched: iterated L^infty(0,T;L^{beta_n}(T^d)) polynomial bound in ||b||_{L^infty} (GPM2 Thm. 1.3 bbkappa / GPS2016 Cor. cpi1)",FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Lemma 4.22,4,46,,,missing,searched: relative entropy density ratio theta = rho / m parabolic equation,FokkerPlanck,,checked
+Lemma 4.23,4,47,,,missing,searched: weighted L^p dissipation identity d/dt int theta^p m = -C_p int |D(theta^{p/2})|^2 m,FokkerPlanck,,checked
+Lemma 4.24,4,47,,,partly-mathlib,lean/AnalysisBase/Lp/Holder.lean; weighted Holder inequality int rho^q = int theta^q m^q <= (int theta^p m)^{q/p} (int m^{(p-q)/(p-1)})^{(p-q)/p},FokkerPlanck,,checked
+Corollary 4.25,4,47,,,missing,"searched: relative entropy L^infty(0,T;L^q(T^d)) bound for rho from m in L^infty(L^r)",FokkerPlanck,,checked
+Proposition 4.26,4,48,,,missing,searched: weak FokkerPlanck solution tested against HamiltonJacobi solution v,FokkerPlanck,GomesUcer2026,checked
+Proposition 4.27,4,48,,,missing,searched: uniqueness of nonnegative weak solution to FokkerPlanck with b in L2(m),FokkerPlanck,GomesUcer2026,checked
+Proposition 5.1,5,51,,,missing,"searched: adjoint representation formula for HamiltonJacobi solution u(x_0,0) (GPM2 / GPS2016 eq. 7A2)",HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 5.2,5,51,,,missing,searched: Lax Hopf upper bound against controlled FokkerPlanck solution (GPM2 Prop. 3.1 plb / GPS2016 Prop. plb),HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Remark 5.3,5,52,,,missing,searched: L_infty bounds on u from Propositions 5.1 and 5.2 with b = 0,HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,name-only
+Proposition 5.4,5,52,,,missing,"searched: adjoint representation for spatial gradient D_{x_i} u(x_0,0) and Lipschitz bound",HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 5.5,5,52,,,missing,"searched: conservation of Hamiltonian integral int H(x,Du) rho(x,t) dx along inviscid adjoint flow",FirstOrder,,checked
+Lemma 5.6,5,53,,,missing,searched: adjoint weighted Hessian bound eps int |D^2 u^eps|^2 rho^eps <= C,FirstOrder,,checked
+Remark 5.7,5,54,,,missing,searched: non-convex Hamiltonian extension of Lemma 5.6,FirstOrder,,name-only
+Theorem 5.8,5,54,yes,,missing,searched: O(sqrt(eps)) vanishing viscosity convergence rate via nonlinear adjoint method,FirstOrder,,checked
+Theorem 5.9,5,54,yes,,missing,searched: viscosity-independent semiconcavity estimate D^2_{xx} u <= C via adjoint method,HamiltonJacobi,,checked
+Remark 5.10,5,55,,,missing,searched: independence of semiconcavity constant from viscosity eps,HamiltonJacobi,,name-only
+Theorem 5.11,5,55,yes,,missing,"searched: Lipschitz regularity for backward heat equation with f in L^infty(0,T;W^{1,p}(T^d)) (p > d) via adjoint method",Parabolic,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Theorem 5.12,5,57,yes,,missing,"searched: Lipschitz bound for quadratic HamiltonJacobi with irregular potential V in L^infty(0,T;W^{1,r}(T^d)) (r > d) (GPS2016 Thm. uReg1 at mu=0)",HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Remark 5.13,5,58,,,missing,searched: general convex Hamiltonian extension of Theorem 5.12 (GPS2016 Thm. uReg1),HamiltonJacobi,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,name-only
+Theorem 5.14,5,58,yes,,missing,searched: logarithmic Hopf-Cole w = -ln m Lipschitz bound for FokkerPlanck via adjoint method (GPM2 Thm. 12.7 mLip),FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 6.1,6,62,,,missing,searched: upper bound on ergodic constant H <= sup V for stationary MFG,StationaryExistence,FerreiraGomesUcer2025,checked
+Proposition 6.2,6,62,,,missing,searched: lower bound on u for time-dependent MFG when F >= 0 (GPM2 Prop. 4.1 plest),TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 6.3,6,62,,,missing,searched: stationary first-order Lasry-Lions estimate int |Du|^2 m + int m F(m) <= C + int F(m),StationaryExistence,FerreiraGomesUcer2025,checked
+Corollary 6.4,6,62,,,missing,searched: stationary first-order energy bound and ergodic constant |H| <= C when F >= 0,StationaryExistence,FerreiraGomesUcer2025,checked
+Remark 6.5,6,63,,,missing,searched: logarithmic coupling F(m) = ln m stationary first-order bound via Jensen inequality,StationaryExistence,,name-only
+Proposition 6.6,6,63,,,missing,searched: time-dependent first-order Lasry-Lions energy bound (GPM2 Prop. 3.2 pehm / GPS2016 Prop. pehm),TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 6.7,6,64,,,missing,searched: FokkerPlanck gradient bound int |Dm|^2 <= C int |Du|^2 m^2,FokkerPlanck,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Corollary 6.8,6,64,,,missing,searched: space-time L2 bound on Dm^(alpha/2) or Dm from first-order MFG estimate,TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 6.9,6,64,,,sibling,stationary MFG/ formalizes first-order monotone Bochner/trace algebra; second-order stationary Bochner estimate int |D^2 u|^2 m + int F'(m)|Dm|^2 <= C,StationaryExistence,FerreiraGomesUcer2025,checked
+Proposition 6.10,6,65,yes,,missing,searched: time-dependent second-order Lasry-Lions Bochner estimate (GPM2 Prop. 5.1 elsoe1 / GPS2016 Prop. elsoe1),TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Remark 6.11,6,65,,,missing,"searched: bound on ||u(.,0)||_{L1(T^d)} from Proposition 6.2 and spatial integration of HJ (GPM2 Cor. 4.3 ilb)",TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,name-only
+Proposition 6.12,6,65,,,missing,"searched: L1(T^d x [0,T]) bound on D(m Du) from first- and second-order MFG estimates",TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 6.13,6,66,,,missing,searched: Evans method estimate for stationary Evans-Aronsson / congestion MFG,StationaryExistence,FerreiraGomesUcer2025,checked
+Proposition 6.14,6,67,,,missing,"searched: Hamiltonian energy conservation d/dt int (H(x,Du)m - Phi(m) + eps Du.Dm) = 0 for time-dependent MFG",Potential,GomesUcer2026;FerreiraGomesTada2021,checked
+Lemma 6.15,6,68,,,missing,searched: Porretta cross-estimate identity testing HJ with psi(m) and FP with phi(u),Weak,,checked
+Corollary 6.16,6,68,,,missing,searched: Porretta cross-estimate with phi(u) = e^{lambda u} and psi(m) = ln m,Weak,,checked
+Remark 6.17,6,68,,,missing,"searched: specialization of Lemma 6.15 to phi(u)=u, psi(m)=m recovering Proposition 6.6",Weak,,name-only
+Remark 6.18,6,68,,,missing,searched: shift invariance of u_T >= 1 hypothesis in Corollary 6.16,Weak,,name-only
+Corollary 6.19,6,69,,,missing,searched: Porretta cross-estimate with phi(u) = u^p and psi(m) = ln m,Weak,,checked
+Lemma 6.20,6,70,,,missing,searched: general Porretta cross-estimate inequality for convex phi(u) and increasing psi(m),Weak,,checked
+Corollary 6.21,6,71,,,missing,searched: Porretta cross-estimate for power test functions phi(u) = u^p and psi(m) = m^q,Weak,,checked
+Theorem 7.1,7,73,yes,,missing,"searched: Bernstein method a priori Lipschitz bound ||Du||_{L^infty} and ||m||_{W^{1,q}} for stationary quadratic MFG",StationaryExistence,,checked
+Lemma 7.2,7,73,,,sibling,stationary MFG/Theorems/Congestion/; first-order energy bound int m^{-tau}|Du|^2 + int m^beta <= C for stationary congestion MFG,StationaryExistence,FerreiraGomesUcer2025,checked
+Proposition 7.3,7,74,,,missing,searched: Moser-type L^infty bound on 1/m and Du for 2D stationary congestion MFG,StationaryExistence,FerreiraGomesUcer2025,checked
+Proposition 7.4,7,75,,,missing,searched: stationary logarithmic coupling int |Dm|^2/m + int m|Du|^2 <= C,StationaryExistence,,checked
+Remark 7.5,7,75,,,missing,searched: stationary analog of Proposition 4.5 and Sobolev 2^* bound on m,StationaryExistence,,name-only
+Proposition 7.6,7,75,,,missing,"searched: Crandall-Amann / Gagliardo-Nirenberg W^{2,p}(T^d) bound for u in stationary logarithmic MFG",StationaryExistence,,checked
+Theorem 8.1,8,79,yes,,missing,"searched: subquadratic time-dependent MFG W^{2,1}_s(T^d x [0,T]) a priori bound via Gagliardo-Nirenberg (model version of GPM2 Sec. 8-9)",TimeDependentExistence,GomesPimentelSanchezMorgado2015,checked
+Remark 8.2,8,80,,,missing,searched: improvement of Theorem 8.1 exponent range using beta_0 > 1 from Theorem 4.11 (GPM2 Thm. cpp2 + lem:newint),TimeDependentExistence,GomesPimentelSanchezMorgado2015,name-only
+Theorem 8.3,8,81,yes,,missing,searched: quadratic time-dependent MFG a priori Lipschitz bound ||Du||_{L^infty} via nonlinear adjoint method (model version of GPS2016 Thm. teo:sec12 at mu=0),TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Remark 8.4,8,81,,,missing,searched: improvement of Theorem 8.3 using beta_0 > 1 and superquadratic extension (GPS2016 Thm. teo:sec12),TimeDependentExistence,GomesPimentelSanchezMorgado2016,name-only
+Lemma 9.1,9,83,,,missing,searched: d/dt ln(int 1/m dx) <= C |||Du|^2||_{L^infty} for time-dependent logarithmic MFG,TimeDependentExistence,,checked
+Lemma 9.2,9,84,,,partly-mathlib,lean/AnalysisBase/Lp/; elementary bound int_{m>=1} (ln m)^p dx <= C int m dx = C for probability density m,Lp,,checked
+Lemma 9.3,9,84,,,partly-mathlib,Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean; concavity of (ln z)^p for z > e^{p-1} unassembled,Convex,,checked
+Lemma 9.4,9,84,,,missing,searched: Jensen inequality bound on int_{m<=1} (ln(1/m))^p dx using Lemma 9.1 and Lemma 9.3,TimeDependentExistence,,checked
+Theorem 9.5,9,85,yes,,missing,"searched: polynomial bound ||ln m||_{L^infty(0,T;L^p(T^d))} <= C + C ||Du||_{L^infty}^{2(gamma-1)} for logarithmic MFG",TimeDependentExistence,,checked
+Proposition 9.6,9,86,,,missing,searched: mass conservation and lower bound u >= -||u_T||_{L^infty} for time-dependent congestion MFG,TimeDependentExistence,,checked
+Proposition 9.7,9,86,,,missing,searched: upper bound u <= ||u_T||_{L^infty} for time-dependent congestion MFG,TimeDependentExistence,,checked
+Corollary 9.8,9,86,,,missing,searched: two-sided L_infty bound ||u||_{L^infty} <= ||u_T||_{L^infty} for congestion MFG,TimeDependentExistence,,checked
+Proposition 9.9,9,86,,,missing,searched: first-order energy bound int m^{-alpha}|Du|^gamma <= C for time-dependent congestion MFG,TimeDependentExistence,,checked
+Proposition 9.10,9,87,,,missing,searched: second-order Bochner dissipation bound for time-dependent congestion MFG,TimeDependentExistence,,checked
+Proposition 9.11,9,87,,,missing,searched: differential inequality for int m^{-r} in time-dependent congestion MFG,TimeDependentExistence,,checked
+Theorem 9.12,9,88,yes,,missing,searched: short-time L^r bound on 1/m and gradient dissipation for congestion MFG,TimeDependentExistence,,checked
+Corollary 9.13,9,89,,,missing,searched: short-time space-time Sobolev bound on m^{-(r-alpha+1)/2} for congestion MFG,TimeDependentExistence,,checked
+Proposition 9.14,9,89,,,missing,searched: one-step Moser iteration bound on ||1/m||_{L^{r beta_r}} for congestion MFG,TimeDependentExistence,,checked
+Remark 9.15,9,89,,,missing,searched: global-in-time conditional extension of Proposition 9.14,TimeDependentExistence,,name-only
+Theorem 9.16,9,90,yes,,missing,searched: short-time L_infty bound on 1/m via Moser iteration for congestion MFG,TimeDependentExistence,,checked
+Theorem 10.1,10,92,yes,,missing,searched: existence of weak/classical solution to first-order non-local MFG via Schauder fixed point on P(T^d),FirstOrder,,checked
+Theorem 10.2,10,93,yes,,missing,"searched: existence of classical solution to second-order non-local MFG via Schaefer fixed point on C([0,T],L2(T^d))",TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Lemma 10.3,10,93,,,missing,"searched: continuity of non-local MFG fixed-point map Phi on C([0,T],L2(T^d))",TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 10.4,10,94,,,missing,"searched: compactness of image of non-local MFG map Phi in C([0,T],L2(T^d)) via Aubin-Lions / Arzela-Ascoli",TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,checked
+Proposition 11.1,11,95,,,missing,"searched: stationary MFG bootstrap from Du in L^infty and m in W^{1,p} to u in W^{2,r} and m in W^{2,r}",StationaryExistence,,checked
+Proposition 11.2,11,96,,,missing,"searched: higher-order stationary Sobolev bootstrap u, m in W^{k,q}(T^d) for all k >= 1, q > 1 (stationary analog of GPM2 Sec. 11)",StationaryExistence,,checked
+Remark 11.3,11,96,,,missing,searched: time-dependent parabolic Sobolev/Schauder bootstrap remark (GPM2 Cor. 11.4-11.7 uregular..m+regular),TimeDependentExistence,GomesPimentelSanchezMorgado2015;GomesPimentelSanchezMorgado2016,name-only
+Theorem 11.4,11,97,yes,,missing,searched: existence of smooth solution to stationary MFG via continuation method and Implicit Function Theorem,StationaryExistence,,checked
+Claim 11.5,11,98,,,partly-mathlib,lean/AnalysisBase/Lp/Holder.lean; boundedness of linearized stationary MFG bilinear form B_lambda on H^1(T^d) x L^2(T^d) x R,StationaryExistence,,checked
+Claim 11.6,11,98,,,mathlib,InnerProductSpace.toDual; Riesz representation of bounded bilinear form B_lambda by bounded linear operator A,FunctionalAnalysis,,checked
+Claim 11.7,11,98,,,missing,searched: lower bound ||Aw||_F >= c ||w||_F for linearized stationary MFG operator via Rellich compactness,StationaryExistence,,checked
+Claim 11.8,11,99,,,partly-mathlib,Mathlib/Analysis/Normed/Operator/Banach.lean; closed range of bounded linear operator bounded below (Claim 11.7),FunctionalAnalysis,,checked
+Claim 11.9,11,99,,,missing,searched: surjectivity R(A) = F of linearized stationary MFG operator via Lasry-Lions monotonicity coercivity,StationaryExistence,,checked
+Claim 11.10,11,99,,,missing,searched: elliptic regularity bootstrap for weak solution of linearized stationary MFG system,StationaryExistence,,checked
+Claim 11.11,11,99,,,missing,searched: Banach space isomorphism L_lambda : F^k -> F^{k-2} for linearized stationary MFG,StationaryExistence,,checked
+Claim 11.12,11,99,,,partly-mathlib,Mathlib/Analysis/Calculus/Implicit.lean; openness of continuation parameter set Lambda via Banach Implicit Function Theorem,FixedPoints,,checked
+Theorem 11.13,11,100,yes,,missing,"searched: existence of smooth solution to time-dependent MFG via continuation method in anisotropic Sobolev spaces F^k([0,T],T^d)",TimeDependentExistence,,checked
+Definition 11.14,11,101,,,missing,searched: weak solution definition for linearized time-dependent MFG system L_lambda w = W,TimeDependentExistence,,checked
+Remark 11.15,11,101,,,missing,"searched: Lions-Magenes embedding L2(0,T;H1) cap H1(0,T;H^{-1}) -> C([0,T],L2)",TimeSpaces,GomesUcer2026,name-only
+Lemma 11.16,11,101,,Uniqueness of weak solutions,missing,searched: uniqueness of weak solution to linearized time-dependent MFG system via monotonicity energy identity,Uniqueness,,checked
+Lemma 11.17,11,103,,,missing,searched: Galerkin approximation energy estimate for linearized time-dependent MFG system,TimeDependentExistence,,checked
+Lemma 11.18,11,103,,Existence of weak solutions,missing,searched: Galerkin weak-compactness existence of weak solution to linearized time-dependent MFG system,TimeDependentExistence,,checked
+Lemma 11.19,11,103,,Higher Regularity,missing,"searched: higher-order F^{2k+2}([0,T],T^d) regularity bootstrap for linearized time-dependent MFG system",TimeDependentExistence,,checked
+Lemma 11.20,11,103,,,missing,"searched: higher-order H^{k_1}([0,T],H^{k_2+2}(T^d)) regularity for linear heat equation on torus",Parabolic,,checked

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7b9a6b3399e5219f6c654e7bdba6757fc7b6e4ce99bca5b5e2b680c5f665581a",
+    "comparison": "reviews/Rectangle-Const-Of-Zero-Partials.codex.comparison.md",
+    "comparison_sha256": "d94d681325e449bf7b3bfa4752497b8d52e7ea087b4424262379ba2801210cb4",
+    "reviewed_commit": "195cf9bb28286575830769cf992ad0b92840e775",
+    "date": "2026-12-11T19:43:43+00:00"
+  }
+]

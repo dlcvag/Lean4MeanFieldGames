@@ -1,0 +1,9 @@
+id = "TORUS-DIFFERENCE-QUOTIENTS"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["TORUS-DIFFERENCE-QUOTIENTS"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusDifferenceQuotients.lean",
+  "docs/proposals/TORUS-DIFFERENCE-QUOTIENTS.md",
+  "delegated/TORUS-DIFFERENCE-QUOTIENTS/REPORT.md",
+]

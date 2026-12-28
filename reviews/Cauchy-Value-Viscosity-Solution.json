@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d0133c4e8a040f25e115be1478b85f9e79333fc5184c70828dd0aaec2c65c151",
+    "comparison": "reviews/Cauchy-Value-Viscosity-Solution.codex.comparison.md",
+    "comparison_sha256": "0a45ed975c7425ddb29a11176178162c3b2f36787af6ed4c35ccbb25c0d5fdc3",
+    "reviewed_commit": "522c01579ee2a18f0ae9e2e5bddb3a8e139dab3e",
+    "date": "2026-12-10T16:22:32+00:00"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.DivergenceBound",
+  "solution_module": "PDEBase.FokkerPlanck.DivergenceBound",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.fokker_planck_divergence_power_identity",
+    "PDEBase.FokkerPlanck.fokker_planck_divergence_holder_step",
+    "PDEBase.FokkerPlanck.fokker_planck_divergence_bound_step",
+    "PDEBase.FokkerPlanck.fokker_planck_divergence_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

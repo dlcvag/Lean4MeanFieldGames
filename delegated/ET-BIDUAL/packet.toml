@@ -1,0 +1,9 @@
+id = "ET-BIDUAL"
+assigned_to = "antigravity"
+priority = 81
+tasks = ["ET-BIDUAL"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/BidualProblem.lean",
+  "docs/proposals/ET-BIDUAL.md",
+  "delegated/ET-BIDUAL/REPORT.md"
+]

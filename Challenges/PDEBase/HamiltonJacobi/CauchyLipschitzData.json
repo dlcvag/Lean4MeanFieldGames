@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CauchyLipschitzData",
+  "solution_module": "PDEBase.HamiltonJacobi.CauchyLipschitz",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.cauchy_barriers_of_comparison",
+    "PDEBase.HamiltonJacobi.cauchy_lipschitz_of_bounded_C1_data",
+    "PDEBase.HamiltonJacobi.cauchy_unique_of_bounded_uc"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

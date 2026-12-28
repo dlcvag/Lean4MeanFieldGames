@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8898f1abce08ce50dd56b3802a2496635a42c81202c522c3c6a7a368cbb69bb7",
+    "comparison": "reviews/AG-Traceless-Collision-Integral.codex.comparison.md",
+    "comparison_sha256": "7f5c26dc73e666d7a0b26bc6127b5374222d937a1e33d5bb594b892cd969a75c",
+    "reviewed_commit": "71f7f733f6e3afcdf29187620293c2529e436f95",
+    "date": "2026-12-08T12:34:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8898f1abce08ce50dd56b3802a2496635a42c81202c522c3c6a7a368cbb69bb7",
+    "comparison": "reviews/AG-Traceless-Collision-Integral.antigravity.comparison.md",
+    "comparison_sha256": "5d4151da4c6a1d5e0edbbaecae58ac2c1ed1617c8429d3285a28484237f84a4a",
+    "reviewed_commit": "0fe92a415439d7c4023c4d6579ca605d580b5584",
+    "date": "2026-12-08T13:04:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f7920d1f108cd1dbacee8406f61756d5c99848c8682285567cf8b7974678df7d",
+    "comparison": "reviews/AG-Traceless-Collision-Integral.antigravity.comparison.md",
+    "comparison_sha256": "b8373550ec8a1e80e98a3101c8d8fd30ebff6d09fa5cee093fe0d39c520239b9",
+    "reviewed_commit": "ba2aef9d7d557b8f0ea11674d185a0fbc921e49d",
+    "date": "2026-12-15T10:48:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f7920d1f108cd1dbacee8406f61756d5c99848c8682285567cf8b7974678df7d",
+    "comparison": "reviews/AG-Traceless-Collision-Integral.codex.comparison.md",
+    "comparison_sha256": "af1c81316997ad6bdbdbf411b107e83ad23202ad0f5b10ce001a0c2b38e84ce5",
+    "reviewed_commit": "b97171409fa8cb555e267b82ac00b6f5c94d3161",
+    "date": "2026-12-15T10:57:03+00:00"
+  }
+]

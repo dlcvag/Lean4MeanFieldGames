@@ -1,0 +1,12 @@
+id = "LP-LUSIN-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LP-LUSIN-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Lp/Lusin-Theorem.md",
+  "vault/AnalysisBase/Lp/Lusin-Continuous-Approximation.md",
+  "vault/AnalysisBase/Lp/Dominated-Convergence-Variable-Dominators.md",
+  "Challenges/AnalysisBase/Lp/Lusin.lean",
+  "Challenges/AnalysisBase/Lp/Lusin.json",
+  "delegated/LP-LUSIN-CONTRACT/REPORT.md",
+]

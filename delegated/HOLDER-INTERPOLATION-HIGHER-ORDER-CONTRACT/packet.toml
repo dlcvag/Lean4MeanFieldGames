@@ -1,0 +1,15 @@
+id = "HOLDER-INTERPOLATION-HIGHER-ORDER-CONTRACT"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["HOLDER-INTERPOLATION-HIGHER-ORDER-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Holder/Holder-Top-Seminorm.md",
+  "vault/AnalysisBase/Holder/Holder-Top-Seminorm-Interpolation.md",
+  "vault/AnalysisBase/Holder/Holder-Norm-Interpolation.md",
+  "vault/AnalysisBase/Holder/Holder-Norm-Interpolation-Epsilon.md",
+  "vault/AnalysisBase/Holder/Holder-Norm-Interpolation-Grid.md",
+  "vault/AnalysisBase/Holder/Holder-Product-Tame-Interpolation.md",
+  "Challenges/AnalysisBase/Holder/HolderInterpolation.lean",
+  "Challenges/AnalysisBase/Holder/HolderInterpolation.json",
+  "delegated/HOLDER-INTERPOLATION-HIGHER-ORDER-CONTRACT/REPORT.md",
+]

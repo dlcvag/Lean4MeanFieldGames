@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8f8f9aea9a03d8af929f2151ff43165d5dadc7b18709177a6082132085c0a196",
+    "comparison": "reviews/Elliptic-Classical-Dirichlet-Uniqueness.comparison.md",
+    "comparison_sha256": "8a294410603b9d3b58c179e648a9a9e84e30897278f21386ad492f4e1ced9c4b",
+    "reviewed_commit": "a89f2cc0133485798abd1fcfa4bc6175d6f4eee6",
+    "date": "2026-11-17T18:44:21+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "8f8f9aea9a03d8af929f2151ff43165d5dadc7b18709177a6082132085c0a196",
+    "date": "2026-11-19T18:15:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8f8f9aea9a03d8af929f2151ff43165d5dadc7b18709177a6082132085c0a196",
+    "comparison": "reviews/Elliptic-Classical-Dirichlet-Uniqueness.comparison.md",
+    "comparison_sha256": "8898ae4deda420602a32e84f9d4ebdefeda3452885ef43f9061bade3d31e8e8e",
+    "reviewed_commit": "ed59cdb9e30fab065e50166a81b9ee45e585150b",
+    "date": "2026-12-10T02:48:52+00:00"
+  }
+]

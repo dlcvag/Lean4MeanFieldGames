@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-composition",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "91f442c5dc4715581333dbea7c3ffd71a4f4e8c9e7db6ca58760b5d7a630f61e",
+    "comparison": "reviews/MemLp-Smul-Of-Mfg-Drift-Growth.comparison.md",
+    "reviewed_commit": "945039d4155f9d772d26c9ff24c0924665b5bd32",
+    "date": "2026-11-04T05:31:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "39375703e48a9dbbfa8a84f126cdf836ff68e74bc2ab0f0ef3395b88fa4cb123",
+    "comparison": "reviews/MemLp-Smul-Of-Mfg-Drift-Growth.comparison.md",
+    "comparison_sha256": "781d3bb4c42950797f8ef1c1724e7248dbcb252046d738eb1154c17121cae008",
+    "reviewed_commit": "0aaf1a421c21bb8874cdc96f0a6ebf60132f1fe0",
+    "date": "2026-11-10T18:41:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "39375703e48a9dbbfa8a84f126cdf836ff68e74bc2ab0f0ef3395b88fa4cb123",
+    "comparison": "reviews/MemLp-Smul-Of-Mfg-Drift-Growth.claude.comparison.md",
+    "comparison_sha256": "7aae859380c9303f5094513a1d8dafc5e94ea63e82c9d3bfa6063f0b2d0a26d5",
+    "reviewed_commit": "69b092a8e73410ec7b40fc50ce2e0206d1c3907a",
+    "date": "2026-11-27T07:40:48+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.BoundaryRepresentation",
+  "solution_module": "PDEBase.HamiltonJacobi.BoundaryRepresentation",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.stateConstraint_isGLB_discountedAction",
+    "PDEBase.HamiltonJacobi.dirichlet_isGLB_discountedAction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

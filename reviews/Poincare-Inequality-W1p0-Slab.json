@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e9868cf02645a1dd5793d10b6e3996b4fe76193f661fba420742477b58ca9795",
+    "comparison": "reviews/Poincare-Inequality-W1p0-Slab.codex.comparison.md",
+    "comparison_sha256": "407b2f294e6498fe95777d2db1c397957783339a73866a705d825f2779b78b0f",
+    "reviewed_commit": "5f7382751d6d5088a67642d34c8140f33795a246",
+    "date": "2026-12-17T03:21:44+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e9868cf02645a1dd5793d10b6e3996b4fe76193f661fba420742477b58ca9795",
+    "comparison": "reviews/Poincare-Inequality-W1p0-Slab.antigravity.comparison.md",
+    "comparison_sha256": "8d1351468b7de2877e1769facf0105490a7f7ab47fa724e0739f781e1976e572",
+    "reviewed_commit": "45019a28cd97c42b450d5c288602058a51e79b62",
+    "date": "2026-12-17T03:55:58+00:00"
+  }
+]

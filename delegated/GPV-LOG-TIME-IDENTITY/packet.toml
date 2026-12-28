@@ -1,0 +1,9 @@
+id = "GPV-LOG-TIME-IDENTITY"
+assigned_to = "antigravity"
+priority = 105
+tasks = ["GPV-LOG-TIME-IDENTITY"]
+allowed_paths = [
+  "lean/MFG/TimeDependentExistence/LogarithmicIdentity.lean",
+  "docs/proposals/GPV-LOG-TIME-IDENTITY.md",
+  "delegated/GPV-LOG-TIME-IDENTITY/REPORT.md"
+]

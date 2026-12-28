@@ -1,0 +1,9 @@
+id = "FRIEDMAN-VITALI-SET"
+assigned_to = "antigravity"
+priority = 96
+tasks = ["FRIEDMAN-VITALI-SET"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/VitaliSet.lean",
+  "docs/proposals/FRIEDMAN-VITALI-SET.md",
+  "delegated/FRIEDMAN-VITALI-SET/REPORT.md"
+]

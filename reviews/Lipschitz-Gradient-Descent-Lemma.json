@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d9f6b9dbe3508a17da758a92df0a5b279cffa5432620e281f273eabbcf777051",
+    "comparison": "reviews/Lipschitz-Gradient-Descent-Lemma.codex.comparison.md",
+    "comparison_sha256": "6b3674979c264ff929b59f10b870a1170daebb4039ea397fde36938af30e8956",
+    "reviewed_commit": "b913aef416b6b4231ec27a8790796fc908388394",
+    "date": "2026-12-15T04:03:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d9f6b9dbe3508a17da758a92df0a5b279cffa5432620e281f273eabbcf777051",
+    "comparison": "reviews/Lipschitz-Gradient-Descent-Lemma.antigravity.comparison.md",
+    "comparison_sha256": "ece34a3b46ba7720117b5dd0e079dbcc1f3b60e18a8c8a416aa99d62bbfb183e",
+    "reviewed_commit": "930a8bb813a1a77840287c3aa0b1bdddd003f1c6",
+    "date": "2026-12-15T11:06:52+00:00"
+  }
+]

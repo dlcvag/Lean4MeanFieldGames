@@ -1,0 +1,11 @@
+id = "TORUS-W2P"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["TORUS-W2P", "TORUS-MOLLIFIER-WEAK-DERIVATIVES"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusW2p.lean",
+  "lean/AnalysisBase/Sobolev/TorusMollifier.lean",
+  "docs/proposals/TORUS-W2P.md",
+  "bibliography/proposed.bib",
+  "delegated/TORUS-W2P/REPORT.md",
+]

@@ -1,0 +1,11 @@
+id = "CYLINDER-TIME-REGULARIZATION"
+assigned_to = "antigravity"
+priority = 40
+tasks = ["ONE-SIDED-TIME-MOLLIFIERS", "CYLINDER-TERMINAL-TRACE"]
+allowed_paths = [
+  "lean/AnalysisBase/TimeSpaces/OneSidedMollifier.lean",
+  "lean/AnalysisBase/Sobolev/CylinderTerminalTrace.lean",
+  "docs/proposals/CYLINDER-TIME-REGULARIZATION.md",
+  "bibliography/proposed.bib",
+  "delegated/CYLINDER-TIME-REGULARIZATION/REPORT.md",
+]

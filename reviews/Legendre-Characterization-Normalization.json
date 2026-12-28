@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9aff20873215272c69aa586d2b9777ce5275ebbbd39c295b20a78789654c10ad",
+    "comparison": "reviews/Legendre-Characterization-Normalization.codex.comparison.md",
+    "comparison_sha256": "3cae6307d2c1c596aa11567dc3a2a1a49ac6246e815060e34c008ea98e8ea645",
+    "reviewed_commit": "4f13021ecb6dfaa10f19af269c549410f1093425",
+    "date": "2026-12-11T09:55:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9aff20873215272c69aa586d2b9777ce5275ebbbd39c295b20a78789654c10ad",
+    "comparison": "reviews/Legendre-Characterization-Normalization.antigravity.comparison.md",
+    "comparison_sha256": "fc51cfe2eaa4bac84e03d1ae39768b316800d5142e6bcdadcd4130b6ad9461d1",
+    "reviewed_commit": "72f45f2517f4ac07b88bda253fc659bba4d0ea93",
+    "date": "2026-12-11T12:59:11+00:00"
+  }
+]

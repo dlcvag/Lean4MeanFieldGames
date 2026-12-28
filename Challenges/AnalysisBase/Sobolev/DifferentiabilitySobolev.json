@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.DifferentiabilitySobolev",
+  "solution_module": "AnalysisBase.Sobolev.Differentiability",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.w1p_ae_hasFDerivAt_preciseRepresentative",
+    "AnalysisBase.Sobolev.exists_continuous_ae_eq_hasFDerivAt_of_locally_w1p"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+id = "BV-VARIATION-ALGEBRA-CONTRACT"
+assigned_to = "codex"
+tasks = ["BV-VARIATION-ALGEBRA-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/BoundedVariation/Variation-Seminorm.md",
+  "vault/AnalysisBase/BoundedVariation/BV-Linear-Space.md",
+  "vault/AnalysisBase/BoundedVariation/Variation-Monotone-Domain.md",
+  "vault/AnalysisBase/BoundedVariation/Variation-Translation-Invariance.md",
+  "Challenges/AnalysisBase/BoundedVariation/VariationAlgebra.lean",
+  "Challenges/AnalysisBase/BoundedVariation/VariationAlgebra.json",
+  "delegated/BV-VARIATION-ALGEBRA-CONTRACT/REPORT.md",
+]

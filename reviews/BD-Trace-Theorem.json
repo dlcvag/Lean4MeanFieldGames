@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "0e2373374f149fdf486e667e8538b359f132486456226ba2d9a50d4afd6f41bf",
+    "comparison": "reviews/BD-Trace-Theorem.codex.comparison.md",
+    "comparison_sha256": "3b615ff290b9af9bdab4d9450ffd09121b30f9fb3437718848fc18c9bc495fc9",
+    "reviewed_commit": "14f79003611458e9656eb9f1fb4e525f9c8667e4",
+    "date": "2026-12-07T11:39:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "0e2373374f149fdf486e667e8538b359f132486456226ba2d9a50d4afd6f41bf",
+    "comparison": "reviews/BD-Trace-Theorem.antigravity.comparison.md",
+    "comparison_sha256": "a8359f4ed6f1fea3e08b749555af2148937b38081ce1ae257f38531303b9dae8",
+    "reviewed_commit": "55ebc54effb75806580c8a6cd4875aac596a93fc",
+    "date": "2026-12-07T11:49:45+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e20aa23f2c32cb9164ee0bee9380b437c20c0d3de4c8a23ef2929feeed807418",
+    "comparison": "reviews/BD-Trace-Theorem.codex.comparison.md",
+    "comparison_sha256": "caa5adb3867cb784d27873aba9da7b5f3b8ea7e1f46e9d0bd97d5528a47a7411",
+    "reviewed_commit": "d96f722fd20d325f6e2b6d488a6d04eac90b77c4",
+    "date": "2026-12-09T20:23:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5feabf13b671e9dd64bcb17acaaa404952e05f7f436483e84df16ddbe047b60c",
+    "comparison": "reviews/BD-Trace-Theorem.codex.comparison.md",
+    "comparison_sha256": "e5ef5c2c1989744491e4bdc63ea4c61200d51494560bd5efa630d8dd299c4387",
+    "reviewed_commit": "bea1e8a85318c3e61cf931265ff7f25d532e30a6",
+    "date": "2026-12-10T10:15:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5feabf13b671e9dd64bcb17acaaa404952e05f7f436483e84df16ddbe047b60c",
+    "comparison": "reviews/BD-Trace-Theorem.antigravity.comparison.md",
+    "comparison_sha256": "4e4f3566ac134c6e57e89c76cb342dbbb946b9ef092d36581cd9146080a44c0c",
+    "reviewed_commit": "93c8a0361d9b1202c3b8ac0b3be05ead309fc02f",
+    "date": "2026-12-10T14:55:53+00:00"
+  }
+]

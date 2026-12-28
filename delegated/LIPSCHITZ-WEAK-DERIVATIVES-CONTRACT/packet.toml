@@ -1,0 +1,12 @@
+id = "LIPSCHITZ-WEAK-DERIVATIVES-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["LIPSCHITZ-WEAK-DERIVATIVES-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Lipschitz-Weak-Gradient.md",
+  "vault/AnalysisBase/Sobolev/Bounded-Weak-Gradient-Lipschitz.md",
+  "vault/AnalysisBase/Sobolev/Local-Lipschitz-Iff-Local-Bounded-Weak-Gradient.md",
+  "Challenges/AnalysisBase/Sobolev/LipschitzWeak.lean",
+  "Challenges/AnalysisBase/Sobolev/LipschitzWeak.json",
+  "delegated/LIPSCHITZ-WEAK-DERIVATIVES-CONTRACT/REPORT.md",
+]

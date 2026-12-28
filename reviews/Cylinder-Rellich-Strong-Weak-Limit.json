@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f06def279c5af60d36679df2d3d62261202b727cdd315734114f424d9c4bdd08",
+    "comparison": "reviews/Cylinder-Rellich-Strong-Weak-Limit.comparison.md",
+    "comparison_sha256": "05185b5c3afe2066433a5276352a8b0be12e1f2e94c610429ef57ce0d62e57e0",
+    "reviewed_commit": "dc5a7d03d4b23940153e6a295bb80e82cc56a773",
+    "date": "2026-11-22T08:43:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f06def279c5af60d36679df2d3d62261202b727cdd315734114f424d9c4bdd08",
+    "comparison": "reviews/Cylinder-Rellich-Strong-Weak-Limit.antigravity.comparison.md",
+    "comparison_sha256": "8101e4746792a206d473476284614171aafd90a070bc9a224e83a0689045d03c",
+    "reviewed_commit": "081509687bcb9f009d426a8c45a5dce90dac3b9e",
+    "date": "2026-11-25T06:13:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f06def279c5af60d36679df2d3d62261202b727cdd315734114f424d9c4bdd08",
+    "comparison": "reviews/Cylinder-Rellich-Strong-Weak-Limit.antigravity.comparison.md",
+    "comparison_sha256": "30e99ee7ab9447269a78ec4b669fc8e4b8f959338e81f5840b2d28ba3f02bc2c",
+    "reviewed_commit": "b7edb47a05a063d0ec62e49ebf600b8d308d27c8",
+    "date": "2026-12-10T15:55:44+00:00"
+  }
+]

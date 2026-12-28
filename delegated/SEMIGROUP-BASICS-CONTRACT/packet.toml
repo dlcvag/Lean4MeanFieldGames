@@ -1,0 +1,19 @@
+id = "SEMIGROUP-BASICS-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["SEMIGROUP-BASICS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/TimeSpaces/C0-Semigroup.md",
+  "vault/AnalysisBase/TimeSpaces/Contraction-Semigroup.md",
+  "vault/AnalysisBase/TimeSpaces/Semigroup-Generator.md",
+  "vault/AnalysisBase/TimeSpaces/Contraction-Semigroup-Differential-Properties.md",
+  "vault/AnalysisBase/TimeSpaces/Semigroup-Generator-Dense-And-Closed.md",
+  "vault/AnalysisBase/TimeSpaces/Unbounded-Resolvent-Set.md",
+  "vault/AnalysisBase/TimeSpaces/Unbounded-Resolvent-Identity.md",
+  "vault/AnalysisBase/TimeSpaces/Semigroup-Generator-Resolvent-Laplace.md",
+  "Challenges/AnalysisBase/TimeSpaces/ContractionSemigroup.lean",
+  "Challenges/AnalysisBase/TimeSpaces/ContractionSemigroup.json",
+  "Challenges/AnalysisBase/TimeSpaces/SemigroupGenerator.lean",
+  "Challenges/AnalysisBase/TimeSpaces/SemigroupGenerator.json",
+  "delegated/SEMIGROUP-BASICS-CONTRACT/REPORT.md",
+]

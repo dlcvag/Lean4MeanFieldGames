@@ -1,0 +1,9 @@
+id = "CYLINDER-DENSITY-CALCULUS"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["CYLINDER-DENSITY-CALCULUS"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/CylinderDensity.lean",
+  "docs/proposals/CYLINDER-DENSITY-CALCULUS.md",
+  "delegated/CYLINDER-DENSITY-CALCULUS/REPORT.md",
+]

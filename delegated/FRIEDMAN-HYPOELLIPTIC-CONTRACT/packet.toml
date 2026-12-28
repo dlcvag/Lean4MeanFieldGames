@@ -1,0 +1,13 @@
+id = "FRIEDMAN-HYPOELLIPTIC-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["FRIEDMAN-HYPOELLIPTIC-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/FunctionalAnalysis/Constant-Coefficient-Differential-Operator.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Hypoelliptic-Polynomial.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Hypoelliptic-Necessary-Condition-Of-Regularity.md",
+  "vault/AnalysisBase/FunctionalAnalysis/Hypoelliptic-Necessary-Condition.md",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Hypoelliptic.lean",
+  "Challenges/AnalysisBase/FunctionalAnalysis/Hypoelliptic.json",
+  "delegated/FRIEDMAN-HYPOELLIPTIC-CONTRACT/REPORT.md",
+]

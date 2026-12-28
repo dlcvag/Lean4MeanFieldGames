@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ed2cecfb5cb35b693b0a469f50f61be928fc962cab27179afb4d37eec9a25ea",
+    "comparison": "reviews/Ekeland-Variational-Principle.comparison.md",
+    "comparison_sha256": "e7b5aa535a6369b2e582c3493f738082272d70a5c381a18f67845c3bc518dc0b",
+    "reviewed_commit": "1fdb33aafce27c0e82dbe0b56dbb852e145e7b94",
+    "date": "2026-11-28T00:30:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "8ed2cecfb5cb35b693b0a469f50f61be928fc962cab27179afb4d37eec9a25ea",
+    "comparison": "reviews/Ekeland-Variational-Principle.claude.comparison.md",
+    "comparison_sha256": "b76f217ee108b5f09f50468a82abd27707fcadbc879944b59d74dfd571569b7e",
+    "reviewed_commit": "c14a393af887e14c28116753d8e846439727f8c2",
+    "date": "2026-11-28T22:26:23+00:00"
+  }
+]

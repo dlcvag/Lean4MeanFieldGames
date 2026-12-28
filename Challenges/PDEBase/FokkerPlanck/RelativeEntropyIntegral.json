@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.RelativeEntropyIntegral",
+  "solution_module": "PDEBase.FokkerPlanck.RelativeEntropyIntegral",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.relativeEntropy_rpow_integral_identity",
+    "PDEBase.FokkerPlanck.relativeEntropy_rpow_integral_le",
+    "PDEBase.FokkerPlanck.relativeEntropy_interpolation_le",
+    "PDEBase.FokkerPlanck.relativeEntropy_rho_lp_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

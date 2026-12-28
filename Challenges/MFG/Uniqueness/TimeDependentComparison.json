@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.MFG.Uniqueness.TimeDependentComparison",
+  "solution_module": "MFG.Uniqueness.TimeDependentComparison",
+  "theorem_names": [
+    "MFG.Uniqueness.cylinder_firstOrder_hjb_comparison",
+    "MFG.Uniqueness.cylinder_firstOrder_hjb_unique",
+    "MFG.Uniqueness.periodic_secondOrder_hjb_comparison",
+    "MFG.Uniqueness.periodic_secondOrder_hjb_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Domains.BoxGreen",
+  "solution_module": "AnalysisBase.Domains.BoxGreen",
+  "theorem_names": [
+    "AnalysisBase.Domains.box_green_laplacian_flux",
+    "AnalysisBase.Domains.box_green_first_identity",
+    "AnalysisBase.Domains.box_green_second_identity",
+    "AnalysisBase.Domains.box_poisson_weak_formulation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "73060d25a4f65c941c10baa08c618139c1538432a6b95ed7cff96018a523e447",
+    "comparison": "reviews/Perron-Supremum.comparison.md",
+    "comparison_sha256": "68df1fac0136d184775d7fa6599a20497c594c2718e5d483ad2d54bb0c79ddc0",
+    "reviewed_commit": "ea7efa921e284c9bc84bd1885d2584cffd0f6a4f",
+    "date": "2026-11-30T11:08:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "707e69e2488e2254468a6fe1804909ca1574509390aae4b4d03cd9b29e6e007a",
+    "comparison": "reviews/Perron-Supremum.comparison.md",
+    "comparison_sha256": "c3cf67b4c59f127523def8f4f4de23c406471e086613d379851d5ad7d4dd2285",
+    "reviewed_commit": "c9cb41820dd1f3b294383edcbeaac716b93d9731",
+    "date": "2026-12-03T22:35:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "707e69e2488e2254468a6fe1804909ca1574509390aae4b4d03cd9b29e6e007a",
+    "comparison": "reviews/Perron-Supremum.codex.comparison.md",
+    "comparison_sha256": "fef4a1586489392238771ac94acacd7af3194d7c74929cf85b537f79405905bc",
+    "reviewed_commit": "f3e3666170c610d0ce6ef48797f7f6b9aa1b66d2",
+    "date": "2026-12-03T22:38:44+00:00"
+  }
+]

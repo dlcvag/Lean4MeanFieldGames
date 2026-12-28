@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b06b97d7cea7ad153bcdf439a0f5129d9316a5bf644b4aa2791b8c466b6ecd51",
+    "comparison": "reviews/Boundary-Inequality-Sobolev-Sense.comparison.md",
+    "comparison_sha256": "c13f3c78af668469bfd26a4e668eb7cf73cea6b7c62c5c72145cb2ed7d93d325",
+    "reviewed_commit": "3745e351e57c4f5946b00f9afeef1d24e0db44e0",
+    "date": "2026-11-25T11:19:57+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "410b23038728e7fd2cb2f9df3178435f819a8ea3e26eddf7e86ed62ff6da2fcd",
+    "comparison": "reviews/Boundary-Inequality-Sobolev-Sense.comparison.md",
+    "comparison_sha256": "4829cc55b465ad495870108624ab4a3118be9747ef1592ed5661b5f29a6475ed",
+    "reviewed_commit": "a0a1bf7a9787e2b1ba43bf6d496a4266f9757807",
+    "date": "2026-11-25T18:51:16+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "410b23038728e7fd2cb2f9df3178435f819a8ea3e26eddf7e86ed62ff6da2fcd",
+    "comparison": "reviews/Boundary-Inequality-Sobolev-Sense.comparison.md",
+    "comparison_sha256": "b30c1ee3cac0bf8159f0494fe5d57aaf18bea23b817fc7688a6d54ed3043c81b",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:13:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "410b23038728e7fd2cb2f9df3178435f819a8ea3e26eddf7e86ed62ff6da2fcd",
+    "comparison": "reviews/Boundary-Inequality-Sobolev-Sense.comparison.md",
+    "comparison_sha256": "b30c1ee3cac0bf8159f0494fe5d57aaf18bea23b817fc7688a6d54ed3043c81b",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:24:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9b7af6374e565ecd2f07bc645b0c14ddd57409434cd17277c043b0f5a0cec8f2",
+    "comparison": "reviews/Boundary-Inequality-Sobolev-Sense.comparison.md",
+    "comparison_sha256": "f524300a596cd53b7b819259871e5e6456d3789d1ad32fff7ff9ed757cd10831",
+    "reviewed_commit": "b9eb4f7737d73d8ff7143c4b82c7274dfd04ca92",
+    "date": "2026-11-26T02:36:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a2764dffd720efd008887275b059084f0950695148e9b98eb76823cb660d225e",
+    "comparison": "reviews/Boundary-Inequality-Sobolev-Sense.antigravity.comparison.md",
+    "comparison_sha256": "b27233a629e80072dc6c02de386bd6e93fb78d3c8e18288676864e02c6c3274b",
+    "reviewed_commit": "7a97e65204b8ed8f34e9c534f66142fba7efd2cb",
+    "date": "2026-12-03T04:44:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a2764dffd720efd008887275b059084f0950695148e9b98eb76823cb660d225e",
+    "comparison": "reviews/Boundary-Inequality-Sobolev-Sense.comparison.md",
+    "comparison_sha256": "6ac14b5040aaca96b34e8d8a3535d2cfd35d5df00f8c653946f3014754a34abc",
+    "reviewed_commit": "ee7a6b744df19860dd52a84566a08ee5720c46ae",
+    "date": "2026-12-03T11:23:34+00:00"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d345e48d5fddd79805ecf1f3d7d9548690cf53a54c37da04f5d7f47b57066453",
+    "comparison": "reviews/BD-Poincare-Korn.codex.comparison.md",
+    "comparison_sha256": "7055ae0d3bb69a91adfa4b287f09c9439f0d43e244a6afd2cb654be45eb558cd",
+    "reviewed_commit": "14f79003611458e9656eb9f1fb4e525f9c8667e4",
+    "date": "2026-12-07T11:39:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d345e48d5fddd79805ecf1f3d7d9548690cf53a54c37da04f5d7f47b57066453",
+    "comparison": "reviews/BD-Poincare-Korn.antigravity.comparison.md",
+    "comparison_sha256": "00984c070c8f12e38844059809e68f686c3841c6ab509c1a81e8560f1c158a2c",
+    "reviewed_commit": "1a9edc1b65e3a7642c0b243057296dea011db30b",
+    "date": "2026-12-07T11:47:42+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c82d9660661cb57195a052b81bf50d4abcf0be52cd7e13ca9f986b238e188df4",
+    "comparison": "reviews/BD-Poincare-Korn.codex.comparison.md",
+    "comparison_sha256": "b2df3bea72d14abf924f7159b996b2399534a73b2e33e49c72f2d9feb2412b9d",
+    "reviewed_commit": "d96f722fd20d325f6e2b6d488a6d04eac90b77c4",
+    "date": "2026-12-09T20:23:32+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cbebafdb7348b0d919645f83ae2ea597aa09000995e33c0de4134db5ac73288a",
+    "comparison": "reviews/BD-Poincare-Korn.codex.comparison.md",
+    "comparison_sha256": "867dc3f51c8e08cb687ea9f8327bc4ae141850fd1457484d540debb678fbc736",
+    "reviewed_commit": "bea1e8a85318c3e61cf931265ff7f25d532e30a6",
+    "date": "2026-12-10T10:15:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cbebafdb7348b0d919645f83ae2ea597aa09000995e33c0de4134db5ac73288a",
+    "comparison": "reviews/BD-Poincare-Korn.antigravity.comparison.md",
+    "comparison_sha256": "afc7de1574d355838004ba6bd59a7c992bbead32b243bf8b91c7df6880842603",
+    "reviewed_commit": "859b8e33cba4f7108230298c566bbd2b2538c88e",
+    "date": "2026-12-10T14:53:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cbebafdb7348b0d919645f83ae2ea597aa09000995e33c0de4134db5ac73288a",
+    "comparison": "reviews/BD-Poincare-Korn.codex.comparison.md",
+    "comparison_sha256": "bbd7ca9d02aae51e8adffe4ae46d35c4098163d6d5b8319bd79d4bd81bab4da1",
+    "reviewed_commit": "49627ba159c3772c1d1c76fefa27cd69f4d26511",
+    "date": "2026-12-15T13:41:52+00:00"
+  }
+]

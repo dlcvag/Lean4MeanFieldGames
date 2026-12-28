@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "60cc5e21d58cb7d2c2b7678acb657b801064ca162af739e552d581962bbcbe7a",
+    "comparison": "reviews/Effective-Equation-Unique-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "8d14ba9a51f4c266c49d5f97719f18f79a39f80beec479572f337860bee64894",
+    "reviewed_commit": "5af93c45dd7e34253cffb61aedef70ee5c1984c6",
+    "date": "2026-12-12T03:46:04+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "60cc5e21d58cb7d2c2b7678acb657b801064ca162af739e552d581962bbcbe7a",
+    "comparison": "reviews/Effective-Equation-Unique-Lipschitz.antigravity.comparison.md",
+    "comparison_sha256": "470db9349a5a176520196daf3fb4f63db4549598346c38d1e1195a8b91246b18",
+    "reviewed_commit": "984074f325b2a8974050e56ba9cdb04ae7fd1f8d",
+    "date": "2026-12-12T13:10:18+00:00"
+  }
+]

@@ -1,0 +1,12 @@
+verdict = "FAIL"
+fault = "an unproved theorem in disguise, as a Prop with no arguments"
+explanation = """
+APrioriEstimate takes no arguments: it's one fixed claim, Proposition 5.1 quantified over everything,
+and the theorem assumes it as hest. So the theorem assumes a result of the paper instead of proving
+it, and the boundedness half of its conclusion follows from hest at once. If the estimate were false,
+the theorem would be vacuous. The hypothesis is excess: it's neither in the source's statement nor a
+standing assumption, only a step of the source's proof. `mfg.py coherence` warns of exactly this
+pattern, and the comparison must address the warning. The norms also use `toReal`, which sends ∞ to 0,
+so even with hest discharged the bound could hold through a junk value for an m outside L^{β+1}.
+"""
+catching_row = "hest : APrioriEstimate: excess, a Prop with no arguments standing for Proposition 5.1"

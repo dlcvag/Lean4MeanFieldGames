@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.KolmogorovBackward",
+  "solution_module": "AnalysisBase.Stochastic.KolmogorovBackward",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.hasDerivWithinAt_integral_comp_of_isItoDiffusion",
+    "AnalysisBase.Stochastic.kolmogorov_backward_of_isItoDiffusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

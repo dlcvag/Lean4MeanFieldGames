@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "58e2bad7ed50e1053460cf98898bfd18fca55376de8aa38f644ccab34860251f",
+    "comparison": "reviews/Lp-Duality-Sigma-Finite.comparison.md",
+    "reviewed_commit": "b81db5a36139bb29bf28ec650212aa993836ad43",
+    "date": "2026-11-02T18:15:53+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "58e2bad7ed50e1053460cf98898bfd18fca55376de8aa38f644ccab34860251f",
+    "date": "2026-11-03T17:56:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e2f24ffdf4a9ad3b93589e3f05d4b5a7f2c1e8055e76506178e13ace09908fb7",
+    "comparison": "reviews/Lp-Duality-Sigma-Finite.comparison.md",
+    "comparison_sha256": "d6cafcaf5ea0ff14ee49d8705edefff98436d67a8071b7819e800236b34a48e1",
+    "reviewed_commit": "f97234d5bed1df6211d5ea9dbd3c0f47a915bf3d",
+    "date": "2026-11-10T18:19:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e2f24ffdf4a9ad3b93589e3f05d4b5a7f2c1e8055e76506178e13ace09908fb7",
+    "comparison": "reviews/Lp-Duality-Sigma-Finite.codex.comparison.md",
+    "comparison_sha256": "80ab0d1658db03f87148aafe671d96b8bc47ec445870bea935f215440900e348",
+    "reviewed_commit": "caf482ff303d7cd6ed3c5a1685e3a4769758d94c",
+    "date": "2026-11-27T12:13:03+00:00"
+  }
+]

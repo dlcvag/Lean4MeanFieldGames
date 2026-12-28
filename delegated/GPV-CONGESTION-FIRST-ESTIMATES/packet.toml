@@ -1,0 +1,10 @@
+id = "GPV-CONGESTION-FIRST-ESTIMATES"
+assigned_to = "antigravity"
+priority = 104
+tasks = ["GPV-CONGESTION-FIRST-ESTIMATES"]
+allowed_paths = [
+  "lean/MFG/TimeDependentExistence/CongestionBounds.lean",
+  "lean/MFG/TimeDependentExistence/CongestionIntegralBounds.lean",
+  "docs/proposals/GPV-CONGESTION-FIRST-ESTIMATES.md",
+  "delegated/GPV-CONGESTION-FIRST-ESTIMATES/REPORT.md"
+]

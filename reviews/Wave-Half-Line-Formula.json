@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "326499fb25d307c0b766bccda84f22c0c774a1d7af5c379a183de02067c00df0",
+    "comparison": "reviews/Wave-Half-Line-Formula.comparison.md",
+    "comparison_sha256": "ba15a8c3b61e8e2df6f8259488ca236d73de3ac08e1aeb246b3ead3ab9674699",
+    "reviewed_commit": "f240c15cd413cbb29c2342880c9c239eff6a7705",
+    "date": "2026-11-29T03:54:52+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d4b5cc7dbc595474c691ed8307ca754eab1fdb5c585a1faec7f90a6596c8d1c6",
+    "comparison": "reviews/Wave-Half-Line-Formula.codex.comparison.md",
+    "comparison_sha256": "254f404716c3a4fede180a5df5097974ef16f335064788447865038a0051b81f",
+    "reviewed_commit": "748931b5f801866d585d4f0500b75748605bf8f3",
+    "date": "2026-12-05T10:01:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d4b5cc7dbc595474c691ed8307ca754eab1fdb5c585a1faec7f90a6596c8d1c6",
+    "comparison": "reviews/Wave-Half-Line-Formula.codex.comparison.md",
+    "comparison_sha256": "39547f36f6ab62e35222f82da08e6bf281f6d31d440bd890654005c764602bd4",
+    "reviewed_commit": "a8f3aa3a686b3accfa7d66ee13da072ae944041e",
+    "date": "2026-12-20T16:24:54+00:00"
+  }
+]

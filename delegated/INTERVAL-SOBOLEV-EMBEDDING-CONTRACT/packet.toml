@@ -1,0 +1,13 @@
+id = "INTERVAL-SOBOLEV-EMBEDDING-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["INTERVAL-SOBOLEV-EMBEDDING-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Sup-Bound.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Compact-Embedding.md",
+  "vault/AnalysisBase/Sobolev/Interval-Sobolev-Poincare.md",
+  "vault/AnalysisBase/Sobolev/Half-Line-Sobolev-Decay.md",
+  "Challenges/AnalysisBase/Sobolev/IntervalEmbedding.lean",
+  "Challenges/AnalysisBase/Sobolev/IntervalEmbedding.json",
+  "delegated/INTERVAL-SOBOLEV-EMBEDDING-CONTRACT/REPORT.md",
+]

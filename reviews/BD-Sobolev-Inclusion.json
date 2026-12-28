@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "546de2e4919adb334c62ef648cb48539abb120754e404dfc875d42caacb3cd68",
+    "comparison": "reviews/BD-Sobolev-Inclusion.codex.comparison.md",
+    "comparison_sha256": "449e70e8d0da9c3350da45b45a99e15bacab415184f6c64fc8a193ee642fce02",
+    "reviewed_commit": "5e3419fdaa9001f29054e3261466b738470f3952",
+    "date": "2026-12-06T15:38:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "546de2e4919adb334c62ef648cb48539abb120754e404dfc875d42caacb3cd68",
+    "comparison": "reviews/BD-Sobolev-Inclusion.codex.comparison.md",
+    "comparison_sha256": "38649cdbae32ab731c363e1c3c786a9a0c3f94e0afde878c364eb12219ade1f2",
+    "reviewed_commit": "8fda72f5b11c43dfea039064b0ca33b7543776f0",
+    "date": "2026-12-07T04:54:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "75f7456e517f02d7f05821f7b39bced00a59ec4cbc81921c298959914bb09c63",
+    "comparison": "reviews/BD-Sobolev-Inclusion.antigravity.comparison.md",
+    "comparison_sha256": "ac57f149521d98079d083289513993902fb51970f60518c47450fa12142c415a",
+    "reviewed_commit": "2e2fa4b4d47749800e33455b9e730dbf404abcf2",
+    "date": "2026-12-09T17:48:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "75f7456e517f02d7f05821f7b39bced00a59ec4cbc81921c298959914bb09c63",
+    "comparison": "reviews/BD-Sobolev-Inclusion.codex.comparison.md",
+    "comparison_sha256": "22531fff2b0b8b33bfaac0c608c79049b9c8e37e404c6d035cf2ceb9e90d7e5d",
+    "reviewed_commit": "3a1441c7508ffef551e1fb5234287031cf4b20a5",
+    "date": "2026-12-09T20:23:08+00:00"
+  }
+]

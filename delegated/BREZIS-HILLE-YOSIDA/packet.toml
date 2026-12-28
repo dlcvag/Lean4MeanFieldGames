@@ -1,0 +1,10 @@
+id = "BREZIS-HILLE-YOSIDA"
+assigned_to = "antigravity"
+priority = 91
+tasks = ["BREZIS-HILLE-YOSIDA"]
+allowed_paths = [
+  "lean/AnalysisBase/Monotone/HilleYosidaUniqueness.lean",
+  "lean/AnalysisBase/Monotone/HilleYosida.lean",
+  "docs/proposals/BREZIS-HILLE-YOSIDA.md",
+  "delegated/BREZIS-HILLE-YOSIDA/REPORT.md"
+]

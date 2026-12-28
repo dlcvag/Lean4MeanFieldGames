@@ -1,0 +1,9 @@
+id = "TRAN-CONTROLLED-ODE"
+assigned_to = "antigravity"
+priority = 86
+tasks = ["TRAN-CONTROLLED-ODE"]
+allowed_paths = [
+  "lean/PDEBase/Control/ControlledODE.lean",
+  "docs/proposals/TRAN-CONTROLLED-ODE.md",
+  "delegated/TRAN-CONTROLLED-ODE/REPORT.md"
+]

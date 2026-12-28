@@ -1,0 +1,8 @@
+id = "INTERVAL-SOBOLEV-CHARACTERIZATIONS"
+assigned_to = "antigravity"
+tasks = ["INTERVAL-SOBOLEV-CHARACTERIZATIONS"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/IntervalCharacterizations.lean",
+  "docs/proposals/INTERVAL-SOBOLEV-CHARACTERIZATIONS.md",
+  "delegated/INTERVAL-SOBOLEV-CHARACTERIZATIONS/REPORT.md",
+]

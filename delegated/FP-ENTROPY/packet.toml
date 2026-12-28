@@ -1,0 +1,9 @@
+id = "FP-ENTROPY"
+assigned_to = "antigravity"
+priority = 34
+tasks = ["FP-ENTROPY"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/EntropyDissipation.lean",
+  "docs/proposals/FP-ENTROPY.md",
+  "delegated/FP-ENTROPY/REPORT.md"
+]

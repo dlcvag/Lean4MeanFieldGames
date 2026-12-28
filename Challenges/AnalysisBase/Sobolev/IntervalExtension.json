@@ -1,0 +1,11 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.IntervalExtension",
+  "solution_module": "AnalysisBase.Sobolev.IntervalExtension",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.interval_sobolev_cutoff_product",
+    "AnalysisBase.Sobolev.interval_sobolev_extension_reflection",
+    "AnalysisBase.Sobolev.interval_sobolev_extension",
+    "AnalysisBase.Sobolev.interval_sobolev_density"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

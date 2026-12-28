@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "03f92a4cdd0df4035f6adbfe2a64376d5e338a94ca9dc83964d3d59877567858",
+    "comparison": "reviews/Interval-Neumann-Inhomogeneous-Solution.comparison.md",
+    "comparison_sha256": "3484fcc5e1dc2480cd20b7a6f8eaedb26bb4848c8c96bab6d536370382ccf6f4",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "03f92a4cdd0df4035f6adbfe2a64376d5e338a94ca9dc83964d3d59877567858",
+    "comparison": "reviews/Interval-Neumann-Inhomogeneous-Solution.claude.comparison.md",
+    "comparison_sha256": "5add7308792c6219a88cfb718e14b3ad5fa407dafaeab052a7e13fa056c6dfff",
+    "reviewed_commit": "594e83e253ee4d142f11d3c91e159def9b054b77",
+    "date": "2026-11-27T07:47:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "03f92a4cdd0df4035f6adbfe2a64376d5e338a94ca9dc83964d3d59877567858",
+    "comparison": "reviews/Interval-Neumann-Inhomogeneous-Solution.codex.comparison.md",
+    "comparison_sha256": "7782a14c7cbfc50786bc87c6fe5894e665d452c0aad6dce15a5cb796bf0b3b1b",
+    "reviewed_commit": "d0f727cb1e31dc3f5faa8ac39340ca4e6cf35147",
+    "date": "2026-12-09T04:04:17+00:00"
+  }
+]

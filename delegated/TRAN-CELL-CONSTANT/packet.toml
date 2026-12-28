@@ -1,0 +1,9 @@
+id = "TRAN-CELL-CONSTANT"
+assigned_to = "claude"
+priority = 127
+tasks = ["TRAN-CELL-CONSTANT"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/CellProblem.lean",
+  "docs/proposals/TRAN-CELL-CONSTANT.md",
+  "delegated/TRAN-CELL-CONSTANT/REPORT.md"
+]

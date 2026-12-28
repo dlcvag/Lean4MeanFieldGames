@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ef69c8bd6b5dd85c2aef01d00aa9d9e9cb75d057eddb5b4a7c5c81055292737b",
+    "comparison": "reviews/BV-Coarea-Formula.comparison.md",
+    "comparison_sha256": "4cc0bd27ee55926dbb851bc1ac95ec8f7a36646c771906d5a5ebdc4d9edf8406",
+    "reviewed_commit": "45b1762f44166f1a2644148b2996756bf765dbc5",
+    "date": "2026-11-22T09:37:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ef69c8bd6b5dd85c2aef01d00aa9d9e9cb75d057eddb5b4a7c5c81055292737b",
+    "comparison": "reviews/BV-Coarea-Formula.antigravity.comparison.md",
+    "comparison_sha256": "b5ddbe146651ac618533d508c5d0f8e11ba45659f7d01d037fd0116765be56ea",
+    "reviewed_commit": "e87281915ff634962ecbd3f5a3c9148faa5730dd",
+    "date": "2026-11-24T21:38:31+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ef69c8bd6b5dd85c2aef01d00aa9d9e9cb75d057eddb5b4a7c5c81055292737b",
+    "comparison": "reviews/BV-Coarea-Formula.antigravity.comparison.md",
+    "comparison_sha256": "934f3ebc1ae77a74eb0c19db275192e6ac1b35ff0cd86c21c657cd97ae175739",
+    "reviewed_commit": "465ccb13995cb36dd52cbfa021d07ce872140b5f",
+    "date": "2026-12-09T17:27:59+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ae3893cccbf5093b78877594d6ea30ef84e023adba86f1cf899aa1405dee6d0c",
+    "comparison": "reviews/Euclidean-Spatial-Gradient.comparison.md",
+    "comparison_sha256": "3fe5a7d999dc7bbf93e8e3826053011e9493d5a39cd8e44b5d4974ca3e2b3e77",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ae3893cccbf5093b78877594d6ea30ef84e023adba86f1cf899aa1405dee6d0c",
+    "comparison": "reviews/Euclidean-Spatial-Gradient.claude.comparison.md",
+    "comparison_sha256": "eba51a385da5c7026a9b2fca0e43177e075e996af8ec68acd58bd5aac2a71604",
+    "reviewed_commit": "4c07f98683b6b032b9f8cc328ac67d90f9de67c2",
+    "date": "2026-11-28T21:45:16+00:00"
+  }
+]

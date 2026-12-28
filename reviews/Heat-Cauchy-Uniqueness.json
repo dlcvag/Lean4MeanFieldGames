@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6eb61820bc64868ba8dd410693da9c7796db280f002e724f26de0de4e06b7a22",
+    "comparison": "reviews/Heat-Cauchy-Uniqueness.comparison.md",
+    "comparison_sha256": "03e9778068786b3c4c4bdb9435b7464cb4c0b0deb8a61f9071a40047f75ec027",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "6eb61820bc64868ba8dd410693da9c7796db280f002e724f26de0de4e06b7a22",
+    "comparison": "reviews/Heat-Cauchy-Uniqueness.claude.comparison.md",
+    "comparison_sha256": "d971031b9ac2e0a63dc1a8f41e5338bb38e40bcdd7a16345b771b0e0ffd5aafe",
+    "reviewed_commit": "3d4b26ceeaf0cfe96ef0d2e1bf8049ca2c86c076",
+    "date": "2026-11-27T08:02:02+00:00"
+  }
+]

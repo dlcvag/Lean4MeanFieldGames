@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3b62f8748d9fbbe75d1584c4e6035d61d180e84724e82cd3a38a6411dc4804c2",
+    "comparison": "reviews/AG-Extended-Energy-B.codex.comparison.md",
+    "comparison_sha256": "b2299365989e2617dcbb88d0082e53a97fe8dc2c379eb1e73db3f40f5479e6ca",
+    "reviewed_commit": "480a39cdfc44f051426ae4f9ad3cab319a1f21aa",
+    "date": "2026-12-10T18:26:18+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3b62f8748d9fbbe75d1584c4e6035d61d180e84724e82cd3a38a6411dc4804c2",
+    "comparison": "reviews/AG-Extended-Energy-B.antigravity.comparison.md",
+    "comparison_sha256": "db24b4c054f576e7074e96027d8c5a682169cd4333da538f284179c398f4f048",
+    "reviewed_commit": "b54c5156ee8e8ee5c784a42476c644f70640a854",
+    "date": "2026-12-11T03:46:53+00:00"
+  }
+]

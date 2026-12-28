@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.GaussianLimit",
+  "solution_module": "AnalysisBase.Stochastic.GaussianLimit",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.hasGaussianLaw_of_tendsto_lintegral_sq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

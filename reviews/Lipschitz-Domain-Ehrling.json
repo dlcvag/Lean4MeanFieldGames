@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6fc969c8c11da04fb12da68a5a2cced234c1373554f7229f258ec49afe09dbf7",
+    "comparison": "reviews/Lipschitz-Domain-Ehrling.comparison.md",
+    "comparison_sha256": "7df129425e940a35b2658e672e1ff56b67b6eb2d4d33a0f0cedc6d8855546033",
+    "reviewed_commit": "3745e351e57c4f5946b00f9afeef1d24e0db44e0",
+    "date": "2026-11-25T11:19:57+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6fc969c8c11da04fb12da68a5a2cced234c1373554f7229f258ec49afe09dbf7",
+    "comparison": "reviews/Lipschitz-Domain-Ehrling.comparison.md",
+    "comparison_sha256": "25b2cb95fcb222444b0f638b68b970a3711d641e3dd06c6989aec98e1a336bcd",
+    "reviewed_commit": "a0a1bf7a9787e2b1ba43bf6d496a4266f9757807",
+    "date": "2026-11-25T18:51:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "38ec0416c5699f885d9f4f6d10c753b9680dcaba849a29ead26c807e76e8f524",
+    "comparison": "reviews/Lipschitz-Domain-Ehrling.comparison.md",
+    "comparison_sha256": "da6dd85d679fd65aa26e9949af92026c91693654506a20349445495dd67cd797",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:13:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "38ec0416c5699f885d9f4f6d10c753b9680dcaba849a29ead26c807e76e8f524",
+    "comparison": "reviews/Lipschitz-Domain-Ehrling.comparison.md",
+    "comparison_sha256": "da6dd85d679fd65aa26e9949af92026c91693654506a20349445495dd67cd797",
+    "reviewed_commit": "604ea57a94af0424567f214f5e9d3889557b05ed",
+    "date": "2026-11-25T21:24:47+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1afa9e27b7bf5cdf64084d51e56ab0a0d611c60194373ea770e33d10eedb6b74",
+    "comparison": "reviews/Lipschitz-Domain-Ehrling.antigravity.comparison.md",
+    "comparison_sha256": "255505669c8d45c3c617c783e21757fd6748c90b5215d60d218a285acf59a13b",
+    "reviewed_commit": "bb2b8e93f1d0a7c41a6ac09b7a98bdb086d5fab7",
+    "date": "2026-12-03T05:03:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1afa9e27b7bf5cdf64084d51e56ab0a0d611c60194373ea770e33d10eedb6b74",
+    "comparison": "reviews/Lipschitz-Domain-Ehrling.comparison.md",
+    "comparison_sha256": "0b322094a6b2572cfeac2f0509c60e292443faa7f96b711aa9d2b8b4a686b00d",
+    "reviewed_commit": "c54a78a8a2ad1719e908b7c20eb42e9f91200227",
+    "date": "2026-12-03T12:19:56+00:00"
+  }
+]

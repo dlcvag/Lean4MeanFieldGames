@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.HarmonicExtension",
+  "solution_module": "AnalysisBase.Stochastic.HarmonicExtension",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.integral_harmonicExtension_comp_firstExitTime",
+    "AnalysisBase.Stochastic.hasCharacteristicOperatorAt_harmonicExtension"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

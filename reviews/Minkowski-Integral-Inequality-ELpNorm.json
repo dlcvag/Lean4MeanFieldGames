@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c5101fe65ec1dfb60087d5ccf0a025b71e041efed745fd2114f180b98ba14314",
+    "comparison": "reviews/Minkowski-Integral-Inequality-ELpNorm.comparison.md",
+    "comparison_sha256": "ee9d96707161bb89c091c103c2ebb16a6a1e76264db6665955a23689c493d203",
+    "reviewed_commit": "bd310027a5ef1fb1f1f5b85b729f185b0a156614",
+    "date": "2026-11-28T02:36:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c5101fe65ec1dfb60087d5ccf0a025b71e041efed745fd2114f180b98ba14314",
+    "comparison": "reviews/Minkowski-Integral-Inequality-ELpNorm.claude.comparison.md",
+    "comparison_sha256": "1c380547bf5b3eb2f19dccf38ea694aefcaeacf8af996fe592c9f5302378fa9a",
+    "reviewed_commit": "d48c8fd90bd6e7d0607e02424d3dae89a01c6e3f",
+    "date": "2026-11-28T23:19:25+00:00"
+  }
+]

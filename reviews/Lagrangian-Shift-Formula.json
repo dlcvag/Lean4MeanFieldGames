@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a464c691a1c0a5aa5e3c95c0b1e6a6062376d963c7d0de3e25f5d80f4f79c4a7",
+    "comparison": "reviews/Lagrangian-Shift-Formula.codex.comparison.md",
+    "comparison_sha256": "d8ab9642ec5fe4ce79e2a12510d55248313e6fd685a264f1e6dda5954eab2fa9",
+    "reviewed_commit": "b1ebb33b173ad71fc0a8171e9f07fd71c8111b24",
+    "date": "2026-12-15T11:02:36+00:00"
+  }
+]

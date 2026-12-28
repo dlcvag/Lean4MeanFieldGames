@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.NemytskiiTop",
+  "solution_module": "AnalysisBase.Lp.NemytskiiTop",
+  "theorem_names": [
+    "AnalysisBase.Lp.memLp_top_nemytskii"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "22fb5258181437e34e59d1340520e93e9f4fbbbc9eebe02b54d0ae662ae57d47",
+    "comparison": "reviews/Parabolic-Classical-Comparison.comparison.md",
+    "comparison_sha256": "d67d9f5423afbe2a21a6fcc6d7bd4a0b37de04bba4a50aff324ad1a3dd7aff62",
+    "reviewed_commit": "7ab0e910f73b7e114bd474c7b63e18df9a40f037",
+    "date": "2026-11-28T23:16:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "22fb5258181437e34e59d1340520e93e9f4fbbbc9eebe02b54d0ae662ae57d47",
+    "comparison": "reviews/Parabolic-Classical-Comparison.claude.comparison.md",
+    "comparison_sha256": "6ba2f79e97376679c0d4549bab76e31ed656eb3f8b53ad7eb883767b0954b58e",
+    "reviewed_commit": "a36c464a467a3842cadd0503cf8ff6d2a69951c1",
+    "date": "2026-11-29T15:39:39+00:00"
+  }
+]

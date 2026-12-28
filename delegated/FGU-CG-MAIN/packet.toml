@@ -1,0 +1,11 @@
+id = "FGU-CG-MAIN"
+assigned_to = "codex"
+tasks = ["FGU-CG-MAIN"]
+public_contract = "exempt"
+public_contract_reason = "Part of the proof of the note FGU-Theorem-Congestion-Growth in the paper package; the challenge comparison is wired in a later step."
+allowed_paths = [
+  "examples/FerreiraGomesUcer2025/lean/Papers/FerreiraGomesUcer2025/Congestion/Limit.lean",
+  "examples/FerreiraGomesUcer2025/lean/Papers/FerreiraGomesUcer2025/Congestion/Main.lean",
+  "delegated/FGU-CG-MAIN/PROPOSAL.md",
+  "delegated/FGU-CG-MAIN/REPORT.md",
+]

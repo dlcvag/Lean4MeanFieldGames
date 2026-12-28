@@ -1,0 +1,8 @@
+id = "LP-BITING-YOUNG"
+assigned_to = "antigravity"
+tasks = ["LP-BITING-YOUNG"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/BitingYoung.lean",
+  "docs/proposals/LP-BITING-YOUNG.md",
+  "delegated/LP-BITING-YOUNG/REPORT.md",
+]

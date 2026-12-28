@@ -1,0 +1,10 @@
+id = "PHO-DIVFORM-SCHAUDER-HIGHER"
+assigned_to = "antigravity"
+priority = 162
+tasks = ["PHO-DIVFORM-SCHAUDER-HIGHER"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/DivergenceSchauderHigher.lean",
+  "docs/proposals/PHO-DIVFORM-SCHAUDER-HIGHER.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-DIVFORM-SCHAUDER-HIGHER/REPORT.md"
+]

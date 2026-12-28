@@ -1,0 +1,40 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "24a369623a5be9a50c5c8c9d55a6e8860cc83e1b4fe631dee54ebebc597f2131",
+    "comparison": "reviews/Reflexive-Finite-Product.comparison.md",
+    "reviewed_commit": "52914dd5b028fa81a307cb3307b6c1f0f1917c79",
+    "date": "2026-11-02T11:06:59+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "24a369623a5be9a50c5c8c9d55a6e8860cc83e1b4fe631dee54ebebc597f2131",
+    "date": "2026-11-02T15:46:48+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "31f1642856189094da23485e4bb1e1f5eb7342247d35513144f0761790460100",
+    "comparison": "reviews/Reflexive-Finite-Product.comparison.md",
+    "comparison_sha256": "4a41140cbbab14402e5312ab90764cb81d14719c588379ab876007db473796c0",
+    "reviewed_commit": "1b64368685b1cd4306e3d0b98d251604ad6af734",
+    "date": "2026-11-10T16:46:08+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "31f1642856189094da23485e4bb1e1f5eb7342247d35513144f0761790460100",
+    "comparison": "reviews/Reflexive-Finite-Product.codex.comparison.md",
+    "comparison_sha256": "03f5220b15c82995efce9472b5e2cbd8def62291666415fc8590b1c62d839b7b",
+    "reviewed_commit": "62690a79078cadf2eaa3db57ff9d48b0162b263d",
+    "date": "2026-11-27T10:51:30+00:00"
+  }
+]

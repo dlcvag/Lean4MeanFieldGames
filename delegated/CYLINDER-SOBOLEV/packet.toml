@@ -1,0 +1,6 @@
+id = "CYLINDER-SOBOLEV"
+assigned_to = "codex"
+tasks = ["CYLINDER-SOBOLEV"]
+allowed_paths = [
+  "delegated/CYLINDER-SOBOLEV/REPORT.md",
+]

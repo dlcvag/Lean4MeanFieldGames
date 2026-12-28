@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.StaticViscosity",
+  "solution_module": "PDEBase.HamiltonJacobi.StaticViscosity",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isStaticViscositySubsolution_of_contDiffOn",
+    "PDEBase.HamiltonJacobi.isStaticViscositySupersolution_of_contDiffOn",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_of_contDiffOn",
+    "PDEBase.HamiltonJacobi.staticViscositySubsolution_le_zero_of_differentiableAt",
+    "PDEBase.HamiltonJacobi.staticViscositySupersolution_nonneg_of_differentiableAt",
+    "PDEBase.HamiltonJacobi.staticViscositySolution_eq_zero_of_differentiableAt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

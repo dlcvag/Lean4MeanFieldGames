@@ -1,0 +1,28 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-bv",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f5c35d8a6913d6fa239d0840981a69efac856774a1a1310115603b75fa1ac881",
+    "comparison": "reviews/BV-Right-Limit-Stieltjes-Measure.comparison.md",
+    "reviewed_commit": "c832f23eb211ce8abc002cae05b6efa09b32cf4d",
+    "date": "2026-11-04T15:21:09+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3868b51d63b74436d5c80f7827e144ba0d8c3d6a4b59070916072116598de701",
+    "comparison": "reviews/BV-Right-Limit-Stieltjes-Measure.comparison.md",
+    "reviewed_commit": "8c34e9a6ebd0af4cf39168573d5983b643f5f904",
+    "date": "2026-11-10T11:06:07+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "3868b51d63b74436d5c80f7827e144ba0d8c3d6a4b59070916072116598de701",
+    "date": "2026-11-11T05:49:43+00:00"
+  }
+]

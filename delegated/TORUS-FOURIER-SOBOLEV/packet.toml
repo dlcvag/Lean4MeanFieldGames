@@ -1,0 +1,9 @@
+id = "TORUS-FOURIER-SOBOLEV"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["TORUS-FOURIER-SOBOLEV"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/TorusFourier.lean",
+  "docs/proposals/TORUS-FOURIER-SOBOLEV.md",
+  "delegated/TORUS-FOURIER-SOBOLEV/REPORT.md",
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "cc703713ef9d2c52e6158e08b58aa0666f7f22498f3f725aa42b98e9a8a8174f",
+    "comparison": "reviews/Nemytskii-Mixed-Nonneg-Vec-Continuous.comparison.md",
+    "comparison_sha256": "7baf4b22fc91153b933a9c03f7c27de4c5f224def6e9aee38a67183651aa2874",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cc703713ef9d2c52e6158e08b58aa0666f7f22498f3f725aa42b98e9a8a8174f",
+    "comparison": "reviews/Nemytskii-Mixed-Nonneg-Vec-Continuous.codex.comparison.md",
+    "comparison_sha256": "990ac9efe8968e87b1613610a614262027ef437011aa01e4dfeeeb4839898848",
+    "reviewed_commit": "e95341592b3bc9aca10af9f0a65eba0245c34741",
+    "date": "2026-11-23T05:40:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cc703713ef9d2c52e6158e08b58aa0666f7f22498f3f725aa42b98e9a8a8174f",
+    "comparison": "reviews/Nemytskii-Mixed-Nonneg-Vec-Continuous.codex.comparison.md",
+    "comparison_sha256": "ab9651df8fbdf1fcc4ff06f2d57dda1126f38c22f374074013f83daf034fc092",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  }
+]

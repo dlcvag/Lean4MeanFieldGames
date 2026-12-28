@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8ef31f8df768ca5df532dd6adf038249c65e2297524984793e53d03e2fc7fa87",
+    "comparison": "reviews/Fundamental-Lemma-Interval.codex.comparison.md",
+    "comparison_sha256": "5c965c268e789ea3751b79957785a90c45a2c1554540934d373974bba0824ab0",
+    "reviewed_commit": "985dfd27eb78261e704636a3109684384e0ba771",
+    "date": "2026-12-13T15:12:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8ef31f8df768ca5df532dd6adf038249c65e2297524984793e53d03e2fc7fa87",
+    "comparison": "reviews/Fundamental-Lemma-Interval.codex.comparison.md",
+    "comparison_sha256": "5abecb553a122e242cc0d84c77a7e599190cf78bc11acb0da888b2bfc8b0d9ce",
+    "reviewed_commit": "e31406669c86e841e616ca7bcdc2fa8c545cfdbb",
+    "date": "2026-12-15T14:19:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ef31f8df768ca5df532dd6adf038249c65e2297524984793e53d03e2fc7fa87",
+    "comparison": "reviews/Fundamental-Lemma-Interval.antigravity.comparison.md",
+    "comparison_sha256": "9f23aae9f5c98277084fd5e0631dcf579c05f7aa2d2d1e99ff70980a18a32bcc",
+    "reviewed_commit": "31c158c1fb93122aa252be64bb44dbb7a4df1400",
+    "date": "2026-12-16T15:19:10+00:00"
+  }
+]

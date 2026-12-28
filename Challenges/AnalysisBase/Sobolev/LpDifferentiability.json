@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.LpDifferentiability",
+  "solution_module": "AnalysisBase.Sobolev.LpDifferentiability",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.ae_tendsto_lpstar_w1p",
+    "AnalysisBase.Sobolev.ae_tendsto_lpstar_of_locally_w1p"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f6bcc4058e95f381ff11205ec7291c5d55e51e926d58d36a15f247b11fe96e2e",
+    "comparison": "reviews/Hopf-Lax-Solves-Hamilton-Jacobi.comparison.md",
+    "comparison_sha256": "c3d33a2ed75d598a1a47fe4cecf098128cd74db0d7da75fa18dc5e0d3d8c4df0",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "f6bcc4058e95f381ff11205ec7291c5d55e51e926d58d36a15f247b11fe96e2e",
+    "comparison": "reviews/Hopf-Lax-Solves-Hamilton-Jacobi.claude.comparison.md",
+    "comparison_sha256": "770791d132d3d2dda4f00e8433416060add3ab26fdb5a14b388d1e1202f8dcc0",
+    "reviewed_commit": "a92ebc6066bce523877a14137606aa1ab87f12ac",
+    "date": "2026-11-27T08:19:44+00:00"
+  }
+]

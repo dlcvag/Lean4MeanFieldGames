@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1925df4258d22beabb15eb75e41fb4cb632d684a9ca90d498428ac421a880814",
+    "comparison": "reviews/Bounded-Supergradients-Lipschitz.comparison.md",
+    "comparison_sha256": "bce600dc9b9f0fb6b1bd34d4c87cf320738b191890e875a9cf4511efa4f9efff",
+    "reviewed_commit": "2f7c195a719857bca72544f66a1467eefeb2f2db",
+    "date": "2026-11-30T06:06:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1925df4258d22beabb15eb75e41fb4cb632d684a9ca90d498428ac421a880814",
+    "comparison": "reviews/Bounded-Supergradients-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "8af0f8957427db7bc1a4c1c2d9774ebd0a1e3f6ebdcf1f0414e7b7521703cc94",
+    "reviewed_commit": "0608455ea5e2a2bb482f256124a02678f009ca78",
+    "date": "2026-12-04T13:26:58+00:00"
+  }
+]

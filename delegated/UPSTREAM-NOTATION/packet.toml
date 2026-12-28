@@ -1,0 +1,8 @@
+id = "UPSTREAM-NOTATION"
+assigned_to = "antigravity"
+priority = 20
+tasks = ["UPSTREAM-NOTATION"]
+allowed_paths = [
+  "docs/proposals/upstream/AnalysisBase/Notation/Notation.md",
+  "delegated/UPSTREAM-NOTATION/REPORT.md",
+]

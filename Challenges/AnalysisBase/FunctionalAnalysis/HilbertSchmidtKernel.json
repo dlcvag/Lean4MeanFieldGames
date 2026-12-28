@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.HilbertSchmidtKernel",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.HilbertSchmidtKernel",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.hilbertSchmidtOperator_integrable_ae",
+    "AnalysisBase.FunctionalAnalysis.memLp_conj_swap"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

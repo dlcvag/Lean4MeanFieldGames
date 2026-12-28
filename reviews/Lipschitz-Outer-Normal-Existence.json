@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fa2b50660a33bf3c52e21abd244ab5dd1411187e408732c60d751ceb9d1b6c6d",
+    "comparison": "reviews/Lipschitz-Outer-Normal-Existence.codex.comparison.md",
+    "comparison_sha256": "360de42933efffb28c7caaae16b10f7c8d694af419ddeb19fad167d07d7e2a2c",
+    "reviewed_commit": "14f79003611458e9656eb9f1fb4e525f9c8667e4",
+    "date": "2026-12-07T11:39:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fa2b50660a33bf3c52e21abd244ab5dd1411187e408732c60d751ceb9d1b6c6d",
+    "comparison": "reviews/Lipschitz-Outer-Normal-Existence.antigravity.comparison.md",
+    "comparison_sha256": "732bcfc5bd52423bdfe5f26f26438b713542dd6599e6adaab3925e96b600b7d8",
+    "reviewed_commit": "b6607e7e809f609fec734db9f0fc1f7b10971ac3",
+    "date": "2026-12-07T11:50:38+00:00"
+  }
+]

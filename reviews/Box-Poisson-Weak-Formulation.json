@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "197d62577ca10c52e51f5f1d85995e11d96cc7d6b9e06932a164a12ae1dad3c9",
+    "comparison": "reviews/Box-Poisson-Weak-Formulation.comparison.md",
+    "comparison_sha256": "11315bedf67eeeaedd8f6645fd7ee2c401df5b978a6f9aac578da76142368563",
+    "reviewed_commit": "29af3401e02f863cf4ee5e477ee36df15d2537d5",
+    "date": "2026-11-28T01:29:38+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "197d62577ca10c52e51f5f1d85995e11d96cc7d6b9e06932a164a12ae1dad3c9",
+    "comparison": "reviews/Box-Poisson-Weak-Formulation.claude.comparison.md",
+    "comparison_sha256": "8a370140e8eb58e3b4385a8b82b4f1610a27abec7eb9fa34296ccd9531a2be3f",
+    "reviewed_commit": "8e35b8f693678ad6e8f835a499a1e0b2396d7740",
+    "date": "2026-11-28T19:28:51+00:00"
+  }
+]

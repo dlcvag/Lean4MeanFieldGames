@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1f66213887c2071f7617eb506242f7e895f49ddf454dd62039e09884a9a83cec",
+    "comparison": "reviews/Fenchel-Moreau.comparison.md",
+    "reviewed_commit": "9a81578f6c81e228660bf29bf84404759715905f",
+    "date": "2026-11-03T06:45:56+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "1f66213887c2071f7617eb506242f7e895f49ddf454dd62039e09884a9a83cec",
+    "date": "2026-11-03T12:41:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1f66213887c2071f7617eb506242f7e895f49ddf454dd62039e09884a9a83cec",
+    "comparison": "reviews/Fenchel-Moreau.comparison.md",
+    "reviewed_commit": "d358fabc1ef839f1221363095d8aa191960e78af",
+    "date": "2026-11-03T18:07:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "9e6ca4b00cf047d59d62d934ccb3eaaac39bdb2f893188a19299a2d33a348c89",
+    "comparison": "reviews/Fenchel-Moreau.comparison.md",
+    "reviewed_commit": "4c7ac723f4fe19ecb4cf1a2bfbc053aec69875db",
+    "date": "2026-11-10T14:12:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "9e6ca4b00cf047d59d62d934ccb3eaaac39bdb2f893188a19299a2d33a348c89",
+    "comparison": "reviews/Fenchel-Moreau.codex.comparison.md",
+    "comparison_sha256": "ac17d9b9c97a7586a801f623241aa473f5623360cc3aa0e10237ad9a2261fc2e",
+    "reviewed_commit": "754ca74f5174ef13140874cc7e2a40eb22fc60c9",
+    "date": "2026-11-27T07:44:11+00:00"
+  }
+]

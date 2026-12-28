@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BrezisSobolevWholeSpace",
+  "solution_module": "AnalysisBase.Sobolev.BrezisCrosswalk",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.w1p_eLpNorm_le_gradient_wholeSpace",
+    "AnalysisBase.Sobolev.w1p_holderWith_ae_eq_value_wholeSpace",
+    "AnalysisBase.Sobolev.w1p0_norm_value_le_gradient_of_subset_slab",
+    "AnalysisBase.Sobolev.w1p0_norm_value_le_gradient_of_isBounded",
+    "AnalysisBase.Sobolev.w1p_exists_bound_ae_eq_value_wholeSpace",
+    "AnalysisBase.Sobolev.w1p_exists_lipschitz_ae_eq_value_wholeSpace"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

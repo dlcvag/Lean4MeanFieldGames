@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "d08d6aca8c1e62bd47cf3d03d07c95fe39d7d855e04175d05570fcfdb72bd976",
+    "comparison": "reviews/Brunn-Minkowski-Box-Unions.codex.comparison.md",
+    "comparison_sha256": "1539281c3a28f746c82387dfbfab3858fb1708998191922042d52b7cbf4a1ea5",
+    "reviewed_commit": "20c917fa1c18a3acdb16390195e9475a4d5b2267",
+    "date": "2026-12-10T01:14:21+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d08d6aca8c1e62bd47cf3d03d07c95fe39d7d855e04175d05570fcfdb72bd976",
+    "comparison": "reviews/Brunn-Minkowski-Box-Unions.antigravity.comparison.md",
+    "comparison_sha256": "f83002865f27c788a055a7861d45e1a01793c8339bd51d20158ef8e18f62a017",
+    "reviewed_commit": "8f3535b777d7774eea74279ea0b5252f0d3f0995",
+    "date": "2026-12-10T01:29:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "18f367c2dadd0f570e1fc391b97c27b07a3581184beb38cfab2cfd5a8e66f406",
+    "comparison": "reviews/Brunn-Minkowski-Box-Unions.codex.comparison.md",
+    "comparison_sha256": "5830e1ded82689400f701e25208a573788015b0d380aabe4fb354a9d3372508f",
+    "reviewed_commit": "abe68c724defe9e45ebde2e2e278b4d666dfadaf",
+    "date": "2026-12-10T04:20:43+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "18f367c2dadd0f570e1fc391b97c27b07a3581184beb38cfab2cfd5a8e66f406",
+    "comparison": "reviews/Brunn-Minkowski-Box-Unions.antigravity.comparison.md",
+    "comparison_sha256": "7eb32f45e335f70d206df13ec8022798f74d4ea96aa7d3395f0d5535cef484f4",
+    "reviewed_commit": "ad471a61d0168c44f32d1d69fa0872ec47d2a56c",
+    "date": "2026-12-10T04:22:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "18f367c2dadd0f570e1fc391b97c27b07a3581184beb38cfab2cfd5a8e66f406",
+    "comparison": "reviews/Brunn-Minkowski-Box-Unions.codex.comparison.md",
+    "comparison_sha256": "4b266e1e92f7a0d0894c687b181c27e20269ad22ce8167c263db84ed5ea7808f",
+    "reviewed_commit": "6b7444e26aee7f4a7c02098bc967d5ffedbcb698",
+    "date": "2026-12-10T11:30:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "18f367c2dadd0f570e1fc391b97c27b07a3581184beb38cfab2cfd5a8e66f406",
+    "comparison": "reviews/Brunn-Minkowski-Box-Unions.antigravity.comparison.md",
+    "comparison_sha256": "b4c7c7aa2cfb1b437f52a2f09623af6e1d507e80121b7d596e24fc60f2432a1e",
+    "reviewed_commit": "273c8dfd81d6b55ba1ab43ec9ab93effbf040ca1",
+    "date": "2026-12-10T14:00:00+00:00"
+  }
+]

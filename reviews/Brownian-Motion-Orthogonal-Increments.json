@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "447b7e6312158b11e2676b64d44d060486432f16fc5d48d48a846cc8750bede0",
+    "comparison": "reviews/Brownian-Motion-Orthogonal-Increments.codex.comparison.md",
+    "comparison_sha256": "a320ee5ccdba7f4489c6fee1d7cab656a8f581b373653b28cc6a47845113e999",
+    "reviewed_commit": "994c2d439e4a721eb9f43139daa77938fe2b0630",
+    "date": "2026-12-19T05:53:02+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "447b7e6312158b11e2676b64d44d060486432f16fc5d48d48a846cc8750bede0",
+    "comparison": "reviews/Brownian-Motion-Orthogonal-Increments.antigravity.comparison.md",
+    "comparison_sha256": "b4c1983ffb8284d66c7ff53261990d33e76ec022467d49db9cc31bfa2bd440f8",
+    "reviewed_commit": "dc1da54afc2e048a5dd27195313c11b85a3f67aa",
+    "date": "2026-12-19T07:35:13+00:00"
+  }
+]

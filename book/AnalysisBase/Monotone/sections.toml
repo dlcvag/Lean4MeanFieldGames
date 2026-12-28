@@ -1,0 +1,14 @@
+# Sections of the chapter "Monotone operators", in order. Each lists the Lean files whose notes it
+# holds, named from the chapter's folder; `python3 tools/mfg.py graph --check` checks the list.
+
+[[section]]
+title = "Monotone operators and variational inequalities"
+files = ["Spec.Basic", "VariationalInequality", "OperatorCalculus", "Stampacchia"]
+
+[[section]]
+title = "Regularization, coercivity and the Browder–Minty theorem"
+files = ["AffineVariationalInequality", "VanishingRegularization", "BrowderMinty"]
+
+[[section]]
+title = "Maximal monotone linear operators"
+files = ["Spec.Linear", "MaximalMonotoneLinear", "MaximalMonotoneAdjoint", "HilleYosida"]

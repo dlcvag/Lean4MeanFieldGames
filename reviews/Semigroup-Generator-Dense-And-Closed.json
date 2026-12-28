@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "bcc32befdc82aee2a96cd5b82ff358481f5d03e18762673b120549f74d898c49",
+    "comparison": "reviews/Semigroup-Generator-Dense-And-Closed.comparison.md",
+    "comparison_sha256": "56cdc3b3b07bc013d91aab5f557e46cb402d46f802fcb187e885d3164f933304",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "bcc32befdc82aee2a96cd5b82ff358481f5d03e18762673b120549f74d898c49",
+    "comparison": "reviews/Semigroup-Generator-Dense-And-Closed.claude.comparison.md",
+    "comparison_sha256": "91b0769fe5ac20bf45de34ad178f35afa69af79af8ba6f1ab98a993dffa11aad",
+    "reviewed_commit": "1f4b8d4ab5877e065785edddd32f6f1c6d244730",
+    "date": "2026-11-28T23:41:42+00:00"
+  }
+]

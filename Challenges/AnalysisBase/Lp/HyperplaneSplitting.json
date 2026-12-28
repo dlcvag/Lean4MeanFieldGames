@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.HyperplaneSplitting",
+  "solution_module": "AnalysisBase.Lp.HyperplaneSplitting",
+  "theorem_names": [
+    "AnalysisBase.Lp.exists_linearIsometryEquiv_map_single",
+    "AnalysisBase.Lp.exists_orthoEmbed_family",
+    "AnalysisBase.Lp.integrable_one_add_norm_rpow_neg_sub_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

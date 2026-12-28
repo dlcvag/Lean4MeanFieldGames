@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenges.MFG.LinearQuadratic.ScalarRiccati",
+  "solution_module": "MFG.LinearQuadratic.ScalarRiccatiVariance",
+  "theorem_names": [
+    "MFG.LinearQuadratic.scalar_riccati_exists_unique",
+    "MFG.LinearQuadratic.scalar_riccati_of_pos",
+    "MFG.LinearQuadratic.scalar_riccati_of_neg",
+    "MFG.LinearQuadratic.scalar_riccati_of_zero",
+    "MFG.LinearQuadratic.scalar_riccati_factor_of_pos",
+    "MFG.LinearQuadratic.scalar_riccati_factor_of_neg",
+    "MFG.LinearQuadratic.scalar_riccati_variance_of_pos",
+    "MFG.LinearQuadratic.scalar_riccati_variance_of_zero",
+    "MFG.LinearQuadratic.scalar_riccati_variance_of_neg",
+    "MFG.LinearQuadratic.scalar_riccati_variance_nonneg_pos",
+    "MFG.LinearQuadratic.scalar_riccati_variance_third_order"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.FokkerPlanck.TransportPushforward",
+  "solution_module": "PDEBase.FokkerPlanck.TransportPushforward",
+  "theorem_names": [
+    "PDEBase.FokkerPlanck.transport_pushforward_solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

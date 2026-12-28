@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-cylinder",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b66daeac04a760041401e7e982c6792d091d8fc5ff347ab54dd932466462366e",
+    "comparison": "reviews/Cylinder-AC-Holder-Time-Green.comparison.md",
+    "reviewed_commit": "6e3ae451f3221387a2a6e55c9cd59b6b2354e35b",
+    "date": "2026-11-04T14:47:40+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "3e944cf903f5876354a1665a668431b44201af0a0894fffb6088a494fc312d96",
+    "comparison": "reviews/Cylinder-AC-Holder-Time-Green.comparison.md",
+    "comparison_sha256": "c304fbbd58a36a18bd95790cf114a9f981601ff63e11f33bc23ce3c03e5161e1",
+    "reviewed_commit": "d43a8078f5beca3f36e29c2bba3202bbbc03fbda",
+    "date": "2026-11-10T19:57:35+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "3e944cf903f5876354a1665a668431b44201af0a0894fffb6088a494fc312d96",
+    "date": "2026-11-19T10:17:24+00:00"
+  }
+]

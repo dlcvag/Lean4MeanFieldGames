@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c8f71c62f09cd8850887deb25b64c829dad9c8797b144182ceb5c66ca4926815",
+    "comparison": "reviews/Heat-Cauchy-Initial-Value-Problem.comparison.md",
+    "comparison_sha256": "cb68ac709924bcba0a8f3ffab079aabfefa43ddfe9f6c7f017faa0e126f57c33",
+    "reviewed_commit": "ae8a9d2c6a86b28737df90f8279dfbcdef326368",
+    "date": "2026-11-24T13:18:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c8f71c62f09cd8850887deb25b64c829dad9c8797b144182ceb5c66ca4926815",
+    "comparison": "reviews/Heat-Cauchy-Initial-Value-Problem.claude.comparison.md",
+    "comparison_sha256": "00e3ab03303f1d1ccd101850f483870b5ecc9ae31cf102d75fea11db29eaa7af",
+    "reviewed_commit": "03879c71bdf428a93c3322ecae5cd2f46fc671f0",
+    "date": "2026-11-27T08:31:48+00:00"
+  }
+]

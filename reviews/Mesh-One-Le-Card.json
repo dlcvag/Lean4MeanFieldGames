@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1350708384ec19fde9d44b05c95dc86537e173a832c06b0bba62e220c253380e",
+    "comparison": "reviews/Mesh-One-Le-Card.codex.comparison.md",
+    "comparison_sha256": "88042084adb5a9b7ae3a3d7e0bc15b2cd24fcb1f3fec76d9983cd1c2302539b7",
+    "reviewed_commit": "fd88a860d69399a6d682a42c630949e351a2a626",
+    "date": "2026-12-05T09:32:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "1350708384ec19fde9d44b05c95dc86537e173a832c06b0bba62e220c253380e",
+    "comparison": "reviews/Mesh-One-Le-Card.claude.comparison.md",
+    "comparison_sha256": "4c57165c70cafc38804caa3c4087e4db8dad65cf26eac9acd8694c8c723aa3ca",
+    "reviewed_commit": "b769e959ebd46a141cc9d4ff8866fb6b384d34f0",
+    "date": "2026-12-20T08:46:20+00:00"
+  }
+]

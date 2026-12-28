@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c33186b7efba2d61126e925a3df98e2af4486341c89b495cbedf384ad1aa3475",
+    "comparison": "reviews/Cylinder-Spatial-Poincare-Wirtinger.comparison.md",
+    "comparison_sha256": "c14334ea36d52fde5a1405e8dc607ca7df7953ffd8984197c75a57ccaab2883f",
+    "reviewed_commit": "3f67fada23c77f222647016e3232d1aad91529b5",
+    "date": "2026-11-28T04:14:25+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c33186b7efba2d61126e925a3df98e2af4486341c89b495cbedf384ad1aa3475",
+    "comparison": "reviews/Cylinder-Spatial-Poincare-Wirtinger.claude.comparison.md",
+    "comparison_sha256": "49fdc07401a1331db5affca49926264c737b0cfce6ca4e501595b01ffbec2228",
+    "reviewed_commit": "b20c4896ea40d490cf6e762e2782db0e2d7faaa9",
+    "date": "2026-12-06T07:27:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ce58dc7ea214044f27272210b613aeef74274c09a6b07e3f056471ce16cd56c8",
+    "comparison": "reviews/Cylinder-Spatial-Poincare-Wirtinger.comparison.md",
+    "comparison_sha256": "024dd1f392c92a8383c1d7a568448ab26f455da38ef90eb1993ec9f5980780b1",
+    "reviewed_commit": "7ff6d4b4ff26c8bd138c925e9f4677bd9665a15a",
+    "date": "2026-12-07T03:36:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "ce58dc7ea214044f27272210b613aeef74274c09a6b07e3f056471ce16cd56c8",
+    "comparison": "reviews/Cylinder-Spatial-Poincare-Wirtinger.claude.comparison.md",
+    "comparison_sha256": "be68f46e4c54d72a4fb8a5cc1abfe6cbe64a295876734f3ac66baa31d6e605c4",
+    "reviewed_commit": "b19266cd7c75dd04aa4a838bbe637a5c7d85bd7f",
+    "date": "2026-12-15T04:17:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ce58dc7ea214044f27272210b613aeef74274c09a6b07e3f056471ce16cd56c8",
+    "comparison": "reviews/Cylinder-Spatial-Poincare-Wirtinger.codex.comparison.md",
+    "comparison_sha256": "bb0e757ea007037af3ce26a9fca353cca0a2f7a33a84c9f5314cc361447fb155",
+    "reviewed_commit": "2f07165420450659465a71296cf5493423b955fe",
+    "date": "2026-12-15T04:25:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ce58dc7ea214044f27272210b613aeef74274c09a6b07e3f056471ce16cd56c8",
+    "comparison": "reviews/Cylinder-Spatial-Poincare-Wirtinger.comparison.md",
+    "comparison_sha256": "5a82c6f60fae8fc2c7e5560ee8f416afac90dbf99ab9b86d98395b4ba1f17659",
+    "reviewed_commit": "24954643d7c5e5d4cadd4357157930de7faf8c26",
+    "date": "2026-12-15T06:37:57+00:00"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-torus-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b287064d20f6a10e58b7d4ef8e194dc115336088955b71dd9b208ed268b53145",
+    "comparison": "reviews/Torus-Smooth-Poincare-Power.comparison.md",
+    "reviewed_commit": "db97a1f62ead5c6188a0262ed7f63460794352b3",
+    "date": "2026-11-04T15:54:10+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8b24e003d4d9cbbb0c8339950c9fd7b8cb36fea030c22d3aa7fe441c39972209",
+    "comparison": "reviews/Torus-Smooth-Poincare-Power.comparison.md",
+    "comparison_sha256": "a4cb87fc9e0a39e4a18e5877a8acd7311404fece03017a7c71a59262bbad8c96",
+    "reviewed_commit": "075cfe430e0dd02d3c905be7f9288cfb694f808c",
+    "date": "2026-11-10T21:11:18+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "8b24e003d4d9cbbb0c8339950c9fd7b8cb36fea030c22d3aa7fe441c39972209",
+    "date": "2026-11-19T16:03:45+00:00"
+  }
+]

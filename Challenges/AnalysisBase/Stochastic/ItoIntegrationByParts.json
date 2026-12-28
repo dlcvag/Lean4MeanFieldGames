@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoIntegrationByParts",
+  "solution_module": "AnalysisBase.Stochastic.ItoIntegrationByParts",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.itoIntegralW_eq_mul_sub_riemannStieltjes"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

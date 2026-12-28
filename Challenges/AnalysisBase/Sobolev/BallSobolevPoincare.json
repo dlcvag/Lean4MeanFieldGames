@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BallSobolevPoincare",
+  "solution_module": "AnalysisBase.Sobolev.BallPoincareSobolevAvg",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.ball_sobolev_poincare"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

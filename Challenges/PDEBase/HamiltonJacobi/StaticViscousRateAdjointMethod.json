@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.StaticViscousRateAdjointMethod",
+  "solution_module": "PDEBase.HamiltonJacobi.StaticViscousRateAdjointMethod",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.static_vanishing_viscosity_rate_adjoint"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

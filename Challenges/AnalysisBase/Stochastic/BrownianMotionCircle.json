@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.BrownianMotionCircle",
+  "solution_module": "AnalysisBase.Stochastic.BrownianMotionCircle",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.isContinuousItoProcess_brownian_circle"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

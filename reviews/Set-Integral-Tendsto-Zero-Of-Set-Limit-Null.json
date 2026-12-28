@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b6cdc52456cdd67d2eb37eed20826d45529f29f7512554ec56a2ccc549a24da0",
+    "comparison": "reviews/Set-Integral-Tendsto-Zero-Of-Set-Limit-Null.comparison.md",
+    "comparison_sha256": "353373053437e2734e4b86610d3d32707acd332387397efc9a42d2bc8ecd1019",
+    "reviewed_commit": "2f2f4a9969ee3366dd6fd8578649b53768119b84",
+    "date": "2026-11-28T13:18:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "b6cdc52456cdd67d2eb37eed20826d45529f29f7512554ec56a2ccc549a24da0",
+    "comparison": "reviews/Set-Integral-Tendsto-Zero-Of-Set-Limit-Null.claude.comparison.md",
+    "comparison_sha256": "80078c7543e50c52ed139e03c80884f7301db1746ac34c5ae6eef8c69c7ec720",
+    "reviewed_commit": "a30252f4c1deef4d27d2734938f524737b0dba6c",
+    "date": "2026-11-29T00:03:27+00:00"
+  }
+]

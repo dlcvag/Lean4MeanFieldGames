@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3ff743a7ad411faf47af37a60c108e465765c4a79024a8e6be991d40ba010373",
+    "comparison": "reviews/Hilbert-Reflexive-Weakly-SeqCompact.comparison.md",
+    "comparison_sha256": "5e505fcaf421667d4464812a0dca0588b19101e58bd21a73746f01026119d65f",
+    "reviewed_commit": "b3cff0340132a3667bdece2eb1958cc910627dc2",
+    "date": "2026-11-24T13:44:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3ff743a7ad411faf47af37a60c108e465765c4a79024a8e6be991d40ba010373",
+    "comparison": "reviews/Hilbert-Reflexive-Weakly-SeqCompact.claude.comparison.md",
+    "comparison_sha256": "caad98c41ab4ba2088ac011c35f01b81ae560b725211b9d41a7929c341355b55",
+    "reviewed_commit": "14667366af8e16ffc092b3be5072adf692b4d07c",
+    "date": "2026-11-27T07:24:00+00:00"
+  }
+]

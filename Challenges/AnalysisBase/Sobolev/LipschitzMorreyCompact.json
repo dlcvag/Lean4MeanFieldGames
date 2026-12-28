@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.LipschitzMorreyCompact",
+  "solution_module": "AnalysisBase.Sobolev.LipschitzMorreyCompact",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.exists_norm_le_eps_mul_add_of_isCompactOperator",
+    "AnalysisBase.Sobolev.exists_isCompactOperator_valueTop_of_hasLipschitzBoundary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

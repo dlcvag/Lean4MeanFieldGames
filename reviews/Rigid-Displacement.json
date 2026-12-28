@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c780ea2ce42120dad84d41e3c2465233cb8d19e203a4ed36b067ba8e1311c192",
+    "comparison": "reviews/Rigid-Displacement.codex.comparison.md",
+    "comparison_sha256": "51a9f927398a7617ce5f98ba83a41b8a369ed487fc92ef5b517b118b2e6f3097",
+    "reviewed_commit": "5e3419fdaa9001f29054e3261466b738470f3952",
+    "date": "2026-12-06T15:38:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c780ea2ce42120dad84d41e3c2465233cb8d19e203a4ed36b067ba8e1311c192",
+    "comparison": "reviews/Rigid-Displacement.antigravity.comparison.md",
+    "comparison_sha256": "d13fe6ecdeaf110b6856936abf101166863259cacb03cc60bc3ac09d2f4b3184",
+    "reviewed_commit": "c263cd9693b35795dd37f13a1b62138f53827286",
+    "date": "2026-12-06T15:40:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c780ea2ce42120dad84d41e3c2465233cb8d19e203a4ed36b067ba8e1311c192",
+    "comparison": "reviews/Rigid-Displacement.codex.comparison.md",
+    "comparison_sha256": "06e2b6fd665aa7f37cc8d557c4de46790df719673fba48adc0c8f312270788e3",
+    "reviewed_commit": "8fda72f5b11c43dfea039064b0ca33b7543776f0",
+    "date": "2026-12-07T04:54:41+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "2759f9b12176eed2d60693a3c5d13b7ad631aead7957937136b5fa6a37d64ab5",
+    "comparison": "reviews/Rigid-Displacement.antigravity.comparison.md",
+    "comparison_sha256": "809df28fa74900b55480f3b7af29628ccf173583ab5eccc2fe4c8878ccc0e368",
+    "reviewed_commit": "e93334259e6c6d7aa28cc215979ca4f85f9e8a29",
+    "date": "2026-12-09T17:43:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "2759f9b12176eed2d60693a3c5d13b7ad631aead7957937136b5fa6a37d64ab5",
+    "comparison": "reviews/Rigid-Displacement.codex.comparison.md",
+    "comparison_sha256": "d40ede872f4030afe1b4e01639b95aa42a3b1289a02bf0273f4955b02ca610d4",
+    "reviewed_commit": "3a1441c7508ffef551e1fb5234287031cf4b20a5",
+    "date": "2026-12-09T20:23:08+00:00"
+  }
+]

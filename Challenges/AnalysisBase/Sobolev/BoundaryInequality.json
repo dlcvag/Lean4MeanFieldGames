@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.BoundaryInequality",
+  "solution_module": "AnalysisBase.Sobolev.BoundaryInequality",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.mem_w1p0Submodule_of_abs_le",
+    "AnalysisBase.Sobolev.BoundaryLEOn.of_ae_le",
+    "AnalysisBase.Sobolev.BoundaryLEOn.add",
+    "AnalysisBase.Sobolev.BoundaryLEOn.smul",
+    "AnalysisBase.Sobolev.BoundaryLEOn.mono",
+    "AnalysisBase.Sobolev.boundaryLEOn_of_subset",
+    "AnalysisBase.Sobolev.boundaryLEOn_univ_iff",
+    "AnalysisBase.Sobolev.exists_mem_w1p0Submodule_inf_of_tsupport_subset",
+    "AnalysisBase.Sobolev.BoundaryLEOn.restrict"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,4 @@
+id = "EG-REINVENTORY"
+assigned_to = "antigravity"
+tasks = ["EG-REINVENTORY"]
+allowed_paths = ["paper_registry/inventory/EvansGariepy2015.csv", "paper_registry/inventory/EvansGariepy2015-classified.csv", "paper_registry/inventory/EvansGariepy1992.csv", "paper_registry/inventory/EvansGariepy1992-classified.csv", "paper_registry/EvansGariepy2015.toml", "docs/BOOK_COVERAGE.md", "delegated/EG-REINVENTORY/REPORT.md"]

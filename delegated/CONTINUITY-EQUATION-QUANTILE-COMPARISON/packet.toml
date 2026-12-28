@@ -1,0 +1,9 @@
+id = "CONTINUITY-EQUATION-QUANTILE-COMPARISON"
+assigned_to = "claude"
+priority = 4
+tasks = ["CONTINUITY-EQUATION-QUANTILE-COMPARISON"]
+allowed_paths = [
+  "lean/PDEBase/FokkerPlanck/ContinuityEquationQuantile.lean",
+  "docs/proposals/CONTINUITY-EQUATION-QUANTILE-COMPARISON.md",
+  "delegated/CONTINUITY-EQUATION-QUANTILE-COMPARISON/REPORT.md"
+]

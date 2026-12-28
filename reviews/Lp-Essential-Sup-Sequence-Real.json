@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5417314d254a5880bce613a64222e3ac570b305327efd0eb701079543c1c81a2",
+    "comparison": "reviews/Lp-Essential-Sup-Sequence-Real.codex.comparison.md",
+    "comparison_sha256": "efbcbf26939ddefd9561b9b48bf594c764f1cb0ce033701ddad0191c6def7324",
+    "reviewed_commit": "23d382860b463a6cc4c5ee2981ad068d1f0e6ac1",
+    "date": "2026-12-14T06:20:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5417314d254a5880bce613a64222e3ac570b305327efd0eb701079543c1c81a2",
+    "comparison": "reviews/Lp-Essential-Sup-Sequence-Real.antigravity.comparison.md",
+    "comparison_sha256": "2a6799ace951aadc90273b70461fdbebbb93cd34d1c38ffa04a2a9821b071bb8",
+    "reviewed_commit": "768cc3143cd5c2142c450fcf8ee0652d33897f8c",
+    "date": "2026-12-15T07:18:51+00:00"
+  }
+]

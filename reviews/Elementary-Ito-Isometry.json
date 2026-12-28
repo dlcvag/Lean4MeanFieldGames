@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a7787543ca08c2e300c0addcfc65542efef29734feea5ce12a6584107c4f42f8",
+    "comparison": "reviews/Elementary-Ito-Isometry.codex.comparison.md",
+    "comparison_sha256": "87ad4f08c207b7b7be26f14f25ea9b36ff90058ee62d9567772e27ab2bc796fe",
+    "reviewed_commit": "dc5309a62b33725699e9362d5ccc4d9b75b93c0d",
+    "date": "2026-12-19T05:58:35+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a7787543ca08c2e300c0addcfc65542efef29734feea5ce12a6584107c4f42f8",
+    "comparison": "reviews/Elementary-Ito-Isometry.antigravity.comparison.md",
+    "comparison_sha256": "b9fa95865f9b542c7a43360284949f9f6dbcb17583c0390a94982ec756a85973",
+    "reviewed_commit": "ac02395a1f3e3493e98096d934f01eb3da7880e4",
+    "date": "2026-12-19T07:45:22+00:00"
+  }
+]

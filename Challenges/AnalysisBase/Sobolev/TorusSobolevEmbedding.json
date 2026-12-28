@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusSobolevEmbedding",
+  "solution_module": "AnalysisBase.Sobolev.TorusSobolevEmbedding",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.torus_sobolev_mono_exponent",
+    "AnalysisBase.Sobolev.torus_sobolev_embedding_subcritical",
+    "AnalysisBase.Sobolev.torus_sobolev_embedding_subcritical_le",
+    "AnalysisBase.Sobolev.torus_sobolev_embedding_ge_dim",
+    "AnalysisBase.Sobolev.torus_sobolev_embedding_dim_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.MarcinkiewiczFull",
+  "solution_module": "AnalysisBase.Lp.MarcinkiewiczFull",
+  "theorem_names": [
+    "AnalysisBase.Lp.marcinkiewicz_interpolation_theorem",
+    "AnalysisBase.Lp.marcinkiewicz_interpolation_bound",
+    "AnalysisBase.Lp.marcinkiewicz_interpolation_bound_top"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

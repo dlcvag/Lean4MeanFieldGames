@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "22be550f4bb1a8d4efdad32d46d9400a1671f51c18f9c067a06b10182e639667",
+    "comparison": "reviews/StrictConvexOn-Of-Gradient-StrictMono-DotProduct.codex.comparison.md",
+    "comparison_sha256": "1cbfd9cff938a4af525500749ddc8becceaf7865e6529cdf4063797e1859b8d0",
+    "reviewed_commit": "0608455ea5e2a2bb482f256124a02678f009ca78",
+    "date": "2026-12-04T13:26:58+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "22be550f4bb1a8d4efdad32d46d9400a1671f51c18f9c067a06b10182e639667",
+    "comparison": "reviews/StrictConvexOn-Of-Gradient-StrictMono-DotProduct.codex.comparison.md",
+    "comparison_sha256": "1242f32cf305d81c6dd92d5ebe87a04a8694687591702c81572c6e17094b4e27",
+    "reviewed_commit": "7d8e02ee8265f5a21fdb8ce0054d8a48f5b39dca",
+    "date": "2026-12-05T15:08:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-main",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "22be550f4bb1a8d4efdad32d46d9400a1671f51c18f9c067a06b10182e639667",
+    "comparison": "reviews/StrictConvexOn-Of-Gradient-StrictMono-DotProduct.claude.comparison.md",
+    "comparison_sha256": "6a8f8980bb792833ad6c8985a9773f48379bba347687bded0b9cfeec31b9f015",
+    "reviewed_commit": "4f88ec126b3179d36ccfdf486580b9b4f9edd65d",
+    "date": "2026-12-05T15:10:11+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b4a28a6aca5186bd9577f941d6147c0eec64b5880eca3229cfbfe651f5eb197d",
+    "comparison": "reviews/Sobolev-Restriction-Open-Subset.codex.comparison.md",
+    "comparison_sha256": "1152291a9048abdb45fbfec6d903e02421a74b42c12781c461a7896b2eb4a780",
+    "reviewed_commit": "1e9b0efe4be76af9b8649f20d0811589b2502c27",
+    "date": "2026-12-11T20:00:33+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b4a28a6aca5186bd9577f941d6147c0eec64b5880eca3229cfbfe651f5eb197d",
+    "comparison": "reviews/Sobolev-Restriction-Open-Subset.antigravity.comparison.md",
+    "comparison_sha256": "5115b80d239b4c6413fbf1a91ecbbd3d062b890d28b40fbfad6522129325b554",
+    "reviewed_commit": "6ca989e1d05e7d13b3c33a0d27131131ec58ee82",
+    "date": "2026-12-12T03:52:45+00:00"
+  }
+]

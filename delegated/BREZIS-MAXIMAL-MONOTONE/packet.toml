@@ -1,0 +1,10 @@
+id = "BREZIS-MAXIMAL-MONOTONE"
+assigned_to = "antigravity"
+priority = 58
+tasks = ["BREZIS-MAXIMAL-MONOTONE"]
+allowed_paths = [
+  "lean/AnalysisBase/Monotone/MaximalMonotoneLinear.lean",
+  "lean/AnalysisBase/Monotone/MaximalMonotoneAdjoint.lean",
+  "docs/proposals/BREZIS-MAXIMAL-MONOTONE.md",
+  "delegated/BREZIS-MAXIMAL-MONOTONE/REPORT.md"
+]

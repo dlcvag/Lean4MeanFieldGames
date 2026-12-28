@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "681cea26c0f2557c32c8816dd7fa21575cf66264cfae2c28b7df506c9951fa4a",
+    "comparison": "reviews/Law-Realization-On-Rich-Space.codex.comparison.md",
+    "comparison_sha256": "26918537da549b70341789a00131aafede0224a5e83e7e9d544ee8e15d76b6b6",
+    "reviewed_commit": "407108ff528b533401b50bdec88a40d1c55c3441",
+    "date": "2026-12-19T00:15:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "681cea26c0f2557c32c8816dd7fa21575cf66264cfae2c28b7df506c9951fa4a",
+    "comparison": "reviews/Law-Realization-On-Rich-Space.antigravity.comparison.md",
+    "comparison_sha256": "ef9daa193724ca04a1726afee898164492142a999f6b23430b35e8af64b4a20d",
+    "reviewed_commit": "0752488c907123bec1121a302e889292c3ba1149",
+    "date": "2026-12-19T20:25:57+00:00"
+  }
+]

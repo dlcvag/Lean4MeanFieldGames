@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.HilbertSchmidtOperator",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.HilbertSchmidtKernel",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.hilbertSchmidtOperator_isCompactOperator",
+    "AnalysisBase.FunctionalAnalysis.hilbertSchmidtOperator_isSelfAdjoint_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

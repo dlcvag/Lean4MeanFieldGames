@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6a9e2813aa1afa7d35fddff722ffe6892df51afb389bc0cf852797e84f197bd5",
+    "comparison": "reviews/Mesh-Cell-Volume-Pos.codex.comparison.md",
+    "comparison_sha256": "0826b633c8606c554f92aa7d9ff30f72a8be45acee9252908d4ac830b39bb8d3",
+    "reviewed_commit": "fd88a860d69399a6d682a42c630949e351a2a626",
+    "date": "2026-12-05T09:32:53+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f1bf0d4b30defc5eae0568b34b033fd0df1f8c2ba3ed238676a5e27cd3a962eb",
+    "comparison": "reviews/Mesh-Cell-Volume-Pos.codex.comparison.md",
+    "comparison_sha256": "685c01afef90b4c7dd92d6c407aa77168b56184993b4a89e1ca7503e799d0c98",
+    "reviewed_commit": "11256300a2d9be45952afcbe14f86a762dafbf29",
+    "date": "2026-12-20T16:27:40+00:00"
+  }
+]

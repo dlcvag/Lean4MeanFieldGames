@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.HedlundPolytope",
+  "solution_module": "PDEBase.HamiltonJacobi.HedlundPolytope",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.exists_smooth_periodic_effectiveHamiltonian_polytope"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

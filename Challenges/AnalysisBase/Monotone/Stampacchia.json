@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Monotone.Stampacchia",
+  "solution_module": "AnalysisBase.Monotone.Stampacchia",
+  "theorem_names": [
+    "AnalysisBase.Monotone.existsUnique_stampacchia"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

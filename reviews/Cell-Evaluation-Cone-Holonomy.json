@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cf2eade28051309ad7cf18389e5062fa839791481a9dc920735033a6720e59c2",
+    "comparison": "reviews/Cell-Evaluation-Cone-Holonomy.codex.comparison.md",
+    "comparison_sha256": "4e63fcbf66aea79d1165082e3a6de732a038e40df56765d80c08057cefe56c5b",
+    "reviewed_commit": "b97b78a39e800ecf0eb0f1a7abd18d48ff01bf9d",
+    "date": "2026-12-11T09:25:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "cf2eade28051309ad7cf18389e5062fa839791481a9dc920735033a6720e59c2",
+    "comparison": "reviews/Cell-Evaluation-Cone-Holonomy.antigravity.comparison.md",
+    "comparison_sha256": "0d22f0fedd11ac8c03db30dfdb1d4be2c2e63d893fbb041a2b12d00dc0c987d1",
+    "reviewed_commit": "23280081036725a21529a415ba409285d3e4ed01",
+    "date": "2026-12-11T12:29:48+00:00"
+  }
+]

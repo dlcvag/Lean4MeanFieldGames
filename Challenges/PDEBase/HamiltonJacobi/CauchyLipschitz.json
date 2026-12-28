@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.CauchyLipschitz",
+  "solution_module": "PDEBase.HamiltonJacobi.CauchyLipschitz",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.isViscositySolution_timeShift",
+    "PDEBase.HamiltonJacobi.isViscositySolution_add_const",
+    "PDEBase.HamiltonJacobi.cauchy_time_lipschitz_of_barriers",
+    "PDEBase.HamiltonJacobi.cauchy_space_lipschitz_of_time_lipschitz",
+    "PDEBase.HamiltonJacobi.cauchy_lipschitz_of_barriers_coercive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5f54a97e0eec6d1e697062e892db3abe9a6295755e0f6a4f252bf2ab8635e2b5",
+    "comparison": "reviews/Non-Lebesgue-Measurable-Set.comparison.md",
+    "comparison_sha256": "75c65a117fc141f21d1636cd63b3430198f5df30a1177255df37a6d3a835e6b5",
+    "reviewed_commit": "67a8ceafc636c92c394cce11fc229d6da511a48a",
+    "date": "2026-12-03T21:59:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5f54a97e0eec6d1e697062e892db3abe9a6295755e0f6a4f252bf2ab8635e2b5",
+    "comparison": "reviews/Non-Lebesgue-Measurable-Set.comparison.md",
+    "comparison_sha256": "bf46cc709f03b7b1d68138eec0b43a6455f735236f53e16b7fc8a358a5b54468",
+    "reviewed_commit": "5e21dbe9abcdd24210d69a8c7ef08e9483e2a47a",
+    "date": "2026-12-03T22:04:27+00:00"
+  }
+]

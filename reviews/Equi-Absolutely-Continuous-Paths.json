@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8ee632085ef5d17a2112c839c5482d68f8a0d6986c8d4ce522ceb7b879489dd7",
+    "comparison": "reviews/Equi-Absolutely-Continuous-Paths.codex.comparison.md",
+    "comparison_sha256": "054fe614ab6345d65bcc128320f7b3096da8be4e61c7bfa95bb49567480fb4c6",
+    "reviewed_commit": "9f812fc87cb836a6275b9866aec11b47a9941ac6",
+    "date": "2026-12-11T10:05:22+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ee632085ef5d17a2112c839c5482d68f8a0d6986c8d4ce522ceb7b879489dd7",
+    "comparison": "reviews/Equi-Absolutely-Continuous-Paths.antigravity.comparison.md",
+    "comparison_sha256": "12defd5726b504234bbf2a88f4505324f46e307bacaf5b8129fd14487b60cfe2",
+    "reviewed_commit": "b93d2a3927790bb8b1335709f9f10f83cf1368eb",
+    "date": "2026-12-11T14:04:16+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8ee632085ef5d17a2112c839c5482d68f8a0d6986c8d4ce522ceb7b879489dd7",
+    "comparison": "reviews/Equi-Absolutely-Continuous-Paths.codex.comparison.md",
+    "comparison_sha256": "03764870a35e9aa174fb66d2c9d83e3eb972f9af96572406a8253d643b465756",
+    "reviewed_commit": "1770ba5abf3ff9e10f683a4721b80d9771e74f2e",
+    "date": "2026-12-11T18:42:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "8ee632085ef5d17a2112c839c5482d68f8a0d6986c8d4ce522ceb7b879489dd7",
+    "comparison": "reviews/Equi-Absolutely-Continuous-Paths.antigravity.comparison.md",
+    "comparison_sha256": "cbab45e069b15cb439eb2e5257865419993e81725ca25908d0fd3e63deeb89ae",
+    "reviewed_commit": "6bea3c87fcafef6d72ac5786c570f517f645f0f6",
+    "date": "2026-12-12T03:30:58+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a54e99a9352b87bd7c9f59d61d8507575999cb4a0378b5be78c08840a0366764",
+    "comparison": "reviews/Equi-Absolutely-Continuous-Paths.codex.comparison.md",
+    "comparison_sha256": "b65d100457d31f7f24b84b6056d4a9c4256671232950a9b5cad649cb2a6fced0",
+    "reviewed_commit": "9794938242d7dd89d096cc330fbc26f0c219d865",
+    "date": "2026-12-12T05:21:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "a00febb429700687c68566bf9be892b66ff88f53d4967663427b2f1bbf4b3688",
+    "comparison": "reviews/Equi-Absolutely-Continuous-Paths.codex.comparison.md",
+    "comparison_sha256": "15eff92a94e2ec1d4998de4ee75af4da6c0afb49cbc8fccccaf02c8b2424f0ed",
+    "reviewed_commit": "2600c94357edff90db5ae8340676647641ff830b",
+    "date": "2026-12-12T08:49:27+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "a00febb429700687c68566bf9be892b66ff88f53d4967663427b2f1bbf4b3688",
+    "comparison": "reviews/Equi-Absolutely-Continuous-Paths.antigravity.comparison.md",
+    "comparison_sha256": "b7efb326c69126fbc38066a870958cb34468ac3987ffff107781357e144f56bf",
+    "reviewed_commit": "3ce2d90d35bfa73d84153ac9b07ec8c08285b011",
+    "date": "2026-12-12T13:21:06+00:00"
+  }
+]

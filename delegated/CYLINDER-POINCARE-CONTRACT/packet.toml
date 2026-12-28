@@ -1,0 +1,10 @@
+id = "CYLINDER-POINCARE-CONTRACT"
+assigned_to = "codex"
+tasks = ["CYLINDER-POINCARE-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Cylinder-Spatial-Poincare-Wirtinger.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Poincare-Wirtinger.md",
+  "Challenges/AnalysisBase/Sobolev/CylinderPoincare.lean",
+  "Challenges/AnalysisBase/Sobolev/CylinderPoincare.json",
+  "delegated/CYLINDER-POINCARE-CONTRACT/REPORT.md",
+]

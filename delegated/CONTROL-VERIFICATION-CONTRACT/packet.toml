@@ -1,0 +1,12 @@
+id = "CONTROL-VERIFICATION-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["CONTROL-VERIFICATION-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Control/Legendre-Maximizer-Eq-Neg-Gradient.md",
+  "vault/PDEBase/Control/Verification-Subsolution-Action-Le.md",
+  "vault/PDEBase/Control/Verification-Theorem.md",
+  "Challenges/PDEBase/Control/Verification.lean",
+  "Challenges/PDEBase/Control/Verification.json",
+  "delegated/CONTROL-VERIFICATION-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.PeriodicIntegralBound",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.PeriodicIntegralBound",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.periodic_intervalIntegral_sub_mean_abs_le",
+    "AnalysisBase.FunctionalAnalysis.periodic_one_intervalIntegral_sub_mean_abs_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

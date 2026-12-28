@@ -1,0 +1,10 @@
+id = "MULTI-INDEX-TAYLOR"
+assigned_to = "antigravity"
+priority = 25
+tasks = ["MULTI-INDEX-TAYLOR"]
+allowed_paths = [
+  "lean/AnalysisBase/Holder/MultiIndexTaylor.lean",
+  "docs/proposals/MULTI-INDEX-TAYLOR.md",
+  "bibliography/proposed.bib",
+  "delegated/MULTI-INDEX-TAYLOR/REPORT.md",
+]

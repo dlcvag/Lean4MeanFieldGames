@@ -1,0 +1,558 @@
+slug = "GomesRicciardi2026"
+kind = "paper"
+title = "Time Dependent First-Order Mean Field Games with Neumann Boundary Conditions"
+citekey = "gomesTimeDependentFirstOrder2024"
+arxiv = "2310.11444"
+source_file = "literature/papers/GomesRicciardi2026/final_version.tex"
+source_sha256 = "5d1479733b76680bd2354ad31c2a21e0c0503564368cdde5d8942eb0ce7fdba3"
+inventory_file = ""
+reading_note = ""
+inventory_reviewed_at_sha = ""
+status = "partly-proved"
+notes = "Final version supplied by the author on 3 November 2026. Published in ESAIM COCV 32 (2026), paper 20; the arXiv preprint had the title Parabolic First-Order Mean Field Games with Neumann Boundary Conditions. Its bibliography file, mfgv6_nn.bib, was not supplied. On 15 December 2026 the status was changed from candidate to partly-proved: both halves of Theorem thm:mainalt are proved against the challenge and approved. Theorem thm:main, for a general domain, is not stated, and the rows of the definitions and assumptions don't yet name their notes."
+
+[[theorem]]
+label = "problem_mfg"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Problem 1 (lines 376 to 391): on a bounded Lipschitz domain $\\Omega$ with smooth data $f$, $H$, $u_T$, $m_0$, $j$, find $u$ in $L^1(0,T;W^{1,1}(\\Omega))$ and $m \\ge 0$ in $L^1$ solving the Hamilton-Jacobi equation $-u_t + H(x,\\nabla u) = f(t,x,m)$, the transport equation $m_t - \\mathrm{div}(m H_p(x,\\nabla u)) = 0$, $m(0)=m_0$, $u(T)=u_T$ and the flux condition $m H_p(x,\\nabla u)\\cdot\\nu = j$ on the lateral boundary. Used in the rectangular theorem, with $\\Omega$ a box. The formalization states it as the box version in the Spec of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "thm:main"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem thm:main (lines 420 to 431): the same existence and uniqueness on a smooth bounded domain, under Assumptions hp, hp2, hp3 and hp4. Not formalized. The design and the owner's answers of 18 November 2026 are in docs/drafts/GomesRicciardi2026/DESIGN-SMOOTH.md."
+
+[[theorem]]
+label = "def:F"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition of $F$ (lines 443 to 451): $F(t,x,m) = \\int_0^m f(t,x,s)\\,ds$ for $m \\ge 0$ and $+\\infty$ for $m < 0$, the primitive of the coupling. Used in the rectangular theorem."
+
+[[theorem]]
+label = "legtransF"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition of the conjugate $F^*(t,x,s) = \\sup_{m \\ge 0}\\{sm - F(t,x,m)\\}$ (lines 452 to 455) in the last variable. Used in the rectangular theorem."
+
+[[theorem]]
+label = "legtransH"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition of the conjugate $H^*(x,p^*) = \\sup_p\\{p\\cdot p^* - H(x,p)\\}$ (lines 456 to 460) and of the Lagrangian $L(x,p^*) = H^*(x,-p^*)$, which Definition 2.1 of a weak solution uses. Used in the rectangular theorem. Formalized as Hstar in the Spec of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "var1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Problem 2 (lines 463 to 473): minimize $\\mathcal I(v) = \\iint F^*(t,x,-v_t + H(x,\\nabla v)) - \\int v(0)m_0 - \\iint_{\\partial\\Omega} jv$ over the class $\\mathscr I$ of $C^1$ functions with $v(T) = u_T$. The primal problem of the duality. Used in the rectangular theorem."
+
+[[theorem]]
+label = "eq:Iset"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition of the class $\\mathscr I$ of $C^1$ functions on $Q_T$ with $v(T,\\cdot)=u_T$ (lines 466 to 469). Used in the rectangular theorem."
+
+[[theorem]]
+label = "var2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Problem 3 (lines 478 to 506): over the pairs $(m,w)$ in $L^1$ with $m \\ge 0$ solving $m_t + \\mathrm{div}\\, w = 0$, $m(0)=m_0$, $-w\\cdot\\nu = j$ in the distributional sense, minimize $\\mathcal M(m,w)$ built from $mL(x,w/m)$, $F$ and the data, with the convention for $m = 0$. The dual problem. Used in the rectangular theorem."
+
+[[theorem]]
+label = "either"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "The weak form (lines 487 to 492) of the continuity equation of Problem 3: for $\\xi \\in W^{1,\\infty}(Q_T)$ with $\\xi(T)=0$, $\\iint (m\\xi_t + w\\cdot\\nabla\\xi) + \\int \\xi(0)m_0 + \\iint_{\\partial\\Omega} j\\xi = 0$. Item 3 of Definition 2.1 refers to it, so it is needed to state the main theorems. Used in the rectangular theorem."
+
+[[theorem]]
+label = "lines 533 to 543"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Notation of Section 2.1: $Q_T$, $Q_t = [0,t]\\times\\Omega$, the parabolic boundary, the conjugate exponent $n' = n/(n-1)$ and the balls $B_r$. Needed to read the assumptions. Used in the rectangular theorem."
+
+[[theorem]]
+label = "hp:CC"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Preliminaries on the convex conjugate (lines 545 to 572): for a convex lower semicontinuous $\\Phi$ the conjugate is $\\Phi^*$, and when $\\Phi$ is differentiable and strictly convex $\\nabla\\Phi^* = (\\nabla\\Phi)^{-1}$, with the identity $\\Phi(\\nabla\\Phi^*(p)) + \\Phi^*(p) = \\nabla\\Phi^*(p)\\cdot p$. Followed by an example (lines 573 to 586) showing that strict convexity of $\\Phi$ alone does not give it for $\\Phi^*$. Used in the rectangular theorem."
+
+[[theorem]]
+label = "lem:strictHstar"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 2.1 (lines 588 to 590): if $\\Phi:\\mathbb R^N \\to \\mathbb R\\cup\\{+\\infty\\}$ is strictly convex and differentiable then $\\Phi^*$ is strictly convex. Used in the rectangular theorem. Proved as Hstar_strictConvexOn in ConjugateFacts.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "hp"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption 2.2 (lines 604 to 621), items 1 to 3: there are $q>1$, $r>1$, $C>0$ with $m_0$ continuous and nonnegative, $u_T \\in C^1(\\overline\\Omega)$, $j \\ge 0$ continuous; $H$ continuous, strictly convex and differentiable in $p$ with $C^{-1}|p|^r - C \\le H \\le C(|p|^r+1)$; $f$ continuous, strictly increasing in $m$ with $C^{-1}m^{q-1} - C \\le f \\le C(m^{q-1}+1)$. Used in the rectangular theorem."
+
+[[theorem]]
+label = "rem21"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Remark 2.3 (lines 631 to 642): consequences of Assumption 2.2: $H^*$ is strictly convex with $C^{-1}|p^*|^{r'} - C \\le H^* \\le C(|p^*|^{r'}+1)$, $F$ is strictly convex, and the growth bounds hp:FFstar on $F$ and $F^*$ hold for nonnegative arguments. The claim that $F^*$ is strictly convex is recorded as the finding GR-FSTAR-STRICT-CONVEXITY. Used in the rectangular theorem. Proved as Fstar_strictConvexOn and Fstar_strictMonoOn in CouplingFacts.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "hp:FFstar"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "The growth bounds (line 639) $C^{-1}m^q - C \\le F \\le C(m^q+1)$ and $C^{-1}s^{q'} - C \\le F^* \\le Cs^{q'} + C$ for $m, s \\ge 0$, part of Remark 2.3. Used in the rectangular theorem."
+
+[[theorem]]
+label = "lines 644 to 647"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "The normalization after Remark 2.3 (lines 644 to 647): adding a constant to $f$ and $H$ does not change the system, so one may assume $f \\ge 0$ and $H \\ge 0$, and then $F$ is nondecreasing in $m$. Used in the rectangular theorem. The formalization has it in Normalization.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "rem23"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Remark 2.4 (lines 648 to 658): $F^*$ is nondecreasing in $s$, $F \\ge f(t,x,0)m \\ge 0$, and $F^*(t,x,s) = 0$ for $s \\le f(t,x,0)$ (equation vanish_Fstar), and $F^* \\ge 0$ above it. Used in the rectangular theorem. Proved as Fstar_eq_zero_of_le in CouplingFacts.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "lines 664 to 672"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition of the oriented distance (lines 664 to 672): $d(x) = \\mathrm{dist}(x,\\partial\\Omega)$ in $\\Omega$ and $-\\mathrm{dist}(x,\\partial\\Omega)$ outside. Needed to state Assumption 2.5 through the tubular neighborhood. Not used in the rectangular theorem. Not formalized, as the formalization treats the box."
+
+[[theorem]]
+label = "def:tubular"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition of the sets $\\Omega^\\varepsilon = \\{d > -\\varepsilon\\}$ and $\\Omega_\\varepsilon = \\{d > \\varepsilon\\}$ (lines 673 to 677). Not used in the rectangular theorem."
+
+[[theorem]]
+label = "tubular"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition of the tubular neighborhood $\\Gamma_\\varepsilon = \\Omega^\\varepsilon \\setminus \\Omega_\\varepsilon$ of $\\partial\\Omega$ (lines 678 to 680), used in item 5 of Assumption 2.5. Not used in the rectangular theorem."
+
+[[theorem]]
+label = "projection"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Facts about the distance function on a $C^k$ domain (lines 681 to 692): $d$ is of class $C^k$ near the boundary, $\\nabla d = -\\nu$ at the projection, and the projection is $\\bar x = x - d(x)\\nabla d(x)$; for Lipschitz domains the projection need not be unique. Not used in the rectangular theorem."
+
+[[theorem]]
+label = "hp2"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption 2.5 (lines 695 to 710), items 4 to 7: $\\Omega$ is a convex bounded $C^2$ domain; near the boundary and for large $p$ the Hamiltonian depends only on $|p|$, $H = h(x,|p|)$; a Holder-type bound $|H(x,\\xi) - H(y,\\xi)| \\le C(1+|\\xi|)^\\theta|x-y|^\\varsigma$ with $\\theta(N+1) < r\\varsigma$ (item6.5); and $r > N(q-1)$ (item7). Only items item6.5 and item7 are used in the rectangular theorem, which replaces the other two by Assumption hprect. Formalized as HypothesisHolder and part of Hypothesis in the Spec of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "eq:daconvex"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "The convexity inequality $H(x,p) - H(x,q) \\le \\langle H_p(x,p), p-q\\rangle$ (line 727) and the formula $H_p = h_p(x,|p|)p/|p|$ for large $|p|$ (equation Hhp, line 731), with the remark that $h$ is strictly increasing in its second argument near the boundary. Used with item 5 and item 6 of Assumption 2.5. Not used in the rectangular theorem."
+
+[[theorem]]
+label = "hp3"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption 2.6 (lines 742 to 748), item 7: the data $m_0$ and $j$ are bounded above and away from zero, $1/C \\le m_0 \\le C$ in $\\Omega$ and $1/C \\le j \\le C$ on the lateral boundary. Used in the rectangular theorem. Formalized as HypothesisPositive in the Spec of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "hp4"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption 2.7 (lines 757 to 762), item 8: the growth exponents satisfy $r > Nq/(Nq+q-N)$, used for uniqueness. Used in the rectangular theorem. Formalized as HypothesisUniqueness in the Spec of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "lines 770 to 774"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "The example after Assumption 2.7 (lines 770 to 774): $H(x,p) = c(1+|p|^{r/2})^2 + \\varphi(x)$ and $f = \\tilde f(t,x)(1+m^q)$ with $c>0$, $\\tilde f$ continuous and bounded below by a positive constant, $\\varphi$ Lipschitz, which satisfies all the assumptions. Used in the rectangular theorem. The formalization has a non-vacuity check in NonVacuity.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "defmfg"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Definition 2.8 (lines 779 to 818), weak solution: a pair $(u,m)$ in $BV(Q_T)\\times L^q(Q_T)$ such that $u$ is a distributional subsolution of the Hamilton-Jacobi equation with $u(T) = u_T$ in the trace sense, the equation holds with the absolutely continuous part of $u_t$ almost everywhere on $\\{m>0\\}$, $m$ solves the transport equation in the sense of either, $(1+m)|\\nabla u|^r$ is integrable, and the energy identity dual_eq holds. Used in the rectangular theorem. Formalized as IsWeakSolution in the Spec of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "dual_eq"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "The energy identity (lines 811 to 817), item 5 of Definition 2.8: $\\int u(0)m_0 + \\iint_{\\partial\\Omega} ju = \\int m(T)u_T + \\iint [mL(x,w/m) + m\\alpha]$ with $w = -mH_p(x,\\nabla u)$ and $\\alpha = f(t,x,m)$. Used in the rectangular theorem."
+
+[[theorem]]
+label = "pro_1promfg"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.1 (lines 851 to 855): under Assumption 2.2 a minimizer $u$ of Problem 2 gives a continuous $m = F^*_s(t,x,-u_t+H(x,\\nabla u))$ such that $(u,m)$ solves Problem 1. Motivation of the variational approach. Not used in the rectangular theorem. Not formalized."
+
+[[theorem]]
+label = "stimamL1"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "The $L^1$ bound $\\|m\\|_{L^1(Q_T)} \\le T(\\|m_0\\|_{L^1} + \\|j\\|_{L^1})$ (line 908) for the density of Problem 3, from either with $\\xi = T-t$. Used in the rectangular theorem."
+
+[[theorem]]
+label = "prop_regM"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.2 (lines 913 to 918): under Assumption 2.2, if $(m,w)$ is admissible for Problem 3 with $\\mathcal M(m,w) < +\\infty$ then $m \\in L^q$ and $w \\in L^\\beta$ with $\\beta = qr/(qr-q+1)$. Used in the rectangular theorem. Proved in the finite-action form as finite_action_dual_data in PointwiseDual.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "bold"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Notation of space-time vectors (lines 964 to 971): $\\rho = (m,w)$, the space-time divergence and the gradient $D = (\\partial_t,\\nabla)$, so that the first equation of Problem 3 reads $\\mathrm{div}\\,\\rho = 0$. Used in the rectangular theorem."
+
+[[theorem]]
+label = "pro33"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 3.3 (lines 974 to 978): under Assumption 2.2, for $\\theta>1$ and $(m,w) \\in L^\\theta$ solving Problem 3, the time slice $m(t)$ is a well defined element of $(C^1(\\Omega))'$ for every $t \\in (0,T]$, through a normal trace. Used in the rectangular theorem. The formalization takes the formula as the definition of the pairing, see MassSlicesFormula.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "lines 1000 to 1007"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 3.4 (lines 1000 to 1007, unnumbered label): for $(m,w) \\in L^\\theta$ satisfying the continuity equation and $\\xi \\in W^{1,\\infty}(Q_T)$, the formula generalformula gives $\\iint_{Q_t}(m\\xi_t + w\\cdot\\nabla\\xi) + \\int \\xi(0)m_0 + \\iint j\\xi = \\int \\xi(t)\\,m(t,dx)$, and a similar one on $[t,T]$. Used in the rectangular theorem. Proved as generalformula in MassSlicesFormula.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "remark35"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Remark 3.5 (lines 1070 to 1093): when $m(T)$ is defined, $\\mathcal M$ can be written as $\\int u_T\\,m(T,dx) + \\iint[mL(x,w/m) + F]$, since $\\langle \\mathrm{tr}\\,\\rho, u_T\\rangle = \\iint w\\cdot\\nabla u_T$. Used in the rectangular theorem. Used in the formalization through the pairing terminalPairing of the Spec of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "duality"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 4.1 (lines 1108 to 1115): under Assumption 2.2, $\\mathcal M$ has a unique minimizer $(m,w)$ over $\\mathscr M$, with $m \\in L^q$ and $w \\in L^{qr/(qr-q+1)}$, and $\\inf_{\\mathscr I}\\mathcal I = -\\min_{\\mathscr M}\\mathcal M$. Used in the rectangular theorem. Proved as duality in DualityTheorem.lean of examples/GomesRicciardi2026; finding GR-DUALITY-HYPOTHESES concerns its hypotheses."
+
+[[theorem]]
+label = "dualityA"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 4.2 (lines 1122 to 1127): under Assumption 2.2, the duality relation inf I = - min M holds, by Fenchel-Rockafellar duality adapted from Cardaliaguet. Used in the rectangular theorem. Proved as dualityA in DualityTheorem.lean of examples/GomesRicciardi2026; see findings GR-DUALITY-HYPOTHESES and GR-DUALITY-TEST-CLASS."
+
+[[theorem]]
+label = "eq:rock"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "The Fenchel-Rockafellar identity (line 1204) used in the proof of Proposition 4.2, equating the infimum of $\\mathcal F + \\mathcal G$ with minus the minimum of $\\mathcal F^*(D^*\\cdot) + \\mathcal G^*(-\\cdot)$. Used in the rectangular theorem."
+
+[[theorem]]
+label = "dualityB"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 4.3 (lines 1269 to 1272): under Assumption 2.2, the minimizer of $\\mathcal M$ over $\\mathscr M$ is unique. Used in the rectangular theorem. Proved as dualityB in DualityUnique.lean of examples/GomesRicciardi2026; see finding GR-PERSPECTIVE-STRICT-CONVEXITY."
+
+[[theorem]]
+label = "var3"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Problem 4 (lines 1300 to 1319), the relaxed problem: over the pairs $(v,\\alpha)$ in $BV(Q_T)\\times L^{q'}(Q_T)$ with $\\nabla v \\in L^r$ and $-v_t + H(x,\\nabla v) \\le \\alpha$ in the sense of distributions (eq:distribution) and $v(T) \\le u_T$ in the trace sense, minimize $\\mathcal K(v,\\alpha) = \\iint F^*(t,x,\\alpha) - \\int v(0)m_0 - \\iint_{\\partial\\Omega} jv$. The class is called $\\mathscr K$. Used in the rectangular theorem. Formalized in RelaxedClass.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "lines 1321 to 1330"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Remark 5.1 (lines 1321 to 1330): the class $\\mathscr K$ can be defined on $[a,b]\\times A$, and the distributional inequality extends to test functions supported in $[0,T]\\times K$ for closed sets $K \\subseteq \\overline\\Omega$ (equation eq:local). Used in the rectangular theorem. The formalization has it in RelaxedLocal.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "thm:duality"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 5.2 (lines 1334 to 1340): under Assumptions 2.2 and 2.5, $\\inf_{\\mathscr K}\\mathcal K = \\inf_{\\mathscr I}\\mathcal I = -\\min_{\\mathscr M}\\mathcal M$, so Problem 4 relaxes Problem 2. Proof at lines 1731 to 1802. Used in the rectangular theorem. Proved as relaxationHolds_unconditional in BoundaryHolderCorollaries.lean of examples/GomesRicciardi2026; see finding GR-RELAXATION-FATOU."
+
+[[theorem]]
+label = "lem:regularization"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 5.3 (lines 1345 to 1348, proof to line 1670): under Assumptions 2.2 and 2.5, every $(v,\\alpha) \\in \\mathscr K$ is approximated, for each $\\varepsilon>0$, by pairs in $\\mathscr I\\times C^\\infty(Q_T)$ satisfying the inequalities classically, with convergence in $L^1\\times L^{q'}$ for $(v,\\alpha)$ and in $L^r$ for the gradient. The proof reflects across the boundary with the distance function, then mollifies. Not used in the rectangular theorem, which uses Lemma 9.2 instead. Not formalized for smooth domains; see RecoveryLemmaMain.lean of examples/GomesRicciardi2026 for the rectangular version."
+
+[[theorem]]
+label = "lem:holder"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 5.4 (lines 1676 to 1687): for $(v,\\alpha) \\in \\mathscr K([a,b]\\times V_1)$ and $V_0$ at distance at least $\\delta$ from $\\partial V_1$, $v(s,x) \\le v(t,x) + C(t-s)^\\kappa(\\|\\alpha\\|_{L^{q'}}+1)$ with $\\kappa = (r - N(q-1))/(N(q-1)(r-1)+rq) > 0$. Used in the rectangular theorem. Proved as lem_holder_smooth in RelaxedHolderSmooth.lean, and up to the boundary as boundaryHolder and lateralHolder, of examples/GomesRicciardi2026; see finding GR-HOLDER-UP-TO-BOUNDARY."
+
+[[theorem]]
+label = "cor:dual"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 5.5 (lines 1799 to 1807): for $(m,w) \\in \\mathscr M$ and $(v,\\alpha) \\in \\mathscr K$ under Assumptions 2.2 and 2.5, $\\int v(0)m_0 + \\iint_{\\partial\\Omega} jv \\le \\int m(T)u_T + \\iint[mL(x,w/m) + m\\alpha]$. Used in the rectangular theorem. Proved as dualInequalityHolds_unconditional in BoundaryHolderCorollaries.lean of examples/GomesRicciardi2026; see finding GR-COR-DUAL-FINITE-ACTION."
+
+[[theorem]]
+label = "pro:ex_relax"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 6.1 (lines 1846 to 1852): under Assumptions 2.2, 2.5 and 2.6, $\\mathcal K$ attains its minimum over $\\mathscr K$. Proof by a minimizing sequence of Lemma 5.3, compactness and a careful study of the boundary terms. Used in the rectangular theorem. Proved as exists_relaxed_minimizer_unconditional in LateralHolderCorollaries.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "lines 2001 to 2003"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Remark 6.2 (lines 2001 to 2003): the geometric assumptions on $\\Omega$ in Assumption 2.5 are not needed for Proposition 6.1 itself, only through Theorem 5.2 and Lemma 5.3. Used in the rectangular theorem."
+
+[[theorem]]
+label = "cor:strong_grad"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Corollary 6.3 (lines 2008 to 2015): under Assumptions 2.2, 2.5 and 2.6, a minimizer $(v,\\alpha)$ of $\\mathcal K$ is the limit, strongly in $L^1(W^{1,1})\\times L^{q'}\\times L^r$, of a minimizing sequence in $\\mathscr I\\times C^\\infty$, with $v(T)=u_T$ in the sense of traces and $v^n(0)\\rightharpoonup v(0)$ weakly in $L^1$. Used in the rectangular theorem. Proved as strong_recovery in StrongRecovery.lean of examples/GomesRicciardi2026, and the terminal trace by exists_relaxed_minimizer_terminal_eq in TerminalBarrierMin.lean; see finding GR-TERMINAL-TRACE."
+
+[[theorem]]
+label = "teo:ex_mfg"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 7.1 (lines 2047 to 2051): under Assumptions 2.2, 2.5, 2.6 and 2.7, for minimizers $(m,w)$ of Problem 3 and $(u,\\alpha)$ of Problem 4, $\\alpha = f(t,x,m)$ and $w = -mH_p(x,\\nabla u)$ almost everywhere on $\\{m>0\\}$, and $(u,m)$ is a weak solution in the sense of Definition 2.8. Used in the rectangular theorem. Proved as exists_weak_solution_of_terminalTrace and its unconditional form in the ExistenceMFG files of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "reverse"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Proposition 7.2 (lines 2164 to 2167): under Assumptions 2.2, 2.5 and 2.6, if $(u,m)$ is a weak solution of Problem 1 then with $\\alpha = f(t,x,m)$ and $w = -mH_p(x,\\nabla u)$ the pairs $(u,\\alpha)$ and $(m,w)$ are minimizers of Problems 4 and 3. Used in the rectangular theorem. Proved as reverse_unconditional and weak_minimizes_relaxed_unconditional in BoundaryHolderCorollaries.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "lem81"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 8.1 (lines 2231 to 2237): under Assumptions 2.2, 2.5, 2.6 and 2.7, for a weak solution $(u,m)$ the energy identity of Definition 2.8 holds on $Q_t$ for almost every $t \\in (0,T]$. Used in the rectangular theorem. Proved as local_energy in LocalEnergy.lean and slice_converge_simon in LocalEnergySimonMain.lean of examples/GomesRicciardi2026; see finding GR-LEM81-EXPONENT."
+
+[[theorem]]
+label = "uniq_var3"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Theorem 8.2 (lines 2276 to 2278): under Assumptions 2.2, 2.5, 2.6 and 2.7, two minimizers $(u,\\alpha)$ and $(v,\\beta)$ of Problem 4 satisfy $\\alpha = \\beta$ and $u = v$ almost everywhere on $\\{\\alpha > f(t,x,0)\\}$. The proof, to line 2335, treats ordered $u \\ge v$ first and then uses the maximum. Used in the rectangular theorem. Proved as ordered_unique, minimizers_agree and uniqueness_weak in the Uniqueness files of examples/GomesRicciardi2026; see finding GR-UNIQ-VAR3-SCOPE."
+
+[[theorem]]
+label = "hprect"
+required = true
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Assumption 9.1 (lines 2339 to 2348), items 9 and 10: $\\Omega$ is a box $\\prod_i (a_i,b_i)$ and $H(x,p)$ is even in each component $p_i$. Used in the rectangular theorem in place of items 4 and 5 of Assumption 2.5. Formalized as HypothesisEven in the Spec of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "ultimoremark"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Remark 9.2 (lines 2353 to 2355): items 4 and 5 of Assumption 2.5 are used only for Lemma 5.3, so all earlier results hold when they are replaced by Assumption 9.1. Used in the rectangular theorem, as its reduction."
+
+[[theorem]]
+label = "lem:regularization2"
+required = false
+note = ""
+correspondence = "not-stated"
+derivation = ""
+informal_note = "Lemma 9.3 (lines 2357 to 2360, proof to line 2408): Lemma 5.3 holds for a box under Assumption 2.2, Assumption 9.1 and items item6.5 and item7 of Assumption 2.5, by reflecting across the faces into $3^N$ boxes instead of through the distance function. Used in the rectangular theorem. Proved as recovery_lemma in RecoveryLemmaMain.lean of examples/GomesRicciardi2026."
+
+[[theorem]]
+label = "thm:mainalt"
+required = true
+note = "GR-Theorem-Mainalt-Existence"
+correspondence = "exact"
+derivation = ""
+informal_note = "Theorem thm:mainalt (lines 2410 to 2417), existence half: under Assumptions hp, hp3, hp4, hprect and items item6.5 and item7 of hp2, Problem problem_mfg on a box has a weak solution in the sense of Definition defmfg. The solution space printed at line 2413 is a misprint (row 5 of the misprint list); the challenge uses the space of Definition defmfg. Proved in examples/GomesRicciardi2026 as thm_mainalt_existence; the proof's departures from the printed argument are in docs/proposals/GR-SUMMARY.md, sections 4 and 5, all accepted by the owner on 24 November 2026."
+
+[[theorem]]
+label = "thm:mainalt"
+required = true
+note = "GR-Theorem-Mainalt-Uniqueness"
+correspondence = "exact"
+derivation = ""
+informal_note = "Theorem thm:mainalt (lines 2414 to 2416), uniqueness half: two weak solutions have the same density a.e., and the same value function a.e. on the set where the density is positive. Proved in examples/GomesRicciardi2026 as thm_mainalt_uniqueness."
+
+[[finding]]
+id = "GR-TERMINAL-TRACE"
+kind = "source-error"
+status = "open"
+where = "Corollary cor:strong_grad, the terminal trace, lines 2010 to 2036"
+summary = "The corollary states that a minimizer $(v,\\alpha)$ of the relaxed problem has $v(T) = u_T$ in the sense of traces. The argument passes to the limit in $\\int \\phi\\, dv^n_t$ for a test $\\phi(x)$ that does not vanish at $t = T$, while the convergence of the measures $v^n_t$ is only against tests supported in the open cylinder. The limit measure may charge $\\{T\\} \\times \\overline{\\Omega}$, and the displayed identity is then equivalent to the conclusion rather than a proof of it. The formalization proves the weaker claim the main theorem needs: some minimizer attains $u_T$, by the barrier $u_T - K(T-t)$ and the maximum of two subsolutions, as in Proposition 3.4 of Cardaliaguet's 2015 paper on weak solutions with local coupling."
+evidence = "Lines 2008 to 2036 of final_version.tex. The endpoint-defect identity is proved in the library (hasBoxBV_compactness_defect, boxBV_endpoint_defect_faces), and the barrier argument is exists_relaxed_minimizer_terminal_eq in examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/TerminalBarrierMin.lean. The owner accepted this route on 17 and 24 November 2026 (docs/SPEC_CHANGES.md, docs/GR_GU_QUESTIONS.md question 9)."
+convention_check = "The paper's notion of convergence in the sense of measures (used at line 2031) is not defined in the source to include tests that are nonzero at t = T, and no standing assumption rules out concentration of the time derivatives at t = T. Checked by reading lines 2008 to 2036 and the uses of the phrase in sections 3 and 5, on 17 November 2026 and again on 30 November 2026; not checked with the authors."
+
+[[finding]]
+id = "GR-FSTAR-STRICT-CONVEXITY"
+kind = "source-error"
+status = "open"
+where = "Remark rem21, lines 633 and 637, against Remark rem23, lines 648 to 656"
+summary = "Remark rem21 states that the conjugate $F^*$ is strictly convex in $s$, and Remark rem23 shows $F^*(t,x,s) = 0$ for $s \\le f(t,x,0)$. The two cannot both hold, as $F(m) = m^2/2$ with $F^*(s) = (s^+)^2/2$ shows. What holds, and what the formalization proves, is that $F^*$ is convex, strictly convex for $s > f(t,x,0)$ and strictly increasing for $s \\ge f(t,x,0)$. The proofs use only these."
+evidence = "Lines 630 to 656 of final_version.tex. Fstar_strictConvexOn, Fstar_strictMonoOn and Fstar_eq_zero_of_le in examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/CouplingFacts.lean."
+convention_check = "The source extends F by plus infinity for m < 0 (line 649), which is what makes F^* vanish on a half-line; no convention restricts the claim of strict convexity to a part of the line. Checked by reading lines 541 to 660 on 30 November 2026."
+
+[[finding]]
+id = "GR-LEM81-EXPONENT"
+kind = "source-error"
+status = "open"
+where = "Lemma lem81, proof, lines 2250 to 2256"
+summary = "The proof uses compactness in $L^1(0,T;L^p(\\Omega))$ for $p < rN/(N-r)$, which is meaningful only when $r < N$, while the hypotheses allow $r \\ge N$. With the usual reading that any finite $p$ is allowed when $r \\ge N$ the argument goes through, and the formalization handles both cases through the reciprocal form of the condition."
+evidence = "Lines 2250 to 2256 of final_version.tex. hp4_critical and slice_converge_simon in examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/LocalEnergySimonMain.lean."
+convention_check = "The source states no convention for the Sobolev exponent when r is at least N. The usual convention that the critical exponent is infinite in that case would supply the missing case; the finding records only that the source does not say so. Checked by reading lines 2231 to 2275 on 30 November 2026."
+
+[[finding]]
+id = "GR-HOLDER-UP-TO-BOUNDARY"
+kind = "source-error"
+status = "open"
+where = "Lemma lem:holder, lines 1676 to 1727, and its uses at lines 1765, 1886 to 1890 and 1965 to 1968"
+summary = "Lemma lem:holder is an interior estimate, for sets $V_0$ at positive distance $\\delta$ from the boundary of $V_1$, with a constant depending on $\\delta$, and $H$ is assumed only on $\\Omega$, so $V_1 \\subseteq \\Omega$. It is used up to the boundary of $\\Omega$ at three places. The formalization applies it to the even reflection of the pair across the faces of the box, which is how the owner reports the authors meant it, and extends $H(\\cdot,p)$ continuously to the closed box."
+evidence = "Lines 1676 to 1727, 1762 to 1774, 1886 to 1890 and 1965 to 1968 of final_version.tex. boundaryHolder and lateralHolder in BoundaryHolderMain.lean and LateralHolderMain.lean, and Hext in BoundaryHolderExtend.lean, under examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/. The owner confirmed the route on 24 November 2026 (docs/GR_GU_QUESTIONS.md, questions 10 and 11)."
+convention_check = "The statement of lem:holder asks dist(V_0, boundary of V_1) at least delta with C depending on delta, and nothing in the source extends the estimate to delta = 0 or says how the boundary is handled at the three uses. Checked by reading those lines on 30 November 2026."
+
+[[finding]]
+id = "GR-RELAXATION-FATOU"
+kind = "source-error"
+status = "open"
+where = "Theorem thm:duality, proof, lines 1745 to 1763"
+summary = "The proof applies Fatou's lemma to $-F^*(t,x,\\alpha^\\varepsilon)$ with the upper bound of $F^*$ from hp:FFstar. That bound depends on $\\varepsilon$, so the plain lemma does not apply; the step needs the form of Fatou's lemma with bounds converging in $L^1$, which holds here because $\\alpha^\\varepsilon \\to \\alpha$ in $L^{q'}$. The formalization proves convergence of $\\int F^*(\\alpha^\\varepsilon)$ by a Nemytskii estimate instead, which gives more than the limsup the proof needs."
+evidence = "Lines 1745 to 1763 of final_version.tex. tendsto_integral_Fstar in examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/ (the Relaxation files). The owner accepted the route on 24 November 2026 (docs/GR_GU_QUESTIONS.md, question 12)."
+convention_check = "The source cites Fatou's lemma without a form; the generalized form with converging bounds would supply the step, so this records an unstated step rather than a false claim. Checked by reading lines 1731 to 1802 on 30 November 2026."
+
+[[finding]]
+id = "GR-PERSPECTIVE-STRICT-CONVEXITY"
+kind = "source-error"
+status = "open"
+where = "Proposition dualityB, proof, lines 1276 to 1285"
+summary = "The proof of uniqueness of the minimizer of $\\mathcal{M}$ cites the strict convexity of the perspective function $m L(x, w/m)$. The perspective is positively homogeneous, so it is not strictly convex. The conclusion holds: where the densities differ the strict convexity of $F$ gives a strict inequality, and where they agree the perspective is strictly convex in $w$. The formalization closes the proof this way."
+evidence = "Lines 1270 to 1286 of final_version.tex. dualityB in examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/DualityUnique.lean."
+convention_check = "No convention of the source restricts strict convexity to a fixed density. Checked by reading lines 1268 to 1290 on 30 November 2026."
+
+[[finding]]
+id = "GR-DUALITY-HYPOTHESES"
+kind = "source-error"
+status = "open"
+where = "Theorem duality and Proposition dualityA, lines 1106 to 1268"
+summary = "The duality theorem is stated under Assumption hp only. Its proof uses facts hp does not give: that $m_0$ is integrable and $j$ bounded, so that the linear part of the primal functional is defined, and that the dual problem has a pair of finite action, which the Fenchel-Rockafellar theorem needs and the source does not exhibit. The formalization builds such a pair from $m_0 \\ge 1/C$ and $j \\le C$ of Assumption hp3, which the main theorem assumes."
+evidence = "Lines 1106 to 1268 of final_version.tex, Assumption hp at lines 604 to 621 and hp3 at lines 742 to 748. exists_competitor in DualityCompetitor.lean and duality in DualityTheorem.lean, under examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/. The owner accepted on 24 November 2026 (docs/GR_GU_QUESTIONS.md, questions 7 and 14)."
+convention_check = "Assumption hp (item1) makes m_0 only continuous and nonnegative on the open domain and j continuous and nonnegative on the lateral boundary, which does not give integrability or a bound; no standing assumption of section 4 adds them. Checked by reading lines 600 to 760 and 1100 to 1268 on 30 November 2026."
+
+[[finding]]
+id = "GR-DUALITY-TEST-CLASS"
+kind = "source-error"
+status = "open"
+where = "Proposition dualityA, proof, lines 1222 to 1236"
+summary = "The proof takes $\\bar\\xi \\in W^{1,\\infty}(Q_T)$ and sets $v_k = u_T + k\\bar\\xi$, then uses $v_k \\in \\mathscr{I}$; but $\\mathscr{I}$ consists of $C^1$ functions, so this needs $\\bar\\xi \\in C^1$. The formalization shows that $C^1$ tests suffice in the transport identity, by extension and mollification."
+evidence = "Lines 1222 to 1236 of final_version.tex. lipschitz_equation_of_c1 in the DualityLipschitz files of examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/. The owner accepted on 24 November 2026 (docs/GR_GU_QUESTIONS.md, question 14)."
+convention_check = "The class of the primal problem is defined with C^1 functions on the closed cylinder, and no convention of the source identifies it with Lipschitz functions. Checked by reading the definition of the primal class and lines 1222 to 1236 on 30 November 2026."
+
+[[finding]]
+id = "GR-UNIQ-VAR3-SCOPE"
+kind = "source-error"
+status = "open"
+where = "Theorem uniq_var3, lines 2276 to 2335"
+summary = "The theorem states $\\alpha = \\beta$ for two minimizers of the relaxed problem; the proof shows it on the set $\\{m > 0\\}$, which is all the main theorem uses. In the step with the maximum $z = \\max(u,v)$ (line 2312), the inequality $\\mathcal{K}(z,\\alpha) \\le \\mathcal{K}(u,\\alpha)$ also needs the lateral traces to be ordered, $z \\ge u$ on the lateral boundary, which the source does not state. The formalization proves the ordering of traces and states the theorem on $\\{m > 0\\}$."
+evidence = "Lines 2276 to 2335 of final_version.tex. minimizers_agree and lateralTraceOrder in the Uniqueness files of examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/, and HasBoxBV.lateral_nonneg in the library. The owner accepted on 24 November 2026 (docs/GR_GU_QUESTIONS.md, question 15)."
+convention_check = "The statement at line 2278 says alpha = beta with no restriction to a set; the restriction to the set alpha > f(t,x,0) is attached only to u = v. Checked by reading lines 2276 to 2335 on 30 November 2026."
+
+[[finding]]
+id = "GR-COR-DUAL-FINITE-ACTION"
+kind = "source-error"
+status = "open"
+where = "Corollary cor:dual, lines 1799 to 1840"
+summary = "The corollary is stated for every admissible $(m,w)$, but its right side contains $\\int m\\alpha$, which need not be defined unless $m \\in L^q$, as it is when $(m,w)$ has finite action. The proofs use the corollary only for pairs of finite action, and the formalization states it for those."
+evidence = "Lines 1799 to 1840 of final_version.tex. dualInequalityHolds_unconditional in examples/GomesRicciardi2026/lean/Papers/GomesRicciardi2026/BoundaryHolderCorollaries.lean. The owner accepted on 24 November 2026 (docs/GR_GU_QUESTIONS.md, question 18)."
+convention_check = "The admissible class of the dual problem asks the transport equation and nonnegativity, not m in L^q; integrability follows only from finite action (Proposition prop_regM). Checked by reading the definition of the class and lines 1799 to 1840 on 30 November 2026."

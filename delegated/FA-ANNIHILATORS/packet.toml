@@ -1,0 +1,8 @@
+id = "FA-ANNIHILATORS"
+assigned_to = "antigravity"
+tasks = ["FA-ANNIHILATORS"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/Annihilators.lean",
+  "docs/proposals/FA-ANNIHILATORS.md",
+  "delegated/FA-ANNIHILATORS/REPORT.md",
+]

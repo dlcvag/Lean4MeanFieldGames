@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c534f622dedb406f0d7dcb26250d8280a59d0379493577a0c1751d796d1d1e37",
+    "comparison": "reviews/Effective-Hamiltonian-Characterization.codex.comparison.md",
+    "comparison_sha256": "76b90adf41f1523e09f197728bff696ebdcefcbbfaf3eea97d71c7cfdc958212",
+    "reviewed_commit": "b4a5112d18ed094cffe1e0d008f9c303443cd956",
+    "date": "2026-12-11T09:22:36+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "c534f622dedb406f0d7dcb26250d8280a59d0379493577a0c1751d796d1d1e37",
+    "comparison": "reviews/Effective-Hamiltonian-Characterization.antigravity.comparison.md",
+    "comparison_sha256": "11bcbacd888bc9eabf0272c2d6fed9788ee03e11a53ebb3bfe298e30279e99f2",
+    "reviewed_commit": "f56577507825e67c376371fe6756bdf1e65a8371",
+    "date": "2026-12-11T11:47:06+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+id = "FP-CLASSICAL-BASICS-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["FP-CLASSICAL-BASICS-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/FokkerPlanck/Transport-Mass-Conservation.md",
+  "vault/PDEBase/FokkerPlanck/Fokker-Planck-Mass-Conservation.md",
+  "vault/PDEBase/FokkerPlanck/Transport-Positivity-Preservation.md",
+  "vault/PDEBase/FokkerPlanck/Fokker-Planck-Positivity-Preservation.md",
+  "Challenges/PDEBase/FokkerPlanck/ClassicalBasics.lean",
+  "Challenges/PDEBase/FokkerPlanck/ClassicalBasics.json",
+  "delegated/FP-CLASSICAL-BASICS-CONTRACT/REPORT.md",
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e62a13d77addaf50ea39db31ea80414bbaa593ecc63e2ca3942dfb1aefccb546",
+    "comparison": "reviews/Periodic-Action-Minimizer-Regularity.codex.comparison.md",
+    "comparison_sha256": "4810ef83b4d271149529391ae1e7196970a2087440efd6a0dc56306dd930731c",
+    "reviewed_commit": "e05186202d26cd08bd4dcf6fd89af92db150c87f",
+    "date": "2026-12-13T02:28:34+00:00"
+  }
+]

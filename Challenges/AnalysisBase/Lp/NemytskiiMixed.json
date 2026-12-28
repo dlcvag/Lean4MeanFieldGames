@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.NemytskiiMixed",
+  "solution_module": "AnalysisBase.Lp.NemytskiiMixed",
+  "theorem_names": [
+    "AnalysisBase.Lp.memLp_nemytskii_mixed_vec",
+    "AnalysisBase.Lp.tendsto_nemytskii_mixed_vec",
+    "AnalysisBase.Lp.memLp_nemytskii_mixed_nonneg_vec",
+    "AnalysisBase.Lp.tendsto_nemytskii_mixed_nonneg_vec",
+    "AnalysisBase.Lp.memLp_nemytskii_mixed",
+    "AnalysisBase.Lp.tendsto_nemytskii_mixed",
+    "AnalysisBase.Lp.memLp_nemytskii_mixed_nonneg",
+    "AnalysisBase.Lp.tendsto_nemytskii_mixed_nonneg"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

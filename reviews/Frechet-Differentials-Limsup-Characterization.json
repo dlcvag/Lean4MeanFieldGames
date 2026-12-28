@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "eb00f928ca5de537267bf3047a0b3125dffc4b2e48af7e88190ffc447ab69cc9",
+    "comparison": "reviews/Frechet-Differentials-Limsup-Characterization.comparison.md",
+    "comparison_sha256": "e0166cef27f76dd4baa1f75d28590569dfba8a5080971cb7dd0fec1748d6796b",
+    "reviewed_commit": "a14241ed4159c5b953658eb9681888fc22a52f1e",
+    "date": "2026-11-30T08:22:46+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "eb00f928ca5de537267bf3047a0b3125dffc4b2e48af7e88190ffc447ab69cc9",
+    "comparison": "reviews/Frechet-Differentials-Limsup-Characterization.codex.comparison.md",
+    "comparison_sha256": "839269730222438c3d807617b1afa46d80b08ab3d277abd2833417b7d985adf0",
+    "reviewed_commit": "0608455ea5e2a2bb482f256124a02678f009ca78",
+    "date": "2026-12-04T13:26:58+00:00"
+  }
+]

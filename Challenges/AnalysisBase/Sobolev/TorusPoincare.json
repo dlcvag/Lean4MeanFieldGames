@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusPoincare",
+  "solution_module": "AnalysisBase.Sobolev.TorusPoincare",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.TorusPoincare.smooth_poincare_one",
+    "AnalysisBase.Sobolev.TorusPoincare.smooth_poincare_power",
+    "AnalysisBase.Sobolev.TorusPoincare.smooth_poincare"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,10 @@
+id = "PHO-P-HARMONIC-C1ALPHA"
+assigned_to = "antigravity"
+priority = 166
+tasks = ["PHO-P-HARMONIC-C1ALPHA"]
+allowed_paths = [
+  "lean/PDEBase/Elliptic/PHarmonicC1Alpha.lean",
+  "docs/proposals/PHO-P-HARMONIC-C1ALPHA.md",
+  "bibliography/proposed.bib",
+  "delegated/PHO-P-HARMONIC-C1ALPHA/REPORT.md"
+]

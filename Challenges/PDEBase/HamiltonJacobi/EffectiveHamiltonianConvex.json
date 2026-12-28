@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.EffectiveHamiltonianConvex",
+  "solution_module": "PDEBase.HamiltonJacobi.EffectiveHamiltonianConvex",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.isGLB_effectiveHamiltonian",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.effectiveHamiltonian_eq_iInf_iSup",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.convexOn_effectiveHamiltonian",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.isLeast_effectiveHamiltonian_ae",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.effectiveHamiltonian_neg",
+    "PDEBase.HamiltonJacobi.isPeriodicCoerciveHamiltonian_half_sq_sub",
+    "PDEBase.HamiltonJacobi.effectiveHamiltonian_half_sq_sub"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

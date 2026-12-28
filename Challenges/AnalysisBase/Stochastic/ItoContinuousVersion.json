@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.ItoContinuousVersion",
+  "solution_module": "AnalysisBase.Stochastic.ItoContinuousVersion",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_continuousOn_itoIntegral",
+    "AnalysisBase.Stochastic.martingale_itoIntegral",
+    "AnalysisBase.Stochastic.measure_sup_itoIntegral_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

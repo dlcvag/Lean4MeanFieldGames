@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cbbaccbd0b1f5a80043579bfc04625f25062eeea92b350ddb61dd66c1121172f",
+    "comparison": "reviews/Strongly-Monotone-Gateaux-Strict-Convex-Coercive.comparison.md",
+    "comparison_sha256": "a456f9000282fd99337500e0b517b1f693aab517891ad7f79604ada1079aa7ca",
+    "reviewed_commit": "4c291b871fd88be059252997c6a8757b083552a5",
+    "date": "2026-11-29T03:04:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "cbbaccbd0b1f5a80043579bfc04625f25062eeea92b350ddb61dd66c1121172f",
+    "comparison": "reviews/Strongly-Monotone-Gateaux-Strict-Convex-Coercive.claude.comparison.md",
+    "comparison_sha256": "1733c7e2a9bb76702286b238fdd48cdc1084f8d10b741d9b951e345b6982c72b",
+    "reviewed_commit": "454ecf6d7a9d4163c935176cb8d5fc6439857383",
+    "date": "2026-11-29T15:10:30+00:00"
+  }
+]

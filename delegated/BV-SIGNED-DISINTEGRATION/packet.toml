@@ -1,0 +1,8 @@
+id = "BV-SIGNED-DISINTEGRATION"
+assigned_to = "codex"
+tasks = ["BV-SIGNED-DISINTEGRATION"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/SignedDisintegration.lean",
+  "docs/proposals/BV-SIGNED-DISINTEGRATION.md",
+  "delegated/BV-SIGNED-DISINTEGRATION/REPORT.md",
+]

@@ -1,0 +1,9 @@
+id = "TRAN-ISAACS-HAMILTONIANS"
+assigned_to = "antigravity"
+priority = 112
+tasks = ["TRAN-ISAACS-HAMILTONIANS"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/IsaacsHamiltonians.lean",
+  "docs/proposals/TRAN-ISAACS-HAMILTONIANS.md",
+  "delegated/TRAN-ISAACS-HAMILTONIANS/REPORT.md"
+]

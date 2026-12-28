@@ -1,0 +1,9 @@
+id = "TRAN-SUP-CONVOLUTION-SUBSOLUTION"
+assigned_to = "antigravity"
+priority = 109
+tasks = ["TRAN-SUP-CONVOLUTION-SUBSOLUTION"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/SupConvolutionSubsolution.lean",
+  "docs/proposals/TRAN-SUP-CONVOLUTION-SUBSOLUTION.md",
+  "delegated/TRAN-SUP-CONVOLUTION-SUBSOLUTION/REPORT.md"
+]

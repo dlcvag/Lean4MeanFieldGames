@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.MaximalFunction",
+  "solution_module": "AnalysisBase.Lp.MaximalFunction",
+  "theorem_names": [
+    "AnalysisBase.Lp.hardy_littlewood_weak_type",
+    "AnalysisBase.Lp.hardy_littlewood_strong_type",
+    "AnalysisBase.Lp.lebesgue_differentiation_theorem"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

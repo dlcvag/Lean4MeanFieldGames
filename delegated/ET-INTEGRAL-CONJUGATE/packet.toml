@@ -1,0 +1,9 @@
+id = "ET-INTEGRAL-CONJUGATE"
+assigned_to = "antigravity"
+priority = 70
+tasks = ["ET-INTEGRAL-CONJUGATE"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/IntegralConjugate.lean",
+  "docs/proposals/ET-INTEGRAL-CONJUGATE.md",
+  "delegated/ET-INTEGRAL-CONJUGATE/REPORT.md"
+]

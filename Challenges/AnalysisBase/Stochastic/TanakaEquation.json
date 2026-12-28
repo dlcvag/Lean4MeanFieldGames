@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.TanakaEquation",
+  "solution_module": "AnalysisBase.Stochastic.TanakaEquation",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.exists_isContinuousItoProcess_tanaka",
+    "AnalysisBase.Stochastic.exists_weak_solution_tanaka",
+    "AnalysisBase.Stochastic.isFilteredPreBrownianReal_of_tanaka",
+    "AnalysisBase.Stochastic.map_eq_map_of_tanaka",
+    "AnalysisBase.Stochastic.not_exists_strong_solution_tanaka"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

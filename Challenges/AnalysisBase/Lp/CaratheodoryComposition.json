@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.CaratheodoryComposition",
+  "solution_module": "AnalysisBase.Lp.CaratheodoryComposition",
+  "theorem_names": [
+    "AnalysisBase.Lp.aestronglyMeasurable_sections_nonnegative_density",
+    "AnalysisBase.Lp.aestronglyMeasurable_gradient_sections",
+    "AnalysisBase.Lp.aestronglyMeasurable_nemytskii_euclidean"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "objection",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d4a7ba0449628431f5cf96fbf4d33c3f02df8a1b73ba9c76787988381ebd2492",
+    "comparison": "reviews/Box-C1-Poincare-Wirtinger.comparison.md",
+    "comparison_sha256": "d7df2893eba62b366bab41180b49d4859ddb379d755702cd990748de05bcbaa8",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d4a7ba0449628431f5cf96fbf4d33c3f02df8a1b73ba9c76787988381ebd2492",
+    "comparison": "reviews/Box-C1-Poincare-Wirtinger.antigravity.comparison.md",
+    "comparison_sha256": "99f71b760454452739fad0785d7512e3f50633f62008da8c54fefdb9a4638a0f",
+    "reviewed_commit": "a2c189c343634e9ff1e2e3911874a56e4f32764e",
+    "date": "2026-11-28T03:30:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d4a7ba0449628431f5cf96fbf4d33c3f02df8a1b73ba9c76787988381ebd2492",
+    "comparison": "reviews/Box-C1-Poincare-Wirtinger.antigravity.comparison.md",
+    "comparison_sha256": "9bbafb989ec3ae28fa76e863dcfccf11cc546084cd81fcec027f5b2f7bb364cb",
+    "reviewed_commit": "5e30963183591c7d202aac53dde1cb3af26c0aec",
+    "date": "2026-12-04T05:45:37+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d4a7ba0449628431f5cf96fbf4d33c3f02df8a1b73ba9c76787988381ebd2492",
+    "comparison": "reviews/Box-C1-Poincare-Wirtinger.comparison.md",
+    "comparison_sha256": "f52ecd3ab1d1b6f7350a9846713cedded2bed49b6d0e73dfe9e895cd70d6b73c",
+    "reviewed_commit": "1d5063afd1926b9ac1e73179f9f0edccccf18c6f",
+    "date": "2026-12-04T06:50:03+00:00"
+  }
+]

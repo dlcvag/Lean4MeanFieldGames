@@ -1,0 +1,61 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "4f16750a066a9521296de91adfff023386da52ef54a1224846e4e177c1c6b0cf",
+    "comparison": "reviews/Infimal-Convolution-Subgradient.comparison.md",
+    "reviewed_commit": "ee1884fbea952985733341d5f0d3a6af70b6ebda",
+    "date": "2026-11-04T03:51:06+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "4f16750a066a9521296de91adfff023386da52ef54a1224846e4e177c1c6b0cf",
+    "date": "2026-11-04T04:00:05+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "79ee2692c6303ed4586a199fad7e0b813e52cfebfe8203d2bb3216cd28eb383e",
+    "comparison": "reviews/Infimal-Convolution-Subgradient.comparison.md",
+    "reviewed_commit": "75fce4ba023a52ebc73d5d96fa4965689d5996ad",
+    "date": "2026-11-10T14:25:45+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "79ee2692c6303ed4586a199fad7e0b813e52cfebfe8203d2bb3216cd28eb383e",
+    "comparison": "reviews/Infimal-Convolution-Subgradient.codex.comparison.md",
+    "comparison_sha256": "713e318a883eb1637d24318a8773bcaa1a101b90f12c08e7cbe5e2efc067cd45",
+    "reviewed_commit": "754ca74f5174ef13140874cc7e2a40eb22fc60c9",
+    "date": "2026-11-27T07:44:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "79ee2692c6303ed4586a199fad7e0b813e52cfebfe8203d2bb3216cd28eb383e",
+    "comparison": "reviews/Infimal-Convolution-Subgradient.codex.comparison.md",
+    "comparison_sha256": "7510ecfbe72eac6b16ce652ff5fc6348c052a089dc296914c2147db0f58e6447",
+    "reviewed_commit": "85bda91e2067a4fa8372da86e3bcd8991eb853eb",
+    "date": "2026-11-27T18:42:03+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "79ee2692c6303ed4586a199fad7e0b813e52cfebfe8203d2bb3216cd28eb383e",
+    "comparison": "reviews/Infimal-Convolution-Subgradient.codex.comparison.md",
+    "comparison_sha256": "ea58a567269230089f7be32f2e5f2e4ae3b1f87296a09d75d6903fe3d2cc98fe",
+    "reviewed_commit": "ce05c18e6f87b5a1a1093efe47f500049d8916dc",
+    "date": "2026-12-08T19:36:21+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.DistanceLevelSets",
+  "solution_module": "AnalysisBase.GeometricMeasure.DistanceLevelSets",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.ae_differentiableAt_and_norm_fderiv_infDist_eq_one",
+    "AnalysisBase.GeometricMeasure.lintegral_euclideanHausdorffMeasure_levelSet_infDist"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

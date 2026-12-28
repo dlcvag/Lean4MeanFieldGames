@@ -1,0 +1,9 @@
+id = "CONTROL-EULER-LAGRANGE"
+assigned_to = "antigravity"
+priority = 37
+tasks = ["CONTROL-EULER-LAGRANGE"]
+allowed_paths = [
+  "lean/PDEBase/Control/EulerLagrange.lean",
+  "docs/proposals/CONTROL-EULER-LAGRANGE.md",
+  "delegated/CONTROL-EULER-LAGRANGE/REPORT.md"
+]

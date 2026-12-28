@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.TorusChainRule",
+  "solution_module": "AnalysisBase.Sobolev.TorusChainRule",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.torus_gradient_eq_zero_on_level_set",
+    "AnalysisBase.Sobolev.torus_gradient_eq_zero_on_null_preimage",
+    "AnalysisBase.Sobolev.torus_lipschitz_chain_rule"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

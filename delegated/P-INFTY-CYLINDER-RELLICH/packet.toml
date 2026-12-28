@@ -1,0 +1,17 @@
+id = "P-INFTY-CYLINDER-RELLICH"
+assigned_to = "codex"
+priority = 30
+model = "gpt-6-astra"
+effort = "ultra"
+tasks = ["P-INFTY-CYLINDER-RELLICH"]
+allowed_paths = [
+  "Challenges/AnalysisBase/Sobolev/CylinderRellich.lean",
+  "lean/AnalysisBase/Sobolev/CylinderRellich.lean",
+  "lean/AnalysisBase/Sobolev/CylinderSmoothing.lean",
+  "lean/AnalysisBase/Sobolev/CylinderRellichEndpoint.lean",
+  "vault/AnalysisBase/Sobolev/Cylinder-Rellich-Subsequence.md",
+  "docs/SPEC_CHANGES.md",
+  "delegated/P-INFTY-CYLINDER-RELLICH/REPORT.md",
+]
+writes_statements = true
+writes_statements_reason = "Owner rulings R12 and R15 (pending_decisions.md): drop the p ≠ ∞ exclusion from the existing statement, with the change logged in docs/SPEC_CHANGES.md."

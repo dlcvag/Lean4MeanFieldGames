@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7edafb92ea9d3215412c2f2b068faa30a3392ba8f333089873c36cfb1704bc2b",
+    "comparison": "reviews/Coarea-Integration-Over-Level-Sets.codex.comparison.md",
+    "comparison_sha256": "3288ac04c51994f43053c5ac69f553ce4b0efc2052953edfba8c567c8de39e2e",
+    "reviewed_commit": "921108a3623d509a1adf8d9db10a9e4b6782d58c",
+    "date": "2026-12-17T03:01:01+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "7edafb92ea9d3215412c2f2b068faa30a3392ba8f333089873c36cfb1704bc2b",
+    "comparison": "reviews/Coarea-Integration-Over-Level-Sets.antigravity.comparison.md",
+    "comparison_sha256": "549dbbf21a829877640a21b2fe3e0d27df2da06eeec7072da898190bca1e6bfb",
+    "reviewed_commit": "e3069a53ad3175b6e110ab4a040dbf3c6b3474c1",
+    "date": "2026-12-17T03:38:57+00:00"
+  }
+]

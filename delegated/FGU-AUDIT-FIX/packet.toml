@@ -1,0 +1,6 @@
+id = "FGU-AUDIT-FIX"
+assigned_to = "codex"
+tasks = ["FGU-AUDIT-FIX"]
+allowed_paths = [
+  "delegated/FGU-AUDIT-FIX/REPORT.md",
+]

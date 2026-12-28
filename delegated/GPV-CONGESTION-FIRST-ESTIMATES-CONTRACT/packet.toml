@@ -1,0 +1,16 @@
+id = "GPV-CONGESTION-FIRST-ESTIMATES-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GPV-CONGESTION-FIRST-ESTIMATES-CONTRACT"]
+allowed_paths = [
+  "vault/MFG/TimeDependentExistence/GPV-Proposition-9-6.md",
+  "vault/MFG/TimeDependentExistence/GPV-Proposition-9-7.md",
+  "vault/MFG/TimeDependentExistence/GPV-Corollary-9-8.md",
+  "vault/MFG/TimeDependentExistence/GPV-Proposition-9-9.md",
+  "vault/MFG/TimeDependentExistence/GPV-Proposition-9-10.md",
+  "Challenges/MFG/TimeDependentExistence/CongestionBounds.lean",
+  "Challenges/MFG/TimeDependentExistence/CongestionBounds.json",
+  "Challenges/MFG/TimeDependentExistence/CongestionIntegralBounds.lean",
+  "Challenges/MFG/TimeDependentExistence/CongestionIntegralBounds.json",
+  "delegated/GPV-CONGESTION-FIRST-ESTIMATES-CONTRACT/REPORT.md",
+]

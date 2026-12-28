@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenges.PDEBase.HamiltonJacobi.DiscountedCellEstimates",
+  "solution_module": "PDEBase.HamiltonJacobi.DiscountedCellEstimates",
+  "theorem_names": [
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.discounted_lipschitz_in_p",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.exists_discounted_rate_uniform",
+    "PDEBase.HamiltonJacobi.IsPeriodicCoerciveHamiltonian.existsUnique_discounted_solution",
+    "PDEBase.HamiltonJacobi.continuous_discountedCellSolution",
+    "PDEBase.HamiltonJacobi.isBounded_range_discountedCellSolution",
+    "PDEBase.HamiltonJacobi.isStaticViscositySolution_discountedCellSolution",
+    "PDEBase.HamiltonJacobi.eq_discountedCellSolution",
+    "PDEBase.HamiltonJacobi.isPeriodic_discountedCellSolution",
+    "PDEBase.HamiltonJacobi.discountedCellSolution_lipschitz_in_p",
+    "PDEBase.HamiltonJacobi.exists_discountedCellSolution_rate_uniform"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

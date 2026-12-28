@@ -1,0 +1,8 @@
+id = "BV-BOX-COMPACTNESS"
+assigned_to = "antigravity"
+tasks = ["BV-BOX-COMPACTNESS"]
+allowed_paths = [
+  "lean/AnalysisBase/BoundedVariation/BoxCompactness.lean",
+  "docs/proposals/BV-BOX-COMPACTNESS.md",
+  "delegated/BV-BOX-COMPACTNESS/REPORT.md",
+]

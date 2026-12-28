@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.PDEBase.Control.MinimizerSpeedBound",
+  "solution_module": "PDEBase.Control.MinimizerSpeedBoundTorus",
+  "theorem_names": [
+    "PDEBase.Control.minimizer_speed_bound",
+    "PDEBase.Control.minimizer_speed_bound_torus"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

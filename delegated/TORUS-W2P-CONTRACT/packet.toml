@@ -1,0 +1,21 @@
+id = "TORUS-W2P-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["TORUS-W2P-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Torus-Smooth-Partial-Deriv-Comm.md",
+  "vault/AnalysisBase/Sobolev/Torus-Weak-Hessian-And-Laplacian-Uniqueness.md",
+  "vault/AnalysisBase/Sobolev/Torus-W2p-Space-And-Norm.md",
+  "vault/AnalysisBase/Sobolev/Torus-W2p-Constructors-And-Smooth-Embedding.md",
+  "vault/AnalysisBase/Sobolev/Torus-W2p-Limits-Reflexivity-And-Compactness.md",
+  "vault/AnalysisBase/Sobolev/Torus-W2p-Exponent-Inclusion.md",
+  "vault/AnalysisBase/Sobolev/Torus-W2p-Distributional-Laplacian.md",
+  "vault/AnalysisBase/Sobolev/Torus-Smooth-Convolution-Properties-And-Young-Lp.md",
+  "vault/AnalysisBase/Sobolev/Torus-Mollifier-Family-And-Convergence.md",
+  "vault/AnalysisBase/Sobolev/Torus-Mollifier-Weak-Derivatives-And-Sobolev-Density.md",
+  "Challenges/AnalysisBase/Sobolev/TorusW2p.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusW2p.json",
+  "Challenges/AnalysisBase/Sobolev/TorusMollifier.lean",
+  "Challenges/AnalysisBase/Sobolev/TorusMollifier.json",
+  "delegated/TORUS-W2P-CONTRACT/REPORT.md",
+]

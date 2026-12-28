@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.BoundedVariation.RectangleLimit",
+  "solution_module": "AnalysisBase.BoundedVariation.RectangleLimit",
+  "theorem_names": [
+    "AnalysisBase.BoundedVariation.tendsto_integral_mul_deriv_t_of_zero_trace",
+    "AnalysisBase.BoundedVariation.tendsto_integral_mul_deriv_x_of_zero_trace",
+    "AnalysisBase.BoundedVariation.exists_traces_and_tendsto_integral_mul_deriv_of_memBV"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

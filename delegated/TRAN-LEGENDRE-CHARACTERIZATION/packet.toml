@@ -1,0 +1,10 @@
+id = "TRAN-LEGENDRE-CHARACTERIZATION"
+assigned_to = "antigravity"
+priority = 110
+tasks = ["TRAN-LEGENDRE-CHARACTERIZATION"]
+allowed_paths = [
+  "lean/AnalysisBase/Convex/LegendreCharacterizationLemmas.lean",
+  "lean/AnalysisBase/Convex/LegendreCharacterization.lean",
+  "docs/proposals/TRAN-LEGENDRE-CHARACTERIZATION.md",
+  "delegated/TRAN-LEGENDRE-CHARACTERIZATION/REPORT.md"
+]

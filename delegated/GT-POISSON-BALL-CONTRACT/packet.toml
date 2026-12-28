@@ -1,0 +1,13 @@
+id = "GT-POISSON-BALL-CONTRACT"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["GT-POISSON-BALL-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Elliptic/GT-Poisson-Integral-Ball-Rescaling.md",
+  "vault/PDEBase/Elliptic/GT-Poisson-Integral-Dirichlet-Ball.md",
+  "vault/PDEBase/Elliptic/GT-Poisson-Integral-Formula-Ball.md",
+  "vault/PDEBase/Elliptic/GT-Dirichlet-Ball-Existence-Uniqueness.md",
+  "Challenges/PDEBase/Elliptic/PoissonBall.lean",
+  "Challenges/PDEBase/Elliptic/PoissonBall.json",
+  "delegated/GT-POISSON-BALL-CONTRACT/REPORT.md",
+]

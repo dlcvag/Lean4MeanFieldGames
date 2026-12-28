@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenges.MFG.Weak.PowerGrowthAprioriSplit",
+  "solution_module": "MFG.Weak.PowerGrowthAprioriSplit",
+  "theorem_names": [
+    "MFG.Weak.PowerGrowth.uniform_estimates_split_of_regularizer",
+    "MFG.Weak.PowerGrowth.uniform_estimates_split"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

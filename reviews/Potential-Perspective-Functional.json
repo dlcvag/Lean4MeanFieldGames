@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "f88a1bc4d1cb08833918372de248521997afda8b6ead825cd11ef7e9271e29d0",
+    "comparison": "reviews/Potential-Perspective-Functional.comparison.md",
+    "comparison_sha256": "d60b2711aa1efb883f7a9764a1863af51d3030b2245205a4022553d57ae4888a",
+    "reviewed_commit": "b5a7a47f1319a5865eee510a39b8bc607fc838ca",
+    "date": "2026-11-28T07:51:20+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "f88a1bc4d1cb08833918372de248521997afda8b6ead825cd11ef7e9271e29d0",
+    "comparison": "reviews/Potential-Perspective-Functional.codex.comparison.md",
+    "comparison_sha256": "aeaa14afcfc2a2aa92c807912f12a6d77c2e1ea4ca38d7ac91fbdab1653799bd",
+    "reviewed_commit": "0cf9b5f0abe38de87d2d838ee977df2ddfbe45b2",
+    "date": "2026-11-30T04:59:22+00:00"
+  }
+]

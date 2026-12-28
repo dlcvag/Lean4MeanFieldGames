@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-sonnet-panel",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "d9b5f9bac2105b7c0849015bfd781f62eed41c187a6134375322130622b05d06",
+    "comparison": "reviews/BV-Box-Compactness.comparison.md",
+    "comparison_sha256": "45a1324704439405729360c716f02be7a0babb7b0abf07a4392f70586e6e8f3a",
+    "reviewed_commit": "d45dbde617edc097612a088a18c79761b9fa0620",
+    "date": "2026-11-22T10:25:13+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d9b5f9bac2105b7c0849015bfd781f62eed41c187a6134375322130622b05d06",
+    "comparison": "reviews/BV-Box-Compactness.antigravity.comparison.md",
+    "comparison_sha256": "96633f31b4bf17c3f4e2a0136ae42f5c9528fc7075aacfe6acd0660e51e5ed3a",
+    "reviewed_commit": "4848f949bfec9a0463914cf1a5a88f1d45feb281",
+    "date": "2026-11-24T19:39:07+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "d9b5f9bac2105b7c0849015bfd781f62eed41c187a6134375322130622b05d06",
+    "comparison": "reviews/BV-Box-Compactness.antigravity.comparison.md",
+    "comparison_sha256": "5862e993602999be64c227c919fdfbf9bb573ead6adc08d9bf2bf0a8bf0d557e",
+    "reviewed_commit": "c08e987deff1d84eb933f0116eaf57b9172bda7a",
+    "date": "2026-12-09T17:25:26+00:00"
+  }
+]

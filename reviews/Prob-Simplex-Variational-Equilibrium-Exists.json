@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "179f0b9a66472b51cc26cba0db29d453bbfec27d95f7e0567b4b4ff95e64bb8f",
+    "comparison": "reviews/Prob-Simplex-Variational-Equilibrium-Exists.codex.comparison.md",
+    "comparison_sha256": "641919e0cc1b2fe57ac116353df5331607132305eae303d8d28461788f4f7d5b",
+    "reviewed_commit": "d34ba4f3c8c0328440c72cb49f1a8db994a5ce4f",
+    "date": "2026-12-05T09:38:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-opus-challenge-coverage-audit",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "179f0b9a66472b51cc26cba0db29d453bbfec27d95f7e0567b4b4ff95e64bb8f",
+    "comparison": "reviews/Prob-Simplex-Variational-Equilibrium-Exists.claude.comparison.md",
+    "comparison_sha256": "a1a83508c3486d1606dea95a8a74b25d41103411e5b9f1a5f709d3dfe6b1c9f2",
+    "reviewed_commit": "d91000904eb5c02ac825db2a82dbfde18b2938e5",
+    "date": "2026-12-20T08:52:25+00:00"
+  }
+]

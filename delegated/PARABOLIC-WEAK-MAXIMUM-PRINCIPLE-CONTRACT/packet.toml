@@ -1,0 +1,12 @@
+id = "PARABOLIC-WEAK-MAXIMUM-PRINCIPLE-CONTRACT"
+assigned_to = "antigravity"
+priority = 9
+tasks = ["PARABOLIC-WEAK-MAXIMUM-PRINCIPLE-CONTRACT"]
+allowed_paths = [
+  "vault/PDEBase/Parabolic/Parabolic-Weak-Maximum-Principle.md",
+  "vault/PDEBase/Parabolic/Parabolic-Weak-Maximum-Principle-Nonnegative-Zeroth-Order.md",
+  "vault/PDEBase/Parabolic/Parabolic-Classical-Comparison.md",
+  "Challenges/PDEBase/Parabolic/WeakMaximumPrinciple.lean",
+  "Challenges/PDEBase/Parabolic/WeakMaximumPrinciple.json",
+  "delegated/PARABOLIC-WEAK-MAXIMUM-PRINCIPLE-CONTRACT/REPORT.md",
+]

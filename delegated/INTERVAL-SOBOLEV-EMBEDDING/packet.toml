@@ -1,0 +1,8 @@
+id = "INTERVAL-SOBOLEV-EMBEDDING"
+assigned_to = "antigravity"
+tasks = ["INTERVAL-SOBOLEV-EMBEDDING"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/IntervalEmbedding.lean",
+  "docs/proposals/INTERVAL-SOBOLEV-EMBEDDING.md",
+  "delegated/INTERVAL-SOBOLEV-EMBEDDING/REPORT.md",
+]

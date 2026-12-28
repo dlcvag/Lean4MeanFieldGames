@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fe36cb86df7f09a9ca2d457b6362274bb6f708a17eda8ab07624b731418c7985",
+    "comparison": "reviews/Front-Propagation-Unit-Speed-Formula.antigravity.comparison.md",
+    "comparison_sha256": "9338b3de93b1f64a00365d510a8f1120ddabd480371f933bd1a5dfd76c5076b5",
+    "reviewed_commit": "880e2fcbb0cc55b4a1765e542361bcacb7b69111",
+    "date": "2026-12-13T04:31:45+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fe36cb86df7f09a9ca2d457b6362274bb6f708a17eda8ab07624b731418c7985",
+    "comparison": "reviews/Front-Propagation-Unit-Speed-Formula.codex.comparison.md",
+    "comparison_sha256": "2ec96657d3da086d5058aa59722115a7da69448acde6a1b81de768b8645f00fa",
+    "reviewed_commit": "07ef34666e218d2a0cc5e6be59c7aee3fb118941",
+    "date": "2026-12-13T04:34:30+00:00"
+  }
+]

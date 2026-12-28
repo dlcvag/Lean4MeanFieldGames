@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "884adfd8d0abb45e9b9f9b9e0cffc4f879ad397761ad670fcb2425ba060d9c0c",
+    "comparison": "reviews/Interval-W2-Infinity-Lipschitz-Derivative.codex.comparison.md",
+    "comparison_sha256": "2158966f23c7d8044e79dc42aaee7bd76569ccdbbf2e59c4e6444c333d97eaf0",
+    "reviewed_commit": "e0fb544ec749422e3a56563904c88de0ee314dfe",
+    "date": "2026-12-18T23:25:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "884adfd8d0abb45e9b9f9b9e0cffc4f879ad397761ad670fcb2425ba060d9c0c",
+    "comparison": "reviews/Interval-W2-Infinity-Lipschitz-Derivative.antigravity.comparison.md",
+    "comparison_sha256": "fcb14638d1d3701b2aa71e359133323e53f3b2fbbc37b5dcfac667e33d1a913e",
+    "reviewed_commit": "c1c86e991329d81af5d16a56cd9f13f2d60640b9",
+    "date": "2026-12-19T09:38:36+00:00"
+  }
+]

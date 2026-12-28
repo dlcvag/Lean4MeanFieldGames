@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "1f14a4cd11effe5dd7636834f44bc6eb77f0a7d98aef23fecd85ed3e34403b95",
+    "comparison": "reviews/GR-Theorem-Mainalt-Uniqueness.comparison.md",
+    "comparison_sha256": "2c874bcf8c45988ed39c850e9405d52fd985c48388386c2b26c2c4c763cddbf6",
+    "reviewed_commit": "fcae022b32c2ba55afbd75bc706dafaeb1c622b3",
+    "date": "2026-12-01T11:23:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1f14a4cd11effe5dd7636834f44bc6eb77f0a7d98aef23fecd85ed3e34403b95",
+    "comparison": "reviews/GR-Theorem-Mainalt-Uniqueness.antigravity.comparison.md",
+    "comparison_sha256": "2ac1d61da7e816cec6f437e0bf0b7494a8fe60aafc85e8eb8ff3d65ace51162f",
+    "reviewed_commit": "7bb4b81f5fe8d2a98569f15171a655535028275d",
+    "date": "2026-12-02T06:09:22+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "1f14a4cd11effe5dd7636834f44bc6eb77f0a7d98aef23fecd85ed3e34403b95",
+    "comparison": "reviews/GR-Theorem-Mainalt-Uniqueness.antigravity.comparison.md",
+    "comparison_sha256": "c57243c157eeb7b58181cf3f5fdab15693259a9ce7bf5b225347407c849bdb41",
+    "reviewed_commit": "3be443bc01ebf8b1432764ef73c9b1718cd74634",
+    "date": "2026-12-02T15:06:18+00:00"
+  }
+]

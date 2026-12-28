@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Stochastic.LinearFilteringGaussian",
+  "solution_module": "AnalysisBase.Stochastic.LinearFilteringGaussian",
+  "theorem_names": [
+    "AnalysisBase.Stochastic.IsLinearFilteringProblem.isGaussianProcess"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

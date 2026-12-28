@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5057773b51093a6877609c2ccfb321b11f47c17218c4f55dbc4775cc7fcf0979",
+    "comparison": "reviews/Cauchy-Existence-Uniqueness-Lipschitz.codex.comparison.md",
+    "comparison_sha256": "c0e5a085209f2526e0fa3e34680c6f5a4bc2e8ae7a9b655fd1b7b66cce9bb9e8",
+    "reviewed_commit": "6de6137915ec7744eb8e3283609584b4d740c813",
+    "date": "2026-12-07T12:14:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "5057773b51093a6877609c2ccfb321b11f47c17218c4f55dbc4775cc7fcf0979",
+    "comparison": "reviews/Cauchy-Existence-Uniqueness-Lipschitz.antigravity.comparison.md",
+    "comparison_sha256": "a45465c4d45ef48b2ba2c71783113d0bad78700fd569b23df781d1916abefb2e",
+    "reviewed_commit": "c00f2eaa7f307d94fd18d43d8ce9c7e6c12f30b8",
+    "date": "2026-12-07T12:18:02+00:00"
+  }
+]

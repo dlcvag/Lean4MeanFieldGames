@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "671813d723c7311871755f4a8bb5aafd70d03b80b3dd79fc70463b3ae42eb521",
+    "comparison": "reviews/Evaluation-Cone-Weak-Limit.antigravity.comparison.md",
+    "comparison_sha256": "efff02184edc2eab1dc68c994e9dccedc4816be4b931852b36bf9d0b3fc5307f",
+    "reviewed_commit": "ada19bdd0f70103c7e4c9fc4573ff5f9c82bb330",
+    "date": "2026-12-15T17:38:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "671813d723c7311871755f4a8bb5aafd70d03b80b3dd79fc70463b3ae42eb521",
+    "comparison": "reviews/Evaluation-Cone-Weak-Limit.codex.comparison.md",
+    "comparison_sha256": "88c7ce215d6db6840a27a4770de53ad578a07245b35be6e79c58fc28652c9baa",
+    "reviewed_commit": "2461869dff502ace42ad9e4379c8b26047b97b7c",
+    "date": "2026-12-15T17:38:57+00:00"
+  }
+]

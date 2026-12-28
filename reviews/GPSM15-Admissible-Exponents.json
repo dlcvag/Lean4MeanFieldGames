@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "fad2a14bcd6bf2d0683db94a0ffd8e6a789ce231346a88ea6b9ffcb15adcf517",
+    "comparison": "reviews/GPSM15-Admissible-Exponents.comparison.md",
+    "comparison_sha256": "2ecfee4d01c5d846dd26ef3fe5f980c93597bd6407f7a435e144f0e181a5c726",
+    "reviewed_commit": "309fae00b78cf1137c5674dd81ce41f22cb52f90",
+    "date": "2026-11-28T17:37:54+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fad2a14bcd6bf2d0683db94a0ffd8e6a789ce231346a88ea6b9ffcb15adcf517",
+    "comparison": "reviews/GPSM15-Admissible-Exponents.antigravity.comparison.md",
+    "comparison_sha256": "97e1f9ec6038ca0d9d214bc50bb3ca16f801e0e6c4ff332b3ed620a785768e51",
+    "reviewed_commit": "ca24954d7bd923ada32fea52e752127c75522263",
+    "date": "2026-12-01T16:45:38+00:00"
+  }
+]

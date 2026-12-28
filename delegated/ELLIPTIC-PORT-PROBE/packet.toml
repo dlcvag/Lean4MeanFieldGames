@@ -1,0 +1,7 @@
+id = "ELLIPTIC-PORT-PROBE"
+assigned_to = "codex"
+tasks = ["ELLIPTIC-PORT-PROBE"]
+allowed_paths = [
+  "docs/ELLIPTIC_PORT_PROBE.md",
+  "delegated/ELLIPTIC-PORT-PROBE/REPORT.md",
+]

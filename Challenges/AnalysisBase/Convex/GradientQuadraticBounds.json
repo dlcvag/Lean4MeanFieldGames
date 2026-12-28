@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.GradientQuadraticBounds",
+  "solution_module": "AnalysisBase.Convex.GradientQuadraticBounds",
+  "theorem_names": [
+    "AnalysisBase.Convex.tangent_quad_le_of_strongMonotone",
+    "AnalysisBase.Convex.abs_sub_tangent_le_of_lipschitz",
+    "AnalysisBase.Convex.uniform_convex_of_subgradient",
+    "AnalysisBase.Convex.convexOn_of_subgradient",
+    "AnalysisBase.Convex.strongConvexOn_of_strongMonotone_fderiv",
+    "AnalysisBase.Convex.tangent_quad_le_of_strongMonotone_snd",
+    "AnalysisBase.Convex.uniform_convex_snd_of_strongMonotone",
+    "AnalysisBase.Convex.tangent_quad_le_of_strongMonotone_gradient",
+    "AnalysisBase.Convex.strongConvexOn_of_strongMonotone_gradient",
+    "AnalysisBase.Convex.abs_sub_inner_le_of_lipschitz_gradient"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

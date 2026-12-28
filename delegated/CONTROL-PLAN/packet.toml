@@ -1,0 +1,7 @@
+id = "CONTROL-PLAN"
+assigned_to = "antigravity"
+tasks = ["CONTROL-PLAN"]
+allowed_paths = [
+  "docs/CONTROL_PLAN.md",
+  "delegated/CONTROL-PLAN/REPORT.md",
+]

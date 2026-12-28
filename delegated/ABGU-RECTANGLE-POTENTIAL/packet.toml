@@ -1,0 +1,9 @@
+id = "ABGU-RECTANGLE-POTENTIAL"
+assigned_to = "antigravity"
+priority = 2
+tasks = ["ABGU-RECTANGLE-POTENTIAL"]
+allowed_paths = [
+  "lean/AnalysisBase/Domains/RectanglePotential.lean",
+  "docs/proposals/ABGU-RECTANGLE-POTENTIAL.md",
+  "delegated/ABGU-RECTANGLE-POTENTIAL/REPORT.md",
+]

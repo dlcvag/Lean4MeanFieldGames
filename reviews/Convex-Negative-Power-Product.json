@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "845b72853bee93a39a6a9eb7b950c0136f459da8466d19f4f6d3d625c8706782",
+    "comparison": "reviews/Convex-Negative-Power-Product.codex.comparison.md",
+    "comparison_sha256": "7b21d75cb26a232e8dd480378a40db810a381a066931758c4d8ecb5a5238ec36",
+    "reviewed_commit": "b913aef416b6b4231ec27a8790796fc908388394",
+    "date": "2026-12-15T04:03:14+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "845b72853bee93a39a6a9eb7b950c0136f459da8466d19f4f6d3d625c8706782",
+    "comparison": "reviews/Convex-Negative-Power-Product.antigravity.comparison.md",
+    "comparison_sha256": "bca9506379df5d94d7a312af8bac74cea69ab89c7714f072263c3985ae1d92aa",
+    "reviewed_commit": "f1f2ce647c5f31a3756a11896a6285b14f64f9d4",
+    "date": "2026-12-15T11:04:02+00:00"
+  }
+]

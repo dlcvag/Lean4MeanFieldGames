@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-hamiltonian",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "e90a8848e1467cde0ee8622df3be0662a6117480c82eeffecdbb1b7b23a33b18",
+    "comparison": "reviews/Upper-Bound-Of-Gradient-Growth.comparison.md",
+    "reviewed_commit": "1b2d39568a3aef4aa295e1c21ac463af8349a42e",
+    "date": "2026-11-04T05:27:24+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "fca88f1603440fe3ab51f00c95a069be1f7c49b99c433ee3ac0326ce750a748c",
+    "comparison": "reviews/Upper-Bound-Of-Gradient-Growth.comparison.md",
+    "comparison_sha256": "8414726be101fff59817a6de07b981363d4e7eda18cb85e648f503dd5aaac107",
+    "reviewed_commit": "e81c734bafa228d76a444ae5c313abb53de4d6ed",
+    "date": "2026-11-10T21:53:45+00:00"
+  },
+  {
+    "kind": "human",
+    "by": "dlcvag",
+    "fingerprint": "fca88f1603440fe3ab51f00c95a069be1f7c49b99c433ee3ac0326ce750a748c",
+    "date": "2026-11-19T18:15:41+00:00"
+  }
+]

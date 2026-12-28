@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "c1ba91f5164b683f8eac60462a64a3259b8859dff63932080738df5eaef76017",
+    "comparison": "reviews/Pointwise-Hamiltonian-Flux-Defect-Vanishing-Characterization.comparison.md",
+    "comparison_sha256": "177e39009cc7217063f5de950b9dcb1d405e8cafb276e44a92d58ab0422bed5c",
+    "reviewed_commit": "99ce23cd463089508084401ff2862be4e3632948",
+    "date": "2026-11-29T00:39:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "c1ba91f5164b683f8eac60462a64a3259b8859dff63932080738df5eaef76017",
+    "comparison": "reviews/Pointwise-Hamiltonian-Flux-Defect-Vanishing-Characterization.claude.comparison.md",
+    "comparison_sha256": "56b5356f210d88ae425d0a58e406b35b9763563663cf5327325dc8724432293e",
+    "reviewed_commit": "73f3c973b1b977d3c319b024f82c2bb46b5106f5",
+    "date": "2026-11-29T15:42:33+00:00"
+  }
+]

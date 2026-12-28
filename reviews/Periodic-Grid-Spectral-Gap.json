@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e26fcdc167bf33df60193bb1e85e30ec0aacbba48e7e9852bf9e1b6c02053f72",
+    "comparison": "reviews/Periodic-Grid-Spectral-Gap.codex.comparison.md",
+    "comparison_sha256": "c4d205781f31fb20144565a08ee52ecd922b6d8b5ca7e1562e4bb17916a41195",
+    "reviewed_commit": "3197c0890ff53b747f9a5bcd9971a15b797083a8",
+    "date": "2026-12-16T19:11:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e26fcdc167bf33df60193bb1e85e30ec0aacbba48e7e9852bf9e1b6c02053f72",
+    "comparison": "reviews/Periodic-Grid-Spectral-Gap.antigravity.comparison.md",
+    "comparison_sha256": "1779dfc04645a3e7da9145b9316547b2ae968500f3dd9f8874002ab72d08de51",
+    "reviewed_commit": "bcfc0de63b30327ea890ea3eee45fb7b4e72f10b",
+    "date": "2026-12-17T14:36:59+00:00"
+  }
+]

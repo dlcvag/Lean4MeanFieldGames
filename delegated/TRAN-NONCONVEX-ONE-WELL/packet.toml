@@ -1,0 +1,12 @@
+id = "TRAN-NONCONVEX-ONE-WELL"
+assigned_to = "antigravity"
+priority = 15
+tasks = ["TRAN-NONCONVEX-ONE-WELL", "TRAN-THM-4-33", "TRAN-LEM-4-34"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/QuasiconvexSolutions.lean",
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianComparison.lean",
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianOneWell.lean",
+  "lean/PDEBase/HamiltonJacobi/EffectiveHamiltonianTwoWells.lean",
+  "docs/proposals/TRAN-NONCONVEX-ONE-WELL.md",
+  "delegated/TRAN-NONCONVEX-ONE-WELL/REPORT.md",
+]

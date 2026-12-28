@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lean4MFG Live</title>
+<style>
+:root {
+  --bg: #f6f6f3; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6b66; --line: #e3e2dc;
+  --accent: #2f5fd0; --good: #2e8b57; --warn: #b7791f; --bad: #c0392b; --track: #ecebe5;
+  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141413; --panel: #1d1d1b; --ink: #ecebe5; --muted: #9a9993; --line: #2e2e2b;
+    --accent: #7ea2ff; --good: #5cc28a; --warn: #e0a84a; --bad: #ef6b5b; --track: #2a2a27;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141413; --panel: #1d1d1b; --ink: #ecebe5; --muted: #9a9993; --line: #2e2e2b;
+  --accent: #7ea2ff; --good: #5cc28a; --warn: #e0a84a; --bad: #ef6b5b; --track: #2a2a27;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+header { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline;
+  padding: 16px 20px 8px; }
+header h1 { font-size: 18px; margin: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { background: var(--panel); border: 1px solid var(--line); border-radius: 999px;
+  padding: 2px 10px; font-size: 12px; color: var(--muted); }
+.chip b { color: var(--ink); font-weight: 600; }
+.chip.bad b { color: var(--bad); } .chip.warn b { color: var(--warn); }
+main { display: grid; gap: 14px; padding: 8px 20px 24px;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+  padding: 14px 16px; min-width: 0; }
+.panel.wide { grid-column: 1 / -1; }
+.panel h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em;
+  color: var(--muted); margin: 0 0 10px; font-weight: 600; }
+.big { font-size: 26px; font-weight: 650; }
+.sub { color: var(--muted); font-size: 12px; }
+.row { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0;
+  border-top: 1px solid var(--line); }
+.row:first-of-type { border-top: 0; }
+.row .what { min-width: 0; overflow-wrap: anywhere; }
+.row .when { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.mono { font-family: var(--mono); font-size: 12px; }
+.empty { color: var(--muted); font-style: italic; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px;
+  vertical-align: middle; }
+.dot.on { background: var(--good); box-shadow: 0 0 0 3px color-mix(in srgb, var(--good) 25%, transparent); }
+.dot.off { background: var(--muted); } .dot.dead { background: var(--bad); }
+.bar { height: 8px; background: var(--track); border-radius: 4px; overflow: hidden; display: flex; }
+.bar span { display: block; height: 100%; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-size: 12px; color: var(--muted); }
+.legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th { text-align: left; color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase;
+  letter-spacing: .04em; padding: 4px 6px; border-bottom: 1px solid var(--line); }
+td { padding: 4px 6px; border-bottom: 1px solid var(--line); }
+td.n, th.n { text-align: right; }
+.scroll { max-height: 420px; overflow: auto; }
+.tableWrap { overflow-x: auto; }
+pre { margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--mono);
+  font-size: 11.5px; color: var(--muted); }
+details { border-top: 1px solid var(--line); padding: 6px 0; }
+details:first-of-type { border-top: 0; }
+summary { cursor: pointer; }
+.err { color: var(--bad); }
+/* Growth charts. Categorical slots in fixed order, light and dark steps (validated palette). */
+:root { --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4; --s6: #008300;
+  --grid: #ecebe5; --axis: #b9b8b0; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500;
+    --s5: #d55181; --s6: #0ca30c; --grid: #2a2a27; --axis: #4a4a45; }
+}
+:root[data-theme="dark"] { --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500;
+  --s5: #d55181; --s6: #0ca30c; --grid: #2a2a27; --axis: #4a4a45; }
+.charts { display: grid; gap: 18px 22px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.chart h3 { font-size: 13px; margin: 0 0 2px; font-weight: 600; }
+.chart .note { color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+.chart svg { display: block; width: 100%; overflow: visible; }
+.chart svg text { fill: var(--muted); font-size: 10.5px; font-variant-numeric: tabular-nums; }
+.chart svg text.lab { fill: var(--ink); font-size: 11px; }
+.plot { position: relative; }
+.tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 6px; padding: 6px 8px; font-size: 12px; box-shadow: 0 2px 8px rgb(0 0 0 / .12);
+  white-space: nowrap; z-index: 2; font-variant-numeric: tabular-nums; }
+.tip .k { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; }
+.seg button { background: var(--panel); color: var(--muted); border: 0; padding: 3px 10px; font: inherit;
+  font-size: 12px; cursor: pointer; }
+.seg button.on { background: var(--ink); color: var(--panel); }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-bottom: 12px; }
+.report p { margin: 4px 0 8px; max-width: 900px; }
+.up { color: var(--good); } .down { color: var(--bad); }
+@media (max-width: 520px) {
+  header, main { padding-left: 16px; padding-right: 16px; }
+  main { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js"></script>
+<script>
+const { useState, useEffect } = React;
+const html = htm.bind(React.createElement);
+const POLL_MS = 5000;
+
+function dur(s) {
+  if (s == null) return "";
+  s = Math.max(0, Math.round(s));
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+  if (h) return `${h}h ${String(m).padStart(2, "0")}m`;
+  if (m) return `${m}m ${String(sec).padStart(2, "0")}s`;
+  return `${sec}s`;
+}
+function ago(iso) {
+  if (!iso) return "";
+  return dur((Date.now() - new Date(iso).getTime()) / 1000) + " ago";
+}
+function hhmm(iso) {
+  return new Date(iso).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+}
+
+function Bar({ parts, total }) {
+  return html`<div>
+    <div class="bar">${parts.map(p => html`<span key=${p.label}
+      style=${{ width: (100 * p.value / Math.max(total, 1)) + "%", background: p.color }}
+      title=${p.label + ": " + p.value}></span>`)}</div>
+    <div class="legend">${parts.map(p => html`<span key=${p.label}><i style=${{ background: p.color }}></i>${p.label} ${p.value}</span>`)}</div>
+  </div>`;
+}
+
+function Slot({ a }) {
+  const lock = a.lock;
+  return html`<section class="panel">
+    <h2>Build slot</h2>
+    ${lock ? html`<div>
+        <div><span class=${"dot " + (lock.alive ? "on" : "dead")}></span><b>${lock.purpose || "(no purpose)"}</b></div>
+        <div class="sub">${lock.place} · pid ${lock.pid} · held ${dur(lock.secs)}${lock.alive ? "" : " · process gone (stale lock)"}</div>
+      </div>`
+      : html`<div><span class="dot off"></span><b>Free</b></div>`}
+    <h2 style=${{ marginTop: 16 }}>Waiting for the slot (${a.queue.length})</h2>
+    ${a.queue.length ? a.queue.map(q => html`<div class="row" key=${q.pid}>
+        <div class="what">${q.purpose || "(no purpose)"}<div class="sub">${q.place}</div></div>
+        <div class="when">${dur(q.secs)}</div></div>`)
+      : html`<div class="empty">Nobody waiting</div>`}
+  </section>`;
+}
+
+function Compiling({ a }) {
+  return html`<section class="panel">
+    <h2>Compiling now (${a.compiling.length})</h2>
+    ${a.compiling.length ? a.compiling.map(c => html`<div class="row" key=${c.pid}>
+        <div class="what mono">${c.file}</div>
+        <div class="when">${dur(c.secs)} · ${Math.round(c.cpu)}% · ${c.rss_mb} MB</div></div>`)
+      : html`<div class="empty">No Lean file is compiling</div>`}
+    <h2 style=${{ marginTop: 16 }}>Lake builds (${a.builds.length})</h2>
+    ${a.builds.length ? a.builds.map(b => html`<div class="row" key=${b.pid}>
+        <div class="what"><span class="mono">${b.cmd}</span><div class="sub">${b.place}</div></div>
+        <div class="when">${dur(b.secs)}</div></div>`)
+      : html`<div class="empty">None</div>`}
+  </section>`;
+}
+
+function Jobs({ a }) {
+  const lands = a.jobs.filter(j => /^mfg\.py land/.test(j.cmd));
+  const other = a.jobs.filter(j => !/^mfg\.py land/.test(j.cmd));
+  const one = j => html`<div class="row" key=${j.pid}>
+    <div class="what"><span class="mono">${j.cmd}</span><div class="sub">${j.place}</div></div>
+    <div class="when">${dur(j.secs)}</div></div>`;
+  return html`<section class="panel">
+    <h2>Landings running (${lands.length})</h2>
+    ${lands.length ? lands.map(one) : html`<div class="empty">None</div>`}
+    <h2 style=${{ marginTop: 16 }}>Checks, audits, delegations (${other.length})</h2>
+    ${other.length ? other.map(one) : html`<div class="empty">None</div>`}
+    ${a.codex.length ? html`<div class="sub" style=${{ marginTop: 8 }}>Codex processes: ${a.codex.length}</div>` : null}
+  </section>`;
+}
+
+function Locks({ l }) {
+  if (!l) return null;
+  const one = (name, x) => html`<div class="row" key=${name}>
+    <div class="what"><span class=${"dot " + (x.holder ? "on" : "off")}></span><b>${name}</b>
+      ${x.holder ? " · " + (x.holders || [x.holder]).map(h => h.purpose || "(no purpose)").join("; ") : " · free"}
+      <div class="sub">${x.holder ? (x.holders || [x.holder]).map(h => h.place + " · pid " + h.pid).join("; ") : ""}${x.waiting.length
+        ? " · " + x.waiting.length + " waiting: " + x.waiting.map(w => w.purpose).join("; ") : ""}</div></div></div>`;
+  const r = l.replay || {};
+  return html`<section class="panel">
+    <h2>Other locks and the replay</h2>
+    ${one("Light build places (3)", l.light)}
+    ${one("Records lock", l.records)}
+    <div class="row"><div class="what"><span class=${"dot " + (r.quarantined ? "dead" : r.mode === "incremental" ? "on" : "off")}></span>
+      <b>A landing's kernel replay: ${r.quarantined ? "QUARANTINED, full" : r.mode}</b>
+      <div class="sub">${r.why || "trusts the receipts of earlier replays"}${r.last_full ? " · last full replay " + r.last_full : ""}</div></div></div>
+  </section>`;
+}
+
+function Attention({ items }) {
+  if (!items || !items.length) return null;
+  return html`<section class="panel">
+    <h2>Needs attention (${items.length})</h2>
+    ${items.map((line, i) => html`<div class="row" key=${i}><div class="what">${line}</div></div>`)}
+  </section>`;
+}
+
+function WorkQueue({ q }) {
+  if (!q) return null;
+  const sch = q.scheduler;
+  const one = j => html`<div class="row" key=${j.id}>
+    <div class="what"><span class="mono">${j.id} ${j.kind}</span> ${j.what}
+      <div class="sub">${j.state}${j.step ? " · " + j.step : ""}${j.waiting_for ? " · " + j.waiting_for : ""}${j.reason ? " · " + j.reason : ""}</div></div>
+    <div class="when">${j.state === "running" && j.started ? ago(j.started) : j.finished ? ago(j.finished) : ""}</div></div>`;
+  return html`<section class="panel">
+    <h2>Work queue</h2>
+    <div><span class=${"dot " + (sch ? "on" : "off")}></span><b>${sch ? "Scheduler running" : "No scheduler"}</b>
+      ${sch ? html`<span class="sub"> · pid ${sch.pid} · since ${hhmm(sch.since)}</span>` : null}</div>
+    ${q.error ? html`<div class="err">${q.error}</div>` : null}
+    <h2 style=${{ marginTop: 16 }}>Waiting and running (${q.jobs.length})</h2>
+    ${q.jobs.length ? q.jobs.map(one) : html`<div class="empty">Nothing queued</div>`}
+    <h2 style=${{ marginTop: 16 }}>Recently finished (${q.finished.length})</h2>
+    ${q.finished.length ? q.finished.slice().reverse().map(one) : html`<div class="empty">None</div>`}
+  </section>`;
+}
+
+function Results({ s }) {
+  if (!s) return html`<section class="panel wide"><h2>Results</h2><div class="empty">Statistics are loading (about 25 s)…</div></section>`;
+  const r = s.results, L = r.labels, rv = r.review_states;
+  return html`<section class="panel wide">
+    <h2>Results</h2>
+    <div class="kpis">
+      <div><div class="big">${L.Proved}<span class="sub"> / ${r.theorems}</span></div><div class="sub">theorems proved</div></div>
+      <div><div class="big">${rv.approved}</div><div class="sub">notes approved</div></div>
+      <div><div class="big">${r.proof_checked_review_not_current}</div><div class="sub">proved, no current audit</div></div>
+      <div><div class="big">${r.notes}</div><div class="sub">notes (${r.definitions} definitions)</div></div>
+      <div><div class="big">${r.in_book}</div><div class="sub">in the book</div></div>
+      <div><div class="big" style=${{ color: r.problems ? "var(--bad)" : "inherit" }}>${r.problems}</div><div class="sub">ledger problems</div></div>
+    </div>
+    <div style=${{ marginTop: 14 }}>
+      <div class="sub">Theorems</div>
+      <${Bar} total=${r.theorems} parts=${[
+        { label: "proved", value: L.Proved, color: "var(--good)" },
+        { label: "in progress", value: L["In progress"], color: "var(--accent)" },
+        { label: "queued", value: L.Queued, color: "var(--track)" },
+        { label: "false", value: L.False, color: "var(--bad)" }]} />
+    </div>
+    <div style=${{ marginTop: 10 }}>
+      <div class="sub">Reviews of notes</div>
+      <${Bar} total=${r.notes} parts=${[
+        { label: "approved", value: rv.approved, color: "var(--good)" },
+        { label: "stale", value: rv.stale, color: "var(--warn)" },
+        { label: "pending", value: rv.pending, color: "var(--track)" }]} />
+    </div>
+    ${s.results.ledger_may_be_stale ? html`<div class="sub err" style=${{ marginTop: 8 }}>The ledger may be older than the Lean and notes.</div>` : null}
+  </section>`;
+}
+
+function Chapters({ s }) {
+  if (!s) return null;
+  const rows = s.results.chapters;
+  return html`<section class="panel wide">
+    <h2>By chapter</h2>
+    <div class="tableWrap scroll"><table>
+      <thead><tr><th>Part</th><th>Chapter</th><th class="n">Proved</th><th class="n">Queued</th>
+        <th class="n">Under review</th><th class="n">Definitions</th><th class="n">In book</th><th style=${{ width: "28%" }}></th></tr></thead>
+      <tbody>${rows.map(c => {
+        const p = c.Proved || 0, q = c.Queued || 0, t = p + q + (c["In progress"] || 0);
+        return html`<tr key=${c.part + c.chapter}>
+          <td>${c.part}</td><td>${c.chapter}</td><td class="n">${p}</td><td class="n">${q}</td>
+          <td class="n">${c["under review"] || 0}</td><td class="n">${c.definitions || 0}</td><td class="n">${c["in book"] || 0}</td>
+          <td><div class="bar" title=${p + " of " + t}><span style=${{ width: (t ? 100 * p / t : 0) + "%", background: "var(--good)" }}></span></div></td>
+        </tr>`; })}</tbody>
+    </table></div>
+  </section>`;
+}
+
+function Delegated({ s }) {
+  if (!s) return null;
+  const counts = {};
+  s.delegated.forEach(d => { const k = d.state.split(":")[0]; counts[k] = (counts[k] || 0) + 1; });
+  const live = s.delegated.filter(d => !/^(done|landed|no clone)/.test(d.state));
+  return html`<section class="panel">
+    <h2>Delegated tasks</h2>
+    <div class="chips" style=${{ marginBottom: 10 }}>${Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k, v]) =>
+      html`<span class="chip" key=${k}><b>${v}</b> ${k}</span>`)}</div>
+    <div class="scroll" style=${{ maxHeight: 300 }}>${live.map(d => html`<div class="row" key=${d.id}>
+      <div class="what mono">${d.id}</div><div class="when">${d.assigned_to} · ${d.state}</div></div>`)}</div>
+    <div class="sub" style=${{ marginTop: 8 }}>Codex: ${s.budget.used_today_utc} of ${s.budget.runs_per_day} runs used today (UTC)</div>
+  </section>`;
+}
+
+function Sources({ s }) {
+  if (!s) return null;
+  return html`<section class="panel">
+    <h2>Books and papers</h2>
+    <div class="tableWrap scroll" style=${{ maxHeight: 340 }}><table>
+      <thead><tr><th>Source</th><th>Kind</th><th class="n">Numbered</th><th class="n">Notes citing</th></tr></thead>
+      <tbody>${s.sources.map(x => html`<tr key=${x.slug}><td>${x.slug}</td><td>${x.kind}</td>
+        <td class="n">${x.numbered_results ?? "–"}</td><td class="n">${x.notes_citing}</td></tr>`)}</tbody>
+    </table></div>
+    <div class="sub" style=${{ marginTop: 6 }}>Notes citing a source is an upper bound on its coverage.</div>
+  </section>`;
+}
+
+function Branches({ b, at, q }) {
+  if (!b) return html`<section class="panel wide"><h2>Branches and worktrees</h2><div class="empty">Loading…</div></section>`;
+  // A job's name for `work/<ID>` is the bare task ID, so match either form as a whole word.
+  const queued = name => {
+    const keys = [name, name.replace(/^work\//, "")];
+    const j = ((q && q.jobs) || []).find(j => String(j.what).split(/[\s,]+/).some(w => keys.includes(w)));
+    return j ? `${j.id} ${j.state}` : "";
+  };
+  const idleDirty = b.idle.filter(w => w.dirty);
+  return html`<section class="panel wide">
+    <h2>Not merged into main (${b.unmerged.length} branches · ${b.worktrees} worktrees)</h2>
+    ${b.error ? html`<div class="err">${b.error}</div>` : null}
+    <div class="tableWrap scroll" style=${{ maxHeight: 380 }}><table>
+      <thead><tr><th>Branch</th><th>Worktree</th><th class="n">Ahead</th><th class="n">Behind</th>
+        <th class="n">Uncommitted</th><th>Queue</th><th>Last commit</th></tr></thead>
+      <tbody>${b.unmerged.map(u => html`<tr key=${u.name}>
+        <td class="mono" title=${u.subject}>${u.name}</td>
+        <td title=${u.place}>${u.place.replace(/^.*\/\.claude\/worktrees\//, "worktree ") || "–"}</td>
+        <td class="n">${u.ahead}</td><td class="n">${u.behind}</td><td class="n">${u.dirty ?? "–"}</td>
+        <td>${queued(u.name) || "–"}</td><td>${ago(u.when)}</td></tr>`)}</tbody>
+    </table></div>
+    ${idleDirty.length ? html`<div class="sub" style=${{ marginTop: 8 }}>Nothing to merge, but uncommitted files: ${
+      idleDirty.map(w => `${w.name} (${w.dirty})`).join(", ")}</div>` : null}
+    <div class="sub" style=${{ marginTop: 6 }}>An unmerged branch may be superseded: its work can reach main another way. Checked ${ago(at)}.</div>
+  </section>`;
+}
+
+function Code({ s }) {
+  if (!s) return null;
+  const c = s.code;
+  return html`<section class="panel">
+    <h2>Code</h2>
+    <div class="tableWrap"><table>
+      <thead><tr><th>Library</th><th class="n">Lean files</th><th class="n">Lines</th></tr></thead>
+      <tbody>${Object.entries(c.lean).map(([k, v]) => html`<tr key=${k}><td>${k}</td>
+        <td class="n">${v.files.toLocaleString("en-US")}</td><td class="n">${v.lines.toLocaleString("en-US")}</td></tr>`)}</tbody>
+    </table></div>
+    <div class="sub" style=${{ marginTop: 6 }}>${c.lean_lines.toLocaleString("en-US")} lines in all ·
+      ${c.challenge_files} challenge files · tools ${c.tool_lines.toLocaleString("en-US")} lines ·
+      ${c.tests} tests. Counted in this checkout.</div>
+  </section>`;
+}
+
+function Commits({ g }) {
+  return html`<section class="panel">
+    <h2>Recent commits on main</h2>
+    ${g.commits.map(c => html`<div class="row" key=${c.sha}>
+      <div class="what"><span class="mono">${c.sha}</span> ${c.subject}</div><div class="when">${hhmm(c.when)}</div></div>`)}
+  </section>`;
+}
+
+function Logs({ logs }) {
+  return html`<section class="panel wide">
+    <h2>Recent logs</h2>
+    ${logs.length ? logs.map(l => html`<details key=${l.name}>
+        <summary><span class="mono">${l.name}</span> <span class="sub">· updated ${dur(l.age)} ago</span></summary>
+        <pre>${l.tail.join("\n")}</pre></details>`)
+      : html`<div class="empty">No log changed in the last 6 hours</div>`}
+  </section>`;
+}
+
+/* ---------- Growth: charts and report from /api/history ---------- */
+
+const { useRef, useLayoutEffect, useMemo } = React;
+const LIBS = ["AnalysisBase", "PDEBase", "NumericsBase", "MFG", "Papers", "Challenges"];
+const SYSTEMS = ["codex", "antigravity", "claude"];  // fixed order, so a system keeps its colour
+const fmt = n => n == null ? "–" : Math.abs(n) >= 10000 ? (n / 1000).toFixed(0) + "k"
+  : Math.abs(n) >= 1000 ? (n / 1000).toFixed(1) + "k" : String(Math.round(n));
+const full = n => n == null ? "–" : Math.round(n).toLocaleString("en-US");
+const signed = n => (n > 0 ? "+" : n < 0 ? "−" : "±") + full(Math.abs(n));
+const dayNum = d => Math.round(Date.parse(d + "T00:00:00Z") / 864e5);
+/* The last row on or before `days` calendar days before the last row. */
+const back = (rows, days) => {
+  const target = dayNum(rows[rows.length - 1].day) - days;
+  let r = rows[0];
+  for (const x of rows) if (dayNum(x.day) <= target) r = x;
+  return r;
+};
+const dayLabel = d => new Date(d + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+
+/* The derived figures for one day, so every chart and the report read the same names. */
+function row(d) {
+  const L = d.lean, R = d.ledger, T = d.tasks || {}, C = d.commits || {};
+  const lean = LIBS.reduce((s, k) => s + (L[k] || 0), 0);
+  return { day: d.day, sha: d.sha, lean, ...Object.fromEntries(LIBS.map(k => ["lean_" + k, L[k] || 0])),
+    files: d.lean_files, theorems: R.theorems, proved: R.proved, queued: R.theorems - R.proved,
+    definitions: R.definitions, notes: R.notes, in_book: R.in_book,
+    thm_book: R.theorems_in_book || 0, proved_book: R.proved_in_book || 0, def_book: R.definitions_in_book || 0,
+    proofs_written: d.written_proofs || 0,
+    approved: R.approved, stale: R.stale, pending: R.pending,
+    open: T.open || 0, claimed: T.claimed || 0, done: T.done || 0,
+    tasks: Object.values(T).reduce((s, v) => s + v, 0),
+    c_landings: C.landings || 0, c_audits: C.audits || 0, c_features: C.features || 0,
+    c_fixes: C.fixes || 0, c_other: C.other || 0,
+    commits: Object.values(C).reduce((s, v) => s + v, 0),
+    m_landings: (d.merges || {}).landings || 0, m_other: (d.merges || {}).other || 0,
+    ...Object.fromEntries(SYSTEMS.flatMap(k => [["a_" + k, (d.audits || {})[k] || 0],
+                                                 ["o_" + k, (d.objections || {})[k] || 0]])),
+    sampled: !!d.sample, worktrees: d.sample?.worktrees, branches: d.sample?.branches,
+    unmerged: d.sample?.unmerged_branches };
+}
+
+function useWidth() {
+  const ref = useRef(null);
+  const [w, setW] = useState(480);
+  useLayoutEffect(() => {
+    if (!ref.current) return;
+    const ro = new ResizeObserver(e => setW(Math.max(260, Math.floor(e[0].contentRect.width))));
+    ro.observe(ref.current);
+    return () => ro.disconnect();
+  }, []);
+  return [ref, w];
+}
+
+function niceMax(v) {
+  if (v <= 0) return 1;
+  const p = Math.pow(10, Math.floor(Math.log10(v))), f = v / p;
+  return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * p;
+}
+
+/* One chart, one y-axis. kind: "line", "area" (stacked) or "bar" (stacked). */
+function Chart({ title, note, rows, series, kind = "line", height = 200 }) {
+  const [ref, W] = useWidth();
+  const [hover, setHover] = useState(null);
+  const directLabels = kind === "line" && series.length <= 4;
+  const M = { l: 40, r: directLabels ? 84 : 12, t: 8, b: 22 };
+  const pw = W - M.l - M.r, ph = height - M.t - M.b;
+  const n = rows.length;
+  const stacked = kind !== "line";
+  const tops = rows.map(r => stacked ? series.reduce((s, x) => s + (r[x.key] || 0), 0)
+    : Math.max(...series.map(x => r[x.key] || 0)));
+  const ymax = niceMax(Math.max(1, ...tops));
+  // Time runs by calendar day, so a day with no commit leaves a gap rather than squeezing the axis.
+  const t = rows.map(r => dayNum(r.day) - dayNum(rows[0].day));
+  const tmax = Math.max(1, t[n - 1] || 0);
+  const band = pw / (tmax + 1);
+  const x = i => kind === "bar" ? M.l + band * (t[i] + 0.5) : M.l + (n <= 1 ? pw / 2 : (pw * t[i]) / tmax);
+  const y = v => M.t + ph - (ph * v) / ymax;
+  const ticks = [0, 0.25, 0.5, 0.75, 1].map(f => f * ymax);
+  // Date labels at least 56px apart, always including the last day.
+  const shown = new Set();
+  let lastX = Infinity;
+  for (let i = n - 1; i >= 0; i--) if (lastX - x(i) >= 56) { shown.add(i); lastX = x(i); }
+
+  // Direct labels at the last point, pushed at least 12px apart so that close values stay legible.
+  const labelY = {};
+  if (directLabels && n) {
+    const order = series.map(s => ({ k: s.key, y: y(rows[n - 1][s.key] || 0) + 4 })).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < order.length; i++) order[i].y = Math.max(order[i].y, order[i - 1].y + 12);
+    order.forEach(o => { labelY[o.k] = o.y; });
+  }
+
+  // Cumulative bottoms for the stacked forms.
+  const layers = series.map((s, si) => rows.map(r => {
+    const below = stacked ? series.slice(0, si).reduce((t, x) => t + (r[x.key] || 0), 0) : 0;
+    return [below, below + (r[s.key] || 0)];
+  }));
+
+  const onMove = e => {
+    const box = e.currentTarget.getBoundingClientRect();
+    const px = e.clientX - box.left;
+    // The day nearest the pointer.
+    let best = null, bd = Infinity;
+    for (let i = 0; i < n; i++) { const dd = Math.abs(x(i) - px); if (dd < bd) { bd = dd; best = i; } }
+    setHover(px >= M.l - 10 && px <= M.l + pw + 10 ? best : null);
+  };
+  const h = hover != null ? rows[hover] : null;
+  const total = h ? series.reduce((s, x) => s + (h[x.key] || 0), 0) : 0;
+
+  return html`<div class="chart">
+    <h3>${title}</h3>
+    ${note ? html`<div class="note">${note}</div>` : null}
+    ${series.length > 1 ? html`<div class="legend" style=${{ marginTop: 0, marginBottom: 4 }}>
+      ${series.map(s => html`<span key=${s.key}><i style=${{ background: s.color }}></i>${s.label}</span>`)}</div>` : null}
+    <div class="plot" ref=${ref}>
+      <svg height=${height} viewBox=${`0 0 ${W} ${height}`} onMouseMove=${onMove} onMouseLeave=${() => setHover(null)}
+        role="img" aria-label=${title}>
+        ${ticks.map(t => html`<g key=${t}>
+          <line x1=${M.l} x2=${M.l + pw} y1=${y(t)} y2=${y(t)} stroke=${t ? "var(--grid)" : "var(--axis)"} />
+          <text x=${M.l - 6} y=${y(t) + 3.5} text-anchor="end">${fmt(t)}</text></g>`)}
+        ${rows.map((r, i) => shown.has(i) ? html`<text key=${r.day} x=${x(i)} y=${height - 6}
+          text-anchor=${i === n - 1 && n > 1 ? "end" : i === 0 && kind !== "bar" ? "start" : "middle"}>${dayLabel(r.day)}</text>` : null)}
+        ${kind === "bar" ? series.map((s, si) => html`<g key=${s.key}>${rows.map((r, i) => {
+            const [a, b] = layers[si][i];
+            if (b <= a) return null;
+            const top = y(b), hgt = Math.max(0, y(a) - y(b) - (a > 0 ? 2 : 0));
+            const bw = Math.max(2, Math.min(18, band * 0.7));
+            return html`<rect key=${i} x=${x(i) - bw / 2} y=${top} width=${bw} height=${hgt} rx="2" fill=${s.color} />`;
+          })}</g>`)
+        : kind === "area" ? series.map((s, si) => {
+            const up = layers[si].map(([, b], i) => `${x(i)},${y(b)}`).join(" ");
+            const down = layers[si].map(([a], i) => `${x(i)},${y(a)}`).reverse().join(" ");
+            return html`<g key=${s.key}>
+              <polygon points=${up + " " + down} fill=${s.color} fill-opacity="0.82" />
+              <polyline points=${up} fill="none" stroke="var(--panel)" stroke-width="1.5" /></g>`;
+          })
+        : series.map(s => html`<g key=${s.key}>
+            <polyline points=${rows.map((r, i) => `${x(i)},${y(r[s.key] || 0)}`).join(" ")}
+              fill="none" stroke=${s.color} stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+            ${n === 1 ? html`<circle cx=${x(0)} cy=${y(rows[0][s.key] || 0)} r="4" fill=${s.color}
+              stroke="var(--panel)" stroke-width="2" />` : null}
+            ${directLabels && n ? html`<text class="lab" x=${x(n - 1) + 8} y=${labelY[s.key]}>
+              ${s.label} ${fmt(rows[n - 1][s.key] || 0)}</text>` : null}</g>`)}
+        ${h ? html`<g>
+          <line x1=${x(hover)} x2=${x(hover)} y1=${M.t} y2=${M.t + ph} stroke="var(--muted)" stroke-dasharray="3 3" />
+          ${kind === "line" ? series.map(s => html`<circle key=${s.key} cx=${x(hover)} cy=${y(h[s.key] || 0)} r="4"
+            fill=${s.color} stroke="var(--panel)" stroke-width="2" />`) : null}</g>` : null}
+      </svg>
+      ${h ? html`<div class="tip" style=${{ left: Math.min(Math.max(0, x(hover) + 12), W - 190), top: 4 }}>
+        <div><b>${dayLabel(h.day)}</b> <span class="sub mono">${h.sha.slice(0, 8)}</span></div>
+        ${series.slice().reverse().map(s => html`<div key=${s.key}><span class="k" style=${{ background: s.color }}></span>
+          ${s.label}: <b>${full(h[s.key] || 0)}</b></div>`)}
+        ${stacked && series.length > 1 ? html`<div class="sub">total ${full(total)}</div>` : null}
+      </div>` : null}
+    </div>
+  </div>`;
+}
+
+const S = i => `var(--s${i})`;
+
+function Delta({ v, good = 1 }) {
+  if (!v) return html`<span class="sub">±0</span>`;
+  return html`<span class=${(v > 0) === (good > 0) ? "up" : "down"}>${signed(v)}</span>`;
+}
+
+function Report({ rows }) {
+  const first = rows[0], last = rows[rows.length - 1];
+  const wk = back(rows, 7);
+  const span = Math.max(1, (new Date(last.day) - new Date(first.day)) / 864e5);
+  const busiest = rows.reduce((a, r) => r.commits > a.commits ? r : a, rows[0]);
+  const gains = rows.slice(1).map((r, i) => ({ day: r.day, proved: r.proved - rows[i].proved, lean: r.lean - rows[i].lean }));
+  const bestP = gains.reduce((a, g) => g.proved > (a?.proved ?? -1) ? g : a, null);
+  const bestL = gains.reduce((a, g) => g.lean > (a?.lean ?? -1) ? g : a, null);
+  const lines = [
+    ["Lean lines (all)", "lean", 1], ...LIBS.map(k => ["  " + k, "lean_" + k, 1]), ["Lean files", "files", 1],
+    ["Theorems stated", "theorems", 1], ["Theorems proved", "proved", 1], ["Theorems queued (backlog)", "queued", -1],
+    ["Definitions", "definitions", 1], ["Notes", "notes", 1], ["In the book", "in_book", 1],
+    ["Notes approved", "approved", 1], ["Notes stale", "stale", -1], ["Notes pending review", "pending", -1],
+    ["Tasks open", "open", -1], ["Tasks claimed", "claimed", 0], ["Tasks done", "done", 1]];
+  const pct = r => r.theorems ? Math.round(100 * r.proved / r.theorems) : 0;
+  return html`<div class="report">
+    <h2 style=${{ marginTop: 18 }}>Full report</h2>
+    <p>From <b>${dayLabel(first.day)}</b> to <b>${dayLabel(last.day)}</b> (${Math.round(span)} days, ${full(rows.reduce((s, r) => s + r.commits, 0))} commits on main),
+      the project grew from ${full(first.lean)} to <b>${full(last.lean)}</b> lines of Lean, about ${full((last.lean - first.lean) / span)} a day,
+      and from ${full(first.proved)} to <b>${full(last.proved)}</b> proved theorems out of ${full(last.theorems)} stated (${pct(last)}%).
+      In the last 7 days: ${signed(last.lean - wk.lean)} lines, ${signed(last.proved - wk.proved)} proved, ${signed(last.theorems - wk.theorems)} stated,${" "}
+      ${signed(last.approved - wk.approved)} notes approved. The backlog is ${full(last.queued)} queued theorems, ${full(last.open)} open tasks
+      and ${full(last.pending + last.stale)} notes waiting for audits (${full(last.stale)} of them stale).</p>
+    <p class="sub">Largest single-day gains: ${bestP ? html`${full(bestP.proved)} proved on ${dayLabel(bestP.day)}` : "–"};${" "}
+      ${bestL ? html`${full(bestL.lean)} lines on ${dayLabel(bestL.day)}` : "–"}. Busiest day: ${full(busiest.commits)} commits on ${dayLabel(busiest.day)}.
+      Lean lines count every .lean file in the libraries, papers (lean/Papers and examples/*/lean) and challenges, from main's tree at the
+      last commit of each day; the results come from that commit's docs/ledger.csv, so they are as current as its last refresh.</p>
+    <div class="tableWrap"><table>
+      <thead><tr><th>Measure</th><th class="n">${dayLabel(first.day)}</th><th class="n">7 days ago</th><th class="n">Now</th>
+        <th class="n">Last 7 days</th><th class="n">Since start</th><th class="n">Per day</th></tr></thead>
+      <tbody>${lines.map(([label, k, good]) => html`<tr key=${k}>
+        <td style=${{ whiteSpace: "pre" }}>${label}</td><td class="n">${full(first[k])}</td><td class="n">${full(wk[k])}</td>
+        <td class="n"><b>${full(last[k])}</b></td><td class="n"><${Delta} v=${last[k] - wk[k]} good=${good || 1} /></td>
+        <td class="n"><${Delta} v=${last[k] - first[k]} good=${good || 1} /></td>
+        <td class="n">${full((last[k] - first[k]) / span)}</td></tr>`)}</tbody>
+    </table></div>
+    <details style=${{ marginTop: 10 }}><summary>Day by day (${rows.length} days)</summary>
+      <div class="tableWrap scroll"><table>
+        <thead><tr><th>Day</th><th>Commit</th><th class="n">Lean lines</th><th class="n">Δ</th><th class="n">Stated</th>
+          <th class="n">Proved</th><th class="n">Δ</th><th class="n">Queued</th><th class="n">Approved</th><th class="n">Pending</th>
+          <th class="n">Stale</th><th class="n">In book</th><th class="n">Tasks open</th><th class="n">Commits</th></tr></thead>
+        <tbody>${rows.slice().reverse().map((r, j, arr) => { const p = arr[j + 1]; return html`<tr key=${r.day}>
+          <td>${r.day}</td><td class="mono">${r.sha.slice(0, 8)}</td><td class="n">${full(r.lean)}</td>
+          <td class="n">${p ? html`<${Delta} v=${r.lean - p.lean} />` : ""}</td><td class="n">${full(r.theorems)}</td>
+          <td class="n">${full(r.proved)}</td><td class="n">${p ? html`<${Delta} v=${r.proved - p.proved} />` : ""}</td>
+          <td class="n">${full(r.queued)}</td><td class="n">${full(r.approved)}</td><td class="n">${full(r.pending)}</td>
+          <td class="n">${full(r.stale)}</td><td class="n">${full(r.in_book)}</td><td class="n">${full(r.open)}</td>
+          <td class="n">${full(r.commits)}</td></tr>`; })}</tbody>
+      </table></div>
+    </details>
+    <div class="sub" style=${{ marginTop: 8 }}><a href="/api/history.csv" download="lean4mfg-growth.csv" style=${{ color: "var(--accent)" }}>Download the full history as CSV</a> (every measure, every day).</div>
+  </div>`;
+}
+
+function Growth({ hist }) {
+  const [range, setRange] = useState("all");
+  const all = useMemo(() => (hist?.history?.days || []).map(row), [hist]);
+  if (!hist || !hist.history) return html`<section class="panel wide"><h2>Growth</h2>
+    <div class=${hist?.error ? "err" : "empty"}>${hist?.error || "Reading main's history…"}</div></section>`;
+  if (!all.length) return null;
+  const from = range === "all" ? -Infinity : dayNum(all[all.length - 1].day) - Number(range);
+  const rows = all.filter(r => dayNum(r.day) >= from);
+  const last = all[all.length - 1], wk = back(all, 7);
+  return html`<section class="panel wide">
+    <div class="toolbar">
+      <h2 style=${{ margin: 0 }}>Growth</h2>
+      <div class="seg" role="group" aria-label="Range">${[["7", "7 days"], ["14", "14 days"], ["30", "30 days"], ["all", "All"]].map(([k, l]) =>
+        html`<button key=${k} class=${range === k ? "on" : ""} onClick=${() => setRange(k)}>${l}</button>`)}</div>
+      <span class="sub">one point per day: main at its last commit that day · history read ${ago(hist.history.at)}${hist.running ? " · refreshing…" : ""}</span>
+    </div>
+    <div class="kpis" style=${{ marginBottom: 16 }}>
+      <div><div class="big">${fmt(last.lean)}</div><div class="sub">Lean lines · <${Delta} v=${last.lean - wk.lean} /> in 7 days</div></div>
+      <div><div class="big">${full(last.proved)}</div><div class="sub">theorems proved · <${Delta} v=${last.proved - wk.proved} /></div></div>
+      <div><div class="big">${full(last.queued)}</div><div class="sub">queued theorems · <${Delta} v=${last.queued - wk.queued} good=${-1} /></div></div>
+      <div><div class="big">${full(last.approved)}</div><div class="sub">notes approved · <${Delta} v=${last.approved - wk.approved} /></div></div>
+      <div><div class="big">${full(last.open)}</div><div class="sub">open tasks · <${Delta} v=${last.open - wk.open} good=${-1} /></div></div>
+    </div>
+    <div class="charts">
+      <${Chart} title="Lines of Lean" note="stacked by library; papers include examples/*" kind="area" rows=${rows}
+        series=${LIBS.map((k, i) => ({ key: "lean_" + k, label: k, color: S(i + 1) }))} />
+      <${Chart} title="Theorems" note="stated and proved, from the ledger" rows=${rows}
+        series=${[{ key: "theorems", label: "stated", color: S(1) }, { key: "proved", label: "proved", color: S(3) }]} />
+      <${Chart} title="Backlog" note="queued theorems and tasks not yet done" rows=${rows}
+        series=${[{ key: "queued", label: "queued", color: S(1) }, { key: "open", label: "tasks open", color: S(2) },
+                  { key: "claimed", label: "tasks claimed", color: S(3) }]} />
+      <${Chart} title="Reviews of notes" note="stacked: approved, stale, pending" kind="area" rows=${rows}
+        series=${[{ key: "approved", label: "approved", color: S(3) }, { key: "stale", label: "stale", color: S(4) },
+                  { key: "pending", label: "pending", color: S(1) }]} />
+      <${Chart} title="Notes in the vault" note="every note in the ledger, and its definitions" rows=${rows}
+        series=${[{ key: "notes", label: "notes", color: S(1) }, { key: "definitions", label: "definitions", color: S(2) }]} />
+      <${Chart} title="The book of results" note="entries in the book: definitions, theorems stated, and those of them proved" rows=${rows}
+        series=${[{ key: "in_book", label: "all entries", color: S(1) }, { key: "def_book", label: "definitions", color: S(2) },
+                  { key: "thm_book", label: "theorems", color: S(4) }, { key: "proved_book", label: "theorems proved", color: S(3) }]} />
+      <${Chart} title="The book of proofs" note=${`written proofs (vault/_proofs), one per theorem; ${full(last.proofs_written)} of the ${full(last.proved)} theorems proved in Lean`} rows=${rows}
+        series=${[{ key: "proofs_written", label: "written proofs", color: S(1) }]} />
+      <${Chart} title="Commits per day" note="on main, by kind" kind="bar" rows=${rows}
+        series=${[{ key: "c_features", label: "features", color: S(1) }, { key: "c_fixes", label: "fixes", color: S(2) },
+                  { key: "c_landings", label: "landings", color: S(3) }, { key: "c_audits", label: "audits", color: S(4) },
+                  { key: "c_other", label: "other", color: S(5) }]} />
+      <${Chart} title="Merges per day" note="first-parent merge commits on main: landings (chore(land)) and other merges" kind="bar" rows=${rows}
+        series=${[{ key: "m_landings", label: "landings", color: S(1) }, { key: "m_other", label: "other merges", color: S(2) }]} />
+      <${Chart} title="Audits per day" note="passing audits in reviews/*.json on main, by the date each record carries, by system" kind="bar" rows=${rows}
+        series=${SYSTEMS.map((k, i) => ({ key: "a_" + k, label: k, color: S(i + 1) }))} />
+      <${Chart} title="Objections per day" note="failing audits (objection records), by system" kind="bar" rows=${rows}
+        series=${SYSTEMS.map((k, i) => ({ key: "o_" + k, label: k, color: S(i + 1) }))} />
+      ${(() => { const sampled = rows.filter(r => r.sampled);
+        const note = "sampled at most hourly since " + (all.find(r => r.sampled) ? dayLabel(all.find(r => r.sampled).day) : "today")
+          + " (Git keeps no earlier counts); each day's largest sample. Worktrees besides the main checkout, local branches besides main, and branches with commits main lacks";
+        return sampled.length ? html`<${Chart} title="Worktrees and branches" note=${note} rows=${sampled}
+          series=${[{ key: "worktrees", label: "worktrees", color: S(1) }, { key: "branches", label: "branches", color: S(2) },
+                    { key: "unmerged", label: "unmerged", color: S(3) }]} />`
+          : html`<div class="chart"><h3>Worktrees and branches</h3><div class="note">${note}</div>
+            <div class="empty">No sample yet: the first is taken when the history next refreshes.</div></div>`; })()}
+    </div>
+    <${Report} rows=${all} />
+  </section>`;
+}
+
+function App() {
+  const [st, setSt] = useState(null);
+  const [err, setErr] = useState(null);
+  useEffect(() => {
+    let alive = true;
+    const load = () => fetch("/api/state").then(r => r.json()).then(d => {
+      if (alive) { setSt(d); setErr(d.error || null); }
+    }).catch(e => alive && setErr(String(e)));
+    load();
+    const t = setInterval(load, POLL_MS);
+    return () => { alive = false; clearInterval(t); };
+  }, []);
+  const [hist, setHist] = useState(null);
+  useEffect(() => {
+    let alive = true;
+    const load = () => fetch("/api/history").then(r => r.json()).then(d => alive && setHist(d)).catch(() => {});
+    load();
+    const t = setInterval(load, 60000);
+    return () => { alive = false; clearInterval(t); };
+  }, []);
+  if (!st || !st.activity) return html`<div style=${{ padding: 20 }}>${err ? html`<span class="err">${err}</span>` : "Loading…"}</div>`;
+  const g = st.git, s = st.stats;
+  return html`<div>
+    <header>
+      <h1>Lean4MFG live</h1>
+      <div class="chips">
+        <span class="chip">updated <b>${hhmm(st.now)}</b></span>
+        <span class=${"chip " + (st.disk.free_gb < 30 ? "bad" : "")}>disk free <b>${st.disk.free_gb} GB</b></span>
+        <span class="chip">main ahead of GitHub <b>${g.ahead}</b></span>
+        <span class=${"chip " + (g.dirty.length ? "warn" : "")} title=${g.dirty.join("\n")}>uncommitted on main <b>${g.dirty.length}</b></span>
+        <span class="chip">stats ${st.stats_running ? html`<b>refreshing…</b>` : html`<b>${st.stats_at ? ago(st.stats_at) : "loading"}</b>`}</span>
+        ${err ? html`<span class="chip bad"><b>${err}</b></span>` : null}
+      </div>
+    </header>
+    <main>
+      <${Attention} items=${st.attention} />
+      <${Slot} a=${st.activity} />
+      <${Locks} l=${st.locks} />
+      <${Compiling} a=${st.activity} />
+      <${Jobs} a=${st.activity} />
+      <${WorkQueue} q=${st.work_queue} />
+      <${Results} s=${s} />
+      <${Branches} b=${st.branches} at=${st.branches_at} q=${st.work_queue} />
+      <${Code} s=${s} />
+      <${Growth} hist=${hist} />
+      <${Chapters} s=${s} />
+      <${Delegated} s=${s} />
+      <${Sources} s=${s} />
+      <${Commits} g=${g} />
+      <${Logs} logs=${st.logs} />
+    </main>
+  </div>`;
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App} />`);
+</script>
+</body>
+</html>

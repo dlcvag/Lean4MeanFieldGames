@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b08452ae8f03fc86bab87c8aa3591e90be432fc89b6a1e91951b008e86020af1",
+    "comparison": "reviews/Viscosity-Comparison-Cauchy.codex.comparison.md",
+    "comparison_sha256": "e95342147c835cd063632024641107343c369c0f42c1ccd946963cb75cb2b077",
+    "reviewed_commit": "e37749d3cd6532c4180f339445f93c372467a58a",
+    "date": "2026-12-07T08:30:15+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b08452ae8f03fc86bab87c8aa3591e90be432fc89b6a1e91951b008e86020af1",
+    "comparison": "reviews/Viscosity-Comparison-Cauchy.antigravity.comparison.md",
+    "comparison_sha256": "c980dc5ab70c6d943d6e1565ad3df6fe15de1bd0f337d4e60c6a41ca9e1c59a3",
+    "reviewed_commit": "ddbc05996cdff6eca8437329c5d994c6204d8a38",
+    "date": "2026-12-07T10:23:46+00:00"
+  }
+]

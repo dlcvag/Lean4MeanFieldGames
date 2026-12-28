@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Sobolev.IntervalBanach",
+  "solution_module": "AnalysisBase.Sobolev.IntervalBanach",
+  "theorem_names": [
+    "AnalysisBase.Sobolev.Interval.weakDerivGraph_isClosed",
+    "AnalysisBase.Sobolev.Interval.w1p_complete",
+    "AnalysisBase.Sobolev.Interval.reflexive",
+    "AnalysisBase.Sobolev.Interval.separableSpace"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

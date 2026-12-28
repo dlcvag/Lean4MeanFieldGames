@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "6b8a7841d318b8ea33ed2612bfe236298d6128c07344cb5516a2bc8c86c98d2e",
+    "comparison": "reviews/Rectangle-Potential.codex.comparison.md",
+    "comparison_sha256": "41663d28de61031927e698fdeb9535dc8bd0e9f22bf5f62ffefaa1f78808a6a7",
+    "reviewed_commit": "195cf9bb28286575830769cf992ad0b92840e775",
+    "date": "2026-12-11T19:43:43+00:00"
+  }
+]

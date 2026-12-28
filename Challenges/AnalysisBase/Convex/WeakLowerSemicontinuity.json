@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Convex.WeakLowerSemicontinuity",
+  "solution_module": "AnalysisBase.Convex.WeakLowerSemicontinuity",
+  "theorem_names": [
+    "AnalysisBase.Convex.lintegral_le_liminf_of_weakly_tendsto"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

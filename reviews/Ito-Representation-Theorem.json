@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "36986d5454641a89c19a5d54ac3c6e64bf7faa63eed18c8e4064e7fff51c4bcb",
+    "comparison": "reviews/Ito-Representation-Theorem.codex.comparison.md",
+    "comparison_sha256": "884801dbd26f5e4fecd1f9ff4ed5ab20c21c5ba0e41544c66aa692f845198817",
+    "reviewed_commit": "e6af80af2c413fa9f41498307b92641641c70e49",
+    "date": "2026-12-19T07:41:34+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "36986d5454641a89c19a5d54ac3c6e64bf7faa63eed18c8e4064e7fff51c4bcb",
+    "comparison": "reviews/Ito-Representation-Theorem.antigravity.comparison.md",
+    "comparison_sha256": "463bba1e085e38434edfb6b9d39f29af676ea40efa589811f66bab3478625220",
+    "reviewed_commit": "d2c45ff6a1f5e71222f7b9349a4e20f4ee382487",
+    "date": "2026-12-19T09:07:14+00:00"
+  }
+]

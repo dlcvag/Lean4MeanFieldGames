@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "753249968451471d041d2ef55965c16bdf600ab923fe5c8e240b8cbd4963a820",
+    "comparison": "reviews/Game-Representation-Ball-Controls.codex.comparison.md",
+    "comparison_sha256": "6fcdca46740dd0d5499e88907e4107db820b3ae1af81934fd5a6c2506024d568",
+    "reviewed_commit": "d6a9928cd2b3e0d9fa8ac017804dec23da1a3b7d",
+    "date": "2026-12-11T04:14:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "753249968451471d041d2ef55965c16bdf600ab923fe5c8e240b8cbd4963a820",
+    "comparison": "reviews/Game-Representation-Ball-Controls.antigravity.comparison.md",
+    "comparison_sha256": "7ea2e2f969080851488725b749c820102a00a34d1336312239a88642f0dce6bd",
+    "reviewed_commit": "f9c90415a6e597239cf8a38a364ce4a9f406e20b",
+    "date": "2026-12-11T05:00:41+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "ce775e34b40300881beb34eceece936ff5952499d3aa58b3da5b6af3d86d3c61",
+    "comparison": "reviews/Trace-Product-Square-Kappa-Bound.codex.comparison.md",
+    "comparison_sha256": "dec1c489a5f1a9fd128df9ca899fbccd8092e95566fea97df0f9685f0af2991c",
+    "reviewed_commit": "f924988a51f98e3bbe16159aad4bcf3d3435e526",
+    "date": "2026-12-16T18:41:51+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "ce775e34b40300881beb34eceece936ff5952499d3aa58b3da5b6af3d86d3c61",
+    "comparison": "reviews/Trace-Product-Square-Kappa-Bound.antigravity.comparison.md",
+    "comparison_sha256": "bb27c2cca86768ef719b48d6e5881b9c8cdde4b7ad98a6ca1407711e5663e9bd",
+    "reviewed_commit": "fe3d4e3d1a54dd2d685e2bbc47837af3c1396925",
+    "date": "2026-12-17T04:12:02+00:00"
+  }
+]

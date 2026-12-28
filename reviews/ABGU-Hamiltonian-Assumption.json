@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "586585d949299fe00702992e029e67c046441de6f814d2ab0f8a576dcd2cf19c",
+    "comparison": "reviews/ABGU-Hamiltonian-Assumption.comparison.md",
+    "comparison_sha256": "d54a9ff13f0eeec5bfff5b29e0690f5aba625c660424161b329021c507b6fcec",
+    "reviewed_commit": "03d14372b45e5a3d77789b95d73ac46164379789",
+    "date": "2026-11-21T20:32:00+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "586585d949299fe00702992e029e67c046441de6f814d2ab0f8a576dcd2cf19c",
+    "comparison": "reviews/ABGU-Hamiltonian-Assumption.comparison.md",
+    "comparison_sha256": "e19cdffff389ee48959b97b7537b75684041b93dc35cd9249b00b988ec96a83b",
+    "reviewed_commit": "73601160f21624e077aca1626946f0db05b34edb",
+    "date": "2026-11-23T09:18:59+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "586585d949299fe00702992e029e67c046441de6f814d2ab0f8a576dcd2cf19c",
+    "comparison": "reviews/ABGU-Hamiltonian-Assumption.antigravity.comparison.md",
+    "comparison_sha256": "511ceca96d2ef5f66d2aa0db2f470f8e38b2d4312f1ad904e6f8c3a85802bbe4",
+    "reviewed_commit": "d50b48fc318edb0a833d660e03349ab7476ea21d",
+    "date": "2026-11-27T18:33:40+00:00"
+  }
+]

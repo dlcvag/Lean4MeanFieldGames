@@ -1,0 +1,11 @@
+id = "CONVEX-MINIMAX-CONTRACT"
+assigned_to = "codex"
+tasks = ["CONVEX-MINIMAX-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Convex/Saddle-Point-Iff-Primal-Dual-Optimal.md",
+  "vault/AnalysisBase/Convex/Von-Neumann-Minimax.md",
+  "vault/AnalysisBase/Convex/Sion-Minimax.md",
+  "Challenges/AnalysisBase/Convex/Minimax.lean",
+  "Challenges/AnalysisBase/Convex/Minimax.json",
+  "delegated/CONVEX-MINIMAX-CONTRACT/REPORT.md",
+]

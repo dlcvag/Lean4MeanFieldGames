@@ -1,0 +1,9 @@
+id = "FRIEDMAN-COMPACT"
+assigned_to = "antigravity"
+priority = 69
+tasks = ["FRIEDMAN-COMPACT"]
+allowed_paths = [
+  "lean/AnalysisBase/FunctionalAnalysis/CompactComplements.lean",
+  "docs/proposals/FRIEDMAN-COMPACT.md",
+  "delegated/FRIEDMAN-COMPACT/REPORT.md"
+]

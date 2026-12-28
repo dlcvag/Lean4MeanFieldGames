@@ -1,0 +1,7 @@
+id = "MATHLIB-PIN-SCOUT"
+assigned_to = "antigravity"
+tasks = ["MATHLIB-PIN-SCOUT"]
+allowed_paths = [
+  "docs/MATHLIB_PIN_SCOUT.md",
+  "delegated/MATHLIB-PIN-SCOUT/REPORT.md",
+]

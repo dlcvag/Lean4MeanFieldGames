@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "e25009758fd9158a99930393b50e6593b1fb6ca33c7f760f32f7325f06987729",
+    "comparison": "reviews/Static-Viscous-Rate-Convex-Averages.codex.comparison.md",
+    "comparison_sha256": "41af297988be867927149804a82d94294524a559f67d7b36abb65170ae21c2d7",
+    "reviewed_commit": "07ef34666e218d2a0cc5e6be59c7aee3fb118941",
+    "date": "2026-12-13T04:34:30+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "e25009758fd9158a99930393b50e6593b1fb6ca33c7f760f32f7325f06987729",
+    "comparison": "reviews/Static-Viscous-Rate-Convex-Averages.antigravity.comparison.md",
+    "comparison_sha256": "e6c1db4a7327af996abfdf279dea58272350bc2156ffff35abb54f495d62bd5b",
+    "reviewed_commit": "efd5c9a115744c335e56987a27a251e4e4f6f5ba",
+    "date": "2026-12-13T05:07:48+00:00"
+  }
+]

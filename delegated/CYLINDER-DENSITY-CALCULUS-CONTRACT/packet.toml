@@ -1,0 +1,11 @@
+id = "CYLINDER-DENSITY-CALCULUS-CONTRACT"
+assigned_to = "codex"
+tasks = ["CYLINDER-DENSITY-CALCULUS-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/Sobolev/Cylinder-Sobolev-Test-Density.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Test-Multiplier.md",
+  "vault/AnalysisBase/Sobolev/Cylinder-Smooth-Chain-Rule.md",
+  "Challenges/AnalysisBase/Sobolev/CylinderDensity.lean",
+  "Challenges/AnalysisBase/Sobolev/CylinderDensity.json",
+  "delegated/CYLINDER-DENSITY-CALCULUS-CONTRACT/REPORT.md",
+]

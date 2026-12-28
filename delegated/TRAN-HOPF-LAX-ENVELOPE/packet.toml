@@ -1,0 +1,9 @@
+id = "TRAN-HOPF-LAX-ENVELOPE"
+assigned_to = "antigravity"
+priority = 125
+tasks = ["TRAN-HOPF-LAX-ENVELOPE"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/HopfLaxEnvelope.lean",
+  "docs/proposals/TRAN-HOPF-LAX-ENVELOPE.md",
+  "delegated/TRAN-HOPF-LAX-ENVELOPE/REPORT.md"
+]

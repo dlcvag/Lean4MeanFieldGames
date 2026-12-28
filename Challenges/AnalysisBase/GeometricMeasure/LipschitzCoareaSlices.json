@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.GeometricMeasure.LipschitzCoareaSlices",
+  "solution_module": "AnalysisBase.GeometricMeasure.LipschitzCoareaSlices",
+  "theorem_names": [
+    "AnalysisBase.GeometricMeasure.ae_nullMeasurableSet_inter_preimage_singleton_of_lipschitz",
+    "AnalysisBase.GeometricMeasure.ae_isCaratheodory_inter_preimage_singleton_of_lipschitz",
+    "AnalysisBase.GeometricMeasure.aemeasurable_euclideanHausdorffMeasure_inter_preimage_singleton_of_lipschitz",
+    "AnalysisBase.GeometricMeasure.lintegral_euclideanHausdorffMeasure_inter_preimage_singleton_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,9 @@
+id = "CYLINDER-RELLICH"
+assigned_to = "antigravity"
+priority = 10
+tasks = ["CYLINDER-RELLICH"]
+allowed_paths = [
+  "lean/AnalysisBase/Sobolev/CylinderRellich.lean",
+  "docs/proposals/CYLINDER-RELLICH.md",
+  "delegated/CYLINDER-RELLICH/REPORT.md",
+]

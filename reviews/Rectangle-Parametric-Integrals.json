@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "8cfd8fd25cebd32e2b2f3ae99a407c62cf8b4ad0cdae33df17481d7ab75992c5",
+    "comparison": "reviews/Rectangle-Parametric-Integrals.codex.comparison.md",
+    "comparison_sha256": "9ca190934ff7d808e57550c68ebb6a410bd9d54c01fcb532ff876e1618550fc1",
+    "reviewed_commit": "195cf9bb28286575830769cf992ad0b92840e775",
+    "date": "2026-12-11T19:43:43+00:00"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "20d95d8fd16db2346db1916b58c404707a295d671a5ec98a7cea4ca7d462d7cc",
+    "comparison": "reviews/Interval-Neumann-Linfty-Bound.comparison.md",
+    "comparison_sha256": "e88f484de6cbc650baee88687b1c72c70b2694dfc168cc1fefffa1303eaa7878",
+    "reviewed_commit": "d3ddfa9a113e8e9f39a318e93205ceba8df9df6d",
+    "date": "2026-11-24T14:22:50+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "20d95d8fd16db2346db1916b58c404707a295d671a5ec98a7cea4ca7d462d7cc",
+    "comparison": "reviews/Interval-Neumann-Linfty-Bound.comparison.md",
+    "comparison_sha256": "32f8f31641318f645a8f903536c31beae253074a7f121b54da3c78a23c44873d",
+    "reviewed_commit": "f83bef623b77f327dfa8b427f25d822234ec93cf",
+    "date": "2026-11-30T06:03:39+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-b",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "20d95d8fd16db2346db1916b58c404707a295d671a5ec98a7cea4ca7d462d7cc",
+    "comparison": "reviews/Interval-Neumann-Linfty-Bound.claude.comparison.md",
+    "comparison_sha256": "2872ef8efc1ecf3439a13e44f0eb741ffe362a7569043602f9629ab1b5343ee4",
+    "reviewed_commit": "c9a4a55a37e3ad58017401bd6fbbda9774a9ea0c",
+    "date": "2026-12-05T14:22:53+00:00"
+  }
+]

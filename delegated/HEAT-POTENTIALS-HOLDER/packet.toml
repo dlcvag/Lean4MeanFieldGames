@@ -1,0 +1,11 @@
+id = "HEAT-POTENTIALS-HOLDER"
+assigned_to = "antigravity"
+priority = 30
+tasks = ["HEAT-KERNEL-DERIVATIVE-MOMENTS", "HEAT-POTENTIALS-HOLDER"]
+allowed_paths = [
+  "lean/PDEBase/Parabolic/HeatKernelDerivativeMoments.lean",
+  "lean/PDEBase/Parabolic/HeatPotentialsHolder.lean",
+  "docs/proposals/HEAT-POTENTIALS-HOLDER.md",
+  "bibliography/proposed.bib",
+  "delegated/HEAT-POTENTIALS-HOLDER/REPORT.md",
+]

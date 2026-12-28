@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "03a94115906834308b2919136b04dda2e5cb0935889d0e497e40ce26c3ac0fdf",
+    "comparison": "reviews/Finite-State-Lasry-Lions-Monotone-On.comparison.md",
+    "comparison_sha256": "c3a5b9bf1e33c956b6b8f913dd2fb234dae855d2e97a99afd88d2bed83c2769b",
+    "reviewed_commit": "b3a27af9aefbdf26e9ebf8ae23c92320a04fca00",
+    "date": "2026-11-28T16:33:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "03a94115906834308b2919136b04dda2e5cb0935889d0e497e40ce26c3ac0fdf",
+    "comparison": "reviews/Finite-State-Lasry-Lions-Monotone-On.claude.comparison.md",
+    "comparison_sha256": "0ac423d8b56e8787a79f8c797cc11678fe0b29abca4c76ad42decabb375e6da8",
+    "reviewed_commit": "80f5253c34255f4b002556cb3b44d251d6eddaab",
+    "date": "2026-11-28T22:19:12+00:00"
+  }
+]

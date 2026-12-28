@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.FunctionalAnalysis.WeakSequentialCompleteness",
+  "solution_module": "AnalysisBase.FunctionalAnalysis.WeakSequentialCompleteness",
+  "theorem_names": [
+    "AnalysisBase.FunctionalAnalysis.exists_weakly_tendsto_of_weakly_cauchy_of_reflexive"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

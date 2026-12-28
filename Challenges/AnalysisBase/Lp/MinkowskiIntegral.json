@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenges.AnalysisBase.Lp.MinkowskiIntegral",
+  "solution_module": "AnalysisBase.Lp.MinkowskiIntegral",
+  "theorem_names": ["AnalysisBase.Lp.lintegral_Lp_lintegral_le"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

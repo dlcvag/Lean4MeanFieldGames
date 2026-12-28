@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "40072af67e37e429f5d8f8b4d4eb83f6e483fd784e35c7462e66ba22d75d303b",
+    "comparison": "reviews/Coercive-Of-Rpow-Lower-Bound-At-Point.codex.comparison.md",
+    "comparison_sha256": "aaec7e6069eb1d2a717a98a5104c21aad19a8f5a08db9b43d80bb42ee6f6a2ed",
+    "reviewed_commit": "3ca005815b59ba58f0b2a5d386a9ab20aeeb7352",
+    "date": "2026-12-12T02:45:06+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5eb638fff56c4895e3ecd7be979f72169d8abf934ed09281ff1129916a2664c9",
+    "comparison": "reviews/Coercive-Of-Rpow-Lower-Bound-At-Point.codex.comparison.md",
+    "comparison_sha256": "9fcd63dd5e40951dd9506c05322cf813e603656b43ceddf9bc6ae1e5b502c337",
+    "reviewed_commit": "da0cfdf5076ac57e15a80c25557354526588f7fa",
+    "date": "2026-12-12T08:31:44+00:00"
+  }
+]

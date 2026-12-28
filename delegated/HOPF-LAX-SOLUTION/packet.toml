@@ -1,0 +1,9 @@
+id = "HOPF-LAX-SOLUTION"
+assigned_to = "antigravity"
+priority = 51
+tasks = ["HOPF-LAX-SOLUTION"]
+allowed_paths = [
+  "lean/PDEBase/HamiltonJacobi/HopfLaxSolution.lean",
+  "docs/proposals/HOPF-LAX-SOLUTION.md",
+  "delegated/HOPF-LAX-SOLUTION/REPORT.md"
+]

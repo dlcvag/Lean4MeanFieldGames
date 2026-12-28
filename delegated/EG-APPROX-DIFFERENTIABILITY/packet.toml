@@ -1,0 +1,9 @@
+id = "EG-APPROX-DIFFERENTIABILITY"
+assigned_to = "antigravity"
+priority = 74
+tasks = ["EG-APPROX-DIFFERENTIABILITY"]
+allowed_paths = [
+  "lean/AnalysisBase/Lp/ApproximateDifferentiability.lean",
+  "docs/proposals/EG-APPROX-DIFFERENTIABILITY.md",
+  "delegated/EG-APPROX-DIFFERENTIABILITY/REPORT.md"
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "3593aea5c495f1c9913a2f4c78fce2ebbd00b966b8fb17cc0d1b2b89394307b3",
+    "comparison": "reviews/Density-Power-Iterated-Holder-Interpolation.comparison.md",
+    "comparison_sha256": "e07df9727623e7929fe4d751bfb266ff38cbee492640f98da3d176d8546d94e5",
+    "reviewed_commit": "29aa006d8694087d525b27da7284cf315332323a",
+    "date": "2026-11-24T12:24:55+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "3593aea5c495f1c9913a2f4c78fce2ebbd00b966b8fb17cc0d1b2b89394307b3",
+    "comparison": "reviews/Density-Power-Iterated-Holder-Interpolation.claude.comparison.md",
+    "comparison_sha256": "62563afba2fd94a7f7f298c081dde05b3b17642c9ebeafef9b6e3ba24279bd35",
+    "reviewed_commit": "ce10fdeffddca0d36c4c0735436612b697715f0a",
+    "date": "2026-11-27T08:07:08+00:00"
+  }
+]

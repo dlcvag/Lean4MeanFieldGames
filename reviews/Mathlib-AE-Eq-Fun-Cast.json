@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "7186137cc9337fdaf39a9c2b8ef4e26503bd97fdbb0ce802b1dbc431116f8ae0",
+    "comparison": "reviews/Mathlib-AE-Eq-Fun-Cast.claude.comparison.md",
+    "comparison_sha256": "a8fd8da101362f11b4622aee97f67f5ef01c91db6dcda84a8b0ddb18c5bc4594",
+    "reviewed_commit": "da9141d1609afcb884ce814529d45021891bc86c",
+    "date": "2026-12-13T03:14:48+00:00"
+  },
+  {
+    "kind": "objection",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7186137cc9337fdaf39a9c2b8ef4e26503bd97fdbb0ce802b1dbc431116f8ae0",
+    "comparison": "reviews/Mathlib-AE-Eq-Fun-Cast.codex.comparison.md",
+    "comparison_sha256": "d66dedd28ed4816f4d98ea21eb6f3389406c51a9ceaa3bfe4541a74a99ea7761",
+    "reviewed_commit": "c8dc11591eca8f8f444b75489749055e688381b9",
+    "date": "2026-12-13T04:21:56+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "7186137cc9337fdaf39a9c2b8ef4e26503bd97fdbb0ce802b1dbc431116f8ae0",
+    "comparison": "reviews/Mathlib-AE-Eq-Fun-Cast.codex.comparison.md",
+    "comparison_sha256": "e922bec0994b05c899a74a674c9ba2bba291f86e06c804124e730604414f2c14",
+    "reviewed_commit": "41d71bc5ea35758a3bae8ae671c48ba54f1fd43c",
+    "date": "2026-12-17T03:26:46+00:00"
+  }
+]

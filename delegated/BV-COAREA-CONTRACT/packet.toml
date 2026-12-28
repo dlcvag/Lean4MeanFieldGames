@@ -1,0 +1,11 @@
+id = "BV-COAREA-CONTRACT"
+assigned_to = "codex"
+tasks = ["BV-COAREA-CONTRACT"]
+allowed_paths = [
+  "vault/AnalysisBase/BoundedVariation/BV-Level-Set-Perimeter-Measurable.md",
+  "vault/AnalysisBase/BoundedVariation/BV-Coarea-Formula.md",
+  "vault/AnalysisBase/BoundedVariation/BV-Coarea-Converse.md",
+  "Challenges/AnalysisBase/BoundedVariation/Coarea.lean",
+  "Challenges/AnalysisBase/BoundedVariation/Coarea.json",
+  "delegated/BV-COAREA-CONTRACT/REPORT.md",
+]

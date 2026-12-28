@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "44e2f983ce4d03e4a25a80c2c6257951bfdf2196e7d1165bf8e9584838ce3046",
+    "comparison": "reviews/Lipschitz-Domain-Sobolev-Embedding.comparison.md",
+    "comparison_sha256": "7b0f5d8fd0f83e03e9b4f450a434390e4f4cc97450aff763f257b6a35cca0d11",
+    "reviewed_commit": "3745e351e57c4f5946b00f9afeef1d24e0db44e0",
+    "date": "2026-11-25T11:19:57+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "antigravity-audit-1",
+    "system": "antigravity",
+    "family": "google",
+    "fingerprint": "b52ec9c8a9594280490583fa1c195d4a79b6a04acfb3e159dfbac8377568ab8a",
+    "comparison": "reviews/Lipschitz-Domain-Sobolev-Embedding.antigravity.comparison.md",
+    "comparison_sha256": "3fa423844d510dd8ba711083e0ba4c60d077ec94a1433eb5a68e876dc5c71a90",
+    "reviewed_commit": "7d1c52a042bd8f82213fbb7721c620d2a107a9c8",
+    "date": "2026-12-03T05:04:16+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "b52ec9c8a9594280490583fa1c195d4a79b6a04acfb3e159dfbac8377568ab8a",
+    "comparison": "reviews/Lipschitz-Domain-Sobolev-Embedding.comparison.md",
+    "comparison_sha256": "f652e744cb32aff066e2830f6adf4a728c3f9ff167696a04ce712b57130c60b1",
+    "reviewed_commit": "c54a78a8a2ad1719e908b7c20eb42e9f91200227",
+    "date": "2026-12-03T12:19:56+00:00"
+  }
+]

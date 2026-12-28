@@ -1,0 +1,10 @@
+id = "FE-MESH-GEOMETRY"
+assigned_to = "antigravity"
+priority = 3
+tasks = ["FE-MESH-GEOMETRY"]
+allowed_paths = [
+  "lean/NumericsBase/FiniteElements/Mesh.lean",
+  "lean/NumericsBase/FiniteElements/MeshGeometry.lean",
+  "docs/proposals/FE-MESH-GEOMETRY.md",
+  "delegated/FE-MESH-GEOMETRY/REPORT.md",
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "5feda86af6c516f816190ccdbb2e1eb09b6cb6bb83e335761a2b75b88e7f8d52",
+    "comparison": "reviews/Viscosity-Smooth-Test-Equivalence.comparison.md",
+    "comparison_sha256": "6f23e0701bb68e0db2bd78d1612e0c7d5f8965ecb02cf3111d5d6163f98c3d93",
+    "reviewed_commit": "4eb7b3749afb0dc91b0b78eb27ba21ea71fbae74",
+    "date": "2026-11-29T03:32:49+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-2",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "5feda86af6c516f816190ccdbb2e1eb09b6cb6bb83e335761a2b75b88e7f8d52",
+    "comparison": "reviews/Viscosity-Smooth-Test-Equivalence.claude.comparison.md",
+    "comparison_sha256": "da7cf3e646d0ee0663a928080b3b01c95e527effeef6a945e5dc2843bf9579a5",
+    "reviewed_commit": "abfe8f56e923da91f3927d1faf50e8b35ae2a9d5",
+    "date": "2026-11-29T15:30:11+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cc0a7cf0921cf185d8ba1764146d98be4e499d8faee04b587f6995b2cd7aeafb",
+    "comparison": "reviews/Viscosity-Smooth-Test-Equivalence.comparison.md",
+    "comparison_sha256": "807b998a144aeb05c05210fa8a2fa4de563094a75399252257d23dc0b5b55fc5",
+    "reviewed_commit": "3ad09e44915bc26af7a4db9077b00d4a925fadf8",
+    "date": "2026-12-03T22:40:29+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "claude-audit-1",
+    "system": "claude",
+    "family": "anthropic",
+    "fingerprint": "cc0a7cf0921cf185d8ba1764146d98be4e499d8faee04b587f6995b2cd7aeafb",
+    "comparison": "reviews/Viscosity-Smooth-Test-Equivalence.claude.comparison.md",
+    "comparison_sha256": "dc0ce033ffe5d3086c180e5e6d05c9e6c3a100ce700205dea20181fefa0499d1",
+    "reviewed_commit": "4958b394a9f481bfab0e674358d13596b9e02807",
+    "date": "2026-12-04T04:13:25+00:00"
+  },
+  {
+    "kind": "agent",
+    "by": "codex-audit-1",
+    "system": "codex",
+    "family": "openai",
+    "fingerprint": "cc0a7cf0921cf185d8ba1764146d98be4e499d8faee04b587f6995b2cd7aeafb",
+    "comparison": "reviews/Viscosity-Smooth-Test-Equivalence.codex.comparison.md",
+    "comparison_sha256": "0702e536eb6d4909322cda4e6ca696358faf4ff0d626c54618922d9ffc170bfb",
+    "reviewed_commit": "a1ac771d7e8164a46397b554a73e85c64b028188",
+    "date": "2026-12-10T11:16:29+00:00"
+  }
+]
